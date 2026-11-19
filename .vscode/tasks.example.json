@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"AI: Inventory source paths", "type":"shell", "command":"python", "args":[".ai/scripts/repo_inventory.py"], "problemMatcher":[]},
+    {"label":"AI: Generate changed-file report", "type":"shell", "command":"python", "args":[".ai/scripts/git_change_report.py","--task","TASK-001","--base","HEAD"], "problemMatcher":[]}
+  ]
+}

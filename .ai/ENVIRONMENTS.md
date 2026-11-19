@@ -1,0 +1,15 @@
+# Environments — verified 2026-11-19
+
+| Profile | Database | Logging | API docs |
+|---|---|---|---|
+| base (no profile) | Required DB_* PostgreSQL | Console | Off |
+| local | Required DB_* PostgreSQL | Console | On |
+| dev | Required DB_* PostgreSQL | ECS JSON | On |
+| test | TEST_DB_* or H2 in memory | Console | On |
+| prod | Required DB_* PostgreSQL | ECS JSON | Off |
+
+Sources: `src/main/resources/application*.yml`, `src/test/resources/application*.yml`. `test` and `postgres-test` are test resources and are not shipped in the normal JAR. Additional Spring profile `reference` selects demo migration locations; its resource and source files only exist with Maven `-Preference`. Do not combine development/test profiles with prod in deployments.
+
+Session: 30-minute idle timeout, cookie-only, HttpOnly/SameSite=Lax; prod Secure requires HTTPS. In-memory sessions are lost on restart. No JWT signing key. [Angular/session-CSRF integration](tasks/ACCOUNT-001/API.md).
+
+`SERVER_ADDRESS` defaults to 127.0.0.1, `SERVER_PORT` to 8080. Required environment variables have no secret fallback. `.env.example` is a template for shell exports; no dotenv loader is installed. Database/server provisioning and deployment are not part of initialization. [Vietnamese commands](../README-CODEX-SETUP.md).

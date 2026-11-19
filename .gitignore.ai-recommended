@@ -1,0 +1,4 @@
+# Merge into existing .gitignore if appropriate
+.ai/generated/
+.ai/cache/
+.ai/tmp/

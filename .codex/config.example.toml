@@ -1,0 +1,6 @@
+# Optional Codex configuration reference, not automatically enabled.
+# Codex generally uses the user's ~/.codex/config.toml for IDE/CLI config.
+# Add only MCP servers that provide measurable value; do not blindly copy MCP registrations.
+# Example (documentation-only, not required):
+# [mcp_servers.openaiDeveloperDocs]
+# url = "https://developers.openai.com/mcp"

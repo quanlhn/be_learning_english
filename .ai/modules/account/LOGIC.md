@@ -1,0 +1,11 @@
+# Account logic — verified 2026-11-19
+
+Registration: record normalizes email before Jakarta validation; transaction checks uniqueness, encodes password and inserts/flushed account. SQL unique violation (23505) maps to the same safe duplicate conflict, other persistence errors are not mislabeled. Account transaction commits before session authentication. Only hash reaches persistence; request toString and JSON serialization suppress credentials.
+
+Authentication: DaoAuthenticationProvider uses AccountService UserDetailsService for normalized email lookup and password match. UserDetails username is immutable account UUID; password credentials are erased from the saved principal by the provider. SessionAuthenticator invokes the composite strategy (rotate session ID, remove old CSRF), creates a fresh security context and saves through the same repository the filter reads. Incomplete account -> SELECT_LEVEL; configured account -> requested symbolic destination or TODAY. No URL redirect acceptance.
+
+CSRF: GET /api/auth/csrf materializes Spring's deferred/masked token into a session and returns header/token. Mutations require that session plus token; after successful register/login/logout fetch it again. Logout is Spring Security's filter and invalidates session/context/cookie. Missing session -> 401 on private reads; missing/invalid CSRF -> 403 on unsafe requests before controller authorization. Client maps these responses to retry/sign-in.
+
+Preferences: authenticated UUID only; transactional full replacement of nonnull default and nonnull overrides map. Allowed enum values only. Empty map resets overrides. Mapper evaluates all five areas inside transaction: override wins, otherwise default. No default -> empty effective map; default required for updates. ORM @Version rejects overlapping stale edits; failed write leaves prior committed settings intact. It is not an HTTP conditional-update API.
+
+No mandatory Telegram state: after successful level save the client offers Telegram configuration or Today. Configured login goes directly to Today by default even if Telegram was skipped. No event, email, bot call, progress/lesson side effect. See [API](../../tasks/ACCOUNT-001/API.md), [ADR](../../decisions/0002-account-session-and-levels.md), [tests](../../../src/test/java/com/learningenglish/account/AccountFlowIT.java).

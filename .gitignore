@@ -1,0 +1,12 @@
+/target/
+/.env
+/.env.*
+!/.env.example
+*.log
+/.ai/generated/*
+!/.ai/generated/.gitkeep
+/.idea/
+*.iml
+/.vscode/*.local.json
+__pycache__/
+*.pyc
