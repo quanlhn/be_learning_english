@@ -1,5 +1,7 @@
 # Account logic — verified 2026-11-19
 
+LEARNING-001: lockProfileForLearningWrite joins the calling write transaction, locks the owner account row and maps a profile inside the lock. It serializes that learner's start/answer/review writes and preserves the repository boundary. Lock order is owner -> learning attempt. Read/profile/auth behavior remains unchanged.
+
 Registration: record normalizes email before Jakarta validation; transaction checks uniqueness, encodes password and inserts/flushed account. SQL unique violation (23505) maps to the same safe duplicate conflict, other persistence errors are not mislabeled. Account transaction commits before session authentication. Only hash reaches persistence; request toString and JSON serialization suppress credentials.
 
 Authentication: DaoAuthenticationProvider uses AccountService UserDetailsService for normalized email lookup and password match. UserDetails username is immutable account UUID; password credentials are erased from the saved principal by the provider. SessionAuthenticator invokes the composite strategy (rotate session ID, remove old CSRF), creates a fresh security context and saves through the same repository the filter reads. Incomplete account -> SELECT_LEVEL; configured account -> requested symbolic destination or TODAY. No URL redirect acceptance.

@@ -12,6 +12,15 @@ GROUPS = {
     'account': ('src/main/java/com/learningenglish/account', 'src/test/java/com/learningenglish/account',
                 'src/main/resources/db/migration/V2__create_accounts_and_learning_preferences.sql'),
     'reference': ('src/reference', 'src/reference-test'),
+    'learning': ('src/main/java/com/learningenglish/learning', 'src/test/java/com/learningenglish/learning',
+                 'src/main/resources/db/migration/V3__create_learning_and_review_inbox.sql', 'examples'),
+    'review': ('src/main/java/com/learningenglish/review',
+               'src/main/resources/db/migration/V3__create_learning_and_review_inbox.sql',
+               'src/main/resources/db/migration/V4__extend_review_history_and_sessions.sql',
+               'src/main/java/db/migration/V5__Backfill_web_mistake_history.java', 'src/test/java/com/learningenglish/review',
+               'src/test/java/com/learningenglish/testing'),
+    'match': ('src/main/java/com/learningenglish/match', 'src/main/resources/db/migration/V6__create_quick_matches.sql',
+              'src/test/java/com/learningenglish/match', 'src/test/java/com/learningenglish/testing'),
 }
 report = {'method': 'mtime heuristic; copying/touching files can invalidate conclusions', 'modules': []}
 for module, folders in GROUPS.items():

@@ -1,6 +1,6 @@
 # AI Project Index
 
-Verified: 2026-11-19, ACCOUNT-001. SRS flow 01 implemented; no Git repository/commit.
+Verified: 2026-11-19, REVIEW-MATCH-001. Backend SRS flows 01–04 implemented. Git now exists; prior uncommitted flow 02 changes preserved, no task commit.
 
 ## Navigation
 - `PROJECT_OVERVIEW.md`: runtime, build, deployment profile summary
@@ -17,15 +17,20 @@ Verified: 2026-11-19, ACCOUNT-001. SRS flow 01 implemented; no Git repository/co
 ## Modules
 | Module | Source root | Memory | Verified at | Commit |
 |---|---|---|---|---|
-| platform | `src/main/java/com/learningenglish`, `src/main/resources` | [SUMMARY](modules/platform/SUMMARY.md) | 2026-11-19 | No Git repository |
-| account | `src/main/java/com/learningenglish/account` | [SUMMARY](modules/account/SUMMARY.md) | 2026-11-19 | No Git repository |
-| reference (opt-in technical example) | `src/reference`, `src/reference-test` | [SUMMARY](modules/reference/SUMMARY.md) | 2026-11-19 | No Git repository |
+| platform | `src/main/java/com/learningenglish`, `src/main/resources` | [SUMMARY](modules/platform/SUMMARY.md) | 2026-11-19 | Working tree |
+| account | `src/main/java/com/learningenglish/account` | [SUMMARY](modules/account/SUMMARY.md) | 2026-11-19 | Working tree |
+| learning | `src/main/java/com/learningenglish/learning` | [SUMMARY](modules/learning/SUMMARY.md) | 2026-11-19 | Working tree |
+| review sessions/schedule/history | `src/main/java/com/learningenglish/review` | [SUMMARY](modules/review/SUMMARY.md) | 2026-11-19 | Working tree |
+| quick matches | `src/main/java/com/learningenglish/match` | [SUMMARY](modules/match/SUMMARY.md) | 2026-11-19 | Working tree |
+| reference (opt-in technical example) | `src/reference`, `src/reference-test` | [SUMMARY](modules/reference/SUMMARY.md) | 2026-11-19 | Working tree |
 
 ## Build and task entry points
 - [Setup in Vietnamese](../README-CODEX-SETUP.md), [testing](TESTING.md), [dependencies](DEPENDENCIES.md), [environments](ENVIRONMENTS.md).
 - [Bootstrap decision](decisions/0001-bootstrap.md), [INIT-001 plan](tasks/INIT-001/PLAN.md), [result](tasks/INIT-001/RESULT.md).
 - Account: [API](tasks/ACCOUNT-001/API.md), [requirements](tasks/ACCOUNT-001/REQUIREMENT.md), [PLAN](tasks/ACCOUNT-001/PLAN.md), [RESULT](tasks/ACCOUNT-001/RESULT.md), [ADR](decisions/0002-account-session-and-levels.md).
 - Start with a module SUMMARY, then open only relevant FILES/LOGIC/patterns and source. Source and executed tests override documentation.
+- Flows 03/04: [API](tasks/REVIEW-MATCH-001/API.md), [requirements](tasks/REVIEW-MATCH-001/REQUIREMENT.md), [PLAN](tasks/REVIEW-MATCH-001/PLAN.md), [RESULT](tasks/REVIEW-MATCH-001/RESULT.md), [ADR](decisions/0004-review-schedule-and-quick-matches.md).
+- Learning: [API](tasks/LEARNING-001/API.md), [requirements](tasks/LEARNING-001/REQUIREMENT.md), [PLAN](tasks/LEARNING-001/PLAN.md), [RESULT](tasks/LEARNING-001/RESULT.md), [ADR](decisions/0003-learning-attempts-and-reviewed-grading.md), [offline examples](../examples/README.md).
 
 ## Rule
 Read this index and relevant module summary first. Do not read every markdown file by default.

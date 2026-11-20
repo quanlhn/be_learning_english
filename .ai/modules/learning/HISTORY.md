@@ -1,0 +1,13 @@
+# Learning history
+
+## 2026-11-19 | REVIEW-MATCH-001
+- Added content-only QuestionBank, paged approved content queries and optional reviewed hints. Existing lesson APIs and constructor/JSON compatibility retained.
+- Web mistakes now pass source and original answer/feedback for append-only history. Review/match advice reuses existing safe learning errors.
+- QuestionBankIT and cross-flow integration tests passed; full suite 104 standard / 112 reference. [RESULT](../../tasks/REVIEW-MATCH-001/RESULT.md).
+
+## 2026-11-19 | LEARNING-001
+- Implemented all flow 02 backend interactions, catalog/progress/continue/results and minimal review-inbox integration.
+- Main V3, immutable reviewed versions/snapshots, owner-scoped CSRF endpoints and consistent owner -> attempt lock order. Existing dependency versions/V1/V2 unchanged.
+- Passed 69 standard tests (30 unit + 39 integration), 77 including reference (32 + 45); includes native HTTP/Tomcat, all six ACs, concurrent duplicate/upsert and rollback tests. [RESULT](../../tasks/LEARNING-001/RESULT.md).
+- PostgreSQL localhost:5432 unavailable/no TEST_DB_URL; no production migration, Git commit, UI, real media hosting or full flow 03 scheduler.
+

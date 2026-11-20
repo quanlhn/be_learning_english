@@ -1,6 +1,6 @@
 # Platform behavior
 
-Startup loads environment-specific YAML, obtains the configured datasource, applies/validates Flyway migrations and validates JPA mappings. Missing DB_* fails rather than using a secret default. Main V2 creates account/preferences schema; reference V1 belongs only to the optional example.
+Startup loads environment YAML, obtains datasource, applies/validates Flyway and validates JPA. Missing DB_* fails. Main V2/V3 create account/learning/inbox; V4 review history/sessions, Java V5 backfills old web mistakes, V6 match schema. Reference V1 remains optional. Shared TimeConfiguration supplies UTC Clock and scheduling; MatchDeadlineJob is conditional and uses transactional match service. SnapshotJson persists original responses for replay without feature dependencies.
 
 Only `/actuator/health` is exposed via Actuator, with no component details. OpenAPI/Swagger are enabled for local/dev/test, disabled for base/prod. JSON logs are selected in dev/prod without logging request bodies.
 

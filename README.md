@@ -2,7 +2,7 @@
 
 Java 17 · Spring Boot 3.5.16 · Maven · PostgreSQL · JPA · Flyway.
 
-Nền tảng backend mới, kiến trúc modular monolith/package-by-feature. Đã triển khai luồng 01: tài khoản và chọn cấp độ. [API/tích hợp Angular](.ai/tasks/ACCOUNT-001/API.md), [kết quả](.ai/tasks/ACCOUNT-001/RESULT.md). Các luồng học/ôn/chơi/Telegram triển khai riêng.
+Backend modular monolith/package-by-feature. Đã triển khai luồng 01 tài khoản/chọn cấp độ và luồng 02 chọn khu/luyện bài, chấm điểm, tiếp tục lượt học. [API tài khoản](.ai/tasks/ACCOUNT-001/API.md), [API học](.ai/tasks/LEARNING-001/API.md), [nội dung mẫu local/test](examples/README.md). Luồng 03 bổ sung lịch ôn, lịch sử nguồn, gợi ý, phiên ôn và hẹn lại; luồng 04 có phòng mời bạn, sẵn sàng, câu hỏi chung theo giờ server, xếp hạng và lỗi sai riêng. [API luồng 03/04](.ai/tasks/REVIEW-MATCH-001/API.md), [kết quả kiểm thử](.ai/tasks/REVIEW-MATCH-001/RESULT.md). Bot Telegram thuộc luồng 05; giao diện client triển khai riêng.
 
 Đọc [hướng dẫn chạy và sử dụng Codex](README-CODEX-SETUP.md). Cấu hình PostgreSQL bằng `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, chọn profile `local`, rồi chạy `mvn spring-boot:run`. Health: `http://127.0.0.1:8080/actuator/health`; Swagger local: `http://127.0.0.1:8080/swagger-ui/index.html`.
 

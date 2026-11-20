@@ -1,4 +1,12 @@
-# API index — verified 2026-11-19, ACCOUNT-001
+# API index — verified 2026-11-19, REVIEW-MATCH-001
+
+Flow 03: GET `/api/review/summary`, existing own `/items`, `/items/{id}/history`; POST `/sessions`; GET `/sessions/continue`, `/sessions/{id}`, `/sessions/{id}/result`; POST session question `/hint` and `/responses`. Due filters, preferred approved variants, server hint state and original result/nextDue replay. Flow 04: `/api/matches/rooms` create/join/get/configuration/ready/start, current question `/answers`, final `/leaderboard` and `/me/mistakes`. All private/CSRF-protected mutations. [Full contracts/error codes](tasks/REVIEW-MATCH-001/API.md), [evidence](tasks/REVIEW-MATCH-001/RESULT.md).
+
+Matches use REST polling with common UTC slots/deadlines and a completion sweep. No correctness/feedback/score is exposed during play. Final rows only rank/displayName/score/correctAnswers/correctTimeMillis; private mistakes never accept another player owner ID. Telegram is only an internal source/schedule contract in these flows; no bot/webhook route added.
+
+Flow 02 private routes: GET `/api/learning/lessons` (area/level/topic/page), GET lesson metadata, POST `/lessons/{id}/attempts`, GET `/lessons/{id}/continue`, GET `/api/learning/continue`, GET `/attempts/{id}`, GET `/attempts/{id}/questions/{position}`, POST that question's `/submissions`, GET `/attempts/{id}/result`. Paths abbreviated after the common `/api/learning` prefix. Existing GET `/api/review/items` remains compatible and is extended by flow 03 above. All use session LEARNER; POST retains CSRF.
+
+[Learning API](tasks/LEARNING-001/API.md) defines seven payload types, version/privacy/order rules, original-result retry semantics, error codes, 1-based positions and recording/media client boundaries. [Source](../src/main/java/com/learningenglish/learning/LearningController.java), [inbox](../src/main/java/com/learningenglish/review/ReviewInboxController.java), [evidence](tasks/LEARNING-001/RESULT.md).
 
 | Method/path | Access | Contract |
 |---|---|---|

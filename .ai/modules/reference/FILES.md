@@ -15,4 +15,4 @@ All Java paths below are under `src/reference/java/com/learningenglish/reference
 | `src/reference-test/java/com/learningenglish/reference/*` | Unit, integration and prod isolation tests | Maven Surefire/Failsafe |
 
 Verified 2026-11-19. No production schema/API contract.
-ACCOUNT-001 changed only the reference integration tests: authenticated LEARNER, CSRF writes and current migration version 2 (main V2 + example V1). Runtime source and V1 SQL unchanged. [Results](../../tasks/ACCOUNT-001/RESULT.md).
+ACCOUNT-001 added authenticated LEARNER and CSRF tests. REVIEW-MATCH-001 advances latest-main-version assertion to 6; reference V1 and runtime source remain unchanged. [Current results](../../tasks/REVIEW-MATCH-001/RESULT.md).

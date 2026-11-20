@@ -1,4 +1,12 @@
-# Database — verified 2026-11-19, ACCOUNT-001
+# Database — verified 2026-11-19, REVIEW-MATCH-001
+
+V4 extends review with schedule streak/source fields, history and fixed sessions/entries/responses. Web lesson/submission pointers become nullable for non-web sources. V5 Java migration (`src/main/java/db/migration/V5__Backfill_web_mistake_history.java`) parses prior saved web responses and backfills every wrong event without changing queue count/due date; an upgrade integration test starts at V3. V6 persists room configuration/members/common versions/timing and private answers/receipts, with per-room/player/request/position uniqueness. V1–V3 are unchanged. [Decision](decisions/0004-review-schedule-and-quick-matches.md), [current evidence](tasks/REVIEW-MATCH-001/RESULT.md).
+
+Review writes take owner lock. Room operations take room lock first; finalization acquires all involved owner locks sorted by UUID before review updates. Creation replay never takes an existing-room lock while holding its owner lock. No cross-room owner lock inversion; concurrent rooms and rollback/retry are integration-tested. Read due schedules/history remain owner-only. New Java migration needs classpath db/migration scanning, verified in tests and artifact inspection.
+
+[V3](../src/main/resources/db/migration/V3__create_learning_and_review_inbox.sql) adds published lessons/topics, immutable approved question versions (private JSON), ordered lesson references, per-owner attempts with frozen references, immutable result snapshots and unique owner/knowledge review inbox. Composite FKs tie submission and review source to the correct owner; uniqueness covers start request, answer request and attempt/position. Catalog/owner-lesson/review-due indexes support reads. No new dependency or change to V1/V2.
+
+Learning writes lock account through its service, then owned attempt; review upsert joins the same transaction with MANDATORY propagation. Concurrent duplicate/start/upsert and rollback after flushed response are integration-tested. Read DTOs hide private rules/transcript until valid submit. Author content must remain append-only by version ID; [offline examples](../examples/README.md) are never auto-executed or included in the JAR. [Current evidence](tasks/LEARNING-001/RESULT.md).
 
 PostgreSQL/JPA, configured by required DB_URL/DB_USERNAME/DB_PASSWORD. Flyway clean-disabled and validate-on-migrate, Hibernate ddl-auto=validate/open-in-view=false. Never edit applied migrations or run production migration from this task.
 

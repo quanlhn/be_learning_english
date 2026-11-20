@@ -1,5 +1,13 @@
 # Account history
 
+## 2026-11-19 | REVIEW-MATCH-001
+- AccountFlowIT migration version expectation updated from 3 to 6. Account implementation/session policy unchanged by this task; existing owner-lock contract reused by review and matches.
+- All account regressions passed within full 104 standard / 112 reference tests. [RESULT](../../tasks/REVIEW-MATCH-001/RESULT.md).
+
+## 2026-11-19 | LEARNING-001
+- Added narrow profile/owner-lock service contract for transactional learning writes; no cross-module repository access or auth policy changes.
+- Regression coverage retains account tests; current migration assertion advances to V3. [RESULT](../../tasks/LEARNING-001/RESULT.md).
+
 ## 2026-11-19 | ACCOUNT-001
 - Implemented SRS v1.1 flow 01 accounts/authentication, session/CSRF, own profile and default/per-area levels.
 - Added main V2 migration and Boot-managed security dependencies without version upgrades; reference V1 unchanged.

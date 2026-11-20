@@ -2,6 +2,10 @@
 
 Cập nhật 2026-11-19, task INIT-001. Project đã được khởi tạo; `.ai/INDEX.md` trỏ đến source thực tế. Java 17, Spring Boot 3.5.16, Maven, PostgreSQL/JPA/Flyway; kiến trúc modular monolith/package-by-feature. Tên `be-learning-english`, package `com.learningenglish` lấy từ workspace. Đã có tài khoản/chọn cấp độ theo luồng 01 SRS; xem [API/client guide](.ai/tasks/ACCOUNT-001/API.md), [RESULT](.ai/tasks/ACCOUNT-001/RESULT.md).
 
+Module luồng 02 đã có: [API/client guide](.ai/tasks/LEARNING-001/API.md), [báo cáo](.ai/tasks/LEARNING-001/RESULT.md). Sau đăng nhập/chọn cấp độ, dùng GET `/api/learning/lessons?area=VOCABULARY`; POST bắt đầu bài với UUID requestId, nộp từng câu và GET continue/result. Nội dung production không tự nạp; [SQL mẫu](examples/README.md) chỉ nhập thủ công vào DB scratch sau V3. Media thật/ghi âm và giao diện thuộc client/nội dung được cung cấp riêng.
+
+Luồng 03/04 đã triển khai: [API/client guide](.ai/tasks/REVIEW-MATCH-001/API.md), [báo cáo](.ai/tasks/REVIEW-MATCH-001/RESULT.md). GET `/api/review/summary` xem đến hạn; POST `/api/review/sessions` chốt lượt ôn. POST `/api/matches/rooms` tạo phòng, join bằng code, ready/start rồi poll theo serverTime/deadline. Lịch ôn cấu hình qua `app.review.*`; job kết thúc trận dùng `app.matches.tick-delay` mặc định 1000ms. Không thêm dependency; bot Telegram thuộc luồng 05.
+
 ## 1. Toolchain
 
 Mở terminal tại root. Maven máy này dùng JDK 17.0.12, trong khi `java` trên PATH trỏ Java 25. Kiểm tra bằng `java -version` và `mvn -version`. Có thể đặt Java cho terminal hiện tại:
@@ -27,7 +31,9 @@ $env:DB_PASSWORD = $credential.GetNetworkCredential().Password
 .\mvnw.cmd spring-boot:run
 ```
 
-Ứng dụng bind `127.0.0.1:8080`. Đổi port bằng `SERVER_PORT`. Health: `/actuator/health`, OpenAPI: `/v3/api-docs`, Swagger: `/swagger-ui/index.html`. Profile `prod` tắt API docs và dùng JSON log; không triển khai production trong task này. Flyway quản lý migration, Hibernate chỉ `validate`, không tự sửa schema. Main V2 tạo schema tài khoản/cấp độ; chỉ chạy với DB local/test đã cấu hình, không áp dụng production từ task này. Không log/commit mật khẩu.
+Ứng dụng bind `127.0.0.1:8080`. Đổi port bằng `SERVER_PORT`. Health: `/actuator/health`, OpenAPI: `/v3/api-docs`, Swagger: `/swagger-ui/index.html`. Profile `prod` tắt API docs và dùng JSON log; không triển khai production trong task này. Flyway quản lý migration, Hibernate chỉ `validate`, không tự sửa schema. Main V2/V3 tạo schema tài khoản, cấp độ, bài học/lượt làm và inbox ôn tập; chỉ chạy với DB local/test đã cấu hình, không áp dụng production từ task này. Không log/commit mật khẩu.
+
+V4 mở rộng lịch sử/lượt ôn; V5 Java backfill lịch sử lỗi web cũ; V6 tạo phòng đấu. V1–V3 giữ nguyên. Flyway áp dụng các migration mới khi chạy với DB local/test; task không chạy migration production.
 
 ## 3. Build và tests
 
@@ -46,6 +52,8 @@ Kiểm chứng PostgreSQL thực: chuẩn bị database test riêng có thể ch
 ```
 
 Lệnh này áp dụng migration và ghi sample vào DB test; không trỏ vào DB dev/prod. H2 pass không thay thế PostgreSQL pass. Chi tiết gate và bằng chứng: [.ai/TESTING.md](.ai/TESTING.md), [RESULT](.ai/tasks/INIT-001/RESULT.md).
+
+Kết quả hiện tại: **104 tests chuẩn, 112 tests reference đều pass**, gồm HTTP thật hai phiên người dùng, deadline/retry/rollback/concurrency và nâng cấp DB V3 -> V6. PostgreSQL chưa kiểm chứng do không có DB test. [Kết quả luồng 03/04](.ai/tasks/REVIEW-MATCH-001/RESULT.md).
 
 ## 4. Module mẫu kỹ thuật
 

@@ -1,4 +1,8 @@
-# Security boundaries — verified 2026-11-19, ACCOUNT-001
+# Security boundaries — verified 2026-11-19, REVIEW-MATCH-001
+
+New review/match routes require existing session LEARNER and CSRF. Review history/session/hint/answers are owner-scoped. Rooms require membership; only host can configure/start. Invite joins do not reveal account/email; player IDs are per-room UUIDs and display names explicitly entered by users. During play only prompt/deadline/own receipt is available, never grade/keys/other responses. Leaderboard is an explicit five-field public-to-members DTO; mistakes derive current principal only. Server receive clock enforces deadlines and ranking time, source/request IDs prevent duplicate side effects. Internal TELEGRAM events are not a public ingestion endpoint. [API](tasks/REVIEW-MATCH-001/API.md), [tests](tasks/REVIEW-MATCH-001/RESULT.md).
+
+LEARNING-001 adds no public routes or auth-policy exceptions. All lesson/attempt/submission/result/inbox requests use authenticated principal ownership; cross-owner resources return 404. Grading rules/transcript never appear in unanswered DTOs; later question access is blocked. Only trusted reviewed content can provide relative/HTTPS media URLs, and backend never fetches them. No personal recording upload/storage added. Result snapshots preserve original answer/feedback for the owner only; do not enable request-body/bind logging. [Learning API](tasks/LEARNING-001/API.md), [security/atomicity tests](tasks/LEARNING-001/RESULT.md).
 
 [Account](modules/account/SUMMARY.md) implements SRS flow 01 with Boot-managed Spring Security. Private routes require LEARNER session; public routes are POST register/login/logout and GET CSRF, health/docs resources (docs disabled in prod). All unsafe requests retain CSRF. No HTTP Basic, form redirects, permissive CORS, JWT or refresh tokens.
 

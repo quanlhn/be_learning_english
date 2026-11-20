@@ -52,4 +52,4 @@ You are a senior Java/Spring Boot engineer working in an existing repository. Th
 - Java 17, Maven, Spring Boot 3.5; see `.ai/DEPENDENCIES.md` and `pom.xml` before changing versions.
 - Production build: `mvn clean verify`. Technical examples: `mvn -Preference clean verify`; always clean when switching profiles. Never deploy a reference artifact.
 - Read `.ai/patterns/` for source-linked examples. Do not duplicate utilities or change conventions without agreement.
-- Success uses typed DTOs; errors use ProblemDetail. SRS flow 01 is in `account`; read its SUMMARY. Private APIs require session LEARNER; mutations retain CSRF; credentials never enter logs or response DTOs.
+- Success uses typed DTOs; errors use ProblemDetail. SRS flows 01–04 are in `account`/`learning`/`review`/`match`; read their SUMMARY files. Question versions/results are immutable. Learning/review writes lock owner before own attempt/session. Match operations lock room; finalization then locks all member owners in sorted UUID order. Never take an existing-room lock under an owner lock. Private APIs retain session/CSRF; leaderboard never contains private answers/account IDs/emails.

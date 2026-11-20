@@ -48,6 +48,13 @@ public class AccountService implements UserDetailsService {
         return mapper.toResponse(requireAccount(accountId));
     }
 
+    /** Keep the owner lock in the caller's transaction while changing learning state. */
+    @Transactional
+    public AccountResponse lockProfileForLearningWrite(UUID accountId) {
+        return mapper.toResponse(repository.findForLearningWrite(accountId)
+                .orElseThrow(() -> new UsernameNotFoundException("Account is no longer available.")));
+    }
+
     @Transactional
     public AccountResponse replaceLearningPreferences(UUID accountId, LearningPreferencesRequest request) {
         Account account = requireAccount(accountId);

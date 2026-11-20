@@ -1,27 +1,31 @@
-# Testing — verified 2026-11-19
+# Testing — verified 2026-11-19, REVIEW-MATCH-001
 
-ACCOUNT-001 adds [AccountServiceTest](../src/test/java/com/learningenglish/account/AccountServiceTest.java) and [AccountFlowIT](../src/test/java/com/learningenglish/account/AccountFlowIT.java), exercising real security filters and persistence. Covers SRS flow 01 ACs, input/duplicate errors, generic login failure, UUID ownership, actual CSRF handshake/session rotation, credential erasure, logout/returnTo, Unicode password integrity and optimistic stale writes. Current results: [ACCOUNT-001](tasks/ACCOUNT-001/RESULT.md).
-
-Reference requests authenticate as LEARNER with CSRF; filters are never disabled. Prod isolation probes authenticate to prove 404 rather than an authorization failure. Main V2/optional V1 coexist; Flyway current version is 2. Session invalidation tests simulate expired/removed sessions; the full 30-minute idle timeout is configured, not waited out by tests.
-
-Run from project root using Java 17+ and Maven 3.9.16 (or wrapper):
+Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
 
 ```powershell
-.\mvnw.cmd clean compile
 .\mvnw.cmd -Preference clean verify
 .\mvnw.cmd clean verify
 ```
 
-Surefire executes `*Test` unit tests; Failsafe executes `*IT` during `verify`. `mvn test` alone does not execute integration tests. Reference build has two service unit tests, two platform integration tests, five reference integration tests and one production isolation test. Test reports: `target/surefire-reports`, `target/failsafe-reports`.
+Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integration checks. Always clean when switching reference profile. Current standard: 104 tests (37 unit + 67 integration); reference: 112 (39 + 73), all passed, zero skipped. Exact commands/evidence: [RESULT](tasks/REVIEW-MATCH-001/RESULT.md). Reports: target/surefire-reports and target/failsafe-reports.
 
-H2 test scope uses PostgreSQL mode with real JPA, Flyway migration and MockMvc. [ReferenceItemIT](../src/reference-test/java/com/learningenglish/reference/ReferenceItemIT.java) covers roundtrip persistence, DTO validation, 404, malformed input, migration validation and OpenAPI. [ProductionIsolationIT](../src/reference-test/java/com/learningenglish/reference/ProductionIsolationIT.java) covers disabled demo/docs. [ApplicationIT](../src/test/java/com/learningenglish/ApplicationIT.java) checks health/docs and default demo absence.
+- AccountServiceTest/AccountFlowIT cover normalization/passwords/session-CSRF, UUID ownership, level settings and account error contracts; [historical account result](tasks/ACCOUNT-001/RESULT.md).
+- QuestionGraderTest/QuestionCodecTest cover seven interactions, approved variants, complete payloads, explicit normalization and fail-closed reviewed content.
+- LearningFlowIT covers all six flow 02 ACs, catalog/filter/progress, transcript privacy, resume/retry/ownership, version changes, media failure/no write and offline SQL examples.
+- LearningAtomicityIT uses real transactions/locks/threads for concurrent start/answer dedup and cross-attempt review upsert. A spy on the ultimate target simulates review failure without removing the transactional proxy; flushed answer and progress rollback together.
+- LearningHttpIT starts real Tomcat on a random loopback port, uses JDK HttpClient cookies/CSRF and verifies account -> lesson -> retry -> inbox/result -> logout. Context closes after class.
+- ReviewSchedulePolicyTest/ReviewFlowIT cover intervals, due filters, variant/hint tracking, original-result replay, owner isolation, concurrent submissions, source history and schedule reset.
+- MatchRankingTest/MatchFlowIT cover ties, common deadlines, host/member boundaries, reconnect/capacity, concurrent creates/answers/finalizers, private mistakes, scheduled completion and rollback/retry.
+- QuestionBankIT exercises real approved content selection; ReviewHistoryMigrationIT upgrades V3 data to V6 and checks backfilled web history/count/due preservation.
+- ReviewMatchHttpIT uses real Tomcat and two independent cookie/CSRF browser sessions through match -> shared board/private errors -> review -> retry/history/next due.
+- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V6 and optional reference V1 validate together; current version is 6. V5 is a classpath Flyway Java migration.
 
-To run the same integration suite against an **existing dedicated disposable PostgreSQL test database**, export `TEST_DB_URL`, `TEST_DB_USERNAME`, `TEST_DB_PASSWORD`, then:
+Default test datasource is H2 PostgreSQL mode, never the application DB_* credentials. To run against an existing dedicated disposable PostgreSQL test database, export TEST_DB_URL, TEST_DB_USERNAME, TEST_DB_PASSWORD and run:
 
 ```powershell
 .\mvnw.cmd -Preference '-Dspring.profiles.include=postgres-test' clean verify
 ```
 
-This executes migrations and inserts data. Never supply production/development DB credentials. No automatic cleanup/drop is configured. H2 success does not establish PostgreSQL compatibility. Docker/Testcontainers is not required or installed by this project.
+This applies migrations and inserts fixtures; never point it at production/dev data. Fixtures use unique IDs/keys (including remapped offline sample IDs) so repeat runs do not overwrite curated content. No cleanup/drop or Docker/Testcontainers dependency is configured. H2 success does not prove PostgreSQL behavior; explicit real-DB evidence is required.
 
-Production artifact isolation: run `clean verify` without Maven reference profile, inspect JAR to ensure no `/reference/`, `db/reference` or H2 library entries. Startup without external DB can be checked on the test classpath with `spring-boot:run`, `-Dspring-boot.run.useTestClasspath=true`, `-Dspring-boot.run.profiles=test`; packaged startup requires PostgreSQL. No code style plugin selected. See [actual evidence](tasks/INIT-001/RESULT.md).
+Standard artifact must include V2/V3/V4/V6 SQL, V5 Java migration and business modules, but no reference source/schema, H2, test resources or offline examples. No style plugin selected; formatting/diffs reviewed. Production migrations/deployment are not checks performed by this task. Full 30-minute session expiry is not waited out; invalidation/reauthentication behavior is tested. Media fixtures test contracts, not actual speech/audio playback.

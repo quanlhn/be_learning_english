@@ -1,0 +1,21 @@
+# Learning files — verified 2026-11-19
+
+Java source below: `src/main/java/com/learningenglish/learning/`.
+
+| Files | Responsibility | Tests |
+|---|---|---|
+| QuestionBank, QuestionVersionRepository | Content-only approved selection in batches, same-knowledge alternate versions, match scored content and grading | QuestionBankIT, ReviewFlowIT, MatchFlowIT |
+| QuestionDefinition | Optional reviewed hint, original constructor/JSON remain compatible | QuestionCodecTest, ReviewFlowIT |
+| LearningController, LearningDtos | Catalog, lesson, start/continue/current/history/submit/result API and explicit safe DTOs | LearningFlowIT |
+| LearningService | Transactions, profile fallback/locks, pinned assignments, ownership/order/idempotency, atomic review call | Flow + atomicity tests |
+| QuestionDefinition, QuestionCodec | Trusted private content format, fail-closed content checks, prompt/feedback separation and immutable result serialization | QuestionCodecTest, transcript/revision tests |
+| QuestionGrader, QuestionType, ActivityStatus | Complete payload validation and deterministic seven-type grading | QuestionGraderTest + six AC tests |
+| LearningLesson, QuestionVersion | Published metadata and immutable reviewed content revisions | SQL fixture/import/revision tests |
+| LearningAttempt, AttemptStatus, LearningSubmission | Frozen version list, position/status and original result JSON | Retry/resume/concurrency tests |
+| *Repository | Catalog/topic/progress batch lookup, owner-scoped requests/submissions and attempt locks | Real JPA/Flyway suite |
+| LearningProblem, LearningExceptionHandler | Safe domain error codes/field messages | Negative flow tests |
+| `src/main/resources/db/migration/V3__create_learning_and_review_inbox.sql` | Learning/review schema, FKs/checks/uniqueness/indexes | Flyway/Hibernate validation |
+| `src/test/java/com/learningenglish/learning/*` | Fixtures, grader/codec unit tests, MVC flow and concurrency/rollback integration | [RESULT](../../tasks/LEARNING-001/RESULT.md) |
+| `examples/learning-content.sql`, `examples/README.md` | Explicit offline local/test content, never classpath/autoloaded | Import/usable lesson integration test |
+
+Narrow account changes: AccountRepository lock query + AccountService.lockProfileForLearningWrite. Review module owns its own records/API and is documented separately.

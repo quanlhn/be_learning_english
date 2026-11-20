@@ -1,0 +1,11 @@
+# Match logic — verified 2026-11-19
+
+Create requires a configured learner, owner lock and unique create UUID; matching replay returns same room without an existing-room lock/reconciliation. Join locks room; an existing member reconnects without resetting identity/name/readiness/answers. New players require WAITING/space. Host-only config changes reset ready; start requires >=2/all ready and freezes approved scored IDs plus start/end times. Start replay preserves original timeline.
+
+Every room operation locks the room before mutations. Poll view derives shared position from UTC elapsed seconds; question closes exactly at deadline. Submit checks member and original request replay before deadline checks; new answer must target current slot, be complete and be first for that player/position. Server computes correct/elapsed milliseconds; receipt contains no grade/keys. Current room view has public prompt and own receipt only. Wrong/skip never add a point or correct-answer time.
+
+Finalization runs on expired-room sweep or read reconciliation. Under room lock, acquire all participant owner locks sorted by UUID; append wrong answered source events to the same review transaction, then mark FINISHED. Missing answers are interpreted as SKIPPED after closure and never enter review. Failure rolls back finalization/inbox while preserving earlier committed answers; retries are safe. Other flows never acquire a room lock after owner lock, avoiding lock cycles across rooms/review/learning.
+
+Ranking is deterministic from persisted immutable answers/frozen names: score descending, correct-answer time ascending; equal metrics share competition rank. Public DTO rows contain only five permitted fields. Private mistakes derive owner from principal; nonmembers return 404, nonhost member actions 403. No other-player mistakes endpoint, mid-match score/feedback, external messaging, WebSocket dependency or private data logging.
+
+Scheduler defaults 1000ms/batch 100; GET reconciliation supplies immediate due results even if a sweep is delayed. HTTP frontend polls and uses serverTime/deadline; ordinary GET cannot advance a room before its server deadline. [Decision](../../decisions/0004-review-schedule-and-quick-matches.md), [API](../../tasks/REVIEW-MATCH-001/API.md).

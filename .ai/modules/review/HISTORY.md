@@ -1,0 +1,11 @@
+# Review inbox history
+
+## 2026-11-19 | REVIEW-MATCH-001
+- Completed flow 03 due selection, source history, variant/hint review sessions, configurable rescheduling, resume/idempotency and summaries. Existing web inbox integration retained.
+- V4 additive schema and V5 portable Java backfill; new quick-match/trusted Telegram source contracts share the same knowledge schedule. Actual Telegram bot remains flow 05.
+- Concurrency/source replay/upgrade/native HTTP and full legacy regression: [RESULT](../../tasks/REVIEW-MATCH-001/RESULT.md). No production action/commit; pre-existing flow 02 work preserved.
+
+## 2026-11-19 | LEARNING-001
+- Added minimum flow 02 integration: unique own knowledge-item inbox, due-now mistake aggregation, original source references and own paginated list.
+- Validated rollback, parallel upsert, retry dedup, privacy and exclusion of self-recording/correct/invalid answers.
+- Full review grading/rescheduling and Telegram/room sources remain separate scope. [RESULT](../../tasks/LEARNING-001/RESULT.md); no Git commit or production migration.

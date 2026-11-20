@@ -1,0 +1,11 @@
+# Review behavior — verified 2026-11-19
+
+recordMistake joins caller transaction, locks owner, deduplicates source event and upserts owner/knowledge item. New mistakes reset streak and dueAt to event time; repeated event adds nothing. Every distinct event appends history with original source/version/time/answer/feedback. Last wrong source metadata remains on the item; correct review does not replace it. V5 backfills every previous wrong web submission, preserving existing count/schedule.
+
+Start locks owner, snapshots due items ordered dueAt/ID with area/level filters and no duplicate item. Prefer another approved scored same-knowledge/area/level version; fallback original. Record fixed IDs/source lesson. No matching due item -> NO_DUE_ITEMS; summary distinguishes NO_HISTORY/NOT_DUE/DUE and gives nextDueAt. New start UUID explicitly creates a new session; continue reuses latest unfinished. Assigned questions remain answerable if later events change current schedule.
+
+Hint endpoint marks server state only while current; repeated fetch is idempotent, hint after answer conflicts. Submit locks owner, verifies session ownership and original UUID replay, validates current complete answer through QuestionBank/grader, computes outcome from actual server hint flag and writes schedule/response/history/progress in one transaction. Replay returns original nextDueAt/time/outcome without another update. Unanswered items retain their previous schedule. Wrong review records last wrong metadata/count before scheduling soon; correct/assisted reschedule without adding a new queue item.
+
+Defaults: wrong 15m, assisted 6h, independent 1d doubling by streak capped 30d; wrong/hint resets streak. Properties require positive ordered durations. Completion summary separates independent/assisted/wrong and links original lesson when present. All history/session data owner-only, no direct other-feature repository access or leaked unanswered rules/transcript.
+
+TELEGRAM is trusted internal source/selection integration, not a public webhook or implemented bot. All sources use the same due schedule; flow 05 sender must select fresh due items and retain sent version IDs. [API](../../tasks/REVIEW-MATCH-001/API.md), [decision](../../decisions/0004-review-schedule-and-quick-matches.md).

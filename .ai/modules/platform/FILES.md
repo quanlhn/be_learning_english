@@ -2,6 +2,8 @@
 
 | Source (relative to root) | Responsibility | Verification |
 |---|---|---|
+| `src/main/java/com/learningenglish/shared/time/TimeConfiguration.java` | UTC Clock and scheduling infrastructure; feature job is conditional | ReviewFlowIT, MatchFlowIT |
+| `src/main/java/com/learningenglish/shared/json/SnapshotJson.java` | Stable response snapshots, safe generic serialization errors | ReviewFlowIT, MatchFlowIT |
 | `pom.xml`, `.mvn/wrapper`, `mvnw`, `mvnw.cmd` | Dependencies, package, unit/integration lifecycle, isolated reference profile | Maven verify |
 | `src/main/java/com/learningenglish/LearningEnglishApplication.java` | Component/auto configuration and startup | ApplicationIT |
 | `src/main/java/com/learningenglish/shared/error/ApiExceptionHandler.java` | High-priority safe ProblemDetail errors and field violations | ReferenceItemIT |

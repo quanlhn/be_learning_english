@@ -1,5 +1,7 @@
 # Account file map
 
+LEARNING-001 adds AccountRepository.findForLearningWrite (PESSIMISTIC_WRITE) and AccountService.lockProfileForLearningWrite (transaction joins caller, returns profile DTO). Learning/review call only this public service contract, not account persistence. AccountFlowIT's Flyway assertion advances to V3; auth/profile semantics remain unchanged. [Evidence](../../tasks/LEARNING-001/RESULT.md).
+
 Verified 2026-11-19. Java files below live in `src/main/java/com/learningenglish/account/` unless specified.
 
 | Files | Responsibility | Evidence |

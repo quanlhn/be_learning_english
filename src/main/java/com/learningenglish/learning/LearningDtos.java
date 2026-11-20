@@ -1,0 +1,55 @@
+package com.learningenglish.learning;
+
+import java.time.Instant;
+import java.util.List;
+import java.util.UUID;
+
+import com.learningenglish.account.EnglishLevel;
+import com.learningenglish.account.StudyArea;
+import jakarta.validation.Valid;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
+
+public final class LearningDtos {
+    private LearningDtos() { }
+
+    public record StartRequest(@NotNull UUID requestId) { }
+
+    public record SubmitRequest(@NotNull UUID requestId, @NotNull @Valid Answer answer) { }
+
+    public record Answer(@Size(max = 80) String optionId, @Size(max = 2000) String text,
+            @Size(max = 50) List<@NotBlank @Size(max = 80) String> tileIds,
+            @Size(max = 80) String segmentId, @Size(max = 80) String evidenceId, ActivityStatus activityStatus) {
+        public Answer { tileIds = tileIds == null ? List.of() : List.copyOf(tileIds); }
+    }
+
+    public record Topic(String key, String title) { }
+
+    public record LessonSummary(UUID id, String title, String objective, String example,
+            String topicKey, StudyArea area, EnglishLevel level, int questionCount,
+            String status, Long latestAttemptId) { }
+
+    public record Catalog(StudyArea area, EnglishLevel selectedLevel, List<Topic> topics,
+            List<LessonSummary> items, int page, int size, long totalElements, int totalPages) { }
+
+    public record Progress(AttemptStatus status, int answeredQuestions, int totalQuestions, Integer currentPosition) { }
+
+    public record Feedback(List<String> correctOptionIds, List<String> acceptedText,
+            List<List<String>> acceptedOrders, List<String> correctEvidenceIds, String errorSegmentId,
+            String explanation, String example, String transcript) { }
+
+    public record SubmissionResult(UUID requestId, long attemptId, int position, UUID questionVersionId,
+            Answer answer, Instant submittedAt, boolean graded, Boolean correct, Boolean answerCorrect,
+            Boolean evidenceCorrect, Boolean segmentCorrect, Feedback feedback, boolean reviewQueued, Progress progress) { }
+
+    public record QuestionView(int position, UUID questionVersionId, QuestionType type,
+            QuestionDefinition.Prompt prompt, SubmissionResult submission) { }
+
+    public record AttemptView(long id, UUID lessonId, String lessonTitle, StudyArea area, EnglishLevel level,
+            Instant startedAt, Progress progress, QuestionView currentQuestion, List<SubmissionResult> answers) { }
+
+    public record LessonResult(long attemptId, UUID lessonId, String lessonTitle, int totalQuestions,
+            int gradedQuestions, int correctAnswers, List<SubmissionResult> mistakes,
+            List<SubmissionResult> activities, List<SubmissionResult> answers) { }
+}

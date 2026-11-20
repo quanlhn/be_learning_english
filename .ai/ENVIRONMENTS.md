@@ -1,5 +1,7 @@
 # Environments — verified 2026-11-19
 
+Flows 03/04 require no new secrets or services. Optional `app.review.*` controls positive ordered scheduling delays; `app.matches.scheduling-enabled` defaults true and `app.matches.tick-delay` defaults 1000ms. [Exact properties/defaults](tasks/REVIEW-MATCH-001/API.md). Tests replace UTC Clock and disable the automatic sweep while explicitly testing completion.
+
 | Profile | Database | Logging | API docs |
 |---|---|---|---|
 | base (no profile) | Required DB_* PostgreSQL | Console | Off |
