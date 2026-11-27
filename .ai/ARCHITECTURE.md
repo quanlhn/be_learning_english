@@ -1,5 +1,7 @@
 # Architecture — verified 2026-11-19
 
+2026-11-20 TELEGRAM-001 adds a package-by-feature [Telegram module](modules/telegram/SUMMARY.md). Its service uses account/content/review contracts; all short Telegram mutations take module guard -> owner. Worker persists claim, calls JDK HTTP outside transactions, then persists ACK/retry/uncertainty. No other feature acquires the Telegram guard. Exact POST webhook has a stateless secret chain; browser routes keep session/CSRF. [ADR](decisions/0005-telegram-webhook-deliveries-and-openapi.md). Central `documentation` customizers enrich real Springdoc schemas/routes and export [Swagger](../docs/swagger.json) via integration test; module DTO names are explicit to prevent schema collisions.
+
 One deployable Maven application, package by feature under `com.learningenglish`. Add real domains as sibling packages when requested; do not introduce services, modules or interfaces speculatively.
 
 ```text

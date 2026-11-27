@@ -9,6 +9,20 @@ import static org.assertj.core.api.Assertions.*;
 
 class QuestionBankIT extends ReviewMatchSupport {
     @Autowired private QuestionBank bank;
+    @Autowired private LearningService learning;
+    @Test void newTelegramSelectionExcludesWebStudiedAndReservedKnowledgeAndCollapsesVersions() {
+        String studied="studied-"+UUID.randomUUID(),reserved="reserved-"+UUID.randomUUID(),fresh="fresh-"+UUID.randomUUID();
+        var old=fixtures.question(StudyArea.VOCABULARY,EnglishLevel.C1,LearningFixtures.choice(),studied);
+        var lesson=fixtures.lesson(StudyArea.VOCABULARY,EnglishLevel.C1,"selector-"+UUID.randomUUID(),java.util.List.of(old));
+        var attempt=learning.start(owner,lesson.getId(),UUID.randomUUID());
+        learning.submit(owner,attempt.id(),1,new LearningDtos.SubmitRequest(UUID.randomUUID(),new LearningDtos.Answer("a",null,null,null,null,null)));
+        fixtures.question(StudyArea.VOCABULARY,EnglishLevel.C1,LearningFixtures.choice(),reserved);
+        fixtures.question(StudyArea.VOCABULARY,EnglishLevel.C1,LearningFixtures.choice(),fresh);
+        fixtures.question(StudyArea.VOCABULARY,EnglishLevel.C1,LearningFixtures.text(),fresh);
+        var selected=bank.newQuestions(owner,StudyArea.VOCABULARY,EnglishLevel.C1,100,java.util.Set.of(reserved));
+        assertThat(selected).extracting(QuestionBank.ReviewedQuestion::knowledgeKey).contains(fresh).doesNotContain(studied,reserved);
+        assertThat(selected.stream().filter(q->q.knowledgeKey().equals(fresh))).hasSize(1);
+    }
     @Test void choosesOnlyApprovedValidScoredContentAndRejectsInsufficientPool() {
         var usable = fixtures.question(StudyArea.LISTENING, EnglishLevel.C2, LearningFixtures.listening(), "pool-" + UUID.randomUUID());
         fixtures.version("draft-" + UUID.randomUUID(), 1, StudyArea.LISTENING, EnglishLevel.C2,

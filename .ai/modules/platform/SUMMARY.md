@@ -1,5 +1,7 @@
 # Platform foundation
 
+Verified 2026-11-20 TELEGRAM-001: `documentation` now enriches Springdoc with complete request/success/error examples, health/logout and unique module schemas; [Swagger](../../../docs/swagger.json) is exported/validated from real routes by OpenApiContractIT. Base YAML adds optional disabled Telegram env wiring. Latest main migration V7; [current evidence](../../tasks/TELEGRAM-001/RESULT.md). No framework/dependency change.
+
 Verified 2026-11-19, REVIEW-MATCH-001; working tree, no task commit. Owns startup, environment configuration, central errors, health/docs, shared UTC Clock/scheduling enablement and SnapshotJson. Authentication/business ownership belongs to [account](../account/SUMMARY.md); session cookie/timeout policy unchanged.
 
 Source: `src/main/java/com/learningenglish/LearningEnglishApplication.java`, `shared/error`, `src/main/resources/application*.yml`; dependencies in [pom.xml](../../../pom.xml). Tests: `src/test/java/com/learningenglish/ApplicationIT.java`.

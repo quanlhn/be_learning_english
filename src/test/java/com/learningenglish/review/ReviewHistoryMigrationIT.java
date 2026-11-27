@@ -43,6 +43,6 @@ class ReviewHistoryMigrationIT {
         assertThat(jdbc.queryForObject("SELECT due_at FROM review_item WHERE id=?", java.sql.Timestamp.class, item).toInstant()).isEqualTo(due);
         assertThat(jdbc.queryForList("SELECT source FROM review_history", String.class)).containsOnly("WEB_LESSON");
         assertThat(upgraded.validateWithResult().validationSuccessful).isTrue();
-        assertThat(upgraded.info().current().getVersion().toString()).isEqualTo("6");
+        assertThat(upgraded.info().current().getVersion().toString()).isEqualTo("7");
     }
 }

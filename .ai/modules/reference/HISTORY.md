@@ -1,5 +1,8 @@
 # Reference history
 
+## 2026-11-20 | TELEGRAM-001
+- Migration assertion V7; runtime/source/V1 unchanged. Consolidated Swagger labels optional profiles. Reference suite 140 tests passed; standard artifact excludes it. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
+
 ## 2026-11-19 | REVIEW-MATCH-001
 - ReferenceItemIT expects latest main migration version 6; reference V1/schema/runtime unchanged. All 112 tests with reference passed; standard JAR excludes the example. [RESULT](../../tasks/REVIEW-MATCH-001/RESULT.md).
 

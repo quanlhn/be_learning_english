@@ -1,5 +1,7 @@
 # Environments — verified 2026-11-19
 
+2026-11-20 Telegram: `TELEGRAM_ENABLED=false` default; enabled deployment requires server-only TELEGRAM_BOT_TOKEN, TELEGRAM_BOT_USERNAME (without @), TELEGRAM_WEBHOOK_SECRET. Worker defaults enabled/inert when module disabled; `app.telegram.worker-enabled=false` disables processing outgoing/schedules for tests/intentional maintenance. Link TTL 10m (max 1h), tick 1000ms. No automatic webhook registration or credentials in examples. [Guide](../docs/TELEGRAM-SETUP.md).
+
 Flows 03/04 require no new secrets or services. Optional `app.review.*` controls positive ordered scheduling delays; `app.matches.scheduling-enabled` defaults true and `app.matches.tick-delay` defaults 1000ms. [Exact properties/defaults](tasks/REVIEW-MATCH-001/API.md). Tests replace UTC Clock and disable the automatic sweep while explicitly testing completion.
 
 | Profile | Database | Logging | API docs |

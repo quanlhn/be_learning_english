@@ -4,7 +4,7 @@ Java source below: `src/main/java/com/learningenglish/learning/`.
 
 | Files | Responsibility | Tests |
 |---|---|---|
-| QuestionBank, QuestionVersionRepository | Content-only approved selection in batches, same-knowledge alternate versions, match scored content and grading | QuestionBankIT, ReviewFlowIT, MatchFlowIT |
+| QuestionBank, QuestionVersionRepository | Approved batched content/variants/grading; newQuestions excludes studied web/reserved Telegram knowledge; availableVariant enables safe skip without rollback-only | QuestionBankIT, ReviewFlowIT, MatchFlowIT, TelegramFlowIT |
 | QuestionDefinition | Optional reviewed hint, original constructor/JSON remain compatible | QuestionCodecTest, ReviewFlowIT |
 | LearningController, LearningDtos | Catalog, lesson, start/continue/current/history/submit/result API and explicit safe DTOs | LearningFlowIT |
 | LearningService | Transactions, profile fallback/locks, pinned assignments, ownership/order/idempotency, atomic review call | Flow + atomicity tests |

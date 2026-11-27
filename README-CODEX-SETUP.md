@@ -1,5 +1,7 @@
 # Hướng dẫn project và Codex
 
+Cập nhật luồng 05 ngày 2026-11-20: [hướng dẫn Telegram](docs/TELEGRAM-SETUP.md), [API/RESULT](.ai/tasks/TELEGRAM-001/API.md), [Swagger hợp nhất](docs/swagger.json). Telegram mặc định tắt, dùng env token/username/webhook secret ở server; không thêm dependency. Flyway mới nhất V7. Các ghi chú luồng trước bên dưới giữ lịch sử setup.
+
 Cập nhật 2026-11-19, task INIT-001. Project đã được khởi tạo; `.ai/INDEX.md` trỏ đến source thực tế. Java 17, Spring Boot 3.5.16, Maven, PostgreSQL/JPA/Flyway; kiến trúc modular monolith/package-by-feature. Tên `be-learning-english`, package `com.learningenglish` lấy từ workspace. Đã có tài khoản/chọn cấp độ theo luồng 01 SRS; xem [API/client guide](.ai/tasks/ACCOUNT-001/API.md), [RESULT](.ai/tasks/ACCOUNT-001/RESULT.md).
 
 Module luồng 02 đã có: [API/client guide](.ai/tasks/LEARNING-001/API.md), [báo cáo](.ai/tasks/LEARNING-001/RESULT.md). Sau đăng nhập/chọn cấp độ, dùng GET `/api/learning/lessons?area=VOCABULARY`; POST bắt đầu bài với UUID requestId, nộp từng câu và GET continue/result. Nội dung production không tự nạp; [SQL mẫu](examples/README.md) chỉ nhập thủ công vào DB scratch sau V3. Media thật/ghi âm và giao diện thuộc client/nội dung được cung cấp riêng.

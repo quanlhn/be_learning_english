@@ -74,7 +74,7 @@ class ReferenceItemIT {
     @Test
     void migrationValidatesAndReferenceContractIsDocumented() throws Exception {
         assertThat(flyway.validateWithResult().validationSuccessful).isTrue();
-        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("6");
+        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("7");
         mvc.perform(get("/v3/api-docs")).andExpect(status().isOk())
                 .andExpect(jsonPath("$.paths['/api/reference/items'].post").exists());
     }

@@ -1,5 +1,9 @@
 # Platform history
 
+## 2026-11-20 | TELEGRAM-001
+- Optional disabled Telegram env wiring; current main schema V7. Browser security/framework unchanged.
+- Consolidated OpenAPI examples/export and unique module DTO schema names, all-route contract test. Full 132 standard / 140 reference passed. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
+
 ## 2026-11-19 | REVIEW-MATCH-001
 - Shared UTC Clock/scheduling and safe JSON snapshots support review deadlines/replays and match completion. No dependency, auth policy or YAML change.
 - Standard JAR includes V4/V5/V6 and excludes reference/H2/test content; startup smoke passed. Full suite 104 standard / 112 reference. [RESULT](../../tasks/REVIEW-MATCH-001/RESULT.md).

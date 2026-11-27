@@ -1,5 +1,9 @@
 # Learning history
 
+## 2026-11-20 | TELEGRAM-001
+- New-content selection and safe optional variant contract; no Telegram dependency in content bank. Real selector test checks studied/reserved/duplicate-knowledge exclusion.
+- Explicit DTO schema names; existing lesson behavior unchanged. Full 132 standard / 140 reference passed. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
+
 ## 2026-11-19 | REVIEW-MATCH-001
 - Added content-only QuestionBank, paged approved content queries and optional reviewed hints. Existing lesson APIs and constructor/JSON compatibility retained.
 - Web mistakes now pass source and original answer/feedback for append-only history. Review/match advice reuses existing safe learning errors.

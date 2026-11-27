@@ -1,4 +1,4 @@
-# Testing — verified 2026-11-19, REVIEW-MATCH-001
+# Testing — verified 2026-11-20, TELEGRAM-001
 
 Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
 
@@ -7,9 +7,13 @@ Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
 .\mvnw.cmd clean verify
 ```
 
-Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integration checks. Always clean when switching reference profile. Current standard: 104 tests (37 unit + 67 integration); reference: 112 (39 + 73), all passed, zero skipped. Exact commands/evidence: [RESULT](tasks/REVIEW-MATCH-001/RESULT.md). Reports: target/surefire-reports and target/failsafe-reports.
+Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integration checks. Always clean when switching reference profile. Current standard: 132 tests (47 unit + 85 integration); reference: 140 (49 + 91), all passed, zero skipped. Exact commands/evidence: [RESULT](tasks/TELEGRAM-001/RESULT.md). Reports: target/surefire-reports and target/failsafe-reports.
 
 - AccountServiceTest/AccountFlowIT cover normalization/passwords/session-CSRF, UUID ownership, level settings and account error contracts; [historical account result](tasks/ACCOUNT-001/RESULT.md).
+- TelegramTimesTest/TelegramFormatTest/TelegramHttpGatewayTest cover IANA/DST, complete numbered syntax/all scored interactions, Unicode chunking, safe provider errors and 429.
+- TelegramFlowIT uses real H2/JPA/security and concurrent requests for hashed links/expiry/reuse, cross-account binding, exact webhook secret, schedule/due/new selection/pause/unlink, late pinned replies, incomplete tests, rollback/update dedup, audio and outgoing recovery. Provider is mocked; no live message sent.
+- TelegramHttpIT starts actual Tomcat and JDK HttpClient cookie/CSRF flow through register/levels/link/secret webhook/schedule/send/grade/replay/history/review/unlink, then closes context.
+- OpenApiContractIT checks every real controller route, local refs, request/response example fields/enums/bounds and webhook security. `-Dopenapi.export=docs/swagger.json` exports the document; use reference profile for optional labelled examples. Standard verify does not overwrite it.
 - QuestionGraderTest/QuestionCodecTest cover seven interactions, approved variants, complete payloads, explicit normalization and fail-closed reviewed content.
 - LearningFlowIT covers all six flow 02 ACs, catalog/filter/progress, transcript privacy, resume/retry/ownership, version changes, media failure/no write and offline SQL examples.
 - LearningAtomicityIT uses real transactions/locks/threads for concurrent start/answer dedup and cross-attempt review upsert. A spy on the ultimate target simulates review failure without removing the transactional proxy; flushed answer and progress rollback together.
@@ -18,7 +22,7 @@ Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integrati
 - MatchRankingTest/MatchFlowIT cover ties, common deadlines, host/member boundaries, reconnect/capacity, concurrent creates/answers/finalizers, private mistakes, scheduled completion and rollback/retry.
 - QuestionBankIT exercises real approved content selection; ReviewHistoryMigrationIT upgrades V3 data to V6 and checks backfilled web history/count/due preservation.
 - ReviewMatchHttpIT uses real Tomcat and two independent cookie/CSRF browser sessions through match -> shared board/private errors -> review -> retry/history/next due.
-- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V6 and optional reference V1 validate together; current version is 6. V5 is a classpath Flyway Java migration.
+- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V7 and optional reference V1 validate together; current version is 7. V5 is a classpath Flyway Java migration.
 
 Default test datasource is H2 PostgreSQL mode, never the application DB_* credentials. To run against an existing dedicated disposable PostgreSQL test database, export TEST_DB_URL, TEST_DB_USERNAME, TEST_DB_PASSWORD and run:
 

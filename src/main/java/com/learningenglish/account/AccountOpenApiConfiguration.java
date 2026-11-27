@@ -15,6 +15,7 @@ import org.springframework.context.annotation.Configuration;
 public class AccountOpenApiConfiguration {
 
     @Bean
+    @org.springframework.core.annotation.Order(0)
     OpenApiCustomizer accountApiDocumentation() {
         return api -> {
             // Logout is implemented by the security filter, so MVC cannot discover it.
@@ -24,7 +25,7 @@ public class AccountOpenApiConfiguration {
                     .responses(new ApiResponses().addApiResponse("204", new ApiResponse().description("Logged out"))
                             .addApiResponse("403", new ApiResponse().description("Missing or invalid CSRF token")))));
             api.getPaths().forEach((path, item) -> {
-                if (path.startsWith("/api/")) {
+                if (path.startsWith("/api/") && !path.equals("/api/telegram/webhook")) {
                     item.readOperationsMap().forEach((method, operation) -> {
                         if (method == PathItem.HttpMethod.POST || method == PathItem.HttpMethod.PUT
                                 || method == PathItem.HttpMethod.PATCH || method == PathItem.HttpMethod.DELETE) {

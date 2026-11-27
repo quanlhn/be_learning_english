@@ -1,5 +1,7 @@
 # API index — verified 2026-11-19, REVIEW-MATCH-001
 
+2026-11-20: canonical **all API file** [docs/swagger.json](../docs/swagger.json), with request/response/error examples and optional reference labels. Flow 05 routes `/api/telegram/settings`, `/link-token`, DELETE `/link`, PUT `/schedule`, POST `/schedule/pause`, own `/deliveries`/`/{id}`, secret-authenticated POST `/webhook`. Browser mutations keep CSRF; webhook uses Telegram secret only. [API details](tasks/TELEGRAM-001/API.md), [connection guide](../docs/TELEGRAM-SETUP.md), [RESULT](tasks/TELEGRAM-001/RESULT.md).
+
 Flow 03: GET `/api/review/summary`, existing own `/items`, `/items/{id}/history`; POST `/sessions`; GET `/sessions/continue`, `/sessions/{id}`, `/sessions/{id}/result`; POST session question `/hint` and `/responses`. Due filters, preferred approved variants, server hint state and original result/nextDue replay. Flow 04: `/api/matches/rooms` create/join/get/configuration/ready/start, current question `/answers`, final `/leaderboard` and `/me/mistakes`. All private/CSRF-protected mutations. [Full contracts/error codes](tasks/REVIEW-MATCH-001/API.md), [evidence](tasks/REVIEW-MATCH-001/RESULT.md).
 
 Matches use REST polling with common UTC slots/deadlines and a completion sweep. No correctness/feedback/score is exposed during play. Final rows only rank/displayName/score/correctAnswers/correctTimeMillis; private mistakes never accept another player owner ID. Telegram is only an internal source/schedule contract in these flows; no bot/webhook route added.

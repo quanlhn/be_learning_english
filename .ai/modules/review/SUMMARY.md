@@ -1,5 +1,9 @@
 # Personal review sessions and schedule
 
+Contract sources: [ReviewDtos](../../../src/main/java/com/learningenglish/review/ReviewDtos.java), [ReviewInboxService](../../../src/main/java/com/learningenglish/review/ReviewInboxService.java); explicit Review*/ReviewInbox* OpenAPI schema names preserve existing JSON while distinguishing other modules.
+
+Verified 2026-11-20 TELEGRAM-001: Telegram bot is implemented in its own module. Review exposes dueItems and MANDATORY recordTelegramResult contracts: same owner lock/history/schedule, source dedup, wrong new items due now and independent/wrong review intervals. Existing web APIs unchanged; schema names explicit for Swagger. [Current evidence](../../tasks/TELEGRAM-001/RESULT.md). Historical flow 03 scope below predates the bot.
+
 Verified 2026-11-19, REVIEW-MATCH-001. Implements SRS flow 03: own due summary/inbox/source history, fixed due-item sessions, preferred approved variants, server hint tracking, wrong/assisted/independent scheduling, resume, original result replay and final summaries. Existing flow 02 inbox fields remain; non-web source lesson/submission refs can be null.
 
 Source: src/main/java/com/learningenglish/review. V4 adds history/session/schedule fields; V5 Java migration backfills all V3-era wrong web submissions without changing counts/due dates. Shared schedule supports WEB_LESSON, QUICK_MATCH, REVIEW and trusted internal TELEGRAM events; actual bot remains flow 05.

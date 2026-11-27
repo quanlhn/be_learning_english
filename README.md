@@ -6,6 +6,8 @@ Backend modular monolith/package-by-feature. Đã triển khai luồng 01 tài k
 
 Đọc [hướng dẫn chạy và sử dụng Codex](README-CODEX-SETUP.md). Cấu hình PostgreSQL bằng `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, chọn profile `local`, rồi chạy `mvn spring-boot:run`. Health: `http://127.0.0.1:8080/actuator/health`; Swagger local: `http://127.0.0.1:8080/swagger-ui/index.html`.
 
+**Luồng 05 đã có:** liên kết Telegram bằng mã một lần, lịch Học mới/Ôn tập theo múi giờ, gửi đề/audio, chấm reply muộn theo đúng phiên bản và đồng bộ lịch ôn. Module mặc định tắt. [Hướng dẫn kết nối Telegram](docs/TELEGRAM-SETUP.md), [API luồng 05](.ai/tasks/TELEGRAM-001/API.md), [kết quả](.ai/tasks/TELEGRAM-001/RESULT.md). [Một file Swagger cho mọi API](docs/swagger.json) có ví dụ request/response/lỗi; import trực tiếp vào Swagger Editor/Postman. API reference trong file được đánh dấu chỉ có ở profile mẫu.
+
 ```powershell
 # Toàn bộ ví dụ kỹ thuật và unit/integration tests, dùng H2, không cần Docker:
 .\mvnw.cmd -Preference clean verify

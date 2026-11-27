@@ -1,5 +1,7 @@
 # Account and learning preferences
 
+Verified 2026-11-20 TELEGRAM-001: account runtime/session policy unchanged. Its OpenAPI customizer now excludes webhook CSRF and runs before full examples; tests expect latest migration V7. Telegram-specific security is isolated in its own module. [Current evidence](../../tasks/TELEGRAM-001/RESULT.md).
+
 Current verification 2026-11-19, REVIEW-MATCH-001: account runtime/session policy unchanged; migration expectation advanced to V6. Owner-lock contract also serializes review/match inbox writes. Git is present with prior uncommitted work preserved. [Current full-suite evidence](../../tasks/REVIEW-MATCH-001/RESULT.md). Earlier verification below describes flow 01/02.
 
 Verified 2026-11-19, LEARNING-001. Implements SRS flow 01: normalized unique email registration/login, hashed passwords, session lifecycle, own profile, default B1/B2/C1/C2 plus per-area overrides and inherited effective levels. New accounts authenticate into SELECT_LEVEL; configured login defaults to TODAY or a symbolic return destination. Telegram setup is optional client navigation; no bot/lesson/UI implementation here.

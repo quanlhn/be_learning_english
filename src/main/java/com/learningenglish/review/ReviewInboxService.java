@@ -21,12 +21,14 @@ public class ReviewInboxService {
     private final ReviewHistoryRepository history;
     private final com.learningenglish.shared.json.SnapshotJson json;
     private final Clock clock;
+    private final ReviewSchedulePolicy telegramSchedule;
 
     public ReviewInboxService(ReviewItemRepository repository, AccountService accounts, ReviewHistoryRepository history,
-            com.learningenglish.shared.json.SnapshotJson json, Clock clock) {
+            com.learningenglish.shared.json.SnapshotJson json, Clock clock, ReviewSchedulePolicy telegramSchedule) {
         this.repository = repository;
         this.accounts = accounts;
         this.history = history; this.json = json; this.clock = clock;
+        this.telegramSchedule = telegramSchedule;
     }
 
     @Transactional(propagation = Propagation.MANDATORY)
@@ -52,10 +54,13 @@ public class ReviewInboxService {
                 .getContent(), page, size, items.getTotalElements(), items.getTotalPages());
     }
 
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxItem")
     public record Item(UUID id, String knowledgeKey, String knowledgeTitle, StudyArea area, EnglishLevel level,
             UUID lessonId, UUID questionVersionId, UUID lastSubmissionId, Instant firstWrongAt,
             Instant lastWrongAt, Instant dueAt, int wrongCount, String source, boolean due, int correctStreak) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxInbox")
     public record Inbox(List<Item> items, int page, int size, long totalElements, int totalPages) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxEventPayload")
     public record EventPayload(com.learningenglish.learning.LearningDtos.Answer answer,
             com.learningenglish.learning.LearningDtos.Feedback feedback) { }
 
@@ -76,9 +81,43 @@ public class ReviewInboxService {
                     payload.get("answer"), payload.get("feedback"));
         }).getContent(), page, size, values.getTotalElements());
     }
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxDueSummary")
     public record DueSummary(long totalItems, long dueItems, Instant nextDueAt, String state, Instant serverTime) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxHistory")
     public record History(UUID id, ReviewSource source, UUID questionVersionId, UUID lessonId, Instant occurredAt,
             ReviewOutcome outcome, boolean hintUsed, Instant nextDueAt, com.fasterxml.jackson.databind.JsonNode answer,
             com.fasterxml.jackson.databind.JsonNode feedback) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxHistoryPage")
     public record HistoryPage(List<History> items, int page, int size, long totalElements) { }
+
+    /** Trusted bot boundary; the caller holds its account lock while pinning or grading. */
+    public java.util.List<DueItem> dueItems(UUID owner, StudyArea area, EnglishLevel level, int limit) {
+        return repository.due(owner,clock.instant(),area,level,PageRequest.of(0,limit)).stream()
+                .map(item->new DueItem(item.getId(),item.getKnowledgeKey(),item.getArea(),item.getLevel(),item.getQuestionVersionId(),item.getLessonId())).toList();
+    }
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxDueItem")
+    public record DueItem(UUID id,String knowledgeKey,StudyArea area,EnglishLevel level,UUID versionId,UUID lessonId) { }
+
+    @Transactional(propagation=Propagation.MANDATORY)
+    public Instant recordTelegramResult(UUID owner, UUID assignedItem, MistakeSource source, boolean correct) {
+        accounts.lockProfileForLearningWrite(owner);
+        if(history.existsByAccountIdAndSourceAndSourceEventId(owner,ReviewSource.TELEGRAM,source.submissionId())) {
+            return repository.findByAccountIdAndKnowledgeKey(owner,source.knowledgeKey()).map(ReviewItem::getDueAt).orElse(null);
+        }
+        ReviewItem item=repository.findByAccountIdAndKnowledgeKey(owner,source.knowledgeKey()).orElse(null);
+        if(assignedItem!=null && (item==null || !item.getId().equals(assignedItem))) {
+            throw new IllegalStateException("Assigned review item is unavailable.");
+        }
+        if(item==null && correct) { return null; }
+        if(item==null) { item=repository.saveAndFlush(new ReviewItem(owner,source)); }
+        else if(!correct) { item.record(source); }
+        ReviewOutcome outcome=correct?ReviewOutcome.INDEPENDENT_CORRECT:ReviewOutcome.WRONG;
+        if(correct || assignedItem!=null) {
+            var next=telegramSchedule.next(source.occurredAt(),item.getCorrectStreak(),outcome);
+            item.reschedule(next.dueAt(),next.streak());
+        }
+        history.save(new ReviewHistory(owner,item.getId(),ReviewSource.TELEGRAM,source.submissionId(),source.questionVersionId(),
+                source.lessonId(),source.occurredAt(),outcome,false,item.getDueAt(),json.write(new EventPayload(source.answer(),source.feedback()))));
+        return item.getDueAt();
+    }
 }

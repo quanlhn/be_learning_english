@@ -54,6 +54,28 @@ public class QuestionBank {
         }
         throw LearningProblem.conflict("INSUFFICIENT_CONTENT", "Not enough approved scored questions for this configuration.");
     }
+    public java.util.Optional<ReviewedQuestion> availableVariant(String knowledge, StudyArea area, EnglishLevel level, UUID original) {
+        try { return java.util.Optional.of(variant(knowledge,area,level,original)); }
+        catch(LearningProblem unavailable) { return java.util.Optional.empty(); }
+    }
+    public List<ReviewedQuestion> newQuestions(UUID owner, StudyArea area, EnglishLevel level, int count, java.util.Set<String> previouslySent) {
+        java.util.Set<String> seen = new java.util.HashSet<>(repository.learnedKnowledge(owner));
+        seen.addAll(previouslySent);
+        List<ReviewedQuestion> result = new ArrayList<>();
+        for (int page=0;;page++) {
+            var batch=repository.findByAreaAndLevelAndApprovedTrueOrderByIdAsc(area,level,org.springframework.data.domain.PageRequest.of(page,64));
+            for (QuestionVersion candidate:batch) {
+                if (seen.contains(candidate.getKnowledgeKey())) { continue; }
+                ReviewedQuestion q=optional(candidate);
+                if(q!=null && q.definition().type()!=QuestionType.SELF_RECORDING) {
+                    result.add(q); seen.add(q.knowledgeKey());
+                    if(result.size()==count) { return List.copyOf(result); }
+                }
+            }
+            if(batch.size()<64) { break; }
+        }
+        return List.copyOf(result);
+    }
     public Evaluation evaluate(UUID id, Answer answer) {
         ReviewedQuestion question = get(id);
         return new Evaluation(question, grader.grade(question.definition(), answer), feedback(question.definition()));

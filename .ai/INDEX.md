@@ -1,6 +1,6 @@
 # AI Project Index
 
-Verified: 2026-11-19, REVIEW-MATCH-001. Backend SRS flows 01–04 implemented. Git now exists; prior uncommitted flow 02 changes preserved, no task commit.
+Verified: 2026-11-20, TELEGRAM-001. Backend SRS flows 01–05 implemented; Telegram optional/default disabled. Git baseline was clean; no task commit. Consolidated [Swagger](../docs/swagger.json) and [Telegram guide](../docs/TELEGRAM-SETUP.md).
 
 ## Navigation
 - `PROJECT_OVERVIEW.md`: runtime, build, deployment profile summary
@@ -22,9 +22,11 @@ Verified: 2026-11-19, REVIEW-MATCH-001. Backend SRS flows 01–04 implemented. G
 | learning | `src/main/java/com/learningenglish/learning` | [SUMMARY](modules/learning/SUMMARY.md) | 2026-11-19 | Working tree |
 | review sessions/schedule/history | `src/main/java/com/learningenglish/review` | [SUMMARY](modules/review/SUMMARY.md) | 2026-11-19 | Working tree |
 | quick matches | `src/main/java/com/learningenglish/match` | [SUMMARY](modules/match/SUMMARY.md) | 2026-11-19 | Working tree |
+| Telegram | `src/main/java/com/learningenglish/telegram` | [SUMMARY](modules/telegram/SUMMARY.md) | 2026-11-20 | Working tree |
 | reference (opt-in technical example) | `src/reference`, `src/reference-test` | [SUMMARY](modules/reference/SUMMARY.md) | 2026-11-19 | Working tree |
 
 ## Build and task entry points
+- Flow 05 + consolidated Swagger: [API](tasks/TELEGRAM-001/API.md), [PLAN](tasks/TELEGRAM-001/PLAN.md), [RESULT](tasks/TELEGRAM-001/RESULT.md), [ADR](decisions/0005-telegram-webhook-deliveries-and-openapi.md).
 - [Setup in Vietnamese](../README-CODEX-SETUP.md), [testing](TESTING.md), [dependencies](DEPENDENCIES.md), [environments](ENVIRONMENTS.md).
 - [Bootstrap decision](decisions/0001-bootstrap.md), [INIT-001 plan](tasks/INIT-001/PLAN.md), [result](tasks/INIT-001/RESULT.md).
 - Account: [API](tasks/ACCOUNT-001/API.md), [requirements](tasks/ACCOUNT-001/REQUIREMENT.md), [PLAN](tasks/ACCOUNT-001/PLAN.md), [RESULT](tasks/ACCOUNT-001/RESULT.md), [ADR](decisions/0002-account-session-and-levels.md).

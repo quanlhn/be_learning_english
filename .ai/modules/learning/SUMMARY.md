@@ -1,5 +1,9 @@
 # Learning catalog and lesson attempts
 
+OpenAPI contract source: [LearningDtos](../../../src/main/java/com/learningenglish/learning/LearningDtos.java) uses unique Learning* schema names; JSON field/constructor/runtime contracts stay compatible. Consolidated examples are checked against these source schemas.
+
+Verified 2026-11-20 TELEGRAM-001: QuestionBank adds newQuestions (exclude answered web/reserved Telegram knowledge, unique knowledge) and availableVariant (unavailable content can be skipped without a rollback-only transaction). Telegram uses content-only contracts; no Telegram service dependency. DTO schema names disambiguated for Swagger; runtime lesson contracts unchanged. Real selection and full regressions: [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
+
 Verified 2026-11-19, REVIEW-MATCH-001; working tree, no task commit. Implements flow 02: catalog, pinned question versions, resumable/idempotent answers, seven interactions, feedback and results. QuestionBank now exposes content-only reviewed versions/variants/match questions and grading to review/match, without depending on their services.
 
 Source: `src/main/java/com/learningenglish/learning`, [V3](../../../src/main/resources/db/migration/V3__create_learning_and_review_inbox.sql). Depends only on public account profile/owner-lock service, review MistakeSource/inbox service, shared generic validation/error handling and existing JPA/Jackson/Security. Private session LEARNER; POST CSRF; /me UUID derived from principal, not input.

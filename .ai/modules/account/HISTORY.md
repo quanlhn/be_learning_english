@@ -1,5 +1,9 @@
 # Account history
 
+## 2026-11-20 | TELEGRAM-001
+- OpenAPI customizer excludes webhook CSRF and runs before full examples; account runtime/session policy unchanged. Migration test expects V7.
+- All regressions retained in 132 standard / 140 reference tests. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
+
 ## 2026-11-19 | REVIEW-MATCH-001
 - AccountFlowIT migration version expectation updated from 3 to 6. Account implementation/session policy unchanged by this task; existing owner-lock contract reused by review and matches.
 - All account regressions passed within full 104 standard / 112 reference tests. [RESULT](../../tasks/REVIEW-MATCH-001/RESULT.md).

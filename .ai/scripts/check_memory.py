@@ -8,7 +8,8 @@ GROUPS = {
     'platform': ('src/main/java/com/learningenglish/LearningEnglishApplication.java',
                  'src/main/java/com/learningenglish/shared', 'src/main/resources/application.yml',
                  'src/main/resources/application-prod.yml', 'src/test/java/com/learningenglish/ApplicationIT.java',
-                 'src/test/resources', 'pom.xml'),
+                 'src/test/resources', 'pom.xml', 'src/main/java/com/learningenglish/documentation',
+                 'src/test/java/com/learningenglish/documentation'),
     'account': ('src/main/java/com/learningenglish/account', 'src/test/java/com/learningenglish/account',
                 'src/main/resources/db/migration/V2__create_accounts_and_learning_preferences.sql'),
     'reference': ('src/reference', 'src/reference-test'),
@@ -21,6 +22,8 @@ GROUPS = {
                'src/test/java/com/learningenglish/testing'),
     'match': ('src/main/java/com/learningenglish/match', 'src/main/resources/db/migration/V6__create_quick_matches.sql',
               'src/test/java/com/learningenglish/match', 'src/test/java/com/learningenglish/testing'),
+    'telegram': ('src/main/java/com/learningenglish/telegram', 'src/test/java/com/learningenglish/telegram',
+                 'src/main/resources/db/migration/V7__create_telegram_integration.sql'),
 }
 report = {'method': 'mtime heuristic; copying/touching files can invalidate conclusions', 'modules': []}
 for module, folders in GROUPS.items():
