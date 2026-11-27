@@ -1,5 +1,11 @@
 # Hướng dẫn project và Codex
 
+Access token hiện dùng JWT ký HS256 chứa UUID/email/roles; cấu hình JWT_SECRET bắt buộc trước khi chạy. Xem [hướng dẫn JWT](docs/AUTHENTICATION.md).
+
+Auth cập nhật 27/11/2026: [access token](docs/AUTHENTICATION.md), không dùng session cookie/CSRF, chưa có refresh token.
+
+Hướng dẫn vận hành cập nhật 27/11/2026 ở [docs/README.md](docs/README.md): chạy local, deploy Ubuntu + Cloudflare Tunnel và hiển thị/publish file Swagger trên Pages. Các phần dưới giữ hướng dẫn workspace/Codex và lịch sử khởi tạo.
+
 Cập nhật luồng 05 ngày 2026-11-20: [hướng dẫn Telegram](docs/TELEGRAM-SETUP.md), [API/RESULT](.ai/tasks/TELEGRAM-001/API.md), [Swagger hợp nhất](docs/swagger.json). Telegram mặc định tắt, dùng env token/username/webhook secret ở server; không thêm dependency. Flyway mới nhất V7. Các ghi chú luồng trước bên dưới giữ lịch sử setup.
 
 Cập nhật 2026-11-19, task INIT-001. Project đã được khởi tạo; `.ai/INDEX.md` trỏ đến source thực tế. Java 17, Spring Boot 3.5.16, Maven, PostgreSQL/JPA/Flyway; kiến trúc modular monolith/package-by-feature. Tên `be-learning-english`, package `com.learningenglish` lấy từ workspace. Đã có tài khoản/chọn cấp độ theo luồng 01 SRS; xem [API/client guide](.ai/tasks/ACCOUNT-001/API.md), [RESULT](.ai/tasks/ACCOUNT-001/RESULT.md).

@@ -107,8 +107,8 @@ class ReviewFlowIT extends ReviewMatchSupport {
         seed("private-" + UUID.randomUUID());
         var session = service.start(owner, start());
         mvc.perform(get("/api/review/sessions/{id}", session.id()).with(learner(account()))).andExpect(status().isNotFound());
-        mvc.perform(post("/api/review/sessions").with(learner(owner)).contentType(MediaType.APPLICATION_JSON)
-                        .content(mapper.writeValueAsString(start()))).andExpect(status().isForbidden());
+        mvc.perform(post("/api/review/sessions").contentType(MediaType.APPLICATION_JSON)
+                        .content(mapper.writeValueAsString(start()))).andExpect(status().isUnauthorized());
         mvc.perform(get("/api/review/summary")).andExpect(status().isUnauthorized());
     }
     @Test void newMistakeBeforeNextDueResetsItemToDueWithoutCreatingAnotherItem() {

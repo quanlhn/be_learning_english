@@ -1,4 +1,4 @@
-# Testing — verified 2026-11-20, TELEGRAM-001
+# Testing — verified 2026-11-27, JWT-ACCESS-001
 
 Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
 
@@ -7,22 +7,23 @@ Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
 .\mvnw.cmd clean verify
 ```
 
-Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integration checks. Always clean when switching reference profile. Current standard: 132 tests (47 unit + 85 integration); reference: 140 (49 + 91), all passed, zero skipped. Exact commands/evidence: [RESULT](tasks/TELEGRAM-001/RESULT.md). Reports: target/surefire-reports and target/failsafe-reports.
+Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integration checks. Always clean when switching reference profile. Current standard: 145 tests (57 unit + 88 integration); reference: 153 (59 + 94), all passed, zero skipped. Exact commands/evidence: [RESULT](tasks/JWT-ACCESS-001/RESULT.md). Reports: target/surefire-reports and target/failsafe-reports.
 
-- AccountServiceTest/AccountFlowIT cover normalization/passwords/session-CSRF, UUID ownership, level settings and account error contracts; [historical account result](tasks/ACCOUNT-001/RESULT.md).
+- JwtAccessTokenCodecTest covers independent JCA signature verification, exact expiry/future issuance, wrong key, tampering, rejected algorithms/header extensions, issuer/audience/claims, duplicate/trailing JSON, malformed/oversized/noncanonical JWT and missing/weak key configuration. AccountFlowIT additionally rejects signed JWTs without a registry row or with mismatched owner.
+- AccountServiceTest/AccountFlowIT/AccessTokenTest cover normalization/passwords, opaque Bearer issuance/hash-only storage/expiry/revocation, independent logins, no-store responses, rejection of legacy sessions/query tokens, UUID ownership, level settings and account error contracts; [current result](tasks/JWT-ACCESS-001/RESULT.md).
 - TelegramTimesTest/TelegramFormatTest/TelegramHttpGatewayTest cover IANA/DST, complete numbered syntax/all scored interactions, Unicode chunking, safe provider errors and 429.
 - TelegramFlowIT uses real H2/JPA/security and concurrent requests for hashed links/expiry/reuse, cross-account binding, exact webhook secret, schedule/due/new selection/pause/unlink, late pinned replies, incomplete tests, rollback/update dedup, audio and outgoing recovery. Provider is mocked; no live message sent.
-- TelegramHttpIT starts actual Tomcat and JDK HttpClient cookie/CSRF flow through register/levels/link/secret webhook/schedule/send/grade/replay/history/review/unlink, then closes context.
+- TelegramHttpIT starts actual Tomcat and JDK HttpClient Bearer flow through register/levels/link/secret webhook/schedule/send/grade/replay/history/review/unlink, then closes context.
 - OpenApiContractIT checks every real controller route, local refs, request/response example fields/enums/bounds and webhook security. `-Dopenapi.export=docs/swagger.json` exports the document; use reference profile for optional labelled examples. Standard verify does not overwrite it.
 - QuestionGraderTest/QuestionCodecTest cover seven interactions, approved variants, complete payloads, explicit normalization and fail-closed reviewed content.
 - LearningFlowIT covers all six flow 02 ACs, catalog/filter/progress, transcript privacy, resume/retry/ownership, version changes, media failure/no write and offline SQL examples.
 - LearningAtomicityIT uses real transactions/locks/threads for concurrent start/answer dedup and cross-attempt review upsert. A spy on the ultimate target simulates review failure without removing the transactional proxy; flushed answer and progress rollback together.
-- LearningHttpIT starts real Tomcat on a random loopback port, uses JDK HttpClient cookies/CSRF and verifies account -> lesson -> retry -> inbox/result -> logout. Context closes after class.
+- LearningHttpIT starts real Tomcat on a random loopback port, uses JDK HttpClient Bearer tokens and verifies account -> lesson -> retry -> inbox/result -> logout. Context closes after class.
 - ReviewSchedulePolicyTest/ReviewFlowIT cover intervals, due filters, variant/hint tracking, original-result replay, owner isolation, concurrent submissions, source history and schedule reset.
 - MatchRankingTest/MatchFlowIT cover ties, common deadlines, host/member boundaries, reconnect/capacity, concurrent creates/answers/finalizers, private mistakes, scheduled completion and rollback/retry.
 - QuestionBankIT exercises real approved content selection; ReviewHistoryMigrationIT upgrades V3 data to V6 and checks backfilled web history/count/due preservation.
-- ReviewMatchHttpIT uses real Tomcat and two independent cookie/CSRF browser sessions through match -> shared board/private errors -> review -> retry/history/next due.
-- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V7 and optional reference V1 validate together; current version is 7. V5 is a classpath Flyway Java migration.
+- ReviewMatchHttpIT uses real Tomcat and two independently authenticated Bearer clients through match -> shared board/private errors -> review -> retry/history/next due.
+- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V8 and optional reference V1 validate together; current version is 8. V5 is a classpath Flyway Java migration.
 
 Default test datasource is H2 PostgreSQL mode, never the application DB_* credentials. To run against an existing dedicated disposable PostgreSQL test database, export TEST_DB_URL, TEST_DB_USERNAME, TEST_DB_PASSWORD and run:
 
@@ -32,4 +33,4 @@ Default test datasource is H2 PostgreSQL mode, never the application DB_* creden
 
 This applies migrations and inserts fixtures; never point it at production/dev data. Fixtures use unique IDs/keys (including remapped offline sample IDs) so repeat runs do not overwrite curated content. No cleanup/drop or Docker/Testcontainers dependency is configured. H2 success does not prove PostgreSQL behavior; explicit real-DB evidence is required.
 
-Standard artifact must include V2/V3/V4/V6 SQL, V5 Java migration and business modules, but no reference source/schema, H2, test resources or offline examples. No style plugin selected; formatting/diffs reviewed. Production migrations/deployment are not checks performed by this task. Full 30-minute session expiry is not waited out; invalidation/reauthentication behavior is tested. Media fixtures test contracts, not actual speech/audio playback.
+Standard artifact must include V2/V3/V4/V6/V7/V8 SQL, V5 Java migration and business modules, but no reference source/schema, H2, test resources or offline examples. No style plugin selected; formatting/diffs reviewed. Production migrations/deployment are not checks performed by this task. Token expiry is tested with controlled clock/entity timestamps, including the exact boundary; no one-hour real-time wait. Media fixtures test contracts, not actual speech/audio playback.

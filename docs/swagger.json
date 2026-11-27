@@ -2,7 +2,7 @@
   "openapi" : "3.1.0",
   "info" : {
     "title" : "Learning English API — flows 01–05",
-    "description" : "Session cookie + CSRF for browser mutations. Refresh GET /api/auth/csrf after register/login/logout. Telegram webhook uses its separate secret header. All examples are fictional. Times are UTC unless a schedule timezone is specified. Import docs/swagger.json into Swagger Editor or Postman.",
+    "description" : "Register/login return an HS256-signed JWT access token containing sub (account UUID), email, roles=[LEARNER], iss, aud, iat, exp and jti. Send Authorization: Bearer <accessToken> on protected APIs. Payload is readable, not encrypted; never contains passwords. No cookie, CSRF or refresh token. Default expiry 1 hour; logout revokes the current token. User claims are a snapshot at issuance; read /api/accounts/me for the current profile. Telegram webhook uses its separate secret header. All examples are fictional. Times are UTC unless a schedule timezone is specified. Import docs/swagger.json into Swagger Editor or Postman.",
     "version" : "1.0.0"
   },
   "servers" : [ {
@@ -13,18 +13,9 @@
     "/api/telegram/schedule" : {
       "put" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "PUT /api/telegram/schedule",
+        "summary" : "Lưu và bật/sửa lịch Telegram",
+        "description" : "Thay toàn bộ một lịch/account: weekday, giờ phút, IANA timezone, area/level, NEW_LEARNING/REVIEW, count 1 hoặc 3–5, enabled. Cần liên kết/cấp độ; trả nextRunAt. Thay lịch hủy tin đề cũ chưa claim. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "schedule",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -35,14 +26,14 @@
                 "request" : {
                   "summary" : "Representative request",
                   "value" : {
-                    "enabled" : true,
-                    "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
-                    "level" : "B2",
                     "timezone" : "Asia/Ho_Chi_Minh",
                     "questionCount" : 1,
                     "time" : "20:30:00",
                     "area" : "GRAMMAR",
-                    "purpose" : "NEW_LEARNING"
+                    "purpose" : "NEW_LEARNING",
+                    "enabled" : true,
+                    "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
+                    "level" : "B2"
                   }
                 }
               }
@@ -96,31 +87,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/schedule",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/telegram/schedule",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -214,34 +183,33 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/schedule",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "PUT",
           "path" : "/api/telegram/schedule",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
-            "enabled" : true,
-            "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
-            "level" : "B2",
             "timezone" : "Asia/Ho_Chi_Minh",
             "questionCount" : 1,
             "time" : "20:30:00",
             "area" : "GRAMMAR",
-            "purpose" : "NEW_LEARNING"
+            "purpose" : "NEW_LEARNING",
+            "enabled" : true,
+            "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
+            "level" : "B2"
           }
         }
       }
@@ -249,7 +217,8 @@
     "/api/matches/rooms/{id}/ready" : {
       "put" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "PUT /api/matches/rooms/{id}/ready",
+        "summary" : "Đổi trạng thái sẵn sàng của chính mình",
+        "description" : "Thành viên đặt ready=true/false trong WAITING. Không sửa trạng thái người khác; sau khi bắt đầu trả 409. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "ready",
         "parameters" : [ {
           "name" : "id",
@@ -260,15 +229,6 @@
             "format" : "uuid"
           },
           "example" : "11111111-1111-4111-8111-111111111111"
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "requestBody" : {
           "content" : {
@@ -346,31 +306,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}/ready",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/matches/rooms/{id}/ready",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -453,24 +391,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}/ready",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "PUT",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/ready",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "ready" : true
@@ -481,7 +418,8 @@
     "/api/matches/rooms/{id}/configuration" : {
       "put" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "PUT /api/matches/rooms/{id}/configuration",
+        "summary" : "Chủ phòng đổi cấu hình trước trận",
+        "description" : "Chỉ host khi WAITING; không hạ maxPlayers dưới số người đã vào. Cấu hình thay đổi sẽ reset mọi ready để các thành viên xác nhận lại. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "config",
         "parameters" : [ {
           "name" : "id",
@@ -492,15 +430,6 @@
             "format" : "uuid"
           },
           "example" : "11111111-1111-4111-8111-111111111111"
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "requestBody" : {
           "content" : {
@@ -577,41 +506,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}/configuration",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/matches/rooms/{id}/configuration",
-                      "code" : "CSRF_INVALID"
-                    }
-                  },
-                  "HOST_REQUIRED" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "Only the room host may perform this action.",
-                      "instance" : "/api/matches/rooms/{id}/configuration",
-                      "code" : "HOST_REQUIRED"
                     }
                   }
                 }
@@ -664,6 +561,28 @@
               }
             }
           },
+          "403" : {
+            "description" : "HTTP 403 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "HOST_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Forbidden",
+                      "status" : 403,
+                      "detail" : "Only the room host may perform this action.",
+                      "instance" : "/api/matches/rooms/{id}/configuration",
+                      "code" : "HOST_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
           "409" : {
             "description" : "HTTP 409 — see named error examples",
             "content" : {
@@ -704,24 +623,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}/configuration",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "PUT",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/configuration",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "area" : "GRAMMAR",
@@ -736,18 +654,9 @@
     "/api/accounts/me/learning-preferences" : {
       "put" : {
         "tags" : [ "01 Account" ],
-        "summary" : "PUT /api/accounts/me/learning-preferences",
+        "summary" : "Lưu cấp độ mặc định và theo kỹ năng",
+        "description" : "Thay toàn bộ defaultLevel/areaLevels của chính người gọi. areaLevels={} xóa overrides; kỹ năng không override dùng default. Sau lưu có thể vào Học/Ôn/Chơi/Telegram; lỗi ghi đồng thời trả 409. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "replaceLearningPreferences",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -787,11 +696,11 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
                         "READING" : "C1",
                         "PRONUNCIATION" : "B2",
-                        "GRAMMAR" : "B2"
+                        "GRAMMAR" : "B2",
+                        "VOCABULARY" : "B2",
+                        "LISTENING" : "B2"
                       },
                       "levelConfigured" : true
                     }
@@ -813,31 +722,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/accounts/me/learning-preferences",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/accounts/me/learning-preferences",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -899,24 +786,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/accounts/me/learning-preferences",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "PUT",
           "path" : "/api/accounts/me/learning-preferences",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "defaultLevel" : "B2",
@@ -930,7 +816,8 @@
     "/api/telegram/webhook" : {
       "post" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "POST /api/telegram/webhook",
+        "summary" : "Nhận update và reply từ Telegram",
+        "description" : "Chỉ Telegram/server gọi bằng X-Telegram-Bot-Api-Secret-Token, không dùng Bearer của người học. Xử lý Start/reply private chat theo binding/message/version. Update trùng bỏ qua; bài sai cú pháp được hướng dẫn sửa, chưa chấm. 200 ok sau durable transaction; 5xx có thể retry.",
         "operationId" : "webhook",
         "requestBody" : {
           "content" : {
@@ -942,41 +829,41 @@
                 "request" : {
                   "summary" : "Representative request",
                   "value" : {
-                    "update_id" : 10001,
                     "message" : {
-                      "reply_to_message" : {
-                        "message_id" : 8001
-                      },
-                      "text" : "B",
                       "from" : {
+                        "is_bot" : false,
                         "id" : 123456789,
-                        "username" : "mai_demo",
-                        "is_bot" : false
+                        "username" : "mai_demo"
                       },
                       "chat" : {
                         "type" : "private",
                         "id" : 123456789
                       },
-                      "message_id" : 9001
-                    }
+                      "message_id" : 9001,
+                      "reply_to_message" : {
+                        "message_id" : 8001
+                      },
+                      "text" : "B"
+                    },
+                    "update_id" : 10001
                   }
                 },
                 "start" : {
                   "summary" : "One-time link issued by the web account",
                   "value" : {
-                    "update_id" : 10002,
                     "message" : {
-                      "from" : {
-                        "is_bot" : false,
-                        "id" : 123456789
-                      },
                       "message_id" : 9002,
                       "text" : "/start AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                       "chat" : {
                         "type" : "private",
                         "id" : 123456789
+                      },
+                      "from" : {
+                        "is_bot" : false,
+                        "id" : 123456789
                       }
-                    }
+                    },
+                    "update_id" : 10002
                   }
                 }
               }
@@ -1079,10 +966,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/webhook",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
@@ -1098,23 +985,23 @@
             "X-Telegram-Bot-Api-Secret-Token" : "EXAMPLE_SERVER_SECRET_NEVER_COMMIT_REAL_VALUE"
           },
           "body" : {
-            "update_id" : 10001,
             "message" : {
-              "reply_to_message" : {
-                "message_id" : 8001
-              },
-              "text" : "B",
               "from" : {
+                "is_bot" : false,
                 "id" : 123456789,
-                "username" : "mai_demo",
-                "is_bot" : false
+                "username" : "mai_demo"
               },
               "chat" : {
                 "type" : "private",
                 "id" : 123456789
               },
-              "message_id" : 9001
-            }
+              "message_id" : 9001,
+              "reply_to_message" : {
+                "message_id" : 8001
+              },
+              "text" : "B"
+            },
+            "update_id" : 10001
           }
         }
       }
@@ -1122,18 +1009,9 @@
     "/api/telegram/schedule/pause" : {
       "post" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "POST /api/telegram/schedule/pause",
+        "summary" : "Tạm dừng lịch Telegram",
+        "description" : "Đặt enabled=false và nextRunAt=null; hủy đề chưa claim, không xóa history. Bật lại bằng PUT schedule đầy đủ với enabled=true. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "pause",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "responses" : {
           "200" : {
             "description" : "OK",
@@ -1180,31 +1058,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/schedule/pause",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/telegram/schedule/pause",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -1219,24 +1075,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/schedule/pause",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/telegram/schedule/pause",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -1244,18 +1099,9 @@
     "/api/telegram/link-token" : {
       "post" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "POST /api/telegram/link-token",
+        "summary" : "Tạo liên kết dùng một lần để mở bot",
+        "description" : "Trả deepLink và expiresAt, mặc định 10 phút. Mã mới thu hồi mã cũ; mở bằng Telegram của mình rồi Start trong chat riêng. Đã liên kết trả 409, module tắt trả 503. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "link",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "responses" : {
           "201" : {
             "description" : "Created; Location header identifies the resource/settings",
@@ -1288,31 +1134,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/link-token",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/telegram/link-token",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -1371,24 +1195,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/link-token",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/telegram/link-token",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -1396,18 +1219,9 @@
     "/api/review/sessions" : {
       "post" : {
         "tags" : [ "03 Review" ],
-        "summary" : "POST /api/review/sessions",
+        "summary" : "Tạo phiên ôn từ các mục đến hạn",
+        "description" : "Chọn theo dueAt/ID, lọc area/level tùy chọn, limit mặc định 20 tối đa 50, mỗi kiến thức một lần. Ưu tiên biến thể đã duyệt và chốt ID phiên bản. requestId dùng để retry; không có mục phù hợp trả 409 NO_DUE_ITEMS. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "start",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -1457,11 +1271,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -1490,31 +1304,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/sessions",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/review/sessions",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -1606,24 +1398,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/sessions",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/review/sessions",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "requestId" : "11111111-1111-4111-8111-111111111111",
@@ -1637,7 +1428,8 @@
     "/api/review/sessions/{id}/questions/{position}/responses" : {
       "post" : {
         "tags" : [ "03 Review" ],
-        "summary" : "POST /api/review/sessions/{id}/questions/{position}/responses",
+        "summary" : "Nộp câu ôn và hẹn lần tiếp theo",
+        "description" : "Chấm câu hiện tại, dùng hintUsed do server lưu để tính WRONG/ASSISTED_CORRECT/INDEPENDENT_CORRECT. Lưu response/history/lịch/tiến độ atomically. Retry UUID trả nguyên snapshot/nextDueAt, không hẹn lại. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "submit",
         "parameters" : [ {
           "name" : "id",
@@ -1659,15 +1451,6 @@
             "minimum" : 1
           },
           "example" : 1
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "requestBody" : {
           "content" : {
@@ -1717,8 +1500,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "text" : "for",
-                      "segmentId" : "since"
+                      "segmentId" : "since",
+                      "text" : "for"
                     }
                   }
                 },
@@ -1793,31 +1576,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/sessions/{id}/questions/{position}/responses",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/review/sessions/{id}/questions/{position}/responses",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -1944,24 +1705,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/sessions/{id}/questions/{position}/responses",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/review/sessions/1/questions/1/responses",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "requestId" : "11111111-1111-4111-8111-111111111111",
@@ -1975,7 +1735,8 @@
     "/api/review/sessions/{id}/questions/{position}/hint" : {
       "post" : {
         "tags" : [ "03 Review" ],
-        "summary" : "POST /api/review/sessions/{id}/questions/{position}/hint",
+        "summary" : "Xin gợi ý đã duyệt cho câu ôn",
+        "description" : "Chỉ câu hiện tại được xin gợi ý. Server ghi hintUsed=true; trả lời đúng sau đó được tính ASSISTED_CORRECT và hẹn sớm hơn trả độc lập. Không có hint trả 409; chưa nộp thì chưa thay lịch. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "hint",
         "parameters" : [ {
           "name" : "id",
@@ -1997,15 +1758,6 @@
             "minimum" : 1
           },
           "example" : 1
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "responses" : {
           "200" : {
@@ -2040,31 +1792,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/sessions/{id}/questions/{position}/hint",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/review/sessions/{id}/questions/{position}/hint",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -2167,24 +1897,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/sessions/{id}/questions/{position}/hint",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/review/sessions/1/questions/1/hint",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -2192,18 +1921,9 @@
     "/api/reference/items" : {
       "post" : {
         "tags" : [ "Reference (optional profile)" ],
-        "summary" : "POST /api/reference/items",
+        "summary" : "Tạo item ví dụ kỹ thuật",
+        "description" : "Chỉ tồn tại với Maven reference và Spring reference ngoài prod. Tạo name không trống tối đa 120 ký tự, trim và trả 201/Location; không phải dữ liệu học tiếng Anh. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "create",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2254,31 +1974,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/reference/items",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/reference/items",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -2318,22 +2016,24 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/reference/items",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
         "x-required-profiles" : [ "Maven reference", "Spring reference & !prod" ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/reference/items",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "name" : "Sample"
@@ -2344,18 +2044,9 @@
     "/api/matches/rooms" : {
       "post" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "POST /api/matches/rooms",
+        "summary" : "Tạo phòng chơi và tham gia làm chủ phòng",
+        "description" : "Chọn area/level, 1–20 câu, 5–120 giây/câu, 2–8 người và displayName. Trả mã mời/code và phòng WAITING; UUID requestId retry không tạo phòng thứ hai. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "create_1",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -2435,31 +2126,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/matches/rooms",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -2531,24 +2200,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/matches/rooms",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "requestId" : "11111111-1111-4111-8111-111111111111",
@@ -2567,7 +2235,8 @@
     "/api/matches/rooms/{id}/start" : {
       "post" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "POST /api/matches/rooms/{id}/start",
+        "summary" : "Chủ phòng bắt đầu trận",
+        "description" : "Cần ít nhất hai người và tất cả ready; chọn đủ nội dung có chấm đã duyệt, chốt phiên bản/timeline chung. Retry start không reset thời gian; thiếu nội dung trả 409. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "start_1",
         "parameters" : [ {
           "name" : "id",
@@ -2578,15 +2247,6 @@
             "format" : "uuid"
           },
           "example" : "11111111-1111-4111-8111-111111111111"
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "responses" : {
           "200" : {
@@ -2635,11 +2295,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -2665,41 +2325,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}/start",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/matches/rooms/{id}/start",
-                      "code" : "CSRF_INVALID"
-                    }
-                  },
-                  "HOST_REQUIRED" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "Only the room host may perform this action.",
-                      "instance" : "/api/matches/rooms/{id}/start",
-                      "code" : "HOST_REQUIRED"
                     }
                   }
                 }
@@ -2752,6 +2380,28 @@
               }
             }
           },
+          "403" : {
+            "description" : "HTTP 403 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "HOST_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Forbidden",
+                      "status" : 403,
+                      "detail" : "Only the room host may perform this action.",
+                      "instance" : "/api/matches/rooms/{id}/start",
+                      "code" : "HOST_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
           "409" : {
             "description" : "HTTP 409 — see named error examples",
             "content" : {
@@ -2792,24 +2442,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}/start",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/start",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -2817,7 +2466,8 @@
     "/api/matches/rooms/{id}/questions/{position}/answers" : {
       "post" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "POST /api/matches/rooms/{id}/questions/{position}/answers",
+        "summary" : "Nộp đáp án trong thời hạn trận",
+        "description" : "Một đáp án hợp lệ mỗi người/câu, theo slot giờ server; tại đúng deadline là muộn. Trả receipt không chứa đúng/sai. Retry UUID/payload trả receipt cũ kể cả sau trận; gửi mới trùng câu hoặc thay payload trả 409. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "answer",
         "parameters" : [ {
           "name" : "id",
@@ -2838,15 +2488,6 @@
             "minimum" : 1
           },
           "example" : 1
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "requestBody" : {
           "content" : {
@@ -2896,8 +2537,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "text" : "for",
-                      "segmentId" : "since"
+                      "segmentId" : "since",
+                      "text" : "for"
                     }
                   }
                 },
@@ -2951,31 +2592,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}/questions/{position}/answers",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/matches/rooms/{id}/questions/{position}/answers",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -3122,24 +2741,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}/questions/{position}/answers",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/questions/1/answers",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "requestId" : "11111111-1111-4111-8111-111111111111",
@@ -3153,18 +2771,9 @@
     "/api/matches/rooms/join" : {
       "post" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "POST /api/matches/rooms/join",
+        "summary" : "Vào phòng bằng mã mời hoặc reconnect",
+        "description" : "Nhập code và displayName. Người mới chỉ vào khi WAITING/còn chỗ; thành viên cũ reconnect giữ player/ready/đáp án kể cả đã bắt đầu hoặc phòng đầy. Không công khai email/accountId. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "join",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -3242,31 +2851,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/join",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/matches/rooms/join",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -3369,24 +2956,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/join",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/matches/rooms/join",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "code" : "ABCDEF0123456789",
@@ -3398,7 +2984,8 @@
     "/api/learning/lessons/{lessonId}/attempts" : {
       "post" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "POST /api/learning/lessons/{lessonId}/attempts",
+        "summary" : "Bắt đầu lượt học mới",
+        "description" : "Chốt danh sách phiên bản câu hỏi cho lượt làm riêng của người gọi. Gửi UUID requestId mới cho lượt mới; retry cùng UUID trả cùng lượt, UUID dùng cho bài khác trả 409. Trả câu hiện tại và tiến độ. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "start_2",
         "parameters" : [ {
           "name" : "lessonId",
@@ -3409,15 +2996,6 @@
             "format" : "uuid"
           },
           "example" : "11111111-1111-4111-8111-111111111111"
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "requestBody" : {
           "content" : {
@@ -3470,11 +3048,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -3501,31 +3079,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/lessons/{lessonId}/attempts",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/learning/lessons/{lessonId}/attempts",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -3628,24 +3184,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/lessons/{lessonId}/attempts",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/learning/lessons/11111111-1111-4111-8111-111111111111/attempts",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "requestId" : "11111111-1111-4111-8111-111111111111"
@@ -3656,7 +3211,8 @@
     "/api/learning/attempts/{attemptId}/questions/{position}/submissions" : {
       "post" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "POST /api/learning/attempts/{attemptId}/questions/{position}/submissions",
+        "summary" : "Nộp câu trả lời của bài học",
+        "description" : "Gửi answer đúng cấu trúc của loại câu đang mở và UUID requestId. Chấm, lưu feedback/tiến độ và đưa câu sai có chấm điểm vào Ôn trong cùng transaction. Retry cùng UUID/payload trả kết quả gốc; ghi âm chỉ COMPLETED/SKIPPED, không tính vào điểm. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "submit_1",
         "parameters" : [ {
           "name" : "attemptId",
@@ -3678,15 +3234,6 @@
             "minimum" : 1
           },
           "example" : 1
-        }, {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
         } ],
         "requestBody" : {
           "content" : {
@@ -3736,8 +3283,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "text" : "for",
-                      "segmentId" : "since"
+                      "segmentId" : "since",
+                      "text" : "for"
                     }
                   }
                 },
@@ -3834,31 +3381,9 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
                       "code" : "AUTHENTICATION_REQUIRED"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
-                      "code" : "CSRF_INVALID"
                     }
                   }
                 }
@@ -3995,24 +3520,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/learning/attempts/1/questions/1/submissions",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
             "requestId" : "11111111-1111-4111-8111-111111111111",
@@ -4026,18 +3550,9 @@
     "/api/auth/register" : {
       "post" : {
         "tags" : [ "01 Account" ],
-        "summary" : "POST /api/auth/register",
+        "summary" : "Đăng ký tài khoản mới",
+        "description" : "Tạo tài khoản bằng email/mật khẩu, chuẩn hóa email và trả accessToken dạng JWT ký HS256 chứa sub (UUID), email, roles cùng iss/aud/iat/exp/jti để gọi ngay các API riêng tư. nextStep=SELECT_LEVEL; tiếp theo lưu cấp độ mặc định. Không cần token đầu vào. Email trùng trả 409. Không có refresh token.",
         "operationId" : "register",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -4076,29 +3591,11 @@
                         "effectiveLevels" : { },
                         "levelConfigured" : false
                       },
-                      "nextStep" : "SELECT_LEVEL"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/auth/register",
-                      "code" : "CSRF_INVALID"
+                      "nextStep" : "SELECT_LEVEL",
+                      "accessToken" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "tokenType" : "Bearer",
+                      "expiresIn" : 3600,
+                      "expiresAt" : "2030-01-07T14:30:00Z"
                     }
                   }
                 }
@@ -4160,10 +3657,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/auth/register",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
@@ -4173,10 +3670,6 @@
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/auth/register",
-          "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
-          },
           "body" : {
             "email" : "mai@example.com",
             "password" : "ExamplePass123!"
@@ -4184,21 +3677,77 @@
         }
       }
     },
+    "/api/auth/logout" : {
+      "post" : {
+        "tags" : [ "01 Account" ],
+        "summary" : "Thu hồi access token hiện tại",
+        "description" : "Gửi Bearer token đang dùng để thu hồi chính token đó; thành công trả 204 không có body. Các token đăng nhập khác vẫn còn hiệu lực. Token đã thu hồi/hết hạn trả 401 khi dùng tiếp; client xóa token tại máy mình. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
+        "operationId" : "logout",
+        "responses" : {
+          "204" : {
+            "description" : "Disconnected; empty response body",
+            "x-response-example" : {
+              "status" : 204,
+              "description" : "Empty body"
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/auth/logout",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "path" : "/api/auth/logout",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error",
+                  "status" : 500
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "POST",
+          "path" : "/api/auth/logout",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          }
+        }
+      }
+    },
     "/api/auth/login" : {
       "post" : {
         "tags" : [ "01 Account" ],
-        "summary" : "POST /api/auth/login",
+        "summary" : "Đăng nhập và cấp access token",
+        "description" : "Xác thực email/mật khẩu và cấp một JWT ký HS256 mới độc lập, chứa sub (UUID), email, roles=[LEARNER], iss/aud/iat/exp/jti. Trả account, nextStep, tokenType, expiresIn (giây), expiresAt UTC. Thông tin user trong JWT là snapshot lúc cấp; hồ sơ hiện tại lấy qua accounts/me. Chưa chọn cấp độ thì SELECT_LEVEL; đã chọn thì TODAY hoặc returnTo hợp lệ. Sai thông tin trả 401. Token cũ không tự bị thu hồi bởi lần login mới.",
         "operationId" : "login",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -4238,37 +3787,19 @@
                           "READING" : "C1"
                         },
                         "effectiveLevels" : {
-                          "VOCABULARY" : "B2",
-                          "LISTENING" : "B2",
                           "READING" : "C1",
                           "PRONUNCIATION" : "B2",
-                          "GRAMMAR" : "B2"
+                          "GRAMMAR" : "B2",
+                          "VOCABULARY" : "B2",
+                          "LISTENING" : "B2"
                         },
                         "levelConfigured" : true
                       },
-                      "nextStep" : "TODAY"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/auth/login",
-                      "code" : "CSRF_INVALID"
+                      "nextStep" : "TODAY",
+                      "accessToken" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "tokenType" : "Bearer",
+                      "expiresIn" : 3600,
+                      "expiresAt" : "2030-01-07T14:30:00Z"
                     }
                   }
                 }
@@ -4330,10 +3861,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/auth/login",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
@@ -4343,10 +3874,6 @@
         "x-request-example" : {
           "method" : "POST",
           "path" : "/api/auth/login",
-          "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
-          },
           "body" : {
             "email" : "mai@example.com",
             "password" : "ExamplePass123!",
@@ -4358,7 +3885,8 @@
     "/api/telegram/settings" : {
       "get" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "GET /api/telegram/settings",
+        "summary" : "Xem liên kết và lịch Telegram",
+        "description" : "Trả trạng thái module, botUsername, liên kết của account và schedule/nextRunAt. Xem được khi module tắt; không lộ bot token/chat ID/webhook secret. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "settings",
         "responses" : {
           "200" : {
@@ -4406,7 +3934,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/settings",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -4423,23 +3951,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/settings",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/telegram/settings",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -4447,7 +3975,8 @@
     "/api/telegram/deliveries" : {
       "get" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "GET /api/telegram/deliveries",
+        "summary" : "Xem lịch sử gửi/chấm Telegram",
+        "description" : "Danh sách riêng phân trang mới nhất trước, có status/reason/time và result sau khi chấm. Giúp phân biệt SKIPPED/FAILED/UNCERTAIN với GRADED mà không lộ outgoing text hoặc chat identity. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "history",
         "parameters" : [ {
           "name" : "page",
@@ -4541,7 +4070,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/deliveries",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -4583,23 +4112,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/deliveries",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/telegram/deliveries",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "query" : {
             "page" : 0,
@@ -4611,7 +4140,8 @@
     "/api/telegram/deliveries/{id}" : {
       "get" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "GET /api/telegram/deliveries/{id}",
+        "summary" : "Xem một lượt Telegram của mình",
+        "description" : "Trả trạng thái/lý do và điểm/answer/version/feedback/expectedAnswer/nextDueAt nếu đã chấm. Trước khi chấm result=null. ID không thuộc account trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "delivery",
         "parameters" : [ {
           "name" : "id",
@@ -4685,7 +4215,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/deliveries/{id}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -4748,23 +4278,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/deliveries/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/telegram/deliveries/11111111-1111-4111-8111-111111111111",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -4772,7 +4302,8 @@
     "/api/review/summary" : {
       "get" : {
         "tags" : [ "03 Review" ],
-        "summary" : "GET /api/review/summary",
+        "summary" : "Xem số mục đến hạn và thời điểm ôn tiếp",
+        "description" : "Trả tổng mục, số đến hạn, nextDueAt và trạng thái NO_HISTORY/NOT_DUE/DUE theo serverTime. Dùng dựng trạng thái rỗng và lịch Ôn của chính account. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "summary",
         "responses" : {
           "200" : {
@@ -4809,7 +4340,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/summary",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -4826,23 +4357,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/summary",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/review/summary",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -4850,7 +4381,8 @@
     "/api/review/sessions/{id}" : {
       "get" : {
         "tags" : [ "03 Review" ],
-        "summary" : "GET /api/review/sessions/{id}",
+        "summary" : "Đọc tiến độ phiên ôn",
+        "description" : "Khôi phục câu chưa trả, trạng thái gợi ý và các kết quả đã lưu của phiên riêng. Dùng để đồng bộ sau reconnect; phiên người khác trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "get",
         "parameters" : [ {
           "name" : "id",
@@ -4891,11 +4423,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -4924,7 +4456,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/sessions/{id}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -4987,23 +4519,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/sessions/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/review/sessions/1",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -5011,7 +4543,8 @@
     "/api/review/sessions/{id}/result" : {
       "get" : {
         "tags" : [ "03 Review" ],
-        "summary" : "GET /api/review/sessions/{id}/result",
+        "summary" : "Xem tổng kết phiên ôn hoàn thành",
+        "description" : "Trả số mục đã ôn, đúng độc lập/đúng có gợi ý/sai và các kết quả với nextDueAt. Phiên chưa xong trả 409 SESSION_NOT_FINISHED. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "result",
         "parameters" : [ {
           "name" : "id",
@@ -5087,7 +4620,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/sessions/{id}/result",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -5172,23 +4705,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/sessions/{id}/result",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/review/sessions/1/result",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -5196,7 +4729,8 @@
     "/api/review/sessions/continue" : {
       "get" : {
         "tags" : [ "03 Review" ],
-        "summary" : "GET /api/review/sessions/continue",
+        "summary" : "Tiếp tục phiên ôn dang dở",
+        "description" : "Trả phiên IN_PROGRESS mới nhất của chính account với câu hiện tại/kết quả đã lưu. Không tạo phiên hoặc thay lịch; không có phiên trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "resume",
         "responses" : {
           "200" : {
@@ -5226,11 +4760,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -5259,7 +4793,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/sessions/continue",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -5297,23 +4831,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/sessions/continue",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/review/sessions/continue",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -5321,7 +4855,8 @@
     "/api/review/items" : {
       "get" : {
         "tags" : [ "03 Review" ],
-        "summary" : "GET /api/review/items",
+        "summary" : "Xem danh sách kiến thức cần ôn",
+        "description" : "Danh sách riêng phân trang, một mục mỗi knowledgeKey, gồm nguồn lỗi gần nhất, dueAt, wrongCount, correctStreak và cờ đến hạn. Danh sách bao gồm cả mục chưa đến hạn; dùng summary để biết có thể bắt đầu ôn không. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "list",
         "parameters" : [ {
           "name" : "page",
@@ -5399,7 +4934,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/items",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -5441,23 +4976,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/items",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/review/items",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "query" : {
             "page" : 0,
@@ -5469,7 +5004,8 @@
     "/api/review/items/{id}/history" : {
       "get" : {
         "tags" : [ "03 Review" ],
-        "summary" : "GET /api/review/items/{id}/history",
+        "summary" : "Xem lịch sử nguồn của một mục ôn",
+        "description" : "Lịch sử riêng phân trang theo thời gian, gồm WEB_LESSON/QUICK_MATCH/REVIEW/TELEGRAM, phiên bản, answer/feedback/outcome và lịch hẹn gốc. Mục không thuộc account trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "history_1",
         "parameters" : [ {
           "name" : "id",
@@ -5517,20 +5053,20 @@
                   "response" : {
                     "value" : {
                       "items" : [ {
-                        "outcome" : "WRONG",
-                        "occurredAt" : "2030-01-07T13:30:00Z",
-                        "nextDueAt" : "2030-01-07T13:45:00Z",
-                        "hintUsed" : false,
                         "id" : "11111111-1111-4111-8111-111111111111",
                         "feedback" : {
-                          "correctOptionIds" : [ "a" ],
-                          "explanation" : "Use past simple."
+                          "explanation" : "Use past simple.",
+                          "correctOptionIds" : [ "a" ]
                         },
                         "source" : "TELEGRAM",
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "answer" : {
                           "optionId" : "b"
-                        }
+                        },
+                        "outcome" : "WRONG",
+                        "occurredAt" : "2030-01-07T13:30:00Z",
+                        "nextDueAt" : "2030-01-07T13:45:00Z",
+                        "hintUsed" : false
                       } ],
                       "page" : 0,
                       "size" : 20,
@@ -5554,7 +5090,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/review/items/{id}/history",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -5617,23 +5153,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/review/items/{id}/history",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/review/items/11111111-1111-4111-8111-111111111111/history",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "query" : {
             "page" : 0,
@@ -5645,7 +5181,8 @@
     "/api/reference/items/{id}" : {
       "get" : {
         "tags" : [ "Reference (optional profile)" ],
-        "summary" : "GET /api/reference/items/{id}",
+        "summary" : "Đọc item ví dụ kỹ thuật",
+        "description" : "Endpoint opt-in theo cùng profile reference; trả id/name hoặc 404. Bản JAR chuẩn không có endpoint này. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "findById",
         "parameters" : [ {
           "name" : "id",
@@ -5689,7 +5226,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/reference/items/{id}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -5752,21 +5289,24 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/reference/items/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
         "x-required-profiles" : [ "Maven reference", "Spring reference & !prod" ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/reference/items/1",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -5774,7 +5314,8 @@
     "/api/matches/rooms/{id}" : {
       "get" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "GET /api/matches/rooms/{id}",
+        "summary" : "Đọc phòng và câu chung theo giờ server",
+        "description" : "Chỉ thành viên được poll trạng thái, players, serverTime/deadline, câu hiện tại và receipt của chính mình. Không lộ điểm/keys/feedback trong lúc đấu. Request có thể chốt trận khi hết hạn. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "get_1",
         "parameters" : [ {
           "name" : "id",
@@ -5839,7 +5380,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -5902,23 +5443,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -5926,7 +5467,8 @@
     "/api/matches/rooms/{id}/me/mistakes" : {
       "get" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "GET /api/matches/rooms/{id}/me/mistakes",
+        "summary" : "Xem lỗi sai của riêng mình sau trận",
+        "description" : "Trả rank/score/time và các câu WRONG/SKIPPED của người gọi với feedback. Chỉ câu đã trả sai được đưa vào review; bỏ qua không tạo mục ôn. Host cũng không đọc được đáp án riêng của người khác. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "mistakes",
         "parameters" : [ {
           "name" : "id",
@@ -5963,11 +5505,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -6006,7 +5548,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}/me/mistakes",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -6091,23 +5633,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}/me/mistakes",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/me/mistakes",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -6115,7 +5657,8 @@
     "/api/matches/rooms/{id}/leaderboard" : {
       "get" : {
         "tags" : [ "04 Matches" ],
-        "summary" : "GET /api/matches/rooms/{id}/leaderboard",
+        "summary" : "Xem bảng xếp hạng chung sau trận",
+        "description" : "Thành viên nhận cùng board chỉ gồm rank/displayName/score/correctAnswers/correctTimeMillis. Đúng=1; hòa điểm xét thời gian câu đúng; cùng chỉ số đồng hạng. Chưa hết trận trả 409. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "leaderboard",
         "parameters" : [ {
           "name" : "id",
@@ -6171,7 +5714,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/matches/rooms/{id}/leaderboard",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -6256,23 +5799,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/matches/rooms/{id}/leaderboard",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/leaderboard",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -6280,7 +5823,8 @@
     "/api/learning/lessons" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/lessons",
+        "summary" : "Tìm danh mục bài học",
+        "description" : "Lọc area bắt buộc, level/topic tùy chọn, phân trang; bỏ level thì dùng cấp độ hiệu lực của account theo area. Trả metadata và tiến độ gần nhất, không trả đáp án. Cần thiết lập cấp độ; danh mục có thể rỗng khi chưa nạp nội dung. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "catalog",
         "parameters" : [ {
           "name" : "area",
@@ -6386,7 +5930,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/lessons",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -6450,23 +5994,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/lessons",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/lessons",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "query" : {
             "area" : "GRAMMAR",
@@ -6481,7 +6025,8 @@
     "/api/learning/lessons/{lessonId}" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/lessons/{lessonId}",
+        "summary" : "Xem mục tiêu và thông tin bài",
+        "description" : "Trả metadata của bài đã xuất bản, số câu và trạng thái học gần nhất. Dùng lessonId từ danh mục; chưa bắt đầu lượt làm ở bước này. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "lesson",
         "parameters" : [ {
           "name" : "lessonId",
@@ -6533,7 +6078,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/lessons/{lessonId}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -6618,23 +6163,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/lessons/{lessonId}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/lessons/11111111-1111-4111-8111-111111111111",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -6642,7 +6187,8 @@
     "/api/learning/lessons/{lessonId}/continue" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/lessons/{lessonId}/continue",
+        "summary" : "Tiếp tục lượt đã lưu của một bài",
+        "description" : "Lấy lượt gần nhất của chính người gọi cho lessonId, gồm tiến độ/câu hiện tại/kết quả đã trả. Không tạo lượt mới; chưa có lượt trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "resume_1",
         "parameters" : [ {
           "name" : "lessonId",
@@ -6687,11 +6233,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -6718,7 +6264,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/lessons/{lessonId}/continue",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -6781,23 +6327,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/lessons/{lessonId}/continue",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/lessons/11111111-1111-4111-8111-111111111111/continue",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -6805,7 +6351,8 @@
     "/api/learning/continue" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/continue",
+        "summary" : "Tiếp tục lượt học dang dở gần nhất",
+        "description" : "Dùng cho màn hình Hôm nay để tìm lượt IN_PROGRESS mới nhất của account trên mọi bài. Chưa có lượt dang dở trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "continueLatest",
         "responses" : {
           "200" : {
@@ -6840,11 +6387,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -6871,7 +6418,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/continue",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -6909,23 +6456,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/continue",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/continue",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -6933,7 +6480,8 @@
     "/api/learning/attempts/{attemptId}" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/attempts/{attemptId}",
+        "summary" : "Đọc tiến độ lượt học",
+        "description" : "Lấy snapshot hiện tại và các câu đã trả của lượt thuộc account; dùng sau reconnect hoặc retry để đồng bộ UI. Lượt của người khác trả 404. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "attempt",
         "parameters" : [ {
           "name" : "attemptId",
@@ -6979,11 +6527,11 @@
                           "instruction" : "Choose one option.",
                           "context" : "Past simple.",
                           "options" : [ {
-                            "text" : "made",
-                            "id" : "a"
+                            "id" : "a",
+                            "text" : "made"
                           }, {
-                            "text" : "make",
-                            "id" : "b"
+                            "id" : "b",
+                            "text" : "make"
                           } ],
                           "tiles" : [ ],
                           "errorSegments" : [ ]
@@ -7010,7 +6558,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/attempts/{attemptId}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -7073,23 +6621,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/attempts/{attemptId}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/attempts/1",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -7097,7 +6645,8 @@
     "/api/learning/attempts/{attemptId}/result" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/attempts/{attemptId}/result",
+        "summary" : "Xem kết quả bài đã hoàn tất",
+        "description" : "Trả tổng câu, số câu có chấm, số đúng, lỗi sai, hoạt động không chấm và các kết quả gốc của chính người gọi. Lượt chưa xong trả 409 ATTEMPT_NOT_FINISHED. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "result_1",
         "parameters" : [ {
           "name" : "attemptId",
@@ -7211,7 +6760,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/attempts/{attemptId}/result",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -7296,23 +6845,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/attempts/{attemptId}/result",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/attempts/1/result",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -7320,7 +6869,8 @@
     "/api/learning/attempts/{attemptId}/questions/{position}" : {
       "get" : {
         "tags" : [ "02 Learning" ],
-        "summary" : "GET /api/learning/attempts/{attemptId}/questions/{position}",
+        "summary" : "Đọc một câu của lượt học",
+        "description" : "position bắt đầu từ 1. Chỉ đọc câu hiện tại hoặc đã trả; câu phía trước chưa được mở trả 409. Đáp án/transcript/feedback chỉ xuất hiện sau lần nộp hợp lệ. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "question",
         "parameters" : [ {
           "name" : "attemptId",
@@ -7363,11 +6913,11 @@
                         "instruction" : "Choose one option.",
                         "context" : "Past simple.",
                         "options" : [ {
-                          "text" : "made",
-                          "id" : "a"
+                          "id" : "a",
+                          "text" : "made"
                         }, {
-                          "text" : "make",
-                          "id" : "b"
+                          "id" : "b",
+                          "text" : "make"
                         } ],
                         "tiles" : [ ],
                         "errorSegments" : [ ]
@@ -7392,7 +6942,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/learning/attempts/{attemptId}/questions/{position}",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -7477,23 +7027,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/learning/attempts/{attemptId}/questions/{position}",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/learning/attempts/1/questions/1",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -7501,7 +7051,8 @@
     "/api/auth/csrf" : {
       "get" : {
         "tags" : [ "01 Account" ],
-        "summary" : "GET /api/auth/csrf",
+        "summary" : "Endpoint tương thích cũ, không cần gọi",
+        "description" : "Đã deprecated sau khi chuyển sang Authorization Bearer. Trả token=not-required, không tạo session/cookie và không cấp access token. Client mới bỏ qua endpoint này; đăng nhập/đăng ký trực tiếp.",
         "operationId" : "csrf",
         "responses" : {
           "200" : {
@@ -7530,15 +7081,16 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/auth/csrf",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
+        "deprecated" : true,
         "security" : [ ],
         "x-request-example" : {
           "method" : "GET",
@@ -7549,7 +7101,8 @@
     "/api/accounts/me" : {
       "get" : {
         "tags" : [ "01 Account" ],
-        "summary" : "GET /api/accounts/me",
+        "summary" : "Xem hồ sơ tài khoản đang đăng nhập",
+        "description" : "Đọc account từ UUID trong access token; trả email, cấp độ mặc định, overrides và effectiveLevels. Không trả password/hash và không nhận accountId của người khác. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "profile",
         "responses" : {
           "200" : {
@@ -7569,11 +7122,11 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
                         "READING" : "C1",
                         "PRONUNCIATION" : "B2",
-                        "GRAMMAR" : "B2"
+                        "GRAMMAR" : "B2",
+                        "VOCABULARY" : "B2",
+                        "LISTENING" : "B2"
                       },
                       "levelConfigured" : true
                     }
@@ -7595,7 +7148,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/accounts/me",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -7612,23 +7165,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/accounts/me",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/accounts/me",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -7636,7 +7189,8 @@
     "/api/accounts/learning-options" : {
       "get" : {
         "tags" : [ "01 Account" ],
-        "summary" : "GET /api/accounts/learning-options",
+        "summary" : "Lấy lựa chọn cấp độ và kỹ năng",
+        "description" : "Trả B1/B2/C1/C2 và năm studyAreas để dựng màn hình thiết lập; gọi trước khi PUT learning-preferences. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "learningOptions",
         "responses" : {
           "200" : {
@@ -7670,7 +7224,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/accounts/learning-options",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -7687,23 +7241,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/accounts/learning-options",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/accounts/learning-options",
           "headers" : {
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -7711,18 +7265,9 @@
     "/api/telegram/link" : {
       "delete" : {
         "tags" : [ "05 Telegram" ],
-        "summary" : "DELETE /api/telegram/link",
+        "summary" : "Ngắt liên kết Telegram",
+        "description" : "Thu hồi mã, đổi generation, pause lịch và hủy tin đề chưa claim. Giữ lịch sử đã chấm. Gửi đã đang chạy có thể hoàn tất; 204 không body. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "disconnect",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
         "responses" : {
           "204" : {
             "description" : "Disconnected; empty response body",
@@ -7744,7 +7289,7 @@
                       "type" : "about:blank",
                       "title" : "Unauthorized",
                       "status" : 401,
-                      "detail" : "Authentication is required or the session has expired.",
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
                       "instance" : "/api/telegram/link",
                       "code" : "AUTHENTICATION_REQUIRED"
                     }
@@ -7753,28 +7298,6 @@
               }
             }
           },
-          "403" : {
-            "description" : "HTTP 403 — see named error examples",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/telegram/link",
-                      "code" : "CSRF_INVALID"
-                    }
-                  }
-                }
-              }
-            }
-          },
           "500" : {
             "description" : "Unexpected server failure; no private exception detail.",
             "content" : {
@@ -7783,97 +7306,23 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/api/telegram/link",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
           }
         },
         "security" : [ {
-          "session" : [ ]
+          "bearerAuth" : [ ]
         } ],
         "x-request-example" : {
           "method" : "DELETE",
           "path" : "/api/telegram/link",
           "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
-          }
-        }
-      }
-    },
-    "/api/auth/logout" : {
-      "post" : {
-        "tags" : [ "01 Account" ],
-        "summary" : "Invalidate the current session",
-        "operationId" : "logout",
-        "parameters" : [ {
-          "name" : "X-CSRF-TOKEN",
-          "in" : "header",
-          "description" : "Fetch from GET /api/auth/csrf; refresh after login/logout",
-          "required" : true,
-          "schema" : {
-            "type" : "string"
-          },
-          "example" : "example-csrf-token"
-        } ],
-        "responses" : {
-          "204" : {
-            "description" : "Logged out",
-            "x-response-example" : {
-              "status" : 204,
-              "description" : "Empty body"
-            }
-          },
-          "403" : {
-            "description" : "Missing or invalid CSRF token",
-            "content" : {
-              "application/problem+json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "examples" : {
-                  "CSRF_INVALID" : {
-                    "value" : {
-                      "type" : "about:blank",
-                      "title" : "Forbidden",
-                      "status" : 403,
-                      "detail" : "CSRF token is missing or invalid. Fetch a new token and retry.",
-                      "instance" : "/api/auth/logout",
-                      "code" : "CSRF_INVALID"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "500" : {
-            "description" : "Unexpected server failure; no private exception detail.",
-            "content" : {
-              "application/json" : {
-                "schema" : {
-                  "type" : "object"
-                },
-                "example" : {
-                  "status" : 500,
-                  "path" : "/api/auth/logout",
-                  "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
-                }
-              }
-            }
-          }
-        },
-        "security" : [ ],
-        "x-request-example" : {
-          "method" : "POST",
-          "path" : "/api/auth/logout",
-          "headers" : {
-            "X-CSRF-TOKEN" : "example-csrf-token",
-            "Cookie" : "JSESSIONID=example-session"
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -7881,7 +7330,8 @@
     "/actuator/health" : {
       "get" : {
         "tags" : [ "Health" ],
-        "summary" : "Application health",
+        "summary" : "Kiểm tra trạng thái ứng dụng",
+        "description" : "Endpoint công khai phục vụ probe, trả status UP khi khỏe; không lộ chi tiết thành phần. Không xác nhận có giáo trình hay Telegram đã gửi thành công.",
         "operationId" : "health",
         "responses" : {
           "200" : {
@@ -7920,10 +7370,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
                   "path" : "/actuator/health",
                   "timestamp" : "2030-01-07T13:30:00Z",
-                  "error" : "Internal Server Error"
+                  "error" : "Internal Server Error",
+                  "status" : 500
                 }
               }
             }
@@ -8917,6 +8367,22 @@
           "nextStep" : {
             "type" : "string",
             "enum" : [ "SELECT_LEVEL", "TODAY", "LEARN", "REVIEW", "PLAY_WITH_FRIENDS", "PROFILE", "TELEGRAM_SETTINGS" ]
+          },
+          "accessToken" : {
+            "type" : "string",
+            "format" : "jwt",
+            "description" : "HS256-signed JWT containing sub (account UUID), email, roles, iss, aud, iat, exp and jti. User information is a snapshot at issuance. Send as Authorization: Bearer <accessToken>."
+          },
+          "tokenType" : {
+            "type" : "string"
+          },
+          "expiresIn" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "expiresAt" : {
+            "type" : "string",
+            "format" : "date-time"
           }
         }
       },
@@ -9525,17 +8991,17 @@
       }
     },
     "securitySchemes" : {
-      "session" : {
-        "type" : "apiKey",
-        "description" : "HttpOnly session cookie. Unsafe methods also require the CSRF header.",
-        "name" : "JSESSIONID",
-        "in" : "cookie"
-      },
       "telegramWebhook" : {
         "type" : "apiKey",
         "description" : "Server-side Telegram webhook secret; never use the browser CSRF token here.",
         "name" : "X-Telegram-Bot-Api-Secret-Token",
         "in" : "header"
+      },
+      "bearerAuth" : {
+        "type" : "http",
+        "description" : "HS256 JWT access token returned by register/login; contains sub (account UUID), email and roles. Paste the token only. No refresh token.",
+        "scheme" : "bearer",
+        "bearerFormat" : "JWT"
       }
     }
   }

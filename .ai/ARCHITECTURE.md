@@ -1,5 +1,9 @@
 # Architecture — verified 2026-11-19
 
+2026-11-27 JWT-ACCESS-001 supersedes opaque tokens: HS256 JWT carries account UUID/email/roles and standard lifetime/issuer/audience/jti claims. JWT_SECRET (Base64, at least 32 random bytes) required. V8 hash registry still enforces expiry/owner/revocation; no new migration or dependency. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/JWT-ACCESS-001/RESULT.md). Earlier dated auth notes are historical.
+
+2026-11-27 ACCESS-TOKEN-001: register/login return expiring opaque Bearer tokens; private APIs no longer use session/CSRF, no refresh token. Additive V8 stores token hashes/expiry/revocation, V1–V7 unchanged. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/ACCESS-TOKEN-001/RESULT.md). Prior dated notes are historical.
+
 2026-11-20 TELEGRAM-001 adds a package-by-feature [Telegram module](modules/telegram/SUMMARY.md). Its service uses account/content/review contracts; all short Telegram mutations take module guard -> owner. Worker persists claim, calls JDK HTTP outside transactions, then persists ACK/retry/uncertainty. No other feature acquires the Telegram guard. Exact POST webhook has a stateless secret chain; browser routes keep session/CSRF. [ADR](decisions/0005-telegram-webhook-deliveries-and-openapi.md). Central `documentation` customizers enrich real Springdoc schemas/routes and export [Swagger](../docs/swagger.json) via integration test; module DTO names are explicit to prevent schema collisions.
 
 One deployable Maven application, package by feature under `com.learningenglish`. Add real domains as sibling packages when requested; do not introduce services, modules or interfaces speculatively.

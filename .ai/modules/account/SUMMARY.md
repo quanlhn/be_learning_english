@@ -1,5 +1,9 @@
 # Account and learning preferences
 
+Verified 2026-11-27 JWT-ACCESS-001: HS256 JWT access tokens contain sub/email/roles plus iss/aud/iat/exp/jti. Required external JWT_SECRET; V8 registry preserves logout/revocation. No refresh token, new dependency or migration. [Guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/JWT-ACCESS-001/RESULT.md). Earlier auth notes are historical.
+
+Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.
+
 Verified 2026-11-20 TELEGRAM-001: account runtime/session policy unchanged. Its OpenAPI customizer now excludes webhook CSRF and runs before full examples; tests expect latest migration V7. Telegram-specific security is isolated in its own module. [Current evidence](../../tasks/TELEGRAM-001/RESULT.md).
 
 Current verification 2026-11-19, REVIEW-MATCH-001: account runtime/session policy unchanged; migration expectation advanced to V6. Owner-lock contract also serializes review/match inbox writes. Git is present with prior uncommitted work preserved. [Current full-suite evidence](../../tasks/REVIEW-MATCH-001/RESULT.md). Earlier verification below describes flow 01/02.

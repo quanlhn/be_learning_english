@@ -1,5 +1,9 @@
 # Match history
 
+## 2026-11-27 | ACCESS-TOKEN-001
+- Match controller documentation now requires Bearer tokens. Two-client native HTTP tests use independently issued tokens; host/member boundaries, room lock and owner lock ordering unchanged.
+- Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.
+
 ## 2026-11-20 | TELEGRAM-001
 - Match runtime unchanged. Explicit DTO schema names prevent OpenAPI collisions; common/private response examples added centrally. Full regression suite passed. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
 

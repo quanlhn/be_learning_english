@@ -1,5 +1,7 @@
 # Learning catalog and lesson attempts
 
+Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.
+
 OpenAPI contract source: [LearningDtos](../../../src/main/java/com/learningenglish/learning/LearningDtos.java) uses unique Learning* schema names; JSON field/constructor/runtime contracts stay compatible. Consolidated examples are checked against these source schemas.
 
 Verified 2026-11-20 TELEGRAM-001: QuestionBank adds newQuestions (exclude answered web/reserved Telegram knowledge, unique knowledge) and availableVariant (unavailable content can be skipped without a rollback-only transaction). Telegram uses content-only contracts; no Telegram service dependency. DTO schema names disambiguated for Swagger; runtime lesson contracts unchanged. Real selection and full regressions: [RESULT](../../tasks/TELEGRAM-001/RESULT.md).

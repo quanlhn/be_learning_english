@@ -1,5 +1,7 @@
 # Kết nối Telegram — luồng 05
 
+Auth cập nhật 27/11/2026: [access token](AUTHENTICATION.md), không dùng session cookie/CSRF, chưa có refresh token.
+
 Cập nhật 2026-11-20. Backend đã có liên kết, lịch gửi, chấm reply và lịch sử trên web. Bạn cần bot của mình, PostgreSQL local/test có nội dung đã duyệt và một URL HTTPS trỏ về ứng dụng. Module mặc định tắt, không tự đăng ký webhook hay gửi tin thật khi build/test. [Swagger đầy đủ](swagger.json), [API tài khoản](../.ai/tasks/ACCOUNT-001/API.md).
 
 ## 1. Tạo bot và cấu hình backend
@@ -22,7 +24,7 @@ $env:SPRING_PROFILES_ACTIVE = 'local'
 .\mvnw.cmd spring-boot:run
 ```
 
-Lưu webhook secret vào secret manager/env ổn định của môi trường chạy: restart phải dùng lại cùng secret đang đăng ký với Telegram. Secret phải có 32–256 ký tự A–Z/a–z/0–9/_/-. Ví dụ trên sinh secret mới; chỉ chạy lại khi chủ động đăng ký lại webhook. `.env.example` chỉ là mẫu, Spring không tự đọc `.env`. `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` phải trỏ DB local/test của bạn. Flyway thêm V7; Hibernate chỉ validate, không sửa migration V1–V6.
+Lưu webhook secret vào secret manager/env ổn định của môi trường chạy: restart phải dùng lại cùng secret đang đăng ký với Telegram. Secret phải có 32–256 ký tự A–Z/a–z/0–9/_/-. Ví dụ trên sinh secret mới; chỉ chạy lại khi chủ động đăng ký lại webhook. `.env.example` chỉ là mẫu, Spring không tự đọc `.env`. `DB_URL`, `DB_USERNAME`, `DB_PASSWORD` phải trỏ DB local/test của bạn. Flyway hiện tới V8 (V7 Telegram, V8 access tokens); giữ các migration đã áp dụng nguyên vẹn.
 
 Kiểm tra bot token bằng `getMe` từ terminal server (không log URI có token):
 
@@ -36,7 +38,7 @@ Username phải trùng `TELEGRAM_BOT_USERNAME`. Không xuất `$telegramApi` ho�
 
 ## 2. Đăng ký webhook HTTPS
 
-Cho reverse proxy hoặc HTTPS tunnel bạn quản lý chuyển `https://your-domain.example/api/telegram/webhook` đến `http://127.0.0.1:8080/api/telegram/webhook`. Giữ nguyên header `X-Telegram-Bot-Api-Secret-Token`; không buộc cookie đăng nhập ở đường dẫn webhook. Các API web khác vẫn yêu cầu session/CSRF như cũ. Không có CORS mở rộng hoặc JWT mới.
+Cho reverse proxy hoặc HTTPS tunnel bạn quản lý chuyển `https://your-domain.example/api/telegram/webhook` đến `http://127.0.0.1:8080/api/telegram/webhook`. Giữ nguyên header `X-Telegram-Bot-Api-Secret-Token`; không buộc cookie đăng nhập ở đường dẫn webhook. Các API web khác vẫn yêu cầu Bearer token như cũ. Bearer access token là JWT của account; không dùng JWT đó thay cho webhook secret. Chính sách CORS giữ nguyên.
 
 Sau khi backend chạy, thực hiện **thủ công** với bot của bạn:
 
@@ -69,13 +71,13 @@ Không tự bật integration trong production trước khi kiểm chứng DB/pr
 
 ## 3. Liên kết tài khoản web
 
-1. Đăng nhập web, chọn cấp độ. Giữ cookie `JSESSIONID`; lấy lại CSRF bằng GET `/api/auth/csrf` sau đăng nhập. Mọi POST/PUT/DELETE của web gửi `X-CSRF-TOKEN`.
+1. Đăng nhập web, chọn cấp độ. Lấy accessToken từ register/login và gửi Authorization: Bearer cho các API riêng tư, không cần CSRF.
 2. POST `/api/telegram/link-token` (không cần body) trả 201, `deepLink` và `expiresAt`. Mã ngẫu nhiên dùng một lần, mặc định 10 phút, chỉ lưu hash trong DB. Mỗi lần xin mã mới sẽ vô hiệu mã cũ.
 3. Mở `deepLink` bằng Telegram của chính bạn rồi bấm **Start** trong chat riêng. Bot nhận `/start <mã>`, liên kết và gửi xác nhận. Không chia sẻ deep link vì nó là bằng chứng liên kết.
 4. GET `/api/telegram/settings` đến khi `linked:true`. `telegramUsername` có thể null nếu người dùng không có username. Bot không nhận câu trả lời trong group hoặc từ bot khác.
 5. DELETE `/api/telegram/link` trả 204 để ngắt. Lịch được tạm dừng, mã cũ bị thu hồi, tin đề chưa được claim bị hủy; lịch sử đã chấm giữ nguyên. Một tài khoản Telegram chỉ gắn một tài khoản web; muốn đổi phải ngắt tài khoản cũ trước.
 
-Khi mã hết hạn/đã dùng, quay lại web xin mã mới. Endpoint webhook xác thực bằng secret server, **không dùng** cookie/CSRF của người học. [Telegram deep linking](https://core.telegram.org/bots/features#deep-linking).
+Khi mã hết hạn/đã dùng, quay lại web xin mã mới. Endpoint webhook xác thực bằng secret server, **không dùng** Bearer token của người học. [Telegram deep linking](https://core.telegram.org/bots/features#deep-linking).
 
 ## 4. Đặt lịch
 
@@ -131,7 +133,7 @@ Kết quả bot gồm điểm, đúng/sai từng câu, đáp án, giải thích 
 | Hiện tượng | Cách kiểm tra |
 |---|---|
 | API trả 503 TELEGRAM_UNAVAILABLE | Bật env, cấu hình token/username/secret hợp lệ, restart backend |
-| Web API 401/403 | Đăng nhập, giữ cookie, refresh CSRF; không dùng webhook secret thay CSRF |
+| Web API 401/403 | Đăng nhập và gửi Bearer access token; webhook secret chỉ dùng cho webhook |
 | Webhook 403 TELEGRAM_WEBHOOK_FORBIDDEN | `secret_token` lúc setWebhook phải trùng env; proxy giữ header; kiểm tra getWebhookInfo |
 | Bot không liên kết | Mở deep link mới và Start trong chat riêng; mã có hạn và dùng một lần; Telegram đã gắn tài khoản khác thì phải ngắt trước |
 | Không gửi bài | Xem enabled/nextRunAt, timezone và worker; kiểm tra nội dung approved đúng area/level; xem status/reason của delivery |

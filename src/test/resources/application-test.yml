@@ -13,3 +13,7 @@ springdoc:
     enabled: true
   swagger-ui:
     enabled: true
+app:
+  auth:
+    # Test-only public fixture; never use this key outside automated tests.
+    jwt-secret: dGVzdC1vbmx5LWp3dC1rZXktMzItYnl0ZXMtbm90LWEtc2VjcmV0

@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/matches/rooms")
-@SecurityRequirement(name = "session")
+@SecurityRequirement(name = "bearerAuth")
 public class MatchController {
     private final MatchService service;
     public MatchController(MatchService service) { this.service = service; }

@@ -1,5 +1,17 @@
 # Platform history
 
+## 2026-11-27 | JWT-ACCESS-001
+- Updated source-generated Swagger JWT scheme/schema/user-claim descriptions and fictional three-part JWT examples. Added JWT_SECRET to local/server/env guides; standard artifact excludes reference/H2/test signing key.
+- Standard 145 / reference 153 tests passed; zero failure/error/skip. PostgreSQL real-server and production deployment not run. [RESULT](../../tasks/JWT-ACCESS-001/RESULT.md). No commit.
+
+## 2026-11-27 | ACCESS-TOKEN-001
+- Configured stateless header-only authentication and removed session cookie configuration. Exported all 45 OpenAPI operations with Vietnamese purpose/usage/error descriptions, Bearer security and request/response examples. Standard JAR contains V8/token filter and excludes reference/H2; dependencies and V1–V7 unchanged.
+- Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.
+
+## 2026-11-27 | DOCS-RUN-DEPLOY-001
+- Added operator docs for local/PostgreSQL, Ubuntu/systemd + Cloudflare Tunnel, and static Swagger/Pages; docs/index.html is a read-only Swagger UI 5.34.0 viewer.
+- Passed 104 local links/7 Markdown files, inline JS syntax, local HTTP HTML/JSON smoke and CDN HEAD checks. Backend/POM/config/schema/security/canonical spec unchanged; Maven/browser/server/cloud deployment not run. [RESULT](../../tasks/DOCS-RUN-DEPLOY-001/RESULT.md).
+
 ## 2026-11-20 | TELEGRAM-001
 - Optional disabled Telegram env wiring; current main schema V7. Browser security/framework unchanged.
 - Consolidated OpenAPI examples/export and unique module DTO schema names, all-route contract test. Full 132 standard / 140 reference passed. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).

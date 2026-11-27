@@ -1,5 +1,13 @@
 # Account history
 
+## 2026-11-27 | JWT-ACCESS-001
+- Added JwtAccessTokenCodec and HS256 user claims; service verifies JWT before hash-registry/owner/revocation checks. Required external signing key; existing response and Bearer transport retained. No refresh token/new migration/dependency.
+- Standard 145 / reference 153 tests passed; zero failure/error/skip. PostgreSQL real-server and production deployment not run. [RESULT](../../tasks/JWT-ACCESS-001/RESULT.md). No commit.
+
+## 2026-11-27 | ACCESS-TOKEN-001
+- Replaced session authentication with persisted opaque Bearer tokens: registration/login metadata, hash-only storage, configurable expiry, per-token logout and additive V8. No refresh token; clients must log in again after expiry. Account tests cover token boundaries and rejection of legacy sessions; profile/owner-lock behavior retained.
+- Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.
+
 ## 2026-11-20 | TELEGRAM-001
 - OpenAPI customizer excludes webhook CSRF and runs before full examples; account runtime/session policy unchanged. Migration test expects V7.
 - All regressions retained in 132 standard / 140 reference tests. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).

@@ -1,5 +1,9 @@
 # Review inbox history
 
+## 2026-11-27 | ACCESS-TOKEN-001
+- Review/session/inbox controller documentation now requires Bearer tokens; real HTTP tests use issued tokens. Backfill migration regression validates through V8. Immutable results, schedules and lock order unchanged.
+- Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.
+
 ## 2026-11-20 | TELEGRAM-001
 - Trusted dueItems/recordTelegramResult contracts reuse owner lock/history dedup/shared intervals. Correct new work without a review item stays in Telegram history; wrong items merge by owner/knowledge.
 - No review HTTP break; explicit schema names. Full 132 standard / 140 reference passed, including grade/history/update rollback and cross-source scheduling. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).

@@ -182,8 +182,8 @@ class MatchFlowIT extends ReviewMatchSupport {
         mvc.perform(get("/api/matches/rooms/{id}", room.id()).with(learner(other))).andExpect(status().isNotFound());
         mvc.perform(get("/api/matches/rooms/{id}/leaderboard", room.id()).with(learner(other))).andExpect(status().isNotFound());
         mvc.perform(get("/api/matches/rooms/{id}", room.id())).andExpect(status().isUnauthorized());
-        mvc.perform(post("/api/matches/rooms").with(learner(owner)).contentType(MediaType.APPLICATION_JSON)
-                        .content(mapper.writeValueAsString(create(1, 2)))).andExpect(status().isForbidden());
+        mvc.perform(post("/api/matches/rooms").contentType(MediaType.APPLICATION_JSON)
+                        .content(mapper.writeValueAsString(create(1, 2)))).andExpect(status().isUnauthorized());
     }
     @Test void simultaneousAnswerReplayAndRoomCreationKeepSingleRows() throws Exception {
         var creation = create(1, 2);

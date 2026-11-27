@@ -1,5 +1,9 @@
 # Reference history
 
+## 2026-11-27 | ACCESS-TOKEN-001
+- Optional reference test clients now use issued Bearer tokens and expect migration V8; reference production isolation retained. Export includes two explicitly labelled reference operations.
+- Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.
+
 ## 2026-11-20 | TELEGRAM-001
 - Migration assertion V7; runtime/source/V1 unchanged. Consolidated Swagger labels optional profiles. Reference suite 140 tests passed; standard artifact excludes it. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
 

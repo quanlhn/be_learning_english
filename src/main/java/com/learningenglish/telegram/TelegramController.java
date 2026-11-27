@@ -9,7 +9,7 @@ import jakarta.validation.constraints.*;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-@RestController @RequestMapping("/api/telegram") @SecurityRequirement(name="session")
+@RestController @RequestMapping("/api/telegram") @SecurityRequirement(name="bearerAuth")
 public class TelegramController {
     private final TelegramService service;
     public TelegramController(TelegramService service) { this.service=service; }

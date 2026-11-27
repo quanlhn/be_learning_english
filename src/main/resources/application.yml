@@ -17,13 +17,6 @@ spring:
     problemdetails:
       enabled: true
 server:
-  servlet:
-    session:
-      timeout: 30m
-      tracking-modes: cookie
-      cookie:
-        http-only: true
-        same-site: lax
   address: ${SERVER_ADDRESS:127.0.0.1}
   port: ${SERVER_PORT:8080}
   error:
@@ -49,6 +42,9 @@ logging:
     org.hibernate.orm.jdbc.bind: "OFF"
     org.hibernate.engine.jdbc.spi.SqlExceptionHelper: "OFF"
 app:
+  auth:
+    access-token-ttl: ${ACCESS_TOKEN_TTL:1h}
+    jwt-secret: ${JWT_SECRET:}
   telegram:
     enabled: ${TELEGRAM_ENABLED:false}
     bot-token: ${TELEGRAM_BOT_TOKEN:}

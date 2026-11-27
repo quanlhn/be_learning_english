@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/accounts")
-@SecurityRequirement(name = "session")
+@SecurityRequirement(name = "bearerAuth")
 public class AccountController {
 
     private final AccountService service;

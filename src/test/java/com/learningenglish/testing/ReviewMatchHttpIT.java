@@ -69,15 +69,16 @@ class ReviewMatchHttpIT extends ReviewMatchSupport {
         Browser browser = new Browser(HttpClient.newBuilder().cookieHandler(new CookieManager(null, CookiePolicy.ACCEPT_ALL))
                 .connectTimeout(Duration.ofSeconds(5)).build());
         browser.csrf = call(browser, "GET", "/api/auth/csrf", null, 200);
-        call(browser, "POST", "/api/auth/register", Map.of("email", "http-new-" + UUID.randomUUID() + "@example.com", "password", "test-password-123"), 201);
-        browser.csrf = call(browser, "GET", "/api/auth/csrf", null, 200);
+        var registered=call(browser, "POST", "/api/auth/register", Map.of("email", "http-new-" + UUID.randomUUID() + "@example.com", "password", "test-password-123"), 201);
+        browser.token=registered.get("accessToken").asText();
         call(browser, "PUT", "/api/accounts/me/learning-preferences", Map.of("defaultLevel", "B2", "areaLevels", Map.of()), 200);
         return browser;
     }
     private JsonNode call(Browser browser, String method, String path, Object body, int expected) throws Exception {
         var builder = HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port + path)).timeout(Duration.ofSeconds(10));
+        if(browser.token!=null) { builder.header("Authorization","Bearer "+browser.token); }
         if (body != null) {
-            builder.header(browser.csrf.get("headerName").asText(), browser.csrf.get("token").asText());
+
             builder.header("Content-Type", "application/json").method(method, HttpRequest.BodyPublishers.ofString(mapper.writeValueAsString(body)));
         } else { builder.method(method, HttpRequest.BodyPublishers.noBody()); }
         var response = browser.client.send(builder.build(), HttpResponse.BodyHandlers.ofString());
@@ -85,7 +86,7 @@ class ReviewMatchHttpIT extends ReviewMatchSupport {
         return mapper.readTree(response.body());
     }
     private static class Browser {
-        final HttpClient client; JsonNode csrf;
+        final HttpClient client; JsonNode csrf; String token;
         Browser(HttpClient client) { this.client = client; }
     }
 }

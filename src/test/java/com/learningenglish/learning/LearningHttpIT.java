@@ -32,7 +32,7 @@ class LearningHttpIT {
     @Autowired private ObjectMapper mapper;
     @Autowired private QuestionVersionRepository questions;
     @Autowired private LearningLessonRepository lessons;
-    private HttpClient client;
+    private HttpClient client; private String accessToken;
 
     @Test
     void browserSessionCanPractiseRetryReadReviewAndThenLoseAccessOnLogout() throws Exception {
@@ -43,17 +43,10 @@ class LearningHttpIT {
         CookieManager cookies = new CookieManager(null, CookiePolicy.ACCEPT_ALL);
         client = HttpClient.newBuilder().cookieHandler(cookies).connectTimeout(Duration.ofSeconds(5)).build();
         assertThat(send("GET", "/api/learning/lessons?area=VOCABULARY", null, null).statusCode()).isEqualTo(401);
-        var csrfResponse = send("GET", "/api/auth/csrf", null, null);
-        JsonNode csrf = json(csrfResponse);
-        assertThat(csrfResponse.headers().firstValue("Set-Cookie").orElse("")).contains("HttpOnly", "SameSite=Lax");
-        String previousSession = cookies.getCookieStore().getCookies().stream()
-                .filter(cookie -> cookie.getName().equals("JSESSIONID")).findFirst().orElseThrow().getValue();
-        assertThat(send("POST", "/api/auth/register", Map.of("email", "http-" + UUID.randomUUID() + "@example.com",
-                "password", "http-test-password-123"), csrf).statusCode()).isEqualTo(201);
-        String authenticatedSession = cookies.getCookieStore().getCookies().stream()
-                .filter(cookie -> cookie.getName().equals("JSESSIONID")).findFirst().orElseThrow().getValue();
-        assertThat(authenticatedSession).isNotEqualTo(previousSession);
-        csrf = json(send("GET", "/api/auth/csrf", null, null));
+        JsonNode csrf=null;
+        var registered=send("POST","/api/auth/register",Map.of("email","http-"+UUID.randomUUID()+"@example.com","password","http-test-password-123"),null);
+        assertThat(registered.statusCode()).isEqualTo(201);
+        accessToken=json(registered).get("accessToken").asText();
         assertThat(send("PUT", "/api/accounts/me/learning-preferences",
                 Map.of("defaultLevel", "B2", "areaLevels", Map.of()), csrf).statusCode()).isEqualTo(200);
         var catalog = send("GET", "/api/learning/lessons?area=VOCABULARY&topic=" + topic, null, null);
@@ -81,7 +74,7 @@ class LearningHttpIT {
 
     private HttpResponse<String> send(String method, String path, Object body, JsonNode csrf) throws Exception {
         var request = HttpRequest.newBuilder(URI.create("http://127.0.0.1:" + port + path)).timeout(Duration.ofSeconds(10));
-        if (csrf != null) { request.header(csrf.get("headerName").asText(), csrf.get("token").asText()); }
+        if(accessToken!=null) { request.header("Authorization","Bearer "+accessToken); }
         if (body != null) {
             request.header("Content-Type", "application/json").method(method,
                     HttpRequest.BodyPublishers.ofString(mapper.writeValueAsString(body)));

@@ -2,11 +2,6 @@ spring:
   jpa:
     hibernate:
       ddl-auto: validate
-server:
-  servlet:
-    session:
-      cookie:
-        secure: true
 logging:
   structured:
     format:

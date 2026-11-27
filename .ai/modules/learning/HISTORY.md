@@ -1,5 +1,9 @@
 # Learning history
 
+## 2026-11-27 | ACCESS-TOKEN-001
+- Controller documentation now requires Bearer tokens. Native HTTP tests carry tokens returned by registration/login; lesson/grading/progress/ownership and owner-lock rules unchanged.
+- Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.
+
 ## 2026-11-20 | TELEGRAM-001
 - New-content selection and safe optional variant contract; no Telegram dependency in content bank. Real selector test checks studied/reserved/duplicate-knowledge exclusion.
 - Explicit DTO schema names; existing lesson behavior unchanged. Full 132 standard / 140 reference passed. [RESULT](../../tasks/TELEGRAM-001/RESULT.md).

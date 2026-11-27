@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/learning")
-@SecurityRequirement(name = "session")
+@SecurityRequirement(name = "bearerAuth")
 public class LearningController {
     private final LearningService service;
     public LearningController(LearningService service) { this.service = service; }

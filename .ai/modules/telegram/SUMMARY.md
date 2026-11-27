@@ -1,5 +1,7 @@
 # Telegram scheduled learning and review
 
+Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.
+
 Contract source: [TelegramDtos](../../../src/main/java/com/learningenglish/telegram/TelegramDtos.java) explicitly names Telegram* schemas; Update fields use Telegram snake_case, browser DTOs expose no chat IDs/credentials.
 
 Verified 2026-11-20, TELEGRAM-001. SRS flow 05: owner settings, hashed one-time link, private identity binding, weekly IANA schedule/pause/disconnect, pinned delivery history, durable sends, reply parsing/grading, late reply and webhook dedup. Default disabled; no new dependency. Source `src/main/java/com/learningenglish/telegram`, [V7](../../../src/main/resources/db/migration/V7__create_telegram_integration.sql).

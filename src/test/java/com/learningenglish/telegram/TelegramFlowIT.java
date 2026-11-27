@@ -89,7 +89,7 @@ class TelegramFlowIT extends ReviewMatchSupport {
         mvc.perform(post("/api/telegram/webhook").contentType(MediaType.APPLICATION_JSON).content(body)).andExpect(status().isForbidden()).andExpect(jsonPath("$.code").value("TELEGRAM_WEBHOOK_FORBIDDEN"));
         mvc.perform(post("/api/telegram/webhook").header("X-Telegram-Bot-Api-Secret-Token","a".repeat(32)).contentType(MediaType.APPLICATION_JSON).content(body)).andExpect(status().isOk());
         mvc.perform(get("/api/telegram/settings")).andExpect(status().isUnauthorized());
-        mvc.perform(post("/api/telegram/link-token").with(learner(owner))).andExpect(status().isForbidden());
+        mvc.perform(post("/api/telegram/link-token")).andExpect(status().isUnauthorized());
         mvc.perform(post("/api/telegram/link-token").with(learner(owner)).with(csrf())).andExpect(status().isCreated());
         mvc.perform(put("/api/telegram/schedule").with(learner(owner)).with(csrf()).contentType(MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(config(TelegramDtos.Purpose.REVIEW,2,StudyArea.GRAMMAR))))
                 .andExpect(status().isConflict());

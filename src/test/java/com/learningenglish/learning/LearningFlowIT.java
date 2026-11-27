@@ -234,9 +234,9 @@ class LearningFlowIT {
                                 Map.of("requestId", UUID.randomUUID(), "answer", Map.of("optionId", "b")))))
                 .andExpect(status().isNotFound());
         mvc.perform(get("/api/review/items").with(learner(other))).andExpect(status().isOk()).andExpect(jsonPath("$.items").isEmpty());
-        mvc.perform(post("/api/learning/lessons/{id}/attempts", lesson.getId()).with(learner(owner))
+        mvc.perform(post("/api/learning/lessons/{id}/attempts", lesson.getId())
                         .contentType(MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(Map.of("requestId", UUID.randomUUID()))))
-                .andExpect(status().isForbidden());
+                .andExpect(status().isUnauthorized());
         UUID incomplete = accounts.register(new RegistrationRequest("setup-" + UUID.randomUUID() + "@example.com", "test-password-123")).id();
         mvc.perform(get("/api/learning/lessons").with(learner(incomplete)).param("area", "VOCABULARY"))
                 .andExpect(status().isConflict()).andExpect(jsonPath("$.code").value("LEVEL_REQUIRED"));

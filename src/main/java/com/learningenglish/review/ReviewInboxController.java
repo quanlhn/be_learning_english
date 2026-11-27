@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/review/items")
-@SecurityRequirement(name = "session")
+@SecurityRequirement(name = "bearerAuth")
 public class ReviewInboxController {
     private final ReviewInboxService service;
     public ReviewInboxController(ReviewInboxService service) { this.service = service; }

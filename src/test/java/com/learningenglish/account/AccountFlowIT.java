@@ -65,27 +65,27 @@ class AccountFlowIT {
     void ac0101RegisterSelectB2SkipTelegramAndLoginReturnsToday() throws Exception {
         String email = email();
         MockHttpSession session = register(email);
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).with(csrf())
+        mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization", "Bearer " + session.getAttribute("accessToken")).with(csrf())
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"defaultLevel\":\"B2\",\"areaLevels\":{}}"))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.defaultLevel").value("B2"))
                 .andExpect(jsonPath("$.levelConfigured").value(true));
         // No Telegram configuration is necessary to complete account setup.
-        mvc.perform(post("/api/auth/logout").session(session).with(csrf())).andExpect(status().isNoContent());
+        mvc.perform(post("/api/auth/logout").header("Authorization", "Bearer " + session.getAttribute("accessToken")).with(csrf())).andExpect(status().isNoContent());
         MockHttpSession relogged = login(email, null, "TODAY");
-        mvc.perform(get("/api/accounts/me").session(relogged))
+        mvc.perform(get("/api/accounts/me").header("Authorization", "Bearer " + relogged.getAttribute("accessToken")))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.defaultLevel").value("B2"));
     }
 
     @Test
     void ac0102ReadingOverridesDefaultAndListeningInheritsIt() throws Exception {
         MockHttpSession session = register(email());
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).with(csrf())
+        mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization", "Bearer " + session.getAttribute("accessToken")).with(csrf())
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"defaultLevel\":\"B2\",\"areaLevels\":{\"READING\":\"C1\"}}"))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.effectiveLevels.READING").value("C1"))
                 .andExpect(jsonPath("$.effectiveLevels.LISTENING").value("B2"));
-        mvc.perform(get("/api/accounts/me").session(session)).andExpect(status().isOk())
+        mvc.perform(get("/api/accounts/me").header("Authorization", "Bearer " + session.getAttribute("accessToken"))).andExpect(status().isOk())
                 .andExpect(jsonPath("$.areaLevels.READING").value("C1"))
                 .andExpect(jsonPath("$.effectiveLevels.LISTENING").value("B2"));
     }
@@ -146,25 +146,25 @@ class AccountFlowIT {
                 "{\"defaultLevel\":\"B2\",\"areaLevels\":null}",
                 "{\"defaultLevel\":\"B2\",\"areaLevels\":{\"WRITING\":\"C1\"}}",
                 "{\"defaultLevel\":\"B2\",\"areaLevels\":{\"READING\":null}}"}) {
-            mvc.perform(put("/api/accounts/me/learning-preferences").session(session).with(csrf())
+            mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization", "Bearer " + session.getAttribute("accessToken")).with(csrf())
                             .contentType(MediaType.APPLICATION_JSON).content(body))
                     .andExpect(status().isBadRequest());
         }
-        mvc.perform(get("/api/accounts/me").session(session))
+        mvc.perform(get("/api/accounts/me").header("Authorization", "Bearer " + session.getAttribute("accessToken")))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.levelConfigured").value(false));
     }
 
     @Test
     void clearingOverridesAndChangingDefaultPersistForEveryArea() throws Exception {
         MockHttpSession session = register(email());
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).with(csrf())
+        mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization", "Bearer " + session.getAttribute("accessToken")).with(csrf())
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"defaultLevel\":\"B2\",\"areaLevels\":{\"READING\":\"C1\"}}"))
                 .andExpect(status().isOk());
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).with(csrf())
+        mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization", "Bearer " + session.getAttribute("accessToken")).with(csrf())
                         .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"C2\",\"areaLevels\":{}}"))
                 .andExpect(status().isOk());
-        MvcResult result = mvc.perform(get("/api/accounts/me").session(session))
+        MvcResult result = mvc.perform(get("/api/accounts/me").header("Authorization", "Bearer " + session.getAttribute("accessToken")))
                 .andExpect(status().isOk()).andReturn();
         JsonNode profile = mapper.readTree(result.getResponse().getContentAsString());
         assertThat(profile.get("areaLevels").size()).isZero();
@@ -178,77 +178,93 @@ class AccountFlowIT {
         MockHttpSession firstSession = register(first);
         String second = email();
         MockHttpSession secondSession = register(second);
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(firstSession).with(csrf())
+        mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization", "Bearer " + firstSession.getAttribute("accessToken")).with(csrf())
                         .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"C1\",\"areaLevels\":{}}"))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.email").value(first));
-        mvc.perform(get("/api/accounts/me").session(secondSession)).andExpect(status().isOk())
+        mvc.perform(get("/api/accounts/me").header("Authorization", "Bearer " + secondSession.getAttribute("accessToken"))).andExpect(status().isOk())
                 .andExpect(jsonPath("$.email").value(second)).andExpect(jsonPath("$.levelConfigured").value(false));
         UUID otherId = accounts.findByEmail(second).orElseThrow().getId();
-        mvc.perform(get("/api/accounts/{id}", otherId).session(firstSession)).andExpect(status().isNotFound());
-        mvc.perform(put("/api/accounts/{id}/learning-preferences", otherId).session(firstSession).with(csrf())
+        mvc.perform(get("/api/accounts/{id}", otherId).header("Authorization", "Bearer " + firstSession.getAttribute("accessToken"))).andExpect(status().isNotFound());
+        mvc.perform(put("/api/accounts/{id}/learning-preferences", otherId).header("Authorization", "Bearer " + firstSession.getAttribute("accessToken")).with(csrf())
                         .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"C2\",\"areaLevels\":{}}"))
                 .andExpect(status().isNotFound());
-        mvc.perform(get("/api/accounts/me").session(secondSession))
+        mvc.perform(get("/api/accounts/me").header("Authorization", "Bearer " + secondSession.getAttribute("accessToken")))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.levelConfigured").value(false));
         mvc.perform(get("/api/accounts/me")).andExpect(status().isUnauthorized())
                 .andExpect(jsonPath("$.code").value("AUTHENTICATION_REQUIRED"));
     }
 
     @Test
-    void realCsrfHandshakeRotatesSessionAndRejectsOldTokenAfterRegistration() throws Exception {
-        MvcResult before = mvc.perform(get("/api/auth/csrf")).andExpect(status().isOk()).andReturn();
-        MockHttpSession session = (MockHttpSession) before.getRequest().getSession(false);
-        String originalSessionId = session.getId();
-        JsonNode csrf = mapper.readTree(before.getResponse().getContentAsString());
-        String headerName = csrf.get("headerName").asText();
-        String token = csrf.get("token").asText();
-        String email = email();
-        mvc.perform(post("/api/auth/register").session(session).header(headerName, token)
-                        .contentType(MediaType.APPLICATION_JSON).content(credentials(email)))
-                .andExpect(status().isCreated());
-        assertThat(session.getId()).isNotEqualTo(originalSessionId);
-        org.springframework.security.core.context.SecurityContext context =
-                (org.springframework.security.core.context.SecurityContext) session.getAttribute("SPRING_SECURITY_CONTEXT");
-        assertThat(context.getAuthentication().getCredentials()).isNull();
-        assertThat(((org.springframework.security.core.userdetails.UserDetails) context.getAuthentication().getPrincipal())
-                .getPassword()).isNull();
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).header(headerName, token)
-                        .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"B2\",\"areaLevels\":{}}"))
-                .andExpect(status().isForbidden()).andExpect(jsonPath("$.code").value("CSRF_INVALID"));
-        MvcResult after = mvc.perform(get("/api/auth/csrf").session(session)).andReturn();
-        String refreshed = mapper.readTree(after.getResponse().getContentAsString()).get("token").asText();
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).header(headerName, refreshed)
-                        .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"B2\",\"areaLevels\":{}}"))
-                .andExpect(status().isOk());
+    void tokenIsHashedNoSessionAndCookieDoesNotAuthenticate() throws Exception {
+        var result=mvc.perform(post("/api/auth/register").contentType(MediaType.APPLICATION_JSON).content(credentials(email())))
+                .andExpect(status().isCreated()).andReturn();
+        String raw=mapper.readTree(result.getResponse().getContentAsString()).get("accessToken").asText();
+        assertThat(raw.split("\\.")).hasSize(3);
+        var claims=mapper.readTree(java.util.Base64.getUrlDecoder().decode(raw.split("\\.")[1]));
+        var body=mapper.readTree(result.getResponse().getContentAsString());
+        assertThat(claims.path("sub").asText()).isEqualTo(body.path("account").path("id").asText());
+        assertThat(claims.path("email").asText()).isEqualTo(body.path("account").path("email").asText());
+        assertThat(claims.path("roles").get(0).asText()).isEqualTo("LEARNER");
+        assertThat(claims.path("exp").asLong()).isEqualTo(java.time.Instant.parse(body.path("expiresAt").asText()).getEpochSecond());
+        assertThat(result.getRequest().getSession(false)).isNull();
+        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM account_access_token WHERE token_hash=?",Integer.class,raw)).isZero();
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+raw)).andExpect(status().isOk());
+        String[] parts=raw.split("\\.");
+        String forged=parts[0]+"."+java.util.Base64.getUrlEncoder().withoutPadding().encodeToString("{\"roles\":[\"ADMIN\"]}".getBytes(java.nio.charset.StandardCharsets.UTF_8))+"."+parts[2];
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+forged)).andExpect(status().isUnauthorized());
+        mvc.perform(get("/api/accounts/me").cookie(new jakarta.servlet.http.Cookie("JSESSIONID",raw))).andExpect(status().isUnauthorized());
+    }
+    @Test
+    void expiredRevokedMalformedAndMissingTokensAreRejected() throws Exception {
+        var session=register(email());String raw=(String)session.getAttribute("accessToken");
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer invalid")).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/logout").header("Authorization","Bearer "+raw)).andExpect(status().isNoContent());
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+raw)).andExpect(status().isUnauthorized());
+        var fresh=register(email());String expired=(String)fresh.getAttribute("accessToken");
+        jdbc.update("UPDATE account_access_token SET issued_at=CURRENT_TIMESTAMP - INTERVAL '2' HOUR, expires_at=CURRENT_TIMESTAMP - INTERVAL '1' HOUR WHERE token_hash=?",com.learningenglish.account.security.AccessTokenService.hash(expired));
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+expired)).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/logout")).andExpect(status().isUnauthorized());
+    }
+    @Autowired private com.learningenglish.account.security.JwtAccessTokenCodec jwt;
+    @Test void signedJwtStillRequiresRegisteredTokenAndMatchingOwner() throws Exception {
+        var holder=register(email());String raw=(String)holder.getAttribute("accessToken");
+        var claims=mapper.readTree(java.util.Base64.getUrlDecoder().decode(raw.split("\\.")[1]));
+        var now=java.time.Instant.now();
+        var profile=new AccountResponse(UUID.fromString(claims.path("sub").asText()),claims.path("email").asText(),null,Map.of(),Map.of(),false);
+        String unregistered=jwt.issue(profile,now,now.plusSeconds(3600));
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+unregistered)).andExpect(status().isUnauthorized());
+        var other=register(email());String otherRaw=(String)other.getAttribute("accessToken");
+        var otherClaims=mapper.readTree(java.util.Base64.getUrlDecoder().decode(otherRaw.split("\\.")[1]));
+        jdbc.update("UPDATE account_access_token SET account_id=? WHERE token_hash=?",UUID.fromString(otherClaims.path("sub").asText()),com.learningenglish.account.security.AccessTokenService.hash(raw));
+        mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+raw)).andExpect(status().isUnauthorized());
+    }
+    @Test
+    void separateLoginTokensAreIndependentAndWorkWithoutCsrf() throws Exception {
+        String email=email();var first=register(email);var second=login(email,null,"SELECT_LEVEL");
+        assertThat(first.getAttribute("accessToken")).isNotEqualTo(second.getAttribute("accessToken"));
+        mvc.perform(post("/api/auth/logout").header("Authorization","Bearer "+first.getAttribute("accessToken"))).andExpect(status().isNoContent());
+        mvc.perform(put("/api/accounts/me/learning-preferences").header("Authorization","Bearer "+second.getAttribute("accessToken"))
+            .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"B2\",\"areaLevels\":{}}" )).andExpect(status().isOk());
     }
 
-    @Test
-    void csrfProtectsRegistrationLoginUpdatesAndLogout() throws Exception {
-        mvc.perform(post("/api/auth/register").contentType(MediaType.APPLICATION_JSON).content(credentials(email())))
-                .andExpect(status().isForbidden());
-        mvc.perform(post("/api/auth/login").contentType(MediaType.APPLICATION_JSON).content(credentials(email())))
-                .andExpect(status().isForbidden());
-        MockHttpSession session = register(email());
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session)
-                        .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"B2\",\"areaLevels\":{}}"))
-                .andExpect(status().isForbidden());
-        mvc.perform(post("/api/auth/logout").session(session)).andExpect(status().isForbidden());
+    @Test void expiredClientHeaderDoesNotPreventCredentialLoginAndTokenIsNeverSetAsCookie() throws Exception {
+        String email=email();register(email);
+        mvc.perform(post("/api/auth/login").header("Authorization","Bearer expired-client-token")
+                .contentType(MediaType.APPLICATION_JSON).content(credentials(email)))
+                .andExpect(status().isOk()).andExpect(header().doesNotExist("Set-Cookie"))
+                .andExpect(header().string("Cache-Control","no-store"))
+                .andExpect(jsonPath("$.accessToken").isString()).andExpect(jsonPath("$.tokenType").value("Bearer"))
+                .andExpect(jsonPath("$.refreshToken").doesNotExist());
     }
 
-    @Test
-    void logoutInvalidatesSessionAndExpiredSessionCanReturnToProfileAfterLogin() throws Exception {
-        String email = email();
-        MockHttpSession session = register(email);
-        mvc.perform(put("/api/accounts/me/learning-preferences").session(session).with(csrf())
-                        .contentType(MediaType.APPLICATION_JSON).content("{\"defaultLevel\":\"B1\",\"areaLevels\":{}}"))
-                .andExpect(status().isOk());
-        String oldSessionId = session.getId();
-        mvc.perform(post("/api/auth/logout").session(session).with(csrf()))
-                .andExpect(status().isNoContent()).andExpect(header().string("Set-Cookie", org.hamcrest.Matchers.containsString("JSESSIONID=")));
-        assertThat(session.isInvalid()).isTrue();
-        mvc.perform(get("/api/accounts/me").cookie(new jakarta.servlet.http.Cookie("JSESSIONID", oldSessionId)))
-                .andExpect(status().isUnauthorized());
-        login(email, NavigationTarget.PROFILE, "PROFILE");
+    @Test void legacyAuthenticatedSessionAndQueryTokenDoNotAuthorizeRequests() throws Exception {
+        var token=register(email());String raw=(String)token.getAttribute("accessToken");
+        var oldSession=new MockHttpSession();
+        oldSession.setAttribute("SPRING_SECURITY_CONTEXT",new org.springframework.security.core.context.SecurityContextImpl(
+                org.springframework.security.authentication.UsernamePasswordAuthenticationToken.authenticated("legacy-owner",null,
+                    java.util.List.of(new org.springframework.security.core.authority.SimpleGrantedAuthority("ROLE_LEARNER")))));
+        mvc.perform(get("/api/accounts/me").session(oldSession)).andExpect(status().isUnauthorized());
+        mvc.perform(get("/api/accounts/me").param("access_token",raw)).andExpect(status().isUnauthorized());
     }
 
     @Test
@@ -261,16 +277,16 @@ class AccountFlowIT {
     @Test
     void optionsMigrationAndOpenApiExposeOnlyTheSupportedContract() throws Exception {
         MockHttpSession session = register(email());
-        mvc.perform(get("/api/accounts/learning-options").session(session)).andExpect(status().isOk())
+        mvc.perform(get("/api/accounts/learning-options").header("Authorization", "Bearer " + session.getAttribute("accessToken"))).andExpect(status().isOk())
                 .andExpect(jsonPath("$.learningLevels.length()").value(4))
                 .andExpect(jsonPath("$.studyAreas.length()").value(5));
         assertThat(flyway.validateWithResult().validationSuccessful).isTrue();
-        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("7");
+        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("8");
         mvc.perform(get("/v3/api-docs")).andExpect(status().isOk())
                 .andExpect(jsonPath("$.paths['/api/auth/register'].post").exists())
                 .andExpect(jsonPath("$.paths['/api/auth/logout'].post.responses['204']").exists())
                 .andExpect(jsonPath("$.paths['/api/accounts/me/learning-preferences'].put").exists())
-                .andExpect(jsonPath("$.components.securitySchemes.session.in").value("cookie"));
+                .andExpect(jsonPath("$.components.securitySchemes.bearerAuth.scheme").value("bearer"));
     }
 
     @Test
@@ -314,7 +330,7 @@ class AccountFlowIT {
                 .andExpect(jsonPath("$.nextStep").value("SELECT_LEVEL"))
                 .andExpect(jsonPath("$.account.passwordHash").doesNotExist())
                 .andExpect(jsonPath("$.account.password").doesNotExist()).andReturn();
-        return (MockHttpSession) result.getRequest().getSession(false);
+        MockHttpSession holder=new MockHttpSession(); holder.setAttribute("accessToken",mapper.readTree(result.getResponse().getContentAsString()).get("accessToken").asText()); return holder;
     }
 
     private MockHttpSession login(String email, NavigationTarget returnTo, String expected) throws Exception {
@@ -327,7 +343,7 @@ class AccountFlowIT {
         MvcResult result = mvc.perform(post("/api/auth/login").with(csrf()).contentType(MediaType.APPLICATION_JSON)
                         .content(mapper.writeValueAsString(body)))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.nextStep").value(expected)).andReturn();
-        return (MockHttpSession) result.getRequest().getSession(false);
+        MockHttpSession holder=new MockHttpSession(); holder.setAttribute("accessToken",mapper.readTree(result.getResponse().getContentAsString()).get("accessToken").asText()); return holder;
     }
 
     private String credentials(String email) throws Exception {

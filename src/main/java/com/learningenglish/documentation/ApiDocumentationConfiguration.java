@@ -19,7 +19,7 @@ public class ApiDocumentationConfiguration {
     OpenApiCustomizer completeApiDocumentation() {
         return api->{
             api.info(new Info().title("Learning English API — flows 01–05").version("1.0.0")
-                    .description("Session cookie + CSRF for browser mutations. Refresh GET /api/auth/csrf after register/login/logout. Telegram webhook uses its separate secret header. All examples are fictional. Times are UTC unless a schedule timezone is specified. Import docs/swagger.json into Swagger Editor or Postman."));
+                    .description("Register/login return an HS256-signed JWT access token containing sub (account UUID), email, roles=[LEARNER], iss, aud, iat, exp and jti. Send Authorization: Bearer <accessToken> on protected APIs. Payload is readable, not encrypted; never contains passwords. No cookie, CSRF or refresh token. Default expiry 1 hour; logout revokes the current token. User claims are a snapshot at issuance; read /api/accounts/me for the current profile. Telegram webhook uses its separate secret header. All examples are fictional. Times are UTC unless a schedule timezone is specified. Import docs/swagger.json into Swagger Editor or Postman."));
             api.servers(List.of(new io.swagger.v3.oas.models.servers.Server().url("http://127.0.0.1:8080").description("Local; configure PostgreSQL and local profile")));
             if(api.getPaths().get("/actuator/health")==null) { api.path("/actuator/health",new PathItem().get(new Operation().operationId("health").summary("Application health")
                     .security(List.of()).responses(new ApiResponses().addApiResponse("200",new ApiResponse().description("Healthy").content(new Content().addMediaType("application/json",new MediaType().schema(new ObjectSchema().addProperty("status",new StringSchema())).example(Map.of("status","UP")))))
@@ -28,21 +28,19 @@ public class ApiDocumentationConfiguration {
             api.getPaths().forEach((path,item)->item.readOperationsMap().forEach((method,operation)->{
                 if(!path.startsWith("/api/") && !path.equals("/actuator/health")) { return; }
                 boolean webhook=path.equals("/api/telegram/webhook"),unsafe=Set.of(PathItem.HttpMethod.POST,PathItem.HttpMethod.PUT,PathItem.HttpMethod.PATCH,PathItem.HttpMethod.DELETE).contains(method);
-                boolean publicRoute=path.startsWith("/api/auth/") || path.equals("/actuator/health") || webhook;
+                boolean publicRoute=Set.of("/api/auth/register","/api/auth/login","/api/auth/csrf","/actuator/health").contains(path) || webhook;
                 operation.setTags(List.of(path.contains("/reference/")?"Reference (optional profile)":path.contains("/telegram/")?"05 Telegram":path.contains("/matches/")?"04 Matches":path.contains("/review/")?"03 Review":path.contains("/learning/")?"02 Learning":path.contains("/auth/")||path.contains("/accounts/")?"01 Account":"Health"));
                 if(path.contains("/reference/")) { operation.addExtension("x-required-profiles",List.of("Maven reference","Spring reference & !prod")); }
-                if(operation.getSummary()==null) { operation.setSummary(method+" "+path); }
+                ApiOperationDescriptions.describe(method.name()+" "+path,operation);
+                if(!publicRoute) { operation.setSecurity(List.of(new SecurityRequirement().addList("bearerAuth"))); }
                 if(publicRoute && !webhook) { operation.setSecurity(List.of()); }
                 if(webhook) { operation.setSecurity(List.of(new SecurityRequirement().addList("telegramWebhook"))); }
                 if(operation.getParameters()!=null) { for(Parameter parameter:operation.getParameters()) {
                     if(parameter.getSchema()!=null) { parameter.setExample(ApiExampleValues.value(parameter.getSchema(),schemas,parameter.getName(),0)); }
                 } }
-                if(unsafe && !webhook && (operation.getParameters()==null || operation.getParameters().stream().noneMatch(p->"X-CSRF-TOKEN".equals(p.getName())))) {
-                    operation.addParametersItem(new Parameter().in("header").name("X-CSRF-TOKEN").required(true).schema(new StringSchema()).example("example-csrf-token"));
-                }
                 Map<String,Object> request=new LinkedHashMap<>();request.put("method",method.name());request.put("path",path);
-                if(unsafe) { request.put("headers",webhook?Map.of("X-Telegram-Bot-Api-Secret-Token","EXAMPLE_SERVER_SECRET_NEVER_COMMIT_REAL_VALUE"):Map.of("X-CSRF-TOKEN","example-csrf-token","Cookie","JSESSIONID=example-session")); }
-                else if(!publicRoute) { request.put("headers",Map.of("Cookie","JSESSIONID=example-session")); }
+                if(webhook) { request.put("headers",Map.of("X-Telegram-Bot-Api-Secret-Token","EXAMPLE_SERVER_SECRET_NEVER_COMMIT_REAL_VALUE")); }
+                else if(!publicRoute) { request.put("headers",Map.of("Authorization","Bearer "+ApiExampleValues.JWT_EXAMPLE)); }
                 if(operation.getRequestBody()!=null && operation.getRequestBody().getContent()!=null) {
                     operation.getRequestBody().getContent().forEach((type,media)->{
                         Object value=ApiExampleValues.value(media.getSchema(),schemas,"request",0);
@@ -61,7 +59,7 @@ public class ApiDocumentationConfiguration {
                 }
                 operation.addExtension("x-request-example",request);
                 if(operation.getResponses()==null) { operation.setResponses(new ApiResponses()); }
-                if(method==PathItem.HttpMethod.DELETE && path.equals("/api/telegram/link")) {
+                if(method==PathItem.HttpMethod.DELETE && path.equals("/api/telegram/link") || path.equals("/api/auth/logout")) {
                     operation.getResponses().remove("200");operation.getResponses().addApiResponse("204",new ApiResponse().description("Disconnected; empty response body"));
                 }
                 if(method==PathItem.HttpMethod.POST && Set.of("/api/auth/register","/api/telegram/link-token","/api/reference/items").contains(path)) {
@@ -79,8 +77,7 @@ public class ApiDocumentationConfiguration {
                         }
                     }); }
                 });
-                if(!publicRoute) { error(operation,"401","AUTHENTICATION_REQUIRED","Authentication is required or the session has expired.",path,Map.of()); }
-                if(unsafe && !webhook) { error(operation,"403","CSRF_INVALID","CSRF token is missing or invalid. Fetch a new token and retry.",path,Map.of()); }
+                if(!publicRoute) { error(operation,"401","AUTHENTICATION_REQUIRED","A valid Bearer access token is required; the token may be expired or revoked.",path,Map.of()); }
                 if(webhook) {
                     error(operation,"403","TELEGRAM_WEBHOOK_FORBIDDEN","Invalid Telegram webhook secret.",path,Map.of());
                     error(operation,"503","TELEGRAM_UNAVAILABLE","Telegram integration is disabled.",path,Map.of());

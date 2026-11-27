@@ -1,0 +1,11 @@
+# ADR 0006 — opaque Bearer access tokens
+
+2026-11-27, ACCESS-TOKEN-001. User explicitly replaces session login with access tokens and requests no refresh token. This authorizes the auth-policy/response change and additive V8; no dependency/framework upgrade is needed.
+
+Issue 32 random bytes encoded base64url, persist only SHA-256 hash/account/issuedAt/expiresAt/revoked. Default 1 hour, configurable ACCESS_TOKEN_TTL from 1 second to 7 days. Atomic register + token issuance prevents orphaned successful registration on token persistence failure. Each login issues an independent token; logout revokes the presented token. Tokens survive process restart via DB; expiry/revocation are checked per request. No JWT signing-key operations, refresh token, automatic renewal or implicit logout of other logins.
+
+Security chain is stateless with NullSecurityContextRepository and no CSRF, HTTP Basic, cookie authentication or filter logout. A dedicated Bearer filter builds UUID/LEARNER principal after DB verification; malformed/expired/revoked tokens return safe 401 and WWW-Authenticate: Bearer. Credential endpoints accept valid credentials even if an expired header was attached by a client interceptor. Tokens in query/cookies and legacy authenticated sessions are ignored. TLS is required for actual deployment. Existing Telegram exact webhook secret chain remains independent.
+
+Compatibility: AuthenticationResponse adds accessToken/tokenType/expiresIn/expiresAt; private callers must send Authorization instead of cookies/CSRF and log in again. GET csrf is deprecated compatibility data only, without session creation. Remove legacy SessionAuthenticator and filter-based OpenAPI logout/CSRF customizer; logout is an authenticated MVC endpoint. V1–V7 unchanged; V8 creates token table. No production migration/deploy in task.
+
+OpenAPI bearerAuth, token examples and Vietnamese per-operation purpose/order/privacy/error descriptions derive from source and are exported by the existing contract test. Static docs remain read-only. [Client guide](../../docs/AUTHENTICATION.md), [RESULT](../tasks/ACCESS-TOKEN-001/RESULT.md), [Spring stateless persistence](https://docs.spring.io/spring-security/reference/6.5/servlet/authentication/session-management.html).

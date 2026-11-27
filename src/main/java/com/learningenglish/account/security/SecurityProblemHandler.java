@@ -28,8 +28,9 @@ public class SecurityProblemHandler implements AuthenticationEntryPoint, AccessD
     @Override
     public void commence(HttpServletRequest request, HttpServletResponse response, AuthenticationException exception)
             throws IOException, ServletException {
+        response.setHeader("WWW-Authenticate", "Bearer");
         write(response, HttpStatus.UNAUTHORIZED, "AUTHENTICATION_REQUIRED",
-                "Authentication is required or the session has expired.");
+                "A valid Bearer access token is required; the token may be expired or revoked.");
     }
 
     @Override

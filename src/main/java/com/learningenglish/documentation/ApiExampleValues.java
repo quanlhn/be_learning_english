@@ -7,6 +7,8 @@ import io.swagger.v3.oas.models.media.Schema;
 final class ApiExampleValues {
     private ApiExampleValues() { }
     static final String UUID_VALUE="11111111-1111-4111-8111-111111111111";
+    // Fictional JWT with an invalid signature; never use as an actual credential.
+    static final String JWT_EXAMPLE="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
     static final String AT="2030-01-07T13:30:00Z";
     static Map<String,Object> answer() { return Map.of("optionId","b"); }
     static Object value(Schema<?> schema,Map<String,Schema> schemas,String field,int depth) {
@@ -86,6 +88,9 @@ final class ApiExampleValues {
                 "outcome","WRONG","hintUsed",false,"nextDueAt","2030-01-07T13:45:00Z","answer",answer(),"feedback",Map.of("correctOptionIds",List.of("a"),"explanation","Use past simple.")); }
         return null;
     }
+    private static Object authExample(Object account,String next) {
+        return object("account",account,"nextStep",next,"accessToken",JWT_EXAMPLE,"tokenType","Bearer","expiresIn",3600,"expiresAt","2030-01-07T14:30:00Z");
+    }
     static Map<String,Object> object(Object... values) {
         Map<String,Object> result=new LinkedHashMap<>();for(int i=0;i<values.length;i+=2) { result.put((String)values[i],values[i+1]); }return result;
     }
@@ -96,7 +101,7 @@ final class ApiExampleValues {
             @SuppressWarnings("unchecked") Map<String,Object> schedule=(Map<String,Object>)settings.get("schedule");schedule.put("enabled",false);schedule.put("nextRunAt",null);return settings;
         }
         if(path.equals("/api/auth/register")) {
-            return object("account",object("id",UUID_VALUE,"email","mai@example.com","defaultLevel",null,"areaLevels",Map.of(),"effectiveLevels",Map.of(),"levelConfigured",false),"nextStep","SELECT_LEVEL");
+            return authExample(object("id",UUID_VALUE,"email","mai@example.com","defaultLevel",null,"areaLevels",Map.of(),"effectiveLevels",Map.of(),"levelConfigured",false),"SELECT_LEVEL");
         }
         if(path.equals("/api/matches/rooms/{id}/start")||path.equals("/api/matches/rooms/join")||path.endsWith("/ready")) {
             @SuppressWarnings("unchecked") Map<String,Object> room=new LinkedHashMap<>((Map<String,Object>)curated("MatchRoom"));
@@ -113,7 +118,7 @@ final class ApiExampleValues {
         return switch(name) {
             case "AccountResponse" -> object("id",UUID_VALUE,"email","mai@example.com","defaultLevel","B2","areaLevels",Map.of("READING","C1"),
                     "effectiveLevels",Map.of("VOCABULARY","B2","GRAMMAR","B2","PRONUNCIATION","B2","READING","C1","LISTENING","B2"),"levelConfigured",true);
-            case "AuthenticationResponse" -> object("account",curated("AccountResponse"),"nextStep","TODAY");
+            case "AuthenticationResponse" -> authExample(curated("AccountResponse"),"TODAY");
             case "LoginRequest" -> object("email","mai@example.com","password","ExamplePass123!","returnTo","TODAY");
             case "LearningOptionsResponse" -> object("learningLevels",List.of("B1","B2","C1","C2"),"studyAreas",List.of("VOCABULARY","GRAMMAR","PRONUNCIATION","READING","LISTENING"));
             case "LearningFeedback" -> object("correctOptionIds",List.of("a"),"acceptedText",List.of(),"acceptedOrders",List.of(),"correctEvidenceIds",List.of(),

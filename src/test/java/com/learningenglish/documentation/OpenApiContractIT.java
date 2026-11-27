@@ -30,9 +30,17 @@ class OpenApiContractIT {
             }
         });
         validateReferences(document,document);
+        assertThat(document.at("/components/securitySchemes/bearerAuth/bearerFormat").asText()).isEqualTo("JWT");
+        assertThat(document.at("/components/schemas/AuthenticationResponse/properties/accessToken/description").asText()).contains("email","roles","JWT");
+        String jwtExample=paths.path("/api/auth/login").path("post").path("responses").path("200").path("content").path("application/json").path("examples").path("response").path("value").path("accessToken").asText();
+        assertThat(jwtExample.split("\\.")).hasSize(3);
+        var claims=mapper.readTree(Base64.getUrlDecoder().decode(jwtExample.split("\\.")[1]));
+        assertThat(claims.path("email").asText()).isEqualTo("mai@example.com");
         paths.fields().forEachRemaining(path->path.getValue().fields().forEachRemaining(operation->{
             if(!Set.of("get","post","put","delete","patch").contains(operation.getKey())) { return; }
-            JsonNode op=operation.getValue();assertThat(op.has("x-request-example")).describedAs(path.getKey()).isTrue();
+            JsonNode op=operation.getValue();
+            assertThat(op.path("description").asText().length()).describedAs(path.getKey()).isGreaterThan(80);
+            assertThat(op.path("parameters").toString()).doesNotContain("X-CSRF-TOKEN");assertThat(op.has("x-request-example")).describedAs(path.getKey()).isTrue();
             assertThat(op.path("responses").size()).isGreaterThan(1);
             if(op.has("requestBody")) { op.path("requestBody").path("content").forEach(media->{
                 assertThat(media.path("examples").size()).isPositive();

@@ -1,8 +1,13 @@
 # AI Project Index
 
-Verified: 2026-11-20, TELEGRAM-001. Backend SRS flows 01–05 implemented; Telegram optional/default disabled. Git baseline was clean; no task commit. Consolidated [Swagger](../docs/swagger.json) and [Telegram guide](../docs/TELEGRAM-SETUP.md).
+2026-11-27 JWT-ACCESS-001 supersedes opaque tokens: HS256 JWT carries account UUID/email/roles and standard lifetime/issuer/audience/jti claims. JWT_SECRET (Base64, at least 32 random bytes) required. V8 hash registry still enforces expiry/owner/revocation; no new migration or dependency. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/JWT-ACCESS-001/RESULT.md). Earlier dated auth notes are historical.
+
+2026-11-27 ACCESS-TOKEN-001: register/login return expiring opaque Bearer tokens; private APIs no longer use session/CSRF, no refresh token. Additive V8 stores token hashes/expiry/revocation, V1–V7 unchanged. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/ACCESS-TOKEN-001/RESULT.md). Prior dated notes are historical.
+
+Verified: 2026-11-27, JWT-ACCESS-001. Standard 145 / reference 153 tests passed; PostgreSQL real-server verification not run. Backend SRS flows 01–05 implemented; Telegram optional/default disabled. Existing operator documentation edits were preserved; no task commit. Consolidated [Swagger](../docs/swagger.json) and [Telegram guide](../docs/TELEGRAM-SETUP.md).
 
 ## Navigation
+- [Operator/source guide](../docs/README.md): local startup, server/systemd/Cloudflare, static Swagger UI and publishing.
 - `PROJECT_OVERVIEW.md`: runtime, build, deployment profile summary
 - `ARCHITECTURE.md`: module/package topology and interaction
 - `CONVENTIONS.md`: coding and test patterns derived from code
@@ -17,15 +22,16 @@ Verified: 2026-11-20, TELEGRAM-001. Backend SRS flows 01–05 implemented; Teleg
 ## Modules
 | Module | Source root | Memory | Verified at | Commit |
 |---|---|---|---|---|
-| platform | `src/main/java/com/learningenglish`, `src/main/resources` | [SUMMARY](modules/platform/SUMMARY.md) | 2026-11-19 | Working tree |
-| account | `src/main/java/com/learningenglish/account` | [SUMMARY](modules/account/SUMMARY.md) | 2026-11-19 | Working tree |
-| learning | `src/main/java/com/learningenglish/learning` | [SUMMARY](modules/learning/SUMMARY.md) | 2026-11-19 | Working tree |
-| review sessions/schedule/history | `src/main/java/com/learningenglish/review` | [SUMMARY](modules/review/SUMMARY.md) | 2026-11-19 | Working tree |
-| quick matches | `src/main/java/com/learningenglish/match` | [SUMMARY](modules/match/SUMMARY.md) | 2026-11-19 | Working tree |
-| Telegram | `src/main/java/com/learningenglish/telegram` | [SUMMARY](modules/telegram/SUMMARY.md) | 2026-11-20 | Working tree |
-| reference (opt-in technical example) | `src/reference`, `src/reference-test` | [SUMMARY](modules/reference/SUMMARY.md) | 2026-11-19 | Working tree |
+| platform | `src/main/java/com/learningenglish`, `src/main/resources` | [SUMMARY](modules/platform/SUMMARY.md) | 2026-11-27 | Working tree |
+| account | `src/main/java/com/learningenglish/account` | [SUMMARY](modules/account/SUMMARY.md) | 2026-11-27 | Working tree |
+| learning | `src/main/java/com/learningenglish/learning` | [SUMMARY](modules/learning/SUMMARY.md) | 2026-11-27 | Working tree |
+| review sessions/schedule/history | `src/main/java/com/learningenglish/review` | [SUMMARY](modules/review/SUMMARY.md) | 2026-11-27 | Working tree |
+| quick matches | `src/main/java/com/learningenglish/match` | [SUMMARY](modules/match/SUMMARY.md) | 2026-11-27 | Working tree |
+| Telegram | `src/main/java/com/learningenglish/telegram` | [SUMMARY](modules/telegram/SUMMARY.md) | 2026-11-27 | Working tree |
+| reference (opt-in technical example) | `src/reference`, `src/reference-test` | [SUMMARY](modules/reference/SUMMARY.md) | 2026-11-27 | Working tree |
 
 ## Build and task entry points
+- Documentation 2026-11-27: [DOCS-RUN-DEPLOY-001 plan](tasks/DOCS-RUN-DEPLOY-001/PLAN.md), [result](tasks/DOCS-RUN-DEPLOY-001/RESULT.md). No backend/config/schema change.
 - Flow 05 + consolidated Swagger: [API](tasks/TELEGRAM-001/API.md), [PLAN](tasks/TELEGRAM-001/PLAN.md), [RESULT](tasks/TELEGRAM-001/RESULT.md), [ADR](decisions/0005-telegram-webhook-deliveries-and-openapi.md).
 - [Setup in Vietnamese](../README-CODEX-SETUP.md), [testing](TESTING.md), [dependencies](DEPENDENCIES.md), [environments](ENVIRONMENTS.md).
 - [Bootstrap decision](decisions/0001-bootstrap.md), [INIT-001 plan](tasks/INIT-001/PLAN.md), [result](tasks/INIT-001/RESULT.md).

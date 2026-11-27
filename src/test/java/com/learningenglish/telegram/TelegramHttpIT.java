@@ -31,7 +31,7 @@ class TelegramHttpIT {
     @MockitoBean Clock clock;
     @MockitoBean TelegramGateway gateway;
     @MockitoSpyBean QuestionBank bank;
-    String csrf;
+    String csrf; String accessToken;
     @Test void realBrowserAndSecretWebhookLinkDeliverGradeDeduplicateAndShowSharedReview() throws Exception {
         AtomicReference<Instant> now=new AtomicReference<>(Instant.parse("2030-01-01T00:00:00Z"));
         when(clock.instant()).thenAnswer(call->now.get());when(clock.getZone()).thenReturn(ZoneOffset.UTC);
@@ -41,6 +41,7 @@ class TelegramHttpIT {
         {
             csrf=call(browser,"GET","/api/auth/csrf",null,200,false).path("token").asText();
             var registration=call(browser,"POST","/api/auth/register",Map.of("email","tg-http-"+UUID.randomUUID()+"@example.com","password","ExamplePass123!"),201,false);
+            accessToken=registration.path("accessToken").asText();
             UUID owner=UUID.fromString(registration.path("account").path("id").asText());
             csrf=call(browser,"GET","/api/auth/csrf",null,200,false).path("token").asText();
             call(browser,"PUT","/api/accounts/me/learning-preferences",Map.of("defaultLevel","B2","areaLevels",Map.of()),200,false);
@@ -68,7 +69,7 @@ class TelegramHttpIT {
     JsonNode call(HttpClient client,String method,String path,Object body,int status,boolean webhook) throws Exception {
         var b=HttpRequest.newBuilder(URI.create("http://127.0.0.1:"+port+path)).timeout(Duration.ofSeconds(10)).header("Content-Type","application/json");
         if(webhook) { b.header("X-Telegram-Bot-Api-Secret-Token","a".repeat(32)); }
-        else if(!method.equals("GET")) { b.header("X-CSRF-TOKEN",csrf); }
+        else if(accessToken!=null) { b.header("Authorization","Bearer "+accessToken); }
         b.method(method,body==null?HttpRequest.BodyPublishers.noBody():HttpRequest.BodyPublishers.ofString(mapper.writeValueAsString(body)));
         var response=client.send(b.build(),HttpResponse.BodyHandlers.ofString());assertThat(response.statusCode()).describedAs(method+" "+path).isEqualTo(status);
         return status==204?mapper.nullNode():mapper.readTree(response.body());

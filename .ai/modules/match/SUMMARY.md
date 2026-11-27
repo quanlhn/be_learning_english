@@ -1,5 +1,7 @@
 # Quick matches
 
+Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.
+
 Contract source: [MatchDtos](../../../src/main/java/com/learningenglish/match/MatchDtos.java); explicit Match* schema names keep common room/leaderboard and own-result shapes distinct in Swagger without changing runtime JSON.
 
 Verified 2026-11-20 TELEGRAM-001: match runtime unchanged; DTO schema names made explicit to avoid collisions with review/Telegram in consolidated Swagger. Regression evidence: [RESULT](../../tasks/TELEGRAM-001/RESULT.md).
