@@ -1,5 +1,7 @@
 # Learning catalog and lesson attempts
 
+2026-11-30 VOCABULARY-GENERATION-001: public LearningContentAuthoringService validates authored drafts with existing codec/grader, requires a caller-owned write transaction and appends approved revisions during reviewed publication. Vocabulary calls this boundary instead of learning repositories/SQL. Existing learner API, owner-lock order, prompt privacy and pinned attempts/results remain compatible. [Guide](../../../docs/VOCABULARY-GENERATION.md), [RESULT](../../tasks/VOCABULARY-GENERATION-001/RESULT.md).
+
 2026-11-30 VOCABULARY-IMPORT-001: separate [vocabulary module](../vocabulary/SUMMARY.md) now owns the V9 catalog and CSV import; it does not publish/change learning questions. [Guide and question-generation proposal](../../../docs/VOCABULARY-IMPORT.md). Learning DTO/codec/grading/version behavior unchanged.
 
 Earlier 2026-11-30 survey: [Vietnamese vocabulary data guide](../../../docs/VOCABULARY-DATA.md) maps V3/QuestionDefinition to manual question import and dictionary/translation sources. Its prior “no dictionary schema” finding is superseded by V9. [Survey results](../../tasks/VOCABULARY-DATA-001/RESULT.md).

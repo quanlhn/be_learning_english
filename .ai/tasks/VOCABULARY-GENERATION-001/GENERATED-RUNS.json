@@ -1,0 +1,32 @@
+[
+  {
+    "level": "B1",
+    "requestId": "8989275b-0e35-426e-840b-e254ccfc3691",
+    "status": "DRAFT",
+    "contentHash": "bc882e88530eecaab046dfee586fb9cda0487163d6abca70bd8e3aff83443127",
+    "questions": 1129,
+    "lessons": 117,
+    "skipped": 193,
+    "report": ".ai/generated/generation-draft-B1.json"
+  },
+  {
+    "level": "B2",
+    "requestId": "6a3ccd55-3f64-4d66-9058-1d3f8c0ac30f",
+    "status": "DRAFT",
+    "contentHash": "172424e30a55a1b1d2a8143fc774bf1594a5e8cf6ba824a84c3dd6c61917b358",
+    "questions": 479,
+    "lessons": 55,
+    "skipped": 285,
+    "report": ".ai/generated/generation-draft-B2.json"
+  },
+  {
+    "level": "C1",
+    "requestId": "e286d92e-6374-48e8-8e95-f6c59a0c0c04",
+    "status": "DRAFT",
+    "contentHash": "65b18609b7db1b02b58437ba35dc73dd52c3fda4d7f7988cb591761d983f907a",
+    "questions": 747,
+    "lessons": 80,
+    "skipped": 189,
+    "report": ".ai/generated/generation-draft-C1.json"
+  }
+]

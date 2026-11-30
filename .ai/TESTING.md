@@ -1,5 +1,7 @@
 # Testing — verified 2026-11-27, JWT-ACCESS-001
 
+2026-11-30 VOCABULARY-GENERATION-001: `mvn clean verify` passed 172 tests (70 unit + 102 integration); `mvn -Preference clean verify` passed 180 (72 + 108), zero failures/errors/skips. Covers authoring transaction contract, deterministic plans, filters, drafts, hash review/tamper checks, replay/conflict, concurrent generate/publish, rollback and existing HTTP learning/pinned results. Actual local PostgreSQL V9→V10, preview/generation/replay/show and importer replay also passed; publication of unreviewed local content was not performed. [RESULT](tasks/VOCABULARY-GENERATION-001/RESULT.md). Earlier counts are historical.
+
 2026-11-30 VOCABULARY-IMPORT-001: `mvn clean verify` passed 158 tests (65 unit + 93 integration); `mvn -Preference clean verify` passed 166 (67 + 99), zero failures/errors/skips. Covers supplied CSVs, malformed input, rollback, concurrent replay and V8→V9 preservation. Packaged importer/check/replay also ran on actual PostgreSQL local `learning_english`. [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md). Older counts below are historical.
 
 Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
@@ -25,7 +27,7 @@ Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integrati
 - MatchRankingTest/MatchFlowIT cover ties, common deadlines, host/member boundaries, reconnect/capacity, concurrent creates/answers/finalizers, private mistakes, scheduled completion and rollback/retry.
 - QuestionBankIT exercises real approved content selection; ReviewHistoryMigrationIT upgrades V3 data to V6 and checks backfilled web history/count/due preservation.
 - ReviewMatchHttpIT uses real Tomcat and two independently authenticated Bearer clients through match -> shared board/private errors -> review -> retry/history/next due.
-- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V9 and optional reference V1 validate together; current version is 9. V5 is a classpath Flyway Java migration.
+- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V10 and optional reference V1 validate together; current version is 10. V5 is a classpath Flyway Java migration.
 
 Default test datasource is H2 PostgreSQL mode, never the application DB_* credentials. To run against an existing dedicated disposable PostgreSQL test database, export TEST_DB_URL, TEST_DB_USERNAME, TEST_DB_PASSWORD and run:
 
@@ -35,4 +37,4 @@ Default test datasource is H2 PostgreSQL mode, never the application DB_* creden
 
 This applies migrations and inserts fixtures; never point it at production/dev data. Fixtures use unique IDs/keys (including remapped offline sample IDs) so repeat runs do not overwrite curated content. No cleanup/drop or Docker/Testcontainers dependency is configured. H2 success does not prove PostgreSQL behavior; explicit real-DB evidence is required.
 
-Standard artifact must include V2/V3/V4/V6/V7/V8 SQL, V5 Java migration and business modules, but no reference source/schema, H2, test resources or offline examples. No style plugin selected; formatting/diffs reviewed. Production migrations/deployment are not checks performed by this task. Token expiry is tested with controlled clock/entity timestamps, including the exact boundary; no one-hour real-time wait. Media fixtures test contracts, not actual speech/audio playback.
+Standard artifact must include V2/V3/V4/V6/V7/V8/V9/V10 SQL, V5 Java migration and business modules, but no reference source/schema, H2, test resources, raw CSVs or offline examples. No style plugin selected; formatting/diffs reviewed. Production migrations/deployment are not checks performed by this task. Token expiry is tested with controlled clock/entity timestamps, including the exact boundary; no one-hour real-time wait. Media fixtures test contracts, not actual speech/audio playback.

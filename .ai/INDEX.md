@@ -1,5 +1,7 @@
 # AI Project Index
 
+2026-11-30 VOCABULARY-GENERATION-001: V10 adds operator generation runs/provenance; reusable service + CLI preview/generate/show/hash-reviewed publication. Learning owns authoring persistence through a public service. Standard 172 / reference 180 tests passed. Actual local PostgreSQL V9→V10 created 2,355 draft questions / 252 draft lessons across B1/B2/C1; no automatic publication. [Guide](../docs/VOCABULARY-GENERATION.md), [runs](tasks/VOCABULARY-GENERATION-001/GENERATED-RUNS.json), [RESULT](tasks/VOCABULARY-GENERATION-001/RESULT.md). Older counts below are historical.
+
 2026-11-30 VOCABULARY-IMPORT-001: additive V9 introduces a separate vocabulary catalog and operator-only CSV import. Standard 158 / reference 166 tests passed; actual PostgreSQL local `learning_english` V8→V9/import/replay verified (2,721 entries, 2,943 DRAFT senses). [Module](modules/vocabulary/SUMMARY.md), [guide/proposal](../docs/VOCABULARY-IMPORT.md), [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md). Existing question flows/auth unchanged; older verification notes below are historical.
 
 2026-11-27 JWT-ACCESS-001 supersedes opaque tokens: HS256 JWT carries account UUID/email/roles and standard lifetime/issuer/audience/jti claims. JWT_SECRET (Base64, at least 32 random bytes) required. V8 hash registry still enforces expiry/owner/revocation; no new migration or dependency. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/JWT-ACCESS-001/RESULT.md). Earlier dated auth notes are historical.

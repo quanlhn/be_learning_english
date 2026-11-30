@@ -1,5 +1,10 @@
 # Learning history
 
+## 2026-11-30 | VOCABULARY-GENERATION-001
+- Added public LearningContentAuthoringService for trusted cross-feature draft creation/verification and append-only approved publication inside a caller-owned write transaction. Vocabulary owns guard/run/provenance and calls this contract; existing learner API/lock order stays unchanged.
+- Final `mvn clean verify`: 172 passed; `mvn -Preference clean verify`: 180 passed, no failure/error/skip. Generated lessons tested through existing catalog/start/submit HTTP and pinned answers after later publication; authoring rejects calls without a write transaction.
+- Actual local DB now has 2,355 unapproved questions in 252 unpublished lessons, all linked to three generation runs. Local publication awaits content review; the publish service/CLI is implemented and integration-tested. [Guide](../../../docs/VOCABULARY-GENERATION.md), [RESULT](../../tasks/VOCABULARY-GENERATION-001/RESULT.md). No agent commit.
+
 ## 2026-11-30 | VOCABULARY-DATA-001
 - Added [Vietnamese vocabulary data guide](../../../docs/VOCABULARY-DATA.md): dictionary sources/translation, source-backed schema limits, local/test SQL import, API checks and version/provenance rules. Runtime/schema unchanged.
 - `mvn '-Dtest=QuestionCodecTest' '-Dit.test=LearningFlowIT' clean verify` passed: 19 tests, zero failures/errors/skips, H2 PostgreSQL mode. Existing SQL sample imported and both lessons usable in integration tests. Wrapper bootstrap failed; direct Maven succeeded with approved network access. No real PostgreSQL/import/crawl/translation service execution. [RESULT](../../tasks/VOCABULARY-DATA-001/RESULT.md).

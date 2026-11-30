@@ -37,9 +37,8 @@ public final class VocabularyImportCommand {
             if (Arrays.asList(args).contains("--migrate")) { flyway.migrate(); }
             else {
                 flyway.validate();
-                if (flyway.info().current() == null || !"9".equals(flyway.info().current().getVersion().toString())
-                        || flyway.info().pending().length != 0) {
-                    throw new IllegalStateException("Database must be migrated to V9 first; inspect and explicitly use --migrate when authorized.");
+                if (flyway.info().current() == null || flyway.info().pending().length != 0) {
+                    throw new IllegalStateException("Database must be migrated to the current schema first; inspect and explicitly use --migrate when authorized.");
                 }
             }
             var jdbc = new JdbcTemplate(datasource);

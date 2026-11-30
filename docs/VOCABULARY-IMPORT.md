@@ -1,5 +1,7 @@
 # Kho từ vựng, nhập CSV và đề xuất tạo câu hỏi
 
+Cập nhật tiếp 30/11/2026: chức năng tạo câu hỏi/lesson bằng service và CLI đã được triển khai với V10. Xem [hướng dẫn generation](VOCABULARY-GENERATION.md). Phần đề xuất dưới đây là bối cảnh trước task generation; các API quản trị/biên tập vẫn chưa được thêm.
+
 Cập nhật 30/11/2026 — task `VOCABULARY-IMPORT-001`. Schema mới nằm ở [V9](../src/main/resources/db/migration/V9__create_vocabulary_catalog.sql); bộ nhập ở [vocabulary](../src/main/java/com/learningenglish/vocabulary). Kho này độc lập với nội dung câu hỏi đã xuất bản.
 
 ## Mô hình dữ liệu đã triển khai

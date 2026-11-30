@@ -11,6 +11,7 @@ Java source below: `src/main/java/com/learningenglish/learning/`.
 | QuestionDefinition, QuestionCodec | Trusted private content format, fail-closed content checks, prompt/feedback separation and immutable result serialization | QuestionCodecTest, transcript/revision tests |
 | QuestionGrader, QuestionType, ActivityStatus | Complete payload validation and deterministic seven-type grading | QuestionGraderTest + six AC tests |
 | LearningLesson, QuestionVersion | Published metadata and immutable reviewed content revisions | SQL fixture/import/revision tests |
+| LearningContentAuthoringService | Public trusted authoring boundary: existing write transaction required; codec/grader checks; draft graph verification and append-only approved revisions; vocabulary never accesses learning persistence directly | LearningContentAuthoringServiceTest, VocabularyLessonGenerationIT, VocabularyGeneratedLearningIT |
 | LearningAttempt, AttemptStatus, LearningSubmission | Frozen version list, position/status and original result JSON | Retry/resume/concurrency tests |
 | *Repository | Catalog/topic/progress batch lookup, owner-scoped requests/submissions and attempt locks | Real JPA/Flyway suite |
 | LearningProblem, LearningExceptionHandler | Safe domain error codes/field messages | Negative flow tests |
