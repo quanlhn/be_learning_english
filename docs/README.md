@@ -9,9 +9,11 @@ Cập nhật 27/11/2026. Đây là backend Spring Boot cho 5 luồng: tài kho�
 | Bạn cần | Hướng dẫn |
 |---|---|
 | Chạy backend và database trên máy cá nhân | [Chạy local](LOCAL-DEVELOPMENT.md) |
+| Tìm nguồn từ điển Anh–Việt, dịch và nhập bài từ vựng vào database | [Dữ liệu từ vựng](VOCABULARY-DATA.md) |
 | Đọc `swagger.json` bằng giao diện, thử API có Bearer token | [Swagger UI](SWAGGER-UI.md) |
 | Chạy JAR trên Ubuntu, tự khởi động, có HTTPS qua Cloudflare | [Deploy server](SERVER-DEPLOYMENT.md) |
-| Demo HTTPS miễn phí bằng máy local | [Quick Tunnel](SERVER-DEPLOYMENT.md#demo-https-bằng-máy-local) |
+| Dùng máy Windows hiện tại làm server tại api.quanlhn.com | [Server Windows](WINDOWS-SERVER.md) |
+| Demo HTTPS miễn phí bằng máy local | [Quick Tunnel](SERVER-DEPLOYMENT.md#thử-tạm-bằng-máy-cá-nhân) |
 | Đưa giao diện tài liệu API lên Cloudflare Pages miễn phí | [Xuất bản Swagger UI](SWAGGER-UI.md#đưa-giao-diện-lên-cloudflare-pages) |
 | Liên kết bot, đặt lịch, trả lời đề Telegram | [Telegram setup](TELEGRAM-SETUP.md) |
 | Import hợp đồng API vào công cụ khác | [swagger.json](swagger.json) |

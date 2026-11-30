@@ -1,5 +1,9 @@
 # Learning history
 
+## 2026-11-30 | VOCABULARY-DATA-001
+- Added [Vietnamese vocabulary data guide](../../../docs/VOCABULARY-DATA.md): dictionary sources/translation, source-backed schema limits, local/test SQL import, API checks and version/provenance rules. Runtime/schema unchanged.
+- `mvn '-Dtest=QuestionCodecTest' '-Dit.test=LearningFlowIT' clean verify` passed: 19 tests, zero failures/errors/skips, H2 PostgreSQL mode. Existing SQL sample imported and both lessons usable in integration tests. Wrapper bootstrap failed; direct Maven succeeded with approved network access. No real PostgreSQL/import/crawl/translation service execution. [RESULT](../../tasks/VOCABULARY-DATA-001/RESULT.md).
+
 ## 2026-11-27 | ACCESS-TOKEN-001
 - Controller documentation now requires Bearer tokens. Native HTTP tests carry tokens returned by registration/login; lesson/grading/progress/ownership and owner-lock rules unchanged.
 - Full standard 136 / reference 144 tests passed (zero failure/error/skip); real PostgreSQL and production migration not run. [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). No commit.

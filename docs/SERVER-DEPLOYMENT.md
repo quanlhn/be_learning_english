@@ -1,8 +1,10 @@
 # Deploy backend với Cloudflare và domain mua tại Spaceship
 
-Cập nhật và đối chiếu tài liệu nhà cung cấp: **27/11/2026**. Hướng dẫn dùng domain bạn đã mua tại **spaceship.com**, Cloudflare quản lý DNS/HTTPS và **Cloudflare Tunnel** chuyển request về một server Ubuntu chạy Spring Boot + PostgreSQL.
+Cập nhật: **28/11/2026**. Hướng dẫn dùng domain bạn đã mua tại **spaceship.com**, Cloudflare quản lý DNS/HTTPS và **Cloudflare Tunnel** chuyển request về máy chạy Spring Boot + PostgreSQL.
 
-Chưa có tên miền cụ thể trong yêu cầu, nên tài liệu dùng `example.com`. Thay bằng domain của bạn ở mọi ví dụ; địa chỉ API sau triển khai sẽ là `https://api.example.com`.
+Domain của bạn là **`quanlhn.com`**, API dự kiến **`https://api.quanlhn.com`**. Các ví dụ Ubuntu bên dưới vẫn dùng `example.com`; thay bằng domain thật khi thực hiện.
+
+**Nếu dùng máy Windows hiện tại:** làm bước 1–2 để kích hoạt domain, sau đó chuyển sang [chạy server trên Windows](WINDOWS-SERVER.md). Hướng dẫn đó thay cho bước Ubuntu 3–9, dùng PowerShell và hostname thật `api.quanlhn.com`; không cần cài Ubuntu, WSL hoặc Docker. Các phần cache, Telegram và nguyên tắc sao lưu bên dưới vẫn áp dụng.
 
 ## Mô hình triển khai và những thứ cần có
 
