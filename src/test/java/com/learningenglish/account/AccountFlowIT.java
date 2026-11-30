@@ -281,7 +281,7 @@ class AccountFlowIT {
                 .andExpect(jsonPath("$.learningLevels.length()").value(4))
                 .andExpect(jsonPath("$.studyAreas.length()").value(5));
         assertThat(flyway.validateWithResult().validationSuccessful).isTrue();
-        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("8");
+        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("9");
         mvc.perform(get("/v3/api-docs")).andExpect(status().isOk())
                 .andExpect(jsonPath("$.paths['/api/auth/register'].post").exists())
                 .andExpect(jsonPath("$.paths['/api/auth/logout'].post.responses['204']").exists())

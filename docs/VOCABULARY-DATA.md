@@ -1,5 +1,7 @@
 # Nguồn từ điển và cách thêm dữ liệu từ vựng
 
+**Cập nhật 30/11/2026:** project đã bổ sung kho từ vựng riêng bằng V9 và bộ nhập CSV. Xem [schema/nhập CSV/đề xuất sinh câu hỏi](VOCABULARY-IMPORT.md). Các mô tả “chưa có kho từ điển” bên dưới là khảo sát trước task `VOCABULARY-IMPORT-001`; hợp đồng câu hỏi học vẫn giữ nguyên.
+
 Kiểm tra source và nguồn web ngày **30/11/2026**. Tài liệu này dành cho cấu trúc hiện tại của repository: Java 17, Spring Boot 3.5.16, Maven, PostgreSQL, Flyway và JPA. Các lệnh nhập bên dưới dành cho database local/test riêng.
 
 Khuyến nghị: bắt đầu bằng **Kaikki/Wiktionary**, ưu tiên nghĩa tiếng Việt có sẵn; chỉ dịch phần còn thiếu. Giữ dữ liệu từ điển thô ở ngoài bảng nghiệp vụ, chọn nghĩa rồi biên soạn thành câu hỏi. Có thể đưa bài từ vựng vào ứng dụng ngay bằng ba bảng hiện có. Nếu cần chức năng tra từ đầy đủ, cần thiết kế thêm mô hình từ điển ở một task khác.

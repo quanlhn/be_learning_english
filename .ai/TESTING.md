@@ -1,5 +1,7 @@
 # Testing — verified 2026-11-27, JWT-ACCESS-001
 
+2026-11-30 VOCABULARY-IMPORT-001: `mvn clean verify` passed 158 tests (65 unit + 93 integration); `mvn -Preference clean verify` passed 166 (67 + 99), zero failures/errors/skips. Covers supplied CSVs, malformed input, rollback, concurrent replay and V8→V9 preservation. Packaged importer/check/replay also ran on actual PostgreSQL local `learning_english`. [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md). Older counts below are historical.
+
 Run from repository root (Java 17+, Maven 3.9.16 or wrapper):
 
 ```powershell
@@ -23,7 +25,7 @@ Surefire runs *Test, Failsafe runs *IT during verify; test alone omits integrati
 - MatchRankingTest/MatchFlowIT cover ties, common deadlines, host/member boundaries, reconnect/capacity, concurrent creates/answers/finalizers, private mistakes, scheduled completion and rollback/retry.
 - QuestionBankIT exercises real approved content selection; ReviewHistoryMigrationIT upgrades V3 data to V6 and checks backfilled web history/count/due preservation.
 - ReviewMatchHttpIT uses real Tomcat and two independently authenticated Bearer clients through match -> shared board/private errors -> review -> retry/history/next due.
-- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V8 and optional reference V1 validate together; current version is 8. V5 is a classpath Flyway Java migration.
+- ApplicationIT and optional reference integration tests retain security filters; prod absence is checked with an authenticated learner. Main V2–V9 and optional reference V1 validate together; current version is 9. V5 is a classpath Flyway Java migration.
 
 Default test datasource is H2 PostgreSQL mode, never the application DB_* credentials. To run against an existing dedicated disposable PostgreSQL test database, export TEST_DB_URL, TEST_DB_USERNAME, TEST_DB_PASSWORD and run:
 

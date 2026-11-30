@@ -1,5 +1,7 @@
 # Architecture — verified 2026-11-19
 
+2026-11-30 [vocabulary](modules/vocabulary/SUMMARY.md) is a separate feature for catalog/provenance and operator CSV import. Its standalone command reads/normalizes local files before a Spring JDBC/TransactionTemplate write service; starts no HTTP/JWT/worker. Its guard never participates in account/room/Telegram locking. No other feature reads this catalog yet; question generation is a proposal. [Guide](../docs/VOCABULARY-IMPORT.md), [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md).
+
 2026-11-27 JWT-ACCESS-001 supersedes opaque tokens: HS256 JWT carries account UUID/email/roles and standard lifetime/issuer/audience/jti claims. JWT_SECRET (Base64, at least 32 random bytes) required. V8 hash registry still enforces expiry/owner/revocation; no new migration or dependency. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/JWT-ACCESS-001/RESULT.md). Earlier dated auth notes are historical.
 
 2026-11-27 ACCESS-TOKEN-001: register/login return expiring opaque Bearer tokens; private APIs no longer use session/CSRF, no refresh token. Additive V8 stores token hashes/expiry/revocation, V1–V7 unchanged. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/ACCESS-TOKEN-001/RESULT.md). Prior dated notes are historical.

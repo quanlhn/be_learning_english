@@ -1,5 +1,7 @@
 # AI Project Index
 
+2026-11-30 VOCABULARY-IMPORT-001: additive V9 introduces a separate vocabulary catalog and operator-only CSV import. Standard 158 / reference 166 tests passed; actual PostgreSQL local `learning_english` V8→V9/import/replay verified (2,721 entries, 2,943 DRAFT senses). [Module](modules/vocabulary/SUMMARY.md), [guide/proposal](../docs/VOCABULARY-IMPORT.md), [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md). Existing question flows/auth unchanged; older verification notes below are historical.
+
 2026-11-27 JWT-ACCESS-001 supersedes opaque tokens: HS256 JWT carries account UUID/email/roles and standard lifetime/issuer/audience/jti claims. JWT_SECRET (Base64, at least 32 random bytes) required. V8 hash registry still enforces expiry/owner/revocation; no new migration or dependency. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/JWT-ACCESS-001/RESULT.md). Earlier dated auth notes are historical.
 
 2026-11-27 ACCESS-TOKEN-001: register/login return expiring opaque Bearer tokens; private APIs no longer use session/CSRF, no refresh token. Additive V8 stores token hashes/expiry/revocation, V1–V7 unchanged. [Guide](../docs/AUTHENTICATION.md), [RESULT](tasks/ACCESS-TOKEN-001/RESULT.md). Prior dated notes are historical.
@@ -25,6 +27,7 @@ Verified: 2026-11-27, JWT-ACCESS-001. Standard 145 / reference 153 tests passed;
 | platform | `src/main/java/com/learningenglish`, `src/main/resources` | [SUMMARY](modules/platform/SUMMARY.md) | 2026-11-27 | Working tree |
 | account | `src/main/java/com/learningenglish/account` | [SUMMARY](modules/account/SUMMARY.md) | 2026-11-27 | Working tree |
 | learning | `src/main/java/com/learningenglish/learning` | [SUMMARY](modules/learning/SUMMARY.md) | 2026-11-27 | Working tree |
+| vocabulary catalog/import | `src/main/java/com/learningenglish/vocabulary` | [SUMMARY](modules/vocabulary/SUMMARY.md) | 2026-11-30 | Working tree |
 | review sessions/schedule/history | `src/main/java/com/learningenglish/review` | [SUMMARY](modules/review/SUMMARY.md) | 2026-11-27 | Working tree |
 | quick matches | `src/main/java/com/learningenglish/match` | [SUMMARY](modules/match/SUMMARY.md) | 2026-11-27 | Working tree |
 | Telegram | `src/main/java/com/learningenglish/telegram` | [SUMMARY](modules/telegram/SUMMARY.md) | 2026-11-27 | Working tree |
