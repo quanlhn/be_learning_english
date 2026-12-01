@@ -8,7 +8,7 @@ final class ApiExampleValues {
     private ApiExampleValues() { }
     static final String UUID_VALUE="11111111-1111-4111-8111-111111111111";
     // Fictional JWT with an invalid signature; never use as an actual credential.
-    static final String JWT_EXAMPLE="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTQwMjY2MDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+    static final String JWT_EXAMPLE="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
     static final String AT="2030-01-07T13:30:00Z";
     static Map<String,Object> answer() { return Map.of("optionId","b"); }
     static Object value(Schema<?> schema,Map<String,Schema> schemas,String field,int depth) {
@@ -89,7 +89,7 @@ final class ApiExampleValues {
         return null;
     }
     private static Object authExample(Object account,String next) {
-        return object("account",account,"nextStep",next,"accessToken",JWT_EXAMPLE,"tokenType","Bearer","expiresIn",3600,"expiresAt","2030-01-07T14:30:00Z");
+        return object("account",account,"nextStep",next,"accessToken",JWT_EXAMPLE,"tokenType","Bearer","expiresIn",2592000,"expiresAt","2030-02-06T13:30:00Z");
     }
     static Map<String,Object> object(Object... values) {
         Map<String,Object> result=new LinkedHashMap<>();for(int i=0;i<values.length;i+=2) { result.put((String)values[i],values[i+1]); }return result;

@@ -1,5 +1,7 @@
 # Account and learning preferences
 
+2026-12-01 ACCESS-TOKEN-TTL-030: default and maximum access-token lifetime are 30 days (2,592,000 seconds). Existing issued tokens retain their original expiry; ACCESS_TOKEN_TTL can override the default within 1s–30d. [Source](../../../src/main/java/com/learningenglish/account/security/AccessTokenService.java), [guide](../../../docs/AUTHENTICATION.md), [result](../../tasks/ACCESS-TOKEN-TTL-030/RESULT.md).
+
 Verified 2026-11-27 JWT-ACCESS-001: HS256 JWT access tokens contain sub/email/roles plus iss/aud/iat/exp/jti. Required external JWT_SECRET; V8 registry preserves logout/revocation. No refresh token, new dependency or migration. [Guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/JWT-ACCESS-001/RESULT.md). Earlier auth notes are historical.
 
 Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.

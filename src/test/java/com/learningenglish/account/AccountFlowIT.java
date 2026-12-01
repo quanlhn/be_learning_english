@@ -195,6 +195,26 @@ class AccountFlowIT {
     }
 
     @Test
+    void registerAndLoginIssueTokensValidForThirtyDays() throws Exception {
+        String email=email();
+        for(String endpoint:java.util.List.of("register","login")) {
+            var result=mvc.perform(post("/api/auth/"+endpoint).contentType(MediaType.APPLICATION_JSON).content(credentials(email)))
+                    .andExpect(status().is(endpoint.equals("register")?201:200)).andReturn();
+            var body=mapper.readTree(result.getResponse().getContentAsString());
+            String raw=body.path("accessToken").asText();
+            var claims=mapper.readTree(java.util.Base64.getUrlDecoder().decode(raw.split("\\.")[1]));
+            long lifetime=java.time.Duration.ofDays(30).toSeconds();
+            assertThat(body.path("expiresIn").asLong()).isEqualTo(lifetime);
+            assertThat(claims.path("exp").asLong()-claims.path("iat").asLong()).isEqualTo(lifetime);
+            var expires=java.time.Instant.parse(body.path("expiresAt").asText());
+            assertThat(expires.getEpochSecond()).isEqualTo(claims.path("exp").asLong());
+            assertThat(jdbc.queryForObject("SELECT expires_at FROM account_access_token WHERE token_hash=?",
+                    java.sql.Timestamp.class,com.learningenglish.account.security.AccessTokenService.hash(raw)).toInstant()).isEqualTo(expires);
+            mvc.perform(get("/api/accounts/me").header("Authorization","Bearer "+raw)).andExpect(status().isOk());
+        }
+    }
+
+    @Test
     void tokenIsHashedNoSessionAndCookieDoesNotAuthenticate() throws Exception {
         var result=mvc.perform(post("/api/auth/register").contentType(MediaType.APPLICATION_JSON).content(credentials(email())))
                 .andExpect(status().isCreated()).andReturn();

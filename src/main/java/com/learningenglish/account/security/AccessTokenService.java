@@ -19,8 +19,8 @@ public class AccessTokenService {
     private final Duration ttl;
     private final JwtAccessTokenCodec jwt;
     public AccessTokenService(AccessTokenRepository tokens,AccountService accounts,AuthenticationManager manager,Clock clock,
-            @Value("${app.auth.access-token-ttl:1h}") Duration ttl,JwtAccessTokenCodec jwt) {
-        if(ttl.compareTo(Duration.ofSeconds(1))<0||ttl.compareTo(Duration.ofDays(7))>0) { throw new IllegalArgumentException("Access token TTL must be between one second and 7 days."); }
+            @Value("${app.auth.access-token-ttl:30d}") Duration ttl,JwtAccessTokenCodec jwt) {
+        if(ttl.compareTo(Duration.ofSeconds(1))<0||ttl.compareTo(Duration.ofDays(30))>0) { throw new IllegalArgumentException("Access token TTL must be between one second and 30 days."); }
         this.tokens=tokens;this.accounts=accounts;this.manager=manager;this.clock=clock;this.ttl=ttl;this.jwt=jwt;
     }
     @Transactional public AuthenticationResponse register(RegistrationRequest request) {

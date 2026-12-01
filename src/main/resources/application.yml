@@ -43,7 +43,7 @@ logging:
     org.hibernate.engine.jdbc.spi.SqlExceptionHelper: "OFF"
 app:
   auth:
-    access-token-ttl: ${ACCESS_TOKEN_TTL:1h}
+    access-token-ttl: ${ACCESS_TOKEN_TTL:30d}
     jwt-secret: ${JWT_SECRET:}
   telegram:
     enabled: ${TELEGRAM_ENABLED:false}

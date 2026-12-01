@@ -1,6 +1,6 @@
 # Đăng ký, đăng nhập và sử dụng access token
 
-Cập nhật 27/11/2026. Các API riêng tư dùng `Authorization: Bearer <accessToken>`. Đăng ký/đăng nhập không cần cookie, CSRF hoặc token đầu vào. Access token là JWT ký HS256, chứa thông tin user. Chưa có refresh token.
+Cập nhật 01/12/2026. Các API riêng tư dùng `Authorization: Bearer <accessToken>`. Đăng ký/đăng nhập không cần cookie, CSRF hoặc token đầu vào. Access token là JWT ký HS256, chứa thông tin user. Chưa có refresh token.
 
 ## Nhận token
 
@@ -18,8 +18,8 @@ Response minh họa (token giả, cần lấy token thật từ lần gọi củ
   "nextStep":"SELECT_LEVEL",
   "accessToken":"REPLACE_WITH_TOKEN_FROM_RESPONSE",
   "tokenType":"Bearer",
-  "expiresIn":3600,
-  "expiresAt":"2030-01-07T14:30:00Z"
+  "expiresIn":2592000,
+  "expiresAt":"2030-02-06T13:30:00Z"
 }
 ```
 
@@ -37,7 +37,7 @@ Payload minh họa (không chứa mật khẩu hoặc password hash):
   "email": "mai@example.com",
   "roles": ["LEARNER"],
   "iat": 1894023000,
-  "exp": 1894026600,
+  "exp": 1896615000,
   "jti": "22222222-2222-4222-8222-222222222222"
 }
 ```
@@ -89,7 +89,7 @@ Frontend giữ token trong bộ nhớ khi có thể và chỉ gửi tới API đ
 
 ## Hết hạn và logout
 
-- Mặc định token sống 1 giờ. Server cấu hình `ACCESS_TOKEN_TTL`/`app.auth.access-token-ttl`, từ 1 giây đến 7 ngày; cấu hình áp dụng cho token cấp mới.
+- Mặc định token sống 30 ngày (2.592.000 giây). Server cấu hình `ACCESS_TOKEN_TTL`/`app.auth.access-token-ttl`, từ 1 giây đến 30 ngày; cấu hình áp dụng cho token cấp mới. Nếu môi trường đang đặt `ACCESS_TOKEN_TTL` ngắn hơn, đổi thành `30d` rồi khởi động lại backend. Token đã cấp giữ hạn cũ; đăng nhập lại để nhận token 30 ngày.
 - Thiếu/sai/hết hạn/đã thu hồi trả 401 AUTHENTICATION_REQUIRED và `WWW-Authenticate: Bearer`. Client xóa token và yêu cầu đăng nhập lại; không gọi refresh API.
 - POST `/api/auth/logout` kèm token hiện tại trả 204 và thu hồi token đó ngay. Token của lần đăng nhập khác vẫn còn hiệu lực. Xóa token ở client sau logout.
 - Token được lưu dạng SHA-256 hash trong DB, cùng account/expiry/revoked; raw token chỉ trả khi cấp. Token còn hạn tồn tại qua restart server nếu giữ nguyên JWT_SECRET; cookie đăng nhập cũ không còn xác thực được.
