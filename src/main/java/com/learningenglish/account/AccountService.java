@@ -47,6 +47,22 @@ public class AccountService implements UserDetailsService {
     public AccountResponse getProfile(UUID accountId) {
         return mapper.toResponse(requireAccount(accountId));
     }
+    public void requireAdmin(UUID actor) {
+        if(!requireAccount(actor).getRoles().contains(AccountRole.ADMIN)) {
+            throw new org.springframework.security.access.AccessDeniedException("Administrator access is required.");
+        }
+    }
+    public java.util.Set<AccountRole> currentRoles(UUID accountId) { return requireAccount(accountId).getRoles(); }
+    @Transactional
+    public AccountResponse createAdmin(UUID actor,RegistrationRequest request) {
+        requireAdmin(actor); return registerAdmin(request);
+    }
+    @Transactional
+    public AccountResponse registerAdmin(RegistrationRequest request) {
+        // Internal boundary for the guarded bootstrap/admin service, never exposed as public registration.
+        var created=register(request);var account=requireAccount(created.id());account.grantAdmin();repository.flush();
+        return mapper.toResponse(account);
+    }
 
     /** Keep the owner lock in the caller's transaction while changing learning state. */
     @Transactional
@@ -69,7 +85,7 @@ public class AccountService implements UserDetailsService {
                 .orElseThrow(() -> new UsernameNotFoundException("Invalid credentials."));
         // Session identity is the immutable account ID, never a client-supplied owner ID.
         return User.withUsername(account.getId().toString()).password(account.getPasswordHash())
-                .roles("LEARNER").build();
+                .roles(account.getRoles().stream().map(Enum::name).toArray(String[]::new)).build();
     }
 
     private Account requireAccount(UUID id) {

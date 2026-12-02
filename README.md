@@ -6,6 +6,10 @@ Auth cập nhật 27/11/2026: [access token](docs/AUTHENTICATION.md), không dù
 
 Java 17 · Spring Boot 3.5.16 · Maven · PostgreSQL · JPA · Flyway.
 
+Admin/content: [tạo admin, 15 mẫu câu hỏi cho 5 kỹ năng, duyệt và ghép bài học](docs/ADMIN-AUTHORING.md). API quản trị yêu cầu role ADMIN trong DB; bootstrap đầu tiên cần khóa server riêng, mặc định tắt. V12/V13 không tự tạo tài khoản admin.
+
+Shadowing 01/12/2026: [nhập bài, lưu bản thu PostgreSQL và chấm phát âm Azure tùy chọn](docs/SHADOWING.md). V11 bổ sung lưu trữ riêng theo tài khoản; giữ hoạt động SELF_RECORDING không chấm đúng/sai.
+
 [Hướng dẫn sử dụng source](docs/README.md): [chạy local](docs/LOCAL-DEVELOPMENT.md), [deploy server/Cloudflare](docs/SERVER-DEPLOYMENT.md), [mở và publish Swagger UI](docs/SWAGGER-UI.md). Trang tĩnh có sẵn tại [docs/index.html](docs/index.html), phục vụ qua HTTP theo hướng dẫn.
 
 Backend modular monolith/package-by-feature. Đã triển khai luồng 01 tài khoản/chọn cấp độ và luồng 02 chọn khu/luyện bài, chấm điểm, tiếp tục lượt học. [API tài khoản](.ai/tasks/ACCOUNT-001/API.md), [API học](.ai/tasks/LEARNING-001/API.md), [nội dung mẫu local/test](examples/README.md). Luồng 03 bổ sung lịch ôn, lịch sử nguồn, gợi ý, phiên ôn và hẹn lại; luồng 04 có phòng mời bạn, sẵn sàng, câu hỏi chung theo giờ server, xếp hạng và lỗi sai riêng. [API luồng 03/04](.ai/tasks/REVIEW-MATCH-001/API.md), [kết quả kiểm thử](.ai/tasks/REVIEW-MATCH-001/RESULT.md). Bot Telegram thuộc luồng 05; giao diện client triển khai riêng.

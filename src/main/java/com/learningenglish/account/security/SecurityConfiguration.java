@@ -50,7 +50,8 @@ public class SecurityConfiguration {
                 .exceptionHandling(e -> e.authenticationEntryPoint(problems).accessDeniedHandler(problems))
                 .authorizeHttpRequests(a -> a.dispatcherTypeMatchers(DispatcherType.ERROR).permitAll()
                         .requestMatchers(HttpMethod.GET,"/api/auth/csrf","/actuator/health","/actuator/health/**","/v3/api-docs/**","/swagger-ui/**","/swagger-ui.html").permitAll()
-                        .requestMatchers(HttpMethod.POST,"/api/auth/register","/api/auth/login").permitAll()
+                        .requestMatchers(HttpMethod.POST,"/api/auth/register","/api/auth/login","/api/auth/admin/bootstrap").permitAll()
+                        .requestMatchers("/api/admin/**").hasRole("ADMIN")
                         .anyRequest().hasRole("LEARNER")).build();
     }
 }

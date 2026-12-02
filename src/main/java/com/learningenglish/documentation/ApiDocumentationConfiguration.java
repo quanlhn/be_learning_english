@@ -19,7 +19,7 @@ public class ApiDocumentationConfiguration {
     OpenApiCustomizer completeApiDocumentation() {
         return api->{
             api.info(new Info().title("Learning English API — flows 01–05").version("1.0.0")
-                    .description("Register/login return an HS256-signed JWT access token containing sub (account UUID), email, roles=[LEARNER], iss, aud, iat, exp and jti. Send Authorization: Bearer <accessToken> on protected APIs. Payload is readable, not encrypted; never contains passwords. No cookie, CSRF or refresh token. Default expiry 30 days; logout revokes the current token. User claims are a snapshot at issuance; read /api/accounts/me for the current profile. Telegram webhook uses its separate secret header. All examples are fictional. Times are UTC unless a schedule timezone is specified. Import docs/swagger.json into Swagger Editor or Postman."));
+                    .description("Register/login return an HS256-signed JWT access token containing sub (account UUID), email, roles (LEARNER and optionally ADMIN), iss, aud, iat, exp and jti. Send Authorization: Bearer <accessToken> on protected APIs. Payload is readable, not encrypted; never contains passwords. No cookie, CSRF or refresh token. Default expiry 30 days; logout revokes the current token. User claims are a snapshot at issuance; read /api/accounts/me for the current profile. Telegram webhook uses its separate secret header. All examples are fictional. Times are UTC unless a schedule timezone is specified. Import docs/swagger.json into Swagger Editor or Postman."));
             api.servers(List.of(new io.swagger.v3.oas.models.servers.Server().url("http://127.0.0.1:8080").description("Local; configure PostgreSQL and local profile")));
             if(api.getPaths().get("/actuator/health")==null) { api.path("/actuator/health",new PathItem().get(new Operation().operationId("health").summary("Application health")
                     .security(List.of()).responses(new ApiResponses().addApiResponse("200",new ApiResponse().description("Healthy").content(new Content().addMediaType("application/json",new MediaType().schema(new ObjectSchema().addProperty("status",new StringSchema())).example(Map.of("status","UP")))))
@@ -28,10 +28,12 @@ public class ApiDocumentationConfiguration {
             api.getPaths().forEach((path,item)->item.readOperationsMap().forEach((method,operation)->{
                 if(!path.startsWith("/api/") && !path.equals("/actuator/health")) { return; }
                 boolean webhook=path.equals("/api/telegram/webhook"),unsafe=Set.of(PathItem.HttpMethod.POST,PathItem.HttpMethod.PUT,PathItem.HttpMethod.PATCH,PathItem.HttpMethod.DELETE).contains(method);
-                boolean publicRoute=Set.of("/api/auth/register","/api/auth/login","/api/auth/csrf","/actuator/health").contains(path) || webhook;
+                boolean publicRoute=Set.of("/api/auth/register","/api/auth/login","/api/auth/csrf","/api/auth/admin/bootstrap","/actuator/health").contains(path) || webhook;
                 operation.setTags(List.of(path.contains("/reference/")?"Reference (optional profile)":path.contains("/telegram/")?"05 Telegram":path.contains("/matches/")?"04 Matches":path.contains("/review/")?"03 Review":path.contains("/learning/")?"02 Learning":path.contains("/auth/")||path.contains("/accounts/")?"01 Account":"Health"));
                 if(path.contains("/reference/")) { operation.addExtension("x-required-profiles",List.of("Maven reference","Spring reference & !prod")); }
                 ApiOperationDescriptions.describe(method.name()+" "+path,operation);
+                if(path.startsWith("/api/shadowing/")) { operation.setTags(List.of("02 Shadowing")); }
+                if(path.startsWith("/api/admin/") || path.equals("/api/auth/admin/bootstrap")) { operation.setTags(List.of("Admin")); }
                 if(!publicRoute) { operation.setSecurity(List.of(new SecurityRequirement().addList("bearerAuth"))); }
                 if(publicRoute && !webhook) { operation.setSecurity(List.of()); }
                 if(webhook) { operation.setSecurity(List.of(new SecurityRequirement().addList("telegramWebhook"))); }
@@ -39,6 +41,7 @@ public class ApiDocumentationConfiguration {
                     if(parameter.getSchema()!=null) { parameter.setExample(ApiExampleValues.value(parameter.getSchema(),schemas,parameter.getName(),0)); }
                 } }
                 Map<String,Object> request=new LinkedHashMap<>();request.put("method",method.name());request.put("path",path);
+                if(path.equals("/api/auth/admin/bootstrap")) { request.put("headers",Map.of("X-Admin-Bootstrap-Secret","EXAMPLE_ONLY_SEPARATE_RANDOM_BOOTSTRAP_SECRET")); }
                 if(webhook) { request.put("headers",Map.of("X-Telegram-Bot-Api-Secret-Token","EXAMPLE_SERVER_SECRET_NEVER_COMMIT_REAL_VALUE")); }
                 else if(!publicRoute) { request.put("headers",Map.of("Authorization","Bearer "+ApiExampleValues.JWT_EXAMPLE)); }
                 if(operation.getRequestBody()!=null && operation.getRequestBody().getContent()!=null) {
@@ -90,6 +93,18 @@ public class ApiDocumentationConfiguration {
                 }
                 if(path.contains("{") || path.endsWith("/continue")||path.endsWith("/join")) { error(operation,"404",null,"Resource not found.",path,Map.of()); }
                 businessErrors(path,method,operation);
+                if(path.startsWith("/api/admin/") || path.equals("/api/auth/admin/bootstrap")) {
+                    error(operation,"403","ACCESS_DENIED","Administrator access or a valid one-time bootstrap secret is required.",path,Map.of());
+                    error(operation,"409","DRAFT_CHANGED","The draft changed or cannot be edited in its current status.",path,Map.of());
+                    error(operation,"400","INVALID_CONTENT","Complete the template, answer key and required media.",path,Map.of());
+                }
+                if(path.startsWith("/api/shadowing/")) {
+                    error(operation,"409","REQUEST_ID_REUSED","This request ID belongs to a different recording.",path,Map.of());
+                    error(operation,"410","RECORDING_EXPIRED","Recording expired or was deleted.",path,Map.of());
+                    error(operation,"413","AUDIO_TOO_LARGE","Recording exceeds the upload limit.",path,Map.of());
+                    error(operation,"429","SHADOWING_QUOTA","Daily recording or assessment limit reached.",path,Map.of());
+                    error(operation,"503","ASSESSMENT_DISABLED","Automatic assessment is not configured; recordings can still be saved.",path,Map.of());
+                }
                 operation.getResponses().addApiResponse("500",new ApiResponse().description("Unexpected server failure; no private exception detail.").content(new Content().addMediaType("application/json",new MediaType().schema(new ObjectSchema()).example(Map.of("timestamp",ApiExampleValues.AT,"status",500,"error","Internal Server Error","path",path)))));
             }));
         };

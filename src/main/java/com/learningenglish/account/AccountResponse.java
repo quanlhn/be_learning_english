@@ -5,5 +5,9 @@ import java.util.UUID;
 
 public record AccountResponse(UUID id, String email, EnglishLevel defaultLevel,
         Map<StudyArea, EnglishLevel> areaLevels, Map<StudyArea, EnglishLevel> effectiveLevels,
-        boolean levelConfigured) {
+        boolean levelConfigured, java.util.Set<AccountRole> roles) {
+    public AccountResponse(UUID id,String email,EnglishLevel defaultLevel,Map<StudyArea,EnglishLevel> areaLevels,
+            Map<StudyArea,EnglishLevel> effectiveLevels,boolean levelConfigured) {
+        this(id,email,defaultLevel,areaLevels,effectiveLevels,levelConfigured,java.util.Set.of(AccountRole.LEARNER));
+    }
 }

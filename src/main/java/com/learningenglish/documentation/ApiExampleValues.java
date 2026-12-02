@@ -96,12 +96,16 @@ final class ApiExampleValues {
     }
     static Object response(String path,Schema<?> schema,Map<String,Schema> schemas) {
         Object value=value(schema,schemas,"response",0);
+        if(path.equals("/api/admin/accounts") || path.equals("/api/auth/admin/bootstrap")) {
+            @SuppressWarnings("unchecked") Map<String,Object> account=new LinkedHashMap<>((Map<String,Object>)curated("AccountResponse"));
+            account.put("roles",List.of("ADMIN","LEARNER"));return account;
+        }
         if(path.equals("/api/telegram/schedule/pause")) {
             @SuppressWarnings("unchecked") Map<String,Object> settings=(Map<String,Object>)curated("TelegramSettings");
             @SuppressWarnings("unchecked") Map<String,Object> schedule=(Map<String,Object>)settings.get("schedule");schedule.put("enabled",false);schedule.put("nextRunAt",null);return settings;
         }
         if(path.equals("/api/auth/register")) {
-            return authExample(object("id",UUID_VALUE,"email","mai@example.com","defaultLevel",null,"areaLevels",Map.of(),"effectiveLevels",Map.of(),"levelConfigured",false),"SELECT_LEVEL");
+            return authExample(object("id",UUID_VALUE,"email","mai@example.com","defaultLevel",null,"areaLevels",Map.of(),"effectiveLevels",Map.of(),"levelConfigured",false,"roles",List.of("LEARNER")),"SELECT_LEVEL");
         }
         if(path.equals("/api/matches/rooms/{id}/start")||path.equals("/api/matches/rooms/join")||path.endsWith("/ready")) {
             @SuppressWarnings("unchecked") Map<String,Object> room=new LinkedHashMap<>((Map<String,Object>)curated("MatchRoom"));
@@ -117,7 +121,7 @@ final class ApiExampleValues {
     static Object curated(String name) {
         return switch(name) {
             case "AccountResponse" -> object("id",UUID_VALUE,"email","mai@example.com","defaultLevel","B2","areaLevels",Map.of("READING","C1"),
-                    "effectiveLevels",Map.of("VOCABULARY","B2","GRAMMAR","B2","PRONUNCIATION","B2","READING","C1","LISTENING","B2"),"levelConfigured",true);
+                    "effectiveLevels",Map.of("VOCABULARY","B2","GRAMMAR","B2","PRONUNCIATION","B2","READING","C1","LISTENING","B2"),"levelConfigured",true,"roles",List.of("LEARNER"));
             case "AuthenticationResponse" -> authExample(curated("AccountResponse"),"TODAY");
             case "LoginRequest" -> object("email","mai@example.com","password","ExamplePass123!","returnTo","TODAY");
             case "LearningOptionsResponse" -> object("learningLevels",List.of("B1","B2","C1","C2"),"studyAreas",List.of("VOCABULARY","GRAMMAR","PRONUNCIATION","READING","LISTENING"));

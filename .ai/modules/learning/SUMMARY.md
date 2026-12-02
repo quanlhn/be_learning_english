@@ -1,5 +1,9 @@
 # Learning catalog and lesson attempts
 
+2026-12-01 ADMIN-AUTHORING-001: Learning-owned AdminContentPublisher appends approved versions and publishes assembled lessons. Newly authored admin questions remain learner_visible=false until lesson publication; QuestionBank respects that lifecycle while legacy/CLI content keeps previous visibility. Choice options are shuffled at publication without changing IDs or keys. [Guide](../../../docs/ADMIN-AUTHORING.md), [module](../admin-authoring/SUMMARY.md).
+
+2026-12-01 SHADOWING-001: reviewed shadowing lessons use SELF_RECORDING with immutable audio/segment versions. `ShadowingContentAuthoringService` owns publication writes; the shadowing module reads public question ownership/version checks. Existing completion/skipping stays unscored. [Guide](../../../docs/SHADOWING.md), [module](../shadowing/SUMMARY.md).
+
 2026-11-30 VOCABULARY-GENERATION-001: public LearningContentAuthoringService validates authored drafts with existing codec/grader, requires a caller-owned write transaction and appends approved revisions during reviewed publication. Vocabulary calls this boundary instead of learning repositories/SQL. Existing learner API, owner-lock order, prompt privacy and pinned attempts/results remain compatible. [Guide](../../../docs/VOCABULARY-GENERATION.md), [RESULT](../../tasks/VOCABULARY-GENERATION-001/RESULT.md).
 
 2026-11-30 VOCABULARY-IMPORT-001: separate [vocabulary module](../vocabulary/SUMMARY.md) now owns the V9 catalog and CSV import; it does not publish/change learning questions. [Guide and question-generation proposal](../../../docs/VOCABULARY-IMPORT.md). Learning DTO/codec/grading/version behavior unchanged.

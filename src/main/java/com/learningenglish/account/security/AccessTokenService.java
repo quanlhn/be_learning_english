@@ -41,6 +41,10 @@ public class AccessTokenService {
         return jwt.verify(raw).flatMap(owner->tokens.findById(hash(raw))
                 .filter(t->t.valid(clock.instant())&&owner.equals(t.getAccountId())).map(AccessToken::getAccountId));
     }
+    public java.util.List<org.springframework.security.core.GrantedAuthority> authorities(UUID owner) {
+        return accounts.currentRoles(owner).stream().<org.springframework.security.core.GrantedAuthority>map(role->
+                new org.springframework.security.core.authority.SimpleGrantedAuthority("ROLE_"+role.name())).toList();
+    }
     @Transactional public void revoke(String raw) { if(raw!=null) { tokens.findById(hash(raw)).ifPresent(AccessToken::revoke); } }
     public static String hash(String raw) {
         try { return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(raw.getBytes(StandardCharsets.UTF_8))); }

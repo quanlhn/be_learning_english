@@ -21,7 +21,8 @@ public class QuestionBank {
         this.repository = repository; this.codec = codec; this.grader = grader;
     }
     public ReviewedQuestion get(UUID id) {
-        return reviewed(repository.findById(id).orElseThrow(QuestionCodec::unavailable));
+        var version=repository.findById(id).orElseThrow(QuestionCodec::unavailable);
+        if(!version.isLearnerVisible()) { throw QuestionCodec.unavailable(); } return reviewed(version);
     }
     public ReviewedQuestion variant(String knowledge, StudyArea area, EnglishLevel level, UUID original) {
         for (int page = 0; ; page++) {
@@ -58,6 +59,9 @@ public class QuestionBank {
         try { return java.util.Optional.of(variant(knowledge,area,level,original)); }
         catch(LearningProblem unavailable) { return java.util.Optional.empty(); }
     }
+    public java.util.Optional<ReviewedQuestion> telegramVariant(String knowledge,StudyArea area,EnglishLevel level,UUID original) {
+        return availableVariant(knowledge,area,level,original).filter(this::telegramMedia);
+    }
     public List<ReviewedQuestion> newQuestions(UUID owner, StudyArea area, EnglishLevel level, int count, java.util.Set<String> previouslySent) {
         java.util.Set<String> seen = new java.util.HashSet<>(repository.learnedKnowledge(owner));
         seen.addAll(previouslySent);
@@ -67,7 +71,7 @@ public class QuestionBank {
             for (QuestionVersion candidate:batch) {
                 if (seen.contains(candidate.getKnowledgeKey())) { continue; }
                 ReviewedQuestion q=optional(candidate);
-                if(q!=null && q.definition().type()!=QuestionType.SELF_RECORDING) {
+                if(q!=null && q.definition().type()!=QuestionType.SELF_RECORDING && telegramMedia(q)) {
                     result.add(q); seen.add(q.knowledgeKey());
                     if(result.size()==count) { return List.copyOf(result); }
                 }
@@ -91,8 +95,10 @@ public class QuestionBank {
                 value.getLevel(), codec.question(value));
     }
     private ReviewedQuestion optional(QuestionVersion value) {
+        if(!value.isLearnerVisible()) { return null; }
         try { return reviewed(value); } catch (LearningProblem problem) { return null; }
     }
+    private boolean telegramMedia(ReviewedQuestion question) { var url=question.definition().prompt().audioUrl();return url==null || !url.startsWith("/api/learning/media/"); }
     public record ReviewedQuestion(UUID id, String knowledgeKey, String knowledgeTitle, StudyArea area,
             EnglishLevel level, QuestionDefinition definition) { }
     public record Evaluation(ReviewedQuestion question, QuestionGrader.Grade grade, Feedback feedback) { }

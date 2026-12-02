@@ -27,6 +27,8 @@ public class QuestionVersion {
     private String knowledgeTitle;
     @Column(nullable = false, updatable = false)
     private boolean approved;
+    @Column(name="learner_visible",nullable=false,updatable=false)
+    private boolean learnerVisible=true;
     @Column(name = "definition_json", nullable = false, updatable = false, columnDefinition = "text")
     private String definitionJson;
 
@@ -51,5 +53,6 @@ public class QuestionVersion {
     public String getKnowledgeKey() { return knowledgeKey; }
     public String getKnowledgeTitle() { return knowledgeTitle; }
     public boolean isApproved() { return approved; }
+    public boolean isLearnerVisible() { return learnerVisible; }
     public String getDefinitionJson() { return definitionJson; }
 }

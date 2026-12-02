@@ -17,6 +17,6 @@ public class AccountMapper {
             }
         }
         return new AccountResponse(account.getId(), account.getEmail(), account.getDefaultLevel(),
-                overrides, Map.copyOf(effective), account.getDefaultLevel() != null);
+                overrides, Map.copyOf(effective), account.getDefaultLevel() != null,account.getRoles());
     }
 }

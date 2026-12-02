@@ -8,7 +8,7 @@ import org.springframework.http.ProblemDetail;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
-@RestControllerAdvice(basePackages = {"com.learningenglish.learning", "com.learningenglish.review", "com.learningenglish.match", "com.learningenglish.telegram"})
+@RestControllerAdvice(basePackages = {"com.learningenglish.learning", "com.learningenglish.review", "com.learningenglish.match", "com.learningenglish.telegram", "com.learningenglish.shadowing", "com.learningenglish.authoring"})
 @Order(Ordered.HIGHEST_PRECEDENCE)
 public class LearningExceptionHandler {
 

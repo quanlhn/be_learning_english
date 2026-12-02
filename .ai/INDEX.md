@@ -1,5 +1,9 @@
 # AI Project Index
 
+2026-12-01 ADMIN-AUTHORING-001: V12/V13 add persisted ADMIN/LEARNER roles, guarded first-admin API, admin account creation, 15 guided question templates, drafts/review/audit, audio and lesson publishing. Standard 193 tests passed. Previous shadowing work preserved; no live migration, bootstrap or deployment. [Module](modules/admin-authoring/SUMMARY.md), [guide](../docs/ADMIN-AUTHORING.md), [result](tasks/ADMIN-AUTHORING-001/RESULT.md).
+
+2026-12-01 SHADOWING-001: V11 adds segmented shadowing, private recordings in PostgreSQL bytea, retention/delete and optional durable Azure pronunciation assessment. Standard full suite 185 tests passed. No production migration/publication or live Azure evaluation performed. [Module](modules/shadowing/SUMMARY.md), [guide](../docs/SHADOWING.md), [result](tasks/SHADOWING-001/RESULT.md).
+
 2026-11-30 VOCABULARY-GENERATION-001: V10 adds operator generation runs/provenance; reusable service + CLI preview/generate/show/hash-reviewed publication. Learning owns authoring persistence through a public service. Standard 172 / reference 180 tests passed. Actual local PostgreSQL V9→V10 created 2,355 draft questions / 252 draft lessons across B1/B2/C1; no automatic publication. [Guide](../docs/VOCABULARY-GENERATION.md), [runs](tasks/VOCABULARY-GENERATION-001/GENERATED-RUNS.json), [RESULT](tasks/VOCABULARY-GENERATION-001/RESULT.md). Older counts below are historical.
 
 2026-11-30 VOCABULARY-IMPORT-001: additive V9 introduces a separate vocabulary catalog and operator-only CSV import. Standard 158 / reference 166 tests passed; actual PostgreSQL local `learning_english` V8→V9/import/replay verified (2,721 entries, 2,943 DRAFT senses). [Module](modules/vocabulary/SUMMARY.md), [guide/proposal](../docs/VOCABULARY-IMPORT.md), [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md). Existing question flows/auth unchanged; older verification notes below are historical.

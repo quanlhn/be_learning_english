@@ -107,7 +107,7 @@ class VocabularyImportIT {
         prior.update("INSERT INTO learning_question_version(id,question_key,revision,area,english_level,knowledge_key,knowledge_title,approved,definition_json) VALUES (?,'existing',1,'VOCABULARY','B2','existing','Existing',TRUE,'{}')", question);
         var upgrade = Flyway.configure().dataSource(ds).locations("classpath:db/migration").load();
         upgrade.migrate();
-        assertThat(upgrade.info().current().getVersion().toString()).isEqualTo("10");
+        assertThat(upgrade.info().current().getVersion().toString()).isEqualTo("13");
         assertThat(prior.queryForObject("SELECT definition_json FROM learning_question_version WHERE id=?", String.class, question)).isEqualTo("{}");
         assertThat(prior.queryForObject("SELECT COUNT(*) FROM vocabulary_entry", Integer.class)).isZero();
         assertThat(upgrade.validateWithResult().validationSuccessful).isTrue();

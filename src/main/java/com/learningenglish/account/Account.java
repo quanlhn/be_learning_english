@@ -31,6 +31,12 @@ public class Account {
     @Column(name = "password_hash", nullable = false, length = 255)
     private String passwordHash;
 
+    @ElementCollection(fetch=jakarta.persistence.FetchType.EAGER)
+    @CollectionTable(name="account_role",joinColumns=@JoinColumn(name="account_id"))
+    @Enumerated(EnumType.STRING)
+    @Column(name="role",nullable=false,length=20)
+    private java.util.Set<AccountRole> roles=java.util.EnumSet.of(AccountRole.LEARNER);
+
     @Enumerated(EnumType.STRING)
     @Column(name = "default_level", length = 2)
     private EnglishLevel defaultLevel;
@@ -69,6 +75,8 @@ public class Account {
     public UUID getId() {
         return id;
     }
+    public java.util.Set<AccountRole> getRoles() { return java.util.Set.copyOf(roles); }
+    void grantAdmin() { roles.add(AccountRole.LEARNER); roles.add(AccountRole.ADMIN); }
 
     public String getEmail() {
         return email;

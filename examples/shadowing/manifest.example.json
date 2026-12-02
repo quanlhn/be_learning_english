@@ -1,0 +1,15 @@
+{
+  "lessonId": "718f080a-8dfb-41db-af73-e82ff1a02ee6",
+  "title": "Shadowing: A friendly greeting",
+  "objective": "Practice sentence stress and short connected phrases.",
+  "level": "B1",
+  "topicKey": "daily-life",
+  "topicTitle": "Daily life",
+  "locale": "en-US",
+  "audioFile": "greeting.wav",
+  "sourceCredit": "REPLACE with actual speaker, source and permission/license",
+  "segments": [
+    {"startMs": 0, "endMs": 3000, "text": "Good morning. How are you today?", "focusNote": "Nhấn morning và today; nối các từ tự nhiên."},
+    {"startMs": 3000, "endMs": 6000, "text": "I'm doing well. Thank you for asking.", "focusNote": "Chú ý nhịp câu và âm cuối."}
+  ]
+}

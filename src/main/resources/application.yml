@@ -16,6 +16,10 @@ spring:
   mvc:
     problemdetails:
       enabled: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
 server:
   address: ${SERVER_ADDRESS:127.0.0.1}
   port: ${SERVER_PORT:8080}
@@ -42,7 +46,15 @@ logging:
     org.hibernate.orm.jdbc.bind: "OFF"
     org.hibernate.engine.jdbc.spi.SqlExceptionHelper: "OFF"
 app:
+  shadowing:
+    retention-days: ${SHADOWING_RETENTION_DAYS:7}
+    ffmpeg: ${SHADOWING_FFMPEG:}
+    assessment-enabled: ${SHADOWING_ASSESSMENT_ENABLED:false}
+    azure-region: ${AZURE_SPEECH_REGION:}
+    azure-key: ${AZURE_SPEECH_KEY:}
+    prosody: ${SHADOWING_PROSODY:false}
   auth:
+    admin-bootstrap-secret: ${ADMIN_BOOTSTRAP_SECRET:}
     access-token-ttl: ${ACCESS_TOKEN_TTL:30d}
     jwt-secret: ${JWT_SECRET:}
   telegram:

@@ -105,7 +105,7 @@ public class TelegramService {
         boolean unavailable=false;
             if(request.purpose()==TelegramDtos.Purpose.REVIEW) {
                 for(var item:review.dueItems(owner,request.area(),request.level(),request.questionCount())) {
-                    var variant=bank.availableVariant(item.knowledgeKey(),item.area(),item.level(),item.versionId());
+                    var variant=bank.telegramVariant(item.knowledgeKey(),item.area(),item.level(),item.versionId());
                     if(variant.isEmpty()) { unavailable=true;break; }
                     var q=variant.get();selected.add(q);
                     assigned.add(new TelegramDtos.Assigned(q.id(),q.knowledgeKey(),item.id(),item.lessonId()));

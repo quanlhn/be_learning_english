@@ -15,7 +15,7 @@ public class AccessTokenFilter extends OncePerRequestFilter {
     public AccessTokenFilter(AccessTokenService tokens,SecurityProblemHandler problems) { this.tokens=tokens;this.problems=problems; }
     @Override protected boolean shouldNotFilter(HttpServletRequest request) {
         String path=request.getRequestURI().substring(request.getContextPath().length());
-        return "POST".equals(request.getMethod()) && (path.equals("/api/auth/register")||path.equals("/api/auth/login"));
+        return "POST".equals(request.getMethod()) && (path.equals("/api/auth/register")||path.equals("/api/auth/login")||path.equals("/api/auth/admin/bootstrap"));
     }
     @Override protected void doFilterInternal(HttpServletRequest request,HttpServletResponse response,FilterChain chain) throws ServletException,IOException {
         String header=request.getHeader("Authorization");
@@ -26,7 +26,7 @@ public class AccessTokenFilter extends OncePerRequestFilter {
                 problems.commence(request,response,new BadCredentialsException("Invalid access token."));return;
             }
             var context=SecurityContextHolder.createEmptyContext();
-            context.setAuthentication(UsernamePasswordAuthenticationToken.authenticated(owner.get().toString(),null,List.of(new SimpleGrantedAuthority("ROLE_LEARNER"))));
+            context.setAuthentication(UsernamePasswordAuthenticationToken.authenticated(owner.get().toString(),null,tokens.authorities(owner.get())));
             SecurityContextHolder.setContext(context);
         }
         chain.doFilter(request,response);

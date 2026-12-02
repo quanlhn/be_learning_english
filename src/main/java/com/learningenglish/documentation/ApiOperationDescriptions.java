@@ -7,7 +7,7 @@ final class ApiOperationDescriptions {
     private ApiOperationDescriptions() { }
     private static final Map<String,String> PURPOSES=Map.ofEntries(
         Map.entry("POST /api/auth/register","Đăng ký tài khoản mới|Tạo tài khoản bằng email/mật khẩu, chuẩn hóa email và trả accessToken dạng JWT ký HS256 chứa sub (UUID), email, roles cùng iss/aud/iat/exp/jti để gọi ngay các API riêng tư. nextStep=SELECT_LEVEL; tiếp theo lưu cấp độ mặc định. Không cần token đầu vào. Email trùng trả 409. Không có refresh token."),
-        Map.entry("POST /api/auth/login","Đăng nhập và cấp access token|Xác thực email/mật khẩu và cấp một JWT ký HS256 mới độc lập, chứa sub (UUID), email, roles=[LEARNER], iss/aud/iat/exp/jti. Trả account, nextStep, tokenType, expiresIn (giây), expiresAt UTC. Thông tin user trong JWT là snapshot lúc cấp; hồ sơ hiện tại lấy qua accounts/me. Chưa chọn cấp độ thì SELECT_LEVEL; đã chọn thì TODAY hoặc returnTo hợp lệ. Sai thông tin trả 401. Token cũ không tự bị thu hồi bởi lần login mới."),
+        Map.entry("POST /api/auth/login","Đăng nhập và cấp access token|Xác thực email/mật khẩu và cấp một JWT ký HS256 mới độc lập, chứa sub (UUID), email, roles (LEARNER and optionally ADMIN), iss/aud/iat/exp/jti. Trả account, nextStep, tokenType, expiresIn (giây), expiresAt UTC. Thông tin user trong JWT là snapshot lúc cấp; hồ sơ hiện tại lấy qua accounts/me. Chưa chọn cấp độ thì SELECT_LEVEL; đã chọn thì TODAY hoặc returnTo hợp lệ. Sai thông tin trả 401. Token cũ không tự bị thu hồi bởi lần login mới."),
         Map.entry("POST /api/auth/logout","Thu hồi access token hiện tại|Gửi Bearer token đang dùng để thu hồi chính token đó; thành công trả 204 không có body. Các token đăng nhập khác vẫn còn hiệu lực. Token đã thu hồi/hết hạn trả 401 khi dùng tiếp; client xóa token tại máy mình."),
         Map.entry("GET /api/auth/csrf","Endpoint tương thích cũ, không cần gọi|Đã deprecated sau khi chuyển sang Authorization Bearer. Trả token=not-required, không tạo session/cookie và không cấp access token. Client mới bỏ qua endpoint này; đăng nhập/đăng ký trực tiếp."),
         Map.entry("GET /api/accounts/me","Xem hồ sơ tài khoản đang đăng nhập|Đọc account từ UUID trong access token; trả email, cấp độ mặc định, overrides và effectiveLevels. Không trả password/hash và không nhận accountId của người khác."),
@@ -53,6 +53,15 @@ final class ApiOperationDescriptions {
         Map.entry("GET /actuator/health","Kiểm tra trạng thái ứng dụng|Endpoint công khai phục vụ probe, trả status UP khi khỏe; không lộ chi tiết thành phần. Không xác nhận có giáo trình hay Telegram đã gửi thành công.")
     );
     static void describe(String key,io.swagger.v3.oas.models.Operation operation) {
+        if(key.contains("/api/admin/") || key.endsWith("/api/auth/admin/bootstrap") || key.contains("/api/learning/media/")) {
+            operation.setSummary(key.endsWith("bootstrap")?"Khởi tạo admin đầu tiên":key.contains("/learning/media/")?"Audio nội dung đã xuất bản":"Quản trị nội dung: "+key.substring(0,key.indexOf(' ')));
+            operation.setDescription("Các thao tác quản trị yêu cầu role ADMIN hiện tại trong database, xác thực Authorization Bearer. Tạo tài khoản admin chỉ dành cho admin; bootstrap admin đầu tiên cần X-Admin-Bootstrap-Secret riêng trên server và chỉ chạy khi chưa có admin. Câu hỏi dùng mẫu theo kỹ năng, lưu nháp, xem trước, gửi duyệt, duyệt hoặc từ chối với version chống ghi đè. Duyệt tạo phiên bản mới bất biến; bài học chỉ xuất hiện khi ghép câu đã duyệt và xuất bản. Audio chưa xuất bản chỉ admin đọc được; learner chỉ đọc audio đã có trong bài xuất bản. Request dùng version mới nhất, lỗi DRAFT_CHANGED yêu cầu tải lại.");return;
+        }
+        if(key.contains("/api/shadowing/")) {
+            operation.setSummary("Shadowing: "+key.substring(0,key.indexOf(' ')));
+            operation.setDescription("Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.");
+            return;
+        }
         String value=PURPOSES.get(key);
         if(value==null) { throw new IllegalStateException("Missing API description for "+key); }
         var parts=value.split("\\|",2);operation.setSummary(parts[0]);

@@ -60,7 +60,7 @@ $env:JWT_SECRET = [Convert]::ToBase64String($jwtKeyBytes)
 
 Giữ khóa trong secret manager hoặc file env có quyền đọc giới hạn; khi mở terminal mới cần nạp lại cùng khóa để giữ hiệu lực token. Thay khóa sẽ vô hiệu hóa mọi JWT đã cấp. Linux có thể tạo bằng `openssl rand -base64 32`, lưu trực tiếp vào file env riêng thay vì ghi khóa vào source. Không commit khóa hoặc dùng khóa test cho môi trường thật.
 
-JWT tuân theo profile cố định của ứng dụng: HS256, issuer/audience cố định, role LEARNER và đúng các claim trên; server không chấp nhận `alg=none`, thuật toán khác hoặc key do client chỉ định. Tham chiếu: [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519), [RFC 8725](https://www.rfc-editor.org/rfc/rfc8725).
+JWT tuân theo profile cố định của ứng dụng: HS256, issuer/audience cố định, roles là `["LEARNER"]` hoặc `["ADMIN","LEARNER"]` và đúng các claim trên; server không chấp nhận `alg=none`, thuật toán khác hoặc key do client chỉ định. Quyền mỗi request được lấy lại từ `account_role` trong DB, còn roles trong JWT là snapshot lúc cấp. Tài khoản public chỉ có LEARNER. Xem [tạo admin và API quản trị](ADMIN-AUTHORING.md). Tham chiếu: [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519), [RFC 8725](https://www.rfc-editor.org/rfc/rfc8725).
 
 ## Gọi API tiếp theo
 

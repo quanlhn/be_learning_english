@@ -1,0 +1,9 @@
+# Admin accounts and authoring — 2026-12-01
+
+ADMIN-AUTHORING-001 adds role-protected content workflows for all five skills and 15 templates. V12 persists account_role and a serialized first-admin guard. Public registration remains LEARNER; optional first-admin bootstrap needs a separate >=32-character secret (default disabled), then admin-only account creation. JWT accepts LEARNER or ADMIN+LEARNER snapshots; AccessTokenFilter obtains current DB roles for authorization. No default admin/account promotion endpoint.
+
+V13 owns authoring families/drafts/events/media metadata/lesson drafts and adds learner_visible to immutable question versions. Drafts may be incomplete; submit/approve validate full codec, grading, media and per-skill rules. Owner locks precede draft/family writes; versions prevent stale updates; approval appends immutable Learning-owned versions. Content becomes learner-visible only on lesson publication. Existing CLI/legacy content defaults visible and is not automatically imported or approved.
+
+Sources: `account/AdminAccount*`, `authoring/*`, `learning/AdminContentPublisher`, `vocabulary/VocabularyLookupService`, `shadowing/ShadowingMediaAuthoringService`. Vocabulary lookup supports escaped literal wildcard search and deterministic same-POS alternative suggestions. Shared model audio uses PostgreSQL bytea, admin-only before publication, authenticated learner media afterwards. QuestionBank excludes unpublished authored versions; Telegram skips private audio it cannot fetch instead of sending broken questions.
+
+Verification: full standard suite 193 tests (77 unit + 116 integration), zero failures/errors/skips; focused reference/OpenAPI/JWT checks passed. H2 PostgreSQL mode only, no live DB/bootstrap/deployment. [Guide](../../../docs/ADMIN-AUTHORING.md), [task](../../tasks/ADMIN-AUTHORING-001/RESULT.md).

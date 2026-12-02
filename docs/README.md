@@ -8,6 +8,8 @@ Cập nhật 27/11/2026. Đây là backend Spring Boot cho 5 luồng: tài kho�
 
 | Bạn cần | Hướng dẫn |
 |---|---|
+| Tạo admin, tạo/duyệt câu hỏi và xuất bản bài học qua giao diện | [Admin & biên soạn nội dung](ADMIN-AUTHORING.md) |
+| Luyện shadowing, lưu bản thu PostgreSQL, nhập bài và bật chấm Azure | [Shadowing](SHADOWING.md) |
 | Chạy backend và database trên máy cá nhân | [Chạy local](LOCAL-DEVELOPMENT.md) |
 | Tìm nguồn từ điển Anh–Việt, dịch và nhập bài từ vựng vào database | [Dữ liệu từ vựng](VOCABULARY-DATA.md) |
 | Xem schema kho từ vựng mới, nhập CSV và cách sinh câu hỏi | [Nhập kho từ vựng](VOCABULARY-IMPORT.md) |
