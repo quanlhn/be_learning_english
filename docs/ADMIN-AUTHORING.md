@@ -45,6 +45,18 @@ Gợi ý từ/đáp án là dữ liệu có sẵn, không phải AI sinh câu ho
 
 ## Nháp, duyệt và phiên bản
 
+### Duyệt hàng loạt bằng một lệnh
+
+Operator có thể dùng `scripts/approve_draft_questions.py` (Python 3, không cài thư viện). Trên Ubuntu đã copy script vào home:
+
+```bash
+python3 ~/approve_draft_questions.py --email admin@quanlhn.com
+```
+
+Script hỏi mật khẩu admin trực tiếp, đăng nhập BE mặc định `http://127.0.0.1:8080`, chụp đủ các trang DRAFT trước khi thay đổi trạng thái, rồi gọi API submit → approve với version hiện tại cho từng câu. Phạm vi là **mọi bản nháp quản trị, mọi cấp độ/kỹ năng**, không giới hạn bộ 800. Không sửa SQL trực tiếp, không tự xuất bản lesson. Token chỉ giữ trong RAM và thu hồi khi kết thúc; không dùng token dán vào command/history.
+
+Thêm `--check` để chỉ đếm, hoặc `--include-pending` để duyệt cả PENDING_REVIEW còn lại sau một lần chạy gián đoạn. Mỗi câu có transaction riêng: nếu lỗi/409, script dừng, các câu đã duyệt vẫn được giữ; xử lý lỗi rồi chạy lại. Chỉ dùng HTTP trên loopback; server từ xa cần `--base-url https://learning.quanlhn.com`. Công cụ duyệt các bản nháp quản trị V13, không chuyển các draft cũ trong pipeline CLI từ vựng thành bản nháp quản trị.
+
 Luồng: `DRAFT → PENDING_REVIEW → APPROVED` hoặc `REJECTED → DRAFT → PENDING_REVIEW`. Nháp chưa hoàn chỉnh chỉ admin đọc; submit/approve luôn kiểm tra template/kỹ năng, options/đáp án, codec, audio, transcript và đoạn shadowing trên BE. Client không thể bỏ qua kiểm tra bằng cách tự gọi API.
 
 Mỗi lần ghi/duyệt dùng `version`. Admin khác sửa trước thì request cũ trả 409 `DRAFT_CHANGED`; không ghi đè. Gửi lại submit/approve cùng version đã áp dụng có thể trả kết quả hiện tại, không tạo thêm phiên bản học. Audit ghi ai tạo/sửa/gửi/duyệt/từ chối, thời điểm, version và nhận xét.

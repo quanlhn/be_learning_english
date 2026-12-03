@@ -1,5 +1,7 @@
 # AI Project Index
 
+2026-12-02 QUESTION-PACK-800: authored 800 B2/C1 questions (80 per skill/level), CSV/JSON, 180 synthetic audio assets, transactional SQL/Ubuntu package. Backend pack validation passed; local PostgreSQL backed up and migrated V10→V13. User explicitly approved first Windows admin creation; bootstrap succeeded, 800 DRAFT + 180 audio imported and replay verified without duplication. Ubuntu transfer remains user-run via password SSH; no VM import claimed. [Pack](../data/question-pack-b2-c1-800/README.md), [result](tasks/QUESTION-PACK-800/RESULT.md).
+
 2026-12-01 ADMIN-AUTHORING-001: V12/V13 add persisted ADMIN/LEARNER roles, guarded first-admin API, admin account creation, 15 guided question templates, drafts/review/audit, audio and lesson publishing. Standard 193 tests passed. Previous shadowing work preserved; no live migration, bootstrap or deployment. [Module](modules/admin-authoring/SUMMARY.md), [guide](../docs/ADMIN-AUTHORING.md), [result](tasks/ADMIN-AUTHORING-001/RESULT.md).
 
 2026-12-01 SHADOWING-001: V11 adds segmented shadowing, private recordings in PostgreSQL bytea, retention/delete and optional durable Azure pronunciation assessment. Standard full suite 185 tests passed. No production migration/publication or live Azure evaluation performed. [Module](modules/shadowing/SUMMARY.md), [guide](../docs/SHADOWING.md), [result](tasks/SHADOWING-001/RESULT.md).

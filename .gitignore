@@ -10,3 +10,4 @@
 /.vscode/*.local.json
 __pycache__/
 *.pyc
+*.wav

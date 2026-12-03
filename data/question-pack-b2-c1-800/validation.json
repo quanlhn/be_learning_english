@@ -1,0 +1,13 @@
+{
+  "pack": "question-pack-b2-c1-800-v1",
+  "questions": 800,
+  "audio_files": 180,
+  "status": "DRAFT",
+  "audio_bytes": 43863000,
+  "files": {
+    "questions.csv": "da48e6f76b82a86604b5ab7e6f03c1551190aaa7fdee787796ea1aa51375fe97",
+    "questions.json": "4118cc8188eb3b5b4facd77957f1cb5ac72c908d7ec175350ce8ba548ce8328c",
+    "audio-manifest.json": "b000d1e0caaceac849ed57bf6b7fb387d0a32b7de5f5ca9cb82bd8851907c0e0",
+    "import.sql": "6c20094898e4604b598001c1eac52ddc83b8baf94ecc8c7ff5aaf6890a0eaa2f"
+  }
+}

@@ -1,0 +1,161 @@
+# level|word|primary stressed syllable (en-US)|meaning|context
+B2|accommodation|4|a place provided for someone to stay|The university arranged temporary accommodation for visiting students.
+B2|achievement|2|something successfully completed through effort|Finishing the marathon was her greatest achievement.
+B2|adaptation|3|a change made to suit new conditions|The adaptation of the building improved access for wheelchair users.
+B2|advertisement|3|a public message promoting a product or service|The online advertisement attracted hundreds of new customers.
+B2|affordable|2|reasonably priced for the people who need it|The council promised more affordable housing for young families.
+B2|alternative|2|another available possibility|Cycling is a practical alternative to driving short distances.
+B2|ambitious|2|having a strong desire to succeed|The ambitious engineer hoped to lead her own research team.
+B2|analysis|2|a detailed examination of information|Their analysis revealed a steady rise in energy costs.
+B2|application|3|a formal request to be considered for something|Please submit your application before Friday.
+B2|assessment|2|a judgement about quality or ability|The final assessment includes a presentation and a written report.
+B2|awareness|2|knowledge or understanding that something exists|The campaign raised awareness of food waste.
+B2|behaviour|2|the way a person or animal acts|The study examined consumer behaviour during a financial crisis.
+B2|beneficial|3|having a useful or positive effect|Regular exercise is beneficial to mental health.
+B2|capacity|2|the maximum amount something can hold or produce|The factory is operating at full capacity.
+B2|celebration|3|an occasion marking a happy event|The village organised a celebration of its history.
+B2|collaboration|4|the process of working together on a shared task|The discovery resulted from collaboration between two universities.
+B2|commitment|2|a firm promise or willingness to give time and effort|Her commitment to the project never weakened.
+B2|community|2|people connected by location or shared interests|The local community helped restore the damaged library.
+B2|comparison|2|an examination of similarities and differences|The report offers a comparison of public transport systems.
+B2|competitive|2|able or eager to compete successfully|Small businesses must remain competitive in a changing market.
+B2|concentration|3|the ability to give full attention to something|Noise from the street interrupted his concentration.
+B2|conclusion|2|a judgement reached after considering evidence|The researchers reached a different conclusion after further tests.
+B2|confidence|1|a feeling of trust in one's ability or in something|Presenting to small groups helped build her confidence.
+B2|consideration|4|careful thought given before making a decision|The proposal deserves serious consideration.
+B2|construction|2|the work of building something|Construction of the new bridge will begin next spring.
+B2|contribution|3|something given to help a shared activity succeed|Her contribution to the discussion changed our approach.
+B2|convenient|2|suitable and easy to use in a particular situation|The new station provides a convenient link to the airport.
+B2|cooperation|4|the act of working with others towards a common aim|International cooperation is needed to protect the oceans.
+B2|creativity|3|the ability to produce original ideas|The course encourages creativity rather than memorisation.
+B2|criticism|1|an expression of disapproval or an assessment of faults|The policy attracted criticism from local businesses.
+B2|curiosity|3|a strong desire to learn or know more|Her curiosity led her to investigate the unusual results.
+B2|decision|2|a choice made after considering possibilities|The committee postponed its decision until Monday.
+B2|delivery|2|the act of taking goods to their destination|Free delivery is available for orders over fifty dollars.
+B2|demonstration|3|an event or explanation showing how something works|The trainer gave a demonstration of the new software.
+B2|development|2|the process of growing or becoming more advanced|Tourism has supported the development of the coastal region.
+B2|disadvantage|3|a condition that makes success more difficult|Limited internet access is a disadvantage for remote learners.
+B2|distribution|3|the process of supplying things to different places|Flooding delayed the distribution of medical supplies.
+B2|diversity|2|the presence of many different kinds of people or things|The festival celebrates the cultural diversity of the city.
+B2|efficiency|2|the ability to avoid wasting time or resources|Better insulation improves the energy efficiency of a home.
+B2|employment|2|paid work or the state of having a job|The new hospital will create employment in the area.
+B2|encouragement|2|support that gives someone confidence to continue|A little encouragement helped him complete the course.
+B2|environmental|4|relating to the natural world and its protection|The project must meet strict environmental standards.
+B2|equipment|2|the tools needed for a particular activity|Protective equipment is essential in the laboratory.
+B2|evaluation|4|a judgement of the value or effectiveness of something|An independent evaluation found that the scheme reduced waste.
+B2|evidence|1|information that supports a belief or claim|There is little evidence to support the accusation.
+B2|expectation|3|a belief about what is likely to happen|The service failed to meet customer expectations.
+B2|experience|2|knowledge gained by doing or living through something|Practical experience is valuable when applying for this role.
+B2|explanation|3|a statement that makes something easier to understand|The guide offered a clear explanation of the safety rules.
+B2|flexibility|3|the ability to change or adapt easily|Working from home offers greater flexibility.
+B2|generation|3|people born and living at roughly the same time|The next generation will face new environmental challenges.
+B2|imagination|4|the ability to form new ideas or mental pictures|The story captured the children's imagination.
+B2|improvement|2|a change that makes something better|There has been a significant improvement in water quality.
+B2|independent|3|able to act without being controlled by others|The newspaper remains independent of political parties.
+B2|individual|3|a single person considered separately from a group|Each individual is responsible for checking their own booking.
+B2|innovation|3|a new idea or method that is put into use|The award recognises innovation in sustainable design.
+B2|investigation|4|a careful search for facts about an event or problem|The investigation identified the cause of the equipment failure.
+B2|limitation|3|a restriction on what can be done or achieved|The main limitation of the survey is its small sample.
+B2|maintenance|1|work that keeps something in good condition|Regular maintenance prevents expensive repairs.
+B2|motivation|3|the reason or desire that makes someone act|Clear goals can increase students' motivation.
+B2|negotiation|4|a discussion intended to reach an agreement|The contract was signed after months of negotiation.
+B2|observation|3|the act of watching carefully to gather information|The study was based on direct observation of animal behaviour.
+B2|opportunity|3|a favourable chance to do something|The placement offers an opportunity to gain practical skills.
+B2|participation|4|the act of taking part in an activity|The organisers encouraged participation from all age groups.
+B2|performance|2|how well someone or something carries out a task|The update improved the performance of the application.
+B2|possibility|3|something that may happen or be true|There is a possibility that the flight will be delayed.
+B2|preparation|3|work done in advance to get ready|Careful preparation made the interview less stressful.
+B2|priority|2|something regarded as more important than other things|Improving road safety is the council's main priority.
+B2|qualification|4|an official award showing completion of training|A teaching qualification is required for the position.
+B2|recovery|2|the process of returning to normal after difficulty|The region's economic recovery has been slower than expected.
+B2|reduction|2|a decrease in size or amount|The scheme achieved a reduction in household energy use.
+B2|reliable|2|able to be trusted to work or behave consistently|We need reliable information before making a decision.
+B2|requirement|2|something that is necessary or officially demanded|Previous experience is not a requirement for this course.
+B2|responsibility|4|a duty to deal with something or be accountable for it|Managing the budget is her responsibility.
+B2|satisfaction|3|a feeling of pleasure when needs or expectations are met|Customer satisfaction increased after the service was redesigned.
+B2|significant|2|important or large enough to deserve attention|The study found a significant difference between the two groups.
+B2|solution|2|an answer to a problem|The engineers developed a low-cost solution to the leak.
+B2|sustainable|2|able to continue without exhausting resources or causing lasting harm|The company is moving towards sustainable production methods.
+B2|traditional|2|following customs passed down over time|The market sells traditional crafts made by local families.
+B2|transportation|3|the movement of people or goods between places|Better transportation links could support rural businesses.
+B2|volunteer|3|a person who offers to work without being paid|A volunteer showed the visitors around the museum.
+C1|accountability|4|the duty to explain decisions and accept responsibility for them|Independent audits are intended to strengthen public accountability.
+C1|accumulation|4|a gradual increase as more things are collected|The accumulation of small errors eventually distorted the forecast.
+C1|adaptability|4|the ability to adjust effectively to unfamiliar conditions|In a volatile industry, adaptability can matter more than detailed forecasts.
+C1|adequacy|1|the state of being sufficient for a particular purpose|The review questioned the adequacy of existing safety measures.
+C1|ambiguity|3|the possibility of more than one reasonable interpretation|Ambiguity in the contract led to a lengthy dispute.
+C1|analogy|2|a comparison used to explain a shared underlying relationship|The lecturer used an analogy to clarify an unfamiliar concept.
+C1|anticipation|4|the act of expecting or preparing for a future event|The supplier increased stocks in anticipation of higher demand.
+C1|applicability|4|the extent to which something is relevant or usable in a situation|The researcher questioned the applicability of the model outside large cities.
+C1|arbitrary|1|based on personal choice rather than a consistent principle|An arbitrary deadline may discourage careful investigation.
+C1|articulation|4|the clear expression of an idea in words|The proposal lacked a convincing articulation of its long-term purpose.
+C1|assertion|2|a confident statement presented as true without necessarily proving it|The article repeats the assertion without offering independent evidence.
+C1|autonomy|2|the freedom to make decisions without external control|The agreement gives regional offices greater autonomy.
+C1|coherence|2|the quality of forming a logical and connected whole|The revised chapters improved the coherence of the argument.
+C1|collateral|2|property offered as security for a loan|The bank required additional collateral before approving the loan.
+C1|compelling|2|so persuasive or interesting that it demands attention|The findings provide compelling reasons to reconsider the policy.
+C1|compliance|2|the act of following a rule or official requirement|The audit examined compliance with data-protection rules.
+C1|comprehensive|3|covering all or nearly all relevant aspects|The inquiry called for a comprehensive review of procurement practices.
+C1|conceivable|2|possible to imagine or believe|It is conceivable that the apparent trend reflects a sampling error.
+C1|concession|2|something accepted or given up in order to reach agreement|The union secured an important concession on working hours.
+C1|conditional|2|dependent on a particular requirement being met|The funding offer is conditional on independent ethical approval.
+C1|consolidation|4|the process of combining separate elements into a stronger whole|The consolidation of several databases reduced duplicate records.
+C1|constraint|2|a restriction that limits what is possible|A lack of skilled staff remains a serious constraint on expansion.
+C1|contentious|2|likely to cause disagreement or argument|The proposed boundary changes remain highly contentious.
+C1|contingency|2|a possible future event that requires preparation|The team reserved funds for an unexpected contingency.
+C1|contradiction|3|a situation in which two statements cannot both be true|There is a contradiction between the published policy and actual practice.
+C1|convergence|2|the process of becoming more similar or moving towards one point|The data suggest a convergence of attitudes across age groups.
+C1|credibility|3|the quality of being believable or worthy of trust|Undisclosed conflicts of interest damaged the report's credibility.
+C1|cumulative|1|increasing through successive additions over time|The cumulative effect of minor delays was substantial.
+C1|deliberation|4|careful discussion before a decision is made|After lengthy deliberation, the panel rejected the proposal.
+C1|detrimental|3|causing damage or a harmful effect|Persistent uncertainty can be detrimental to long-term investment.
+C1|discrepancy|2|an unexpected difference between things that should agree|The accountant discovered a discrepancy between the two records.
+C1|discretion|2|freedom to decide what should be done in a particular case|Managers retain discretion over exceptional requests.
+C1|dissemination|4|the act of spreading information widely|Open access can accelerate the dissemination of research findings.
+C1|distinction|2|a meaningful difference between two things|The judgement draws a distinction between criticism and harassment.
+C1|elaboration|4|the addition of detail to explain or develop an idea|The brief outline requires further elaboration before implementation.
+C1|eligibility|4|the state of meeting the conditions needed to qualify|Residency determines eligibility for the scholarship.
+C1|empirical|2|based on observation or experiment rather than theory alone|The claim remains plausible but lacks empirical support.
+C1|endorsement|2|an expression of public approval or support|The statement should not be interpreted as an endorsement of the product.
+C1|equilibrium|3|a state in which opposing forces or influences are balanced|The ecosystem may settle into a new equilibrium after the disturbance.
+C1|exacerbate|2|to make an existing problem more severe|Abrupt spending cuts could exacerbate regional inequality.
+C1|feasibility|3|the extent to which a plan can realistically be carried out|The pilot study will assess the feasibility of nationwide implementation.
+C1|fluctuation|3|an irregular rise and fall in an amount or level|Seasonal fluctuation makes monthly comparisons misleading.
+C1|formulation|3|the development or precise expression of a plan or idea|Public consultation informed the formulation of the new strategy.
+C1|fragmentation|3|the division of something into separate and poorly connected parts|Institutional fragmentation has complicated the response.
+C1|hierarchical|3|organised into ranks with different levels of authority|A rigidly hierarchical structure can delay urgent decisions.
+C1|hypothetical|3|based on an imagined situation rather than an established fact|The scenario is hypothetical and should not be treated as a prediction.
+C1|impartiality|4|the quality of judging without favouring either side|The selection process must preserve both fairness and impartiality.
+C1|implementation|4|the process of putting a decision or plan into effect|The strategy failed during implementation rather than initial design.
+C1|implication|3|a possible consequence or an indirectly suggested meaning|The ethical implications extend beyond the immediate experiment.
+C1|inadvertent|3|unintentional rather than deliberately planned|An inadvertent disclosure exposed confidential information.
+C1|incentive|2|something that encourages a person to act|The pricing scheme creates an incentive to reduce peak-time demand.
+C1|inconclusive|3|not leading to a definite judgement or result|The initial tests were inconclusive, so further evidence was requested.
+C1|incremental|3|happening through a series of small changes|An incremental approach may reduce the risks of reform.
+C1|infrastructure|1|the basic systems and facilities that support an activity or society|Digital infrastructure is essential to the regional development plan.
+C1|inherent|2|existing as a natural or essential part of something|Every forecasting model has inherent limitations.
+C1|insufficient|3|not enough for a particular purpose|The evidence was insufficient to establish a causal relationship.
+C1|intermediary|3|a person or organisation acting between other parties|An independent intermediary helped resolve the dispute.
+C1|intervention|3|deliberate action intended to influence an outcome|Early intervention may prevent a temporary setback from becoming permanent.
+C1|justification|4|a reason that shows an action or belief to be reasonable|The committee requested a clearer justification for the additional expense.
+C1|legitimacy|2|the quality of being accepted as lawful or properly justified|Public participation can strengthen the legitimacy of difficult decisions.
+C1|methodology|3|a system of methods used in a particular field of study|The paper explains its methodology in enough detail to permit replication.
+C1|mitigation|3|action that reduces the severity of harm or risk|Flood mitigation requires both engineering and changes in land use.
+C1|negligible|1|so small that it can reasonably be ignored|The difference was statistically detectable but practically negligible.
+C1|objectivity|3|the quality of assessing something without personal bias|Transparent criteria support objectivity in recruitment.
+C1|plausibility|3|the quality of seeming reasonable or possibly true|The account has surface plausibility but conflicts with the records.
+C1|precedent|1|an earlier decision that serves as a guide for later cases|The ruling may establish a precedent for similar disputes.
+C1|preliminary|2|happening before a fuller or more important stage|The preliminary findings should be interpreted cautiously.
+C1|presumption|2|a belief accepted as true until evidence shows otherwise|The argument rests on a presumption that demand will remain stable.
+C1|proportionality|4|a reasonable balance between an action and its intended purpose|The court considered the proportionality of the restrictions.
+C1|reciprocity|3|a relationship involving mutual exchange or comparable treatment|The agreement depends on reciprocity between participating institutions.
+C1|reconciliation|4|the process of bringing conflicting positions or records into agreement|Reconciliation of the accounts revealed several duplicate payments.
+C1|redundancy|2|unnecessary duplication or the state of no longer being needed|The redesign removed redundancy from the reporting process.
+C1|resilience|2|the ability to recover or adapt after difficulty|Diversified supply chains can improve organisational resilience.
+C1|scrutiny|1|close and careful examination|The procurement decision attracted intense public scrutiny.
+C1|substantial|2|large or important in amount or effect|The revised estimate requires substantial additional funding.
+C1|synthesis|1|the combination of separate ideas into a coherent whole|The final chapter offers a synthesis of competing explanations.
+C1|tentative|1|provisional and open to later revision|The researchers offered a tentative explanation for the anomaly.
+C1|transparency|2|openness that allows decisions or processes to be understood|Publishing the criteria increased transparency in the allocation process.
+C1|underlying|3|existing beneath the surface and helping explain what is observed|The intervention addressed symptoms without tackling the underlying cause.
+C1|viability|3|the ability to continue functioning successfully over time|The review assessed the long-term viability of the service.

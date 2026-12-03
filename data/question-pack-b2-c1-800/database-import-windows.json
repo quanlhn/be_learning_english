@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "target": "Windows localhost PostgreSQL learning_english",
+  "schemaVersion": "13",
+  "importCommitted": true,
+  "questionStatus": "DRAFT",
+  "questions": 800,
+  "audioAssetsWithPayload": 180,
+  "countsPerLevelAndSkill": {
+    "B2/GRAMMAR": 80,
+    "B2/LISTENING": 80,
+    "B2/PRONUNCIATION": 80,
+    "B2/READING": 80,
+    "B2/VOCABULARY": 80,
+    "C1/GRAMMAR": 80,
+    "C1/LISTENING": 80,
+    "C1/PRONUNCIATION": 80,
+    "C1/READING": 80,
+    "C1/VOCABULARY": 80
+  },
+  "repeatImportVerifiedWithoutDuplicates": true,
+  "ubuntuImportCommitted": false,
+  "ubuntuNextStep": "User runs README transfer and import-ubuntu.sh through password-authenticated SSH."
+}
