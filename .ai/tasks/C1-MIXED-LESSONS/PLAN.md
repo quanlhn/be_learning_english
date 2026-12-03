@@ -1,0 +1,5 @@
+# C1 mixed lessons — 2026-12-03
+
+Implement a stdlib Python operator tool using existing authenticated admin APIs. Select only APPROVED C1 questions from the original question pack by default, deduplicate revised question families, partition randomly with a repeatable seed into 15 balanced lessons per skill (80 questions → five lessons of 6 and ten of 5), prefer spreading topics, and publish through the existing lesson endpoint. No schema/API/framework changes.
+
+Persist an immutable plan before writes, pin source published versions, scope run identity with topic keys, resume existing matching drafts/published lessons without recreating them, reject source/lesson conflicts, and report partial completion truthfully. Authenticate interactively; never print/store credentials/tokens. Preview is read-only on the server; actual publication is explicit. Test balanced coverage, seeds, family selection, scope, partial resume and existing-content conflicts using simulated APIs. Use live target only when accessible and authorized; Ubuntu uses user-run password SSH from earlier context.

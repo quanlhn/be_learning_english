@@ -1,0 +1,381 @@
+{
+  "planSha256": "bb3d160160acaf72ae9ae67978403dbb01f30fba7586cd807742e2387b0f586f",
+  "baseUrl": "http://127.0.0.1:18082",
+  "published": [
+    {
+      "topicKey": "c1-mix-v1-vocabulary-01",
+      "adminLessonId": "327ccd99-455c-404b-9521-82795d191212",
+      "publishedLessonId": "319a8ae7-1f32-43a5-98b0-71758db3ff35"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-02",
+      "adminLessonId": "297cd688-e55c-4b5b-8deb-78399e13d997",
+      "publishedLessonId": "54faf645-c4ad-4c7b-ab15-8f093252edb7"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-03",
+      "adminLessonId": "de62639c-ea29-405f-9532-21b0813cf09e",
+      "publishedLessonId": "d582bcfd-e274-4758-b7d6-494549d912ff"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-04",
+      "adminLessonId": "ae53da0e-1d12-40e7-8b41-508fca8f78d6",
+      "publishedLessonId": "a5847730-59a9-45ba-b834-f0e7be7c9119"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-05",
+      "adminLessonId": "610b048f-fb94-4df9-9f11-342e5509332c",
+      "publishedLessonId": "dd5547be-3575-4712-bdc5-e947898882ff"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-06",
+      "adminLessonId": "34fc11db-246b-459b-b740-a8d24df3ff43",
+      "publishedLessonId": "4112d6f5-336a-468f-863d-9c73140dc081"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-07",
+      "adminLessonId": "c84d65db-8ea0-4754-b929-2f847c54930e",
+      "publishedLessonId": "84bc6a1f-a650-4b66-9d2d-34aed7c3644b"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-08",
+      "adminLessonId": "72f8869b-4954-4ed7-a335-0f015be55021",
+      "publishedLessonId": "7ff83c4a-b9c3-4af6-8ff9-fb59e0a33f70"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-09",
+      "adminLessonId": "d5c76f8b-2d0d-4b46-afb0-abb75ead83fe",
+      "publishedLessonId": "f8ae817a-f1eb-4914-8fea-a208429a2caa"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-10",
+      "adminLessonId": "922cdf6e-aa9b-48bf-8ee4-3cf07dc554c4",
+      "publishedLessonId": "30fc1dec-7653-4035-bb9b-f8b52cdc5e38"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-11",
+      "adminLessonId": "c0075741-2737-4066-801e-053f74af3e68",
+      "publishedLessonId": "a5a012f0-9a64-4f1d-9cbc-0b821f6a854a"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-12",
+      "adminLessonId": "7d688521-5d6f-469a-9b17-95e0a87d07af",
+      "publishedLessonId": "989ae4f1-daaf-4996-ab72-5bae748535d9"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-13",
+      "adminLessonId": "259b8c56-24f9-4e13-bb2c-5351ebb20b2f",
+      "publishedLessonId": "76a637fa-2ca1-438a-a1f0-0702af3e4561"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-14",
+      "adminLessonId": "c4c0a0f7-d21f-4c29-b37a-52f2c3e561f1",
+      "publishedLessonId": "65c2dcf0-ce80-4c35-8a83-b702f03c4d7e"
+    },
+    {
+      "topicKey": "c1-mix-v1-vocabulary-15",
+      "adminLessonId": "c0cbf409-1717-44a2-89a3-58a26ec7e0da",
+      "publishedLessonId": "604f1491-e3ee-46c8-a233-fda081e7bc2b"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-01",
+      "adminLessonId": "7f9e353d-8a9d-4925-b6bc-d2f47aa6db6f",
+      "publishedLessonId": "115f5785-5613-4441-bcd1-747092b33242"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-02",
+      "adminLessonId": "c0cd9afd-75db-49fe-95da-8df0500ce3fd",
+      "publishedLessonId": "c5e377f3-f941-4f28-bd53-2e9e72ef0a60"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-03",
+      "adminLessonId": "04fb8ec9-e4da-443f-80cd-f41a0d790a84",
+      "publishedLessonId": "b97ef7bc-3b57-4295-8575-715a01360a47"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-04",
+      "adminLessonId": "867c134c-8d13-4b58-882f-c9fea5589872",
+      "publishedLessonId": "86e8adfe-4cee-4f85-a966-93344244d59c"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-05",
+      "adminLessonId": "41c1bf81-bca5-4a30-96b3-5fd07368f8eb",
+      "publishedLessonId": "8251e659-373e-4098-8740-c412664027c7"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-06",
+      "adminLessonId": "474be301-994b-42da-a47e-b3a2b83d88da",
+      "publishedLessonId": "517e7402-c4df-4bbf-acf8-95100856c975"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-07",
+      "adminLessonId": "6d41a4ec-4eef-465d-8a98-6c8d8b70406e",
+      "publishedLessonId": "85be722a-17f2-4490-a219-6c5ee7f31fea"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-08",
+      "adminLessonId": "b4a112c6-1735-491b-91fd-50858e4c5340",
+      "publishedLessonId": "6139e3ed-7b58-4a35-b23f-98da957a95de"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-09",
+      "adminLessonId": "4db1e9b7-7723-41b2-bea4-f30ca4d9f68e",
+      "publishedLessonId": "7cb30cbd-7d4c-49ee-9fe0-df4b97119680"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-10",
+      "adminLessonId": "a04ef78a-b008-417b-ba1b-9f091330f5cd",
+      "publishedLessonId": "26620af6-9ac6-46c0-8ad1-0807dbdf2d37"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-11",
+      "adminLessonId": "a5ba4931-bae5-43f5-9418-d5b6ba83c2c7",
+      "publishedLessonId": "b2ce568e-313e-4cac-8ee0-d5cbd8a29cca"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-12",
+      "adminLessonId": "8ee4e192-12ae-4a0c-bd8b-c4f22b257749",
+      "publishedLessonId": "bab581c1-7f27-457b-a220-b5592c5294d9"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-13",
+      "adminLessonId": "3b570b76-b222-4050-8d69-10e16f20184c",
+      "publishedLessonId": "34843a69-a949-48cf-9dab-9c8e6446bcee"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-14",
+      "adminLessonId": "6638ae11-2529-48eb-9b1b-8c90a05c5ae3",
+      "publishedLessonId": "1b7efe7a-96b4-4e17-8147-386e98d75645"
+    },
+    {
+      "topicKey": "c1-mix-v1-grammar-15",
+      "adminLessonId": "c839e856-75ea-45cf-9cf9-450c672cf535",
+      "publishedLessonId": "fc43a4d1-a281-4353-8827-8c6c862b2bbc"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-01",
+      "adminLessonId": "034e91f2-d434-466f-a46d-a3a523195472",
+      "publishedLessonId": "eaec4317-0dbc-4c29-bc51-4f501efd4f4d"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-02",
+      "adminLessonId": "ba00aa7d-76a8-4b08-a789-fb852afb9030",
+      "publishedLessonId": "125ebee6-ff23-464e-a009-c0b32c1fa9fe"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-03",
+      "adminLessonId": "20a655ea-d9b9-4351-b2d2-be4537cfdedd",
+      "publishedLessonId": "6fd7245a-7f37-4f88-bafb-422791d645db"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-04",
+      "adminLessonId": "161174b5-7de1-4662-836b-9363a2dd66a8",
+      "publishedLessonId": "585b3bcc-21f5-47dc-b6fd-e60aeb4bca53"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-05",
+      "adminLessonId": "33705c50-891a-4738-b16a-ed1b8bd64ee9",
+      "publishedLessonId": "b765c29b-473e-4f55-aa3d-7a0ac085ae5f"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-06",
+      "adminLessonId": "4a10122e-1bdc-4226-ae13-4fde0e3a4057",
+      "publishedLessonId": "d3999e7f-593a-45cf-b268-636e24c75aca"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-07",
+      "adminLessonId": "4da91221-8891-492f-9237-78238b8d613a",
+      "publishedLessonId": "84ed03a8-1558-45de-9b68-abd9c0f7e41a"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-08",
+      "adminLessonId": "20dec043-a57f-4494-a69c-311ab6819fac",
+      "publishedLessonId": "13e7282d-4d47-4d48-888c-8ea99917f7c3"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-09",
+      "adminLessonId": "c02cc4ed-297d-48aa-85f5-a7985932ce27",
+      "publishedLessonId": "309fe7d3-3f72-4625-86d3-9383b9dcf221"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-10",
+      "adminLessonId": "63b56b18-0637-45f8-8de1-9c6fa3be0778",
+      "publishedLessonId": "dd1eb74c-ddb4-4215-baee-5b1e16f63047"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-11",
+      "adminLessonId": "c0db11f6-1aec-4d24-a96a-e166889df919",
+      "publishedLessonId": "343aba3d-3e9e-4b56-8d54-7d715a6e00a1"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-12",
+      "adminLessonId": "7b1da814-2ded-48a5-9e3a-f2b9ac42a20e",
+      "publishedLessonId": "29d26d6c-457f-4c8f-8854-5ca369dee172"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-13",
+      "adminLessonId": "9caf5f61-92c6-4a95-b3f0-8860c3dcd4b9",
+      "publishedLessonId": "c79630e7-42df-4ad5-9a4f-1bab5e94e3e0"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-14",
+      "adminLessonId": "55de439e-5362-4d60-9d13-21f4371c3f43",
+      "publishedLessonId": "1b1446ba-9f5c-420c-b99a-bb20095b97a5"
+    },
+    {
+      "topicKey": "c1-mix-v1-pronunciation-15",
+      "adminLessonId": "ca21b684-4122-4766-bc90-368d76d2d8fa",
+      "publishedLessonId": "e39a90e7-32dc-4fc4-9136-81152aed87eb"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-01",
+      "adminLessonId": "aa51d22c-edfb-436b-95ef-10d9e101ceca",
+      "publishedLessonId": "59dc1c21-accf-4235-9600-880d7b08e808"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-02",
+      "adminLessonId": "05f41853-10cc-4bab-83db-1586d275a312",
+      "publishedLessonId": "75a80b67-caab-40ae-872e-11a139b1255c"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-03",
+      "adminLessonId": "14e83776-151d-45c1-9476-5f6b9d9ab37d",
+      "publishedLessonId": "b41db33a-8fe6-4db3-96f9-4250c54bad7e"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-04",
+      "adminLessonId": "d6528a9b-5128-4d98-89d9-3f61fb7a35f3",
+      "publishedLessonId": "8f144f80-7a80-4d49-be1a-cbe3c6551ecd"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-05",
+      "adminLessonId": "05be6a9b-f1b6-4ad9-a763-5a261d6376f9",
+      "publishedLessonId": "9ceb6409-cfb7-46e9-93d4-1427ff6c39ca"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-06",
+      "adminLessonId": "9d62c80e-a672-4005-941d-0c5789d3a09a",
+      "publishedLessonId": "c432f2d1-41fa-45e3-bdd1-7b42723148b0"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-07",
+      "adminLessonId": "d8b150b5-73e1-4aee-b4e6-53cfc084a41e",
+      "publishedLessonId": "40af2b0d-2efb-4a50-9d34-d133ade0cba9"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-08",
+      "adminLessonId": "bbee92d9-44ef-4ce3-b1aa-89bad248bbdd",
+      "publishedLessonId": "eab29295-648a-48cd-b5f2-2641f5999cb1"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-09",
+      "adminLessonId": "42187ff5-3e21-458a-9b22-2334662ef5bd",
+      "publishedLessonId": "53fc3cce-0a8f-474c-a0bd-807409deaf9a"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-10",
+      "adminLessonId": "678bc222-ff2e-4df4-a719-1b5c6e8fdbc1",
+      "publishedLessonId": "74aa4182-4bab-427a-9cbf-d2b45315f28b"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-11",
+      "adminLessonId": "a0e213d9-ad2a-4db7-ad91-b751f7c068e7",
+      "publishedLessonId": "76051be8-d444-4242-b450-55718dd15002"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-12",
+      "adminLessonId": "8696f6fa-d61a-4b19-bd69-8b04e8258d1e",
+      "publishedLessonId": "7af99355-b2f6-4620-b9c5-92c405721d87"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-13",
+      "adminLessonId": "3eb99e29-e0f2-4c53-b0a2-ea64c1971541",
+      "publishedLessonId": "a2b5d30a-17c3-4e92-8f6a-10490c58dbdf"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-14",
+      "adminLessonId": "23bddf2c-5053-42a4-ada7-e6da54359196",
+      "publishedLessonId": "16192038-17c7-4f29-8759-cce04873308b"
+    },
+    {
+      "topicKey": "c1-mix-v1-reading-15",
+      "adminLessonId": "48e0c74b-2d76-4ffb-83b3-f589cd2eeca9",
+      "publishedLessonId": "7d050252-c861-45e5-af7f-a5a26600ea89"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-01",
+      "adminLessonId": "bd78ee0d-19a9-4641-acc2-bfb768498d3a",
+      "publishedLessonId": "fd0901a0-e478-48cc-a363-ff88d23f074d"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-02",
+      "adminLessonId": "d638bee0-abec-48d9-8b5a-60ac914263c9",
+      "publishedLessonId": "478ca8ae-f945-454d-9fda-7371192f6b3d"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-03",
+      "adminLessonId": "24cc52c1-00cb-49eb-9701-6214f1dc1009",
+      "publishedLessonId": "240a627c-a642-47d2-8f38-b1a7461258ff"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-04",
+      "adminLessonId": "2462a08f-440e-4b4a-b492-64d66ad0d38e",
+      "publishedLessonId": "84ab3802-2f6a-4ed2-bd11-b72caff56d87"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-05",
+      "adminLessonId": "1830b25c-7d79-4418-98a1-edc6bee1dd7c",
+      "publishedLessonId": "d727b3d6-55bd-4577-9670-559ef489f575"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-06",
+      "adminLessonId": "4b02d814-8744-44d3-af3d-8289eb4c4cc0",
+      "publishedLessonId": "1ef360b3-bf84-44e4-9ae6-b53a140e0679"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-07",
+      "adminLessonId": "60d3cfb8-55a9-4b0b-b556-8e2e23e1d35f",
+      "publishedLessonId": "d5ce676a-a694-46ec-8ad5-77f8e06e0116"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-08",
+      "adminLessonId": "9ee244cd-fe15-4d95-a1af-39f15ca4e653",
+      "publishedLessonId": "2b78ab94-7c84-4eb5-a986-1cbe04f1d0e7"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-09",
+      "adminLessonId": "c3d6e913-c940-4932-aad9-6ea2cdfeb76c",
+      "publishedLessonId": "a51945ba-dbad-4e46-8178-27298b2cb482"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-10",
+      "adminLessonId": "14c43f6b-66ec-45ca-b4a4-6f3cb45717ed",
+      "publishedLessonId": "c022a949-4351-47f1-9764-f5dd4e7130f5"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-11",
+      "adminLessonId": "d1f32438-5180-4158-becf-43c5347ca88e",
+      "publishedLessonId": "d45c5753-845b-4482-bd1f-b99586d43048"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-12",
+      "adminLessonId": "3ce91950-02fd-4cb5-9d0b-b77c4690c2eb",
+      "publishedLessonId": "e4f024c7-513a-43ed-8fcd-dfddb1606059"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-13",
+      "adminLessonId": "01bd07da-379b-45f7-8b54-1a14716a5abf",
+      "publishedLessonId": "93f3f946-6a22-4c6e-8d8c-933583813319"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-14",
+      "adminLessonId": "df8388f6-a9d8-42fa-89e3-dd8366e088c9",
+      "publishedLessonId": "ace89838-5047-465a-9f8d-1b3dd6bd9b8e"
+    },
+    {
+      "topicKey": "c1-mix-v1-listening-15",
+      "adminLessonId": "69510b53-21ec-4a67-a668-4e733f29cf6e",
+      "publishedLessonId": "559b929e-35cd-4609-b184-04113c73df67"
+    }
+  ]
+}

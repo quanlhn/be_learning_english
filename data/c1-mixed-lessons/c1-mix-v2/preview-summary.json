@@ -1,0 +1,54 @@
+{
+  "runId": "c1-mix-v2",
+  "planSha256": "3caa2846ae0e01c5ce138d94100cc068b65de93b75787923ab3373952e9092df",
+  "previewOnly": true,
+  "lessons": 75,
+  "assignments": 1329,
+  "skills": {
+    "VOCABULARY": {
+      "lessons": 15,
+      "sourceQuestions": 80,
+      "assignments": 258,
+      "minSize": 15,
+      "maxSize": 20,
+      "minUses": 3,
+      "maxUses": 4
+    },
+    "GRAMMAR": {
+      "lessons": 15,
+      "sourceQuestions": 80,
+      "assignments": 276,
+      "minSize": 15,
+      "maxSize": 20,
+      "minUses": 3,
+      "maxUses": 4
+    },
+    "PRONUNCIATION": {
+      "lessons": 15,
+      "sourceQuestions": 80,
+      "assignments": 261,
+      "minSize": 15,
+      "maxSize": 20,
+      "minUses": 3,
+      "maxUses": 4
+    },
+    "READING": {
+      "lessons": 15,
+      "sourceQuestions": 80,
+      "assignments": 272,
+      "minSize": 15,
+      "maxSize": 20,
+      "minUses": 3,
+      "maxUses": 4
+    },
+    "LISTENING": {
+      "lessons": 15,
+      "sourceQuestions": 80,
+      "assignments": 262,
+      "minSize": 15,
+      "maxSize": 20,
+      "minUses": 3,
+      "maxUses": 4
+    }
+  }
+}
