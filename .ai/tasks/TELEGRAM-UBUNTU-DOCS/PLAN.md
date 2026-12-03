@@ -1,0 +1,3 @@
+# Telegram Ubuntu VM documentation
+
+Rewrite TELEGRAM-SETUP.md around the existing native Ubuntu systemd/Nginx/cloudflared deployment. Verify properties, webhook security, routes, schedule/reply contracts and media filtering in source. Include persisted root-only app.env, route/service diagnostics, safe Bot API administration without credentials in argv/history, FE account link and schedule, troubleshooting and shutdown. Retain relevant existing behavior; document private bytea audio and 1/3/4/5 Telegram question count limits separately from web lessons. Consult official Telegram/Cloudflare docs. Validate embedded Bash/Python syntax and relative links only; do not configure or contact a live bot/server.
