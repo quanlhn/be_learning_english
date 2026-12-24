@@ -11,3 +11,7 @@
 __pycache__/
 *.pyc
 *.wav
+/data/vocabulary-v1/*.csv
+!/data/vocabulary-v1/assigned_topics.csv
+!/data/vocabulary-v1/oxford_low_levels.csv
+/data/lesson-pack-v3/lessons/
