@@ -1,5 +1,7 @@
 # Personal review sessions and schedule
 
+2026-12-23 UI-OVERHAUL-001: session summary returns `prompts` (position, prompt) and item history returns `prompt`, so clients can show the question beside the answers. [RESULT](../../tasks/UI-OVERHAUL-001/RESULT.md).
+
 Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.
 
 Contract sources: [ReviewDtos](../../../src/main/java/com/learningenglish/review/ReviewDtos.java), [ReviewInboxService](../../../src/main/java/com/learningenglish/review/ReviewInboxService.java); explicit Review*/ReviewInbox* OpenAPI schema names preserve existing JSON while distinguishing other modules.

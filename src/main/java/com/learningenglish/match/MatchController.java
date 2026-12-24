@@ -23,6 +23,8 @@ public class MatchController {
     public MatchDtos.Room config(Principal principal, @PathVariable UUID id, @Valid @RequestBody MatchDtos.Config config) { return service.configure(owner(principal), id, config); }
     @PutMapping("/{id}/ready")
     public MatchDtos.Room ready(Principal principal, @PathVariable UUID id, @Valid @RequestBody MatchDtos.ReadyRequest ready) { return service.ready(owner(principal), id, ready.ready()); }
+    @PostMapping("/{id}/leave") @ResponseStatus(org.springframework.http.HttpStatus.NO_CONTENT)
+    public void leave(Principal principal, @PathVariable UUID id) { service.leave(owner(principal), id); }
     @PostMapping("/{id}/start")
     public MatchDtos.Room start(Principal principal, @PathVariable UUID id) { return service.start(owner(principal), id); }
     @PostMapping("/{id}/questions/{position}/answers")

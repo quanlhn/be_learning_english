@@ -126,6 +126,10 @@ class LessonGenerationTest(unittest.TestCase):
 
     def test_seed_is_repeatable_and_input_order_does_not_change_plan(self):
         self.assertEqual(self.plan, make_plan(list(reversed(self.questions)), self.plan['baseUrl'], 'c1-mix-v1', 20261203))
+        for lesson in self.plan['lessons']:
+            learner_text = lesson['title'] + lesson['objective'] + lesson['topicTitle']
+            self.assertNotIn('c1-mix', learner_text)
+            self.assertNotIn('seed', learner_text)
         other = make_plan(self.questions, self.plan['baseUrl'], 'c1-mix-v1', 42)
         self.assertNotEqual(other['lessons'], self.plan['lessons'])
 

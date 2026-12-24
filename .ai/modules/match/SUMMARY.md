@@ -1,5 +1,7 @@
 # Quick matches
 
+2026-12-23 UI-OVERHAUL-001: `POST /api/matches/rooms/{id}/leave` lets a member leave a waiting room; the host role passes to another member. [RESULT](../../tasks/UI-OVERHAUL-001/RESULT.md).
+
 Verified 2026-11-27 ACCESS-TOKEN-001: private APIs now use Bearer access tokens; cookie/CSRF login replaced, no refresh token. Webhook Telegram keeps its server secret. Existing ownership/domain rules unchanged. [Current client guide](../../../docs/AUTHENTICATION.md), [RESULT](../../tasks/ACCESS-TOKEN-001/RESULT.md). Older notes below describe previous auth contracts.
 
 Contract source: [MatchDtos](../../../src/main/java/com/learningenglish/match/MatchDtos.java); explicit Match* schema names keep common room/leaderboard and own-result shapes distinct in Swagger without changing runtime JSON.

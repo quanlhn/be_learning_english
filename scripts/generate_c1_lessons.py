@@ -16,8 +16,7 @@ import urllib.parse
 from approve_draft_questions import Api, approve
 
 AREAS = ('VOCABULARY', 'GRAMMAR', 'PRONUNCIATION', 'READING', 'LISTENING')
-LABELS = {'VOCABULARY': 'Vocabulary', 'GRAMMAR': 'Grammar', 'PRONUNCIATION': 'Pronunciation',
-          'READING': 'Reading', 'LISTENING': 'Listening'}
+TITLES = {'VOCABULARY': 'từ vựng', 'GRAMMAR': 'ngữ pháp', 'PRONUNCIATION': 'phát âm', 'READING': 'đọc', 'LISTENING': 'nghe'}
 DEFAULT_PREFIX = 'pack:20261202:C1:'
 DEFAULT_RUN_ID = 'c1-mix-v2'
 
@@ -118,10 +117,10 @@ def make_plan(questions, base_url, run_id, seed, count=15, prefix=DEFAULT_PREFIX
             plan['questions'].append(binding(q))
         for number, batch in enumerate(batches, 1):
             key = f'{run_id}-{area.lower()}-{number:02}'
-            plan['lessons'].append({'title': f'C1 {LABELS[area]} Mix {number:02} [{run_id}]',
-                'objective': f'Mixed C1 {LABELS[area]} practice; seed {seed}; {len(batch)} approved questions.',
+            plan['lessons'].append({'title': f'Tổng hợp {TITLES[area]} C1 – bài {number:02}',
+                'objective': f'Luyện {TITLES[area]} C1 thuộc nhiều chủ điểm.',
                 'area': area, 'level': 'C1', 'topicKey': key,
-                'topicTitle': f'C1 Mixed {LABELS[area]}', 'questionIds': [q['id'] for q in batch]})
+                'topicTitle': f'Tổng hợp {TITLES[area]} C1', 'questionIds': [q['id'] for q in batch]})
     plan['sha256'] = digest(plan)
     return plan
 

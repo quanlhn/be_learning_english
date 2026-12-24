@@ -79,6 +79,14 @@ public class AccountService implements UserDetailsService {
         return mapper.toResponse(account);
     }
 
+    @Transactional
+    public AccountResponse chooseAvatar(UUID accountId, AvatarKey avatar) {
+        Account account = requireAccount(accountId);
+        account.chooseAvatar(avatar);
+        repository.flush();
+        return mapper.toResponse(account);
+    }
+
     @Override
     public UserDetails loadUserByUsername(String email) {
         Account account = repository.findByEmail(EmailAddress.normalize(email))

@@ -49,6 +49,10 @@ public class Account {
     @Column(name = "english_level", nullable = false, length = 2)
     private Map<StudyArea, EnglishLevel> areaLevels = new EnumMap<>(StudyArea.class);
 
+    @Enumerated(EnumType.STRING)
+    @Column(length = 20)
+    private AvatarKey avatar;
+
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
 
@@ -70,6 +74,14 @@ public class Account {
         defaultLevel = level;
         areaLevels.clear();
         areaLevels.putAll(overrides);
+    }
+
+    public void chooseAvatar(AvatarKey value) {
+        avatar = value;
+    }
+
+    public AvatarKey getAvatar() {
+        return avatar;
     }
 
     public UUID getId() {

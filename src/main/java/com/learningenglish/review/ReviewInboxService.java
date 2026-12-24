@@ -22,13 +22,16 @@ public class ReviewInboxService {
     private final com.learningenglish.shared.json.SnapshotJson json;
     private final Clock clock;
     private final ReviewSchedulePolicy telegramSchedule;
+    private final com.learningenglish.learning.QuestionBank bank;
 
     public ReviewInboxService(ReviewItemRepository repository, AccountService accounts, ReviewHistoryRepository history,
-            com.learningenglish.shared.json.SnapshotJson json, Clock clock, ReviewSchedulePolicy telegramSchedule) {
+            com.learningenglish.shared.json.SnapshotJson json, Clock clock, ReviewSchedulePolicy telegramSchedule,
+            com.learningenglish.learning.QuestionBank bank) {
         this.repository = repository;
         this.accounts = accounts;
         this.history = history; this.json = json; this.clock = clock;
         this.telegramSchedule = telegramSchedule;
+        this.bank = bank;
     }
 
     @Transactional(propagation = Propagation.MANDATORY)
@@ -78,7 +81,7 @@ public class ReviewInboxService {
             var payload = json.tree(value.getPayloadJson());
             return new History(value.getId(), value.getSource(), value.getQuestionVersionId(), value.getLessonId(),
                     value.getOccurredAt(), value.getOutcome(), value.isHintUsed(), value.getNextDueAt(),
-                    payload.get("answer"), payload.get("feedback"));
+                    payload.get("answer"), payload.get("feedback"), bank.prompt(value.getQuestionVersionId()).orElse(null));
         }).getContent(), page, size, values.getTotalElements());
     }
     @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxDueSummary")
@@ -86,7 +89,7 @@ public class ReviewInboxService {
     @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxHistory")
     public record History(UUID id, ReviewSource source, UUID questionVersionId, UUID lessonId, Instant occurredAt,
             ReviewOutcome outcome, boolean hintUsed, Instant nextDueAt, com.fasterxml.jackson.databind.JsonNode answer,
-            com.fasterxml.jackson.databind.JsonNode feedback) { }
+            com.fasterxml.jackson.databind.JsonNode feedback, com.learningenglish.learning.QuestionDefinition.Prompt prompt) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="ReviewInboxHistoryPage")
     public record HistoryPage(List<History> items, int page, int size, long totalElements) { }
 

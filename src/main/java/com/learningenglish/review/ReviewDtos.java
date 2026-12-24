@@ -32,7 +32,10 @@ public final class ReviewDtos {
             Question currentQuestion, List<Result> answers) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="ReviewSummary")
     public record Summary(long sessionId, int reviewedItems, long independentCorrect, long assistedCorrect, long wrong,
-            List<Result> answers) { }
+            List<Result> answers, List<AnsweredPrompt> prompts) { }
+    /** Prompt is null when the question version is no longer visible to learners. */
+    @io.swagger.v3.oas.annotations.media.Schema(name="ReviewAnsweredPrompt")
+    public record AnsweredPrompt(int position, Prompt prompt) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="ReviewHint")
     public record Hint(int position, String hint, boolean hintUsed) { }
 }

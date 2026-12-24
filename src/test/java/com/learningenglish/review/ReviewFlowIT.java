@@ -32,7 +32,8 @@ class ReviewFlowIT extends ReviewMatchSupport {
         new TransactionTemplate(transactions).executeWithoutResult(status -> { inbox.recordMistake(owner, source); inbox.recordMistake(owner, source); });
         assertThat(items.findByAccountIdAndKnowledgeKey(owner, q.getKnowledgeKey()).orElseThrow().getWrongCount()).isEqualTo(2);
         mvc.perform(get("/api/review/items/{id}/history", first.getId()).with(learner(owner)))
-                .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(2));
+                .andExpect(status().isOk()).andExpect(jsonPath("$.totalElements").value(2))
+                .andExpect(jsonPath("$.items[0].prompt.instruction").isNotEmpty());
         mvc.perform(get("/api/review/items/{id}/history", first.getId()).with(learner(account()))).andExpect(status().isNotFound());
     }
     @Test void ac0303PrefersAnotherApprovedVariantAndAcceptsItsOwnAnswer() {
@@ -81,6 +82,8 @@ class ReviewFlowIT extends ReviewMatchSupport {
         assertThat(summary.independentCorrect()).isEqualTo(1);
         assertThat(summary.assistedCorrect()).isEqualTo(1);
         assertThat(summary.wrong()).isEqualTo(1);
+        assertThat(summary.prompts()).extracting(ReviewDtos.AnsweredPrompt::position).containsExactly(1, 2, 3);
+        assertThat(summary.prompts()).allSatisfy(value -> assertThat(value.prompt()).isNotNull());
     }
     @Test void hintUsageIsRecordedByServerAndCannotBeChangedAfterSubmitting() throws Exception {
         var base = LearningFixtures.text();

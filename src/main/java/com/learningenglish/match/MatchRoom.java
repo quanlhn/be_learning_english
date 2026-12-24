@@ -44,6 +44,7 @@ public class MatchRoom {
     public void start(List<UUID> ids, Instant at) {
         questionVersionIds.addAll(ids); startedAt = at; endsAt = at.plusSeconds((long) questionCount * secondsPerQuestion); status = "RUNNING";
     }
+    public void transferHost(UUID next) { hostId = next; }
     public void finish() { status = "FINISHED"; finishedAt = endsAt; }
     public MatchDtos.Config config() { return new MatchDtos.Config(area, level, questionCount, secondsPerQuestion, maxPlayers); }
     public UUID getId() { return id; }

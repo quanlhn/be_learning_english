@@ -79,6 +79,15 @@ public class MatchService {
     public MatchDtos.Room ready(UUID owner, UUID id, boolean ready) {
         var room = locked(id); var player = member(room, owner); waiting(room); player.setReady(ready); return view(room, owner);
     }
+    /** Only before the match starts: scores and mistakes of a started room must keep every player. */
+    @Transactional
+    public void leave(UUID owner, UUID id) {
+        var room = locked(id); var player = member(room, owner); waiting(room);
+        players.delete(player); players.flush();
+        var remaining = players.findByRoomIdOrderByIdAsc(id);
+        if (remaining.isEmpty()) { rooms.delete(room); return; }
+        if (room.getHostId().equals(owner)) { room.transferHost(remaining.get(0).getAccountId()); }
+    }
     @Transactional
     public MatchDtos.Room start(UUID owner, UUID id) {
         var room = locked(id); host(room, owner);

@@ -34,6 +34,11 @@ public class AccountController {
         return service.replaceLearningPreferences(UUID.fromString(principal.getName()), request);
     }
 
+    @PutMapping("/me/avatar")
+    public AccountResponse chooseAvatar(Principal principal, @Valid @RequestBody AvatarRequest request) {
+        return service.chooseAvatar(UUID.fromString(principal.getName()), request.avatar());
+    }
+
     @GetMapping("/learning-options")
     public LearningOptionsResponse learningOptions() {
         return new LearningOptionsResponse(List.of(EnglishLevel.values()), List.of(StudyArea.values()));

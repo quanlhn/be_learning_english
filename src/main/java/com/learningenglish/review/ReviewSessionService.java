@@ -109,7 +109,8 @@ public class ReviewSessionService {
         if (!session.getStatus().equals("COMPLETED")) { throw conflict("SESSION_NOT_FINISHED", "Finish the review session first."); }
         List<ReviewDtos.Result> values = answers(id);
         return new ReviewDtos.Summary(id, values.size(), count(values, ReviewOutcome.INDEPENDENT_CORRECT),
-                count(values, ReviewOutcome.ASSISTED_CORRECT), count(values, ReviewOutcome.WRONG), values);
+                count(values, ReviewOutcome.ASSISTED_CORRECT), count(values, ReviewOutcome.WRONG), values,
+                values.stream().map(v -> new ReviewDtos.AnsweredPrompt(v.position(), bank.prompt(v.questionVersionId()).orElse(null))).toList());
     }
     private long count(List<ReviewDtos.Result> values, ReviewOutcome outcome) { return values.stream().filter(v -> v.outcome() == outcome).count(); }
     private void lock(UUID owner) {

@@ -87,6 +87,20 @@ class MatchFlowIT extends ReviewMatchSupport {
         assertThat(service.leaderboard(owner, room.id()).leaderboard().get(0).score()).isEqualTo(1);
     }
 
+    @Test void leavingPassesHostRemovesEmptyRoomAndIsRefusedOnceStarted() throws Exception {
+        var room = service.create(owner, create(1, 2));
+        service.join(other, new MatchDtos.JoinRequest(room.code(), "Friend"));
+        mvc.perform(post("/api/matches/rooms/{id}/leave", room.id()).with(learner(owner))).andExpect(status().isNoContent());
+        var left = service.get(other, room.id());
+        assertThat(left.host()).isTrue(); assertThat(left.players()).hasSize(1);
+        mvc.perform(get("/api/matches/rooms/{id}", room.id()).with(learner(owner))).andExpect(status().isNotFound());
+        service.leave(other, room.id());
+        assertThat(rooms.findById(room.id())).isEmpty(); assertThat(players.findByRoomIdOrderByIdAsc(room.id())).isEmpty();
+        var started = running(1);
+        assertThatThrownBy(() -> service.leave(other, started.id())).isInstanceOf(LearningProblem.class).extracting("code").isEqualTo("ROOM_STARTED");
+        assertThat(players.findByRoomIdOrderByIdAsc(started.id())).hasSize(2);
+    }
+
     @Test void hostReadinessCapacityCodeAndConfigurationRulesAreEnforced() throws Exception {
         var room = service.create(owner, create(1, 2));
         assertThatThrownBy(() -> service.start(owner, room.id())).isInstanceOf(LearningProblem.class).extracting("code").isEqualTo("PLAYERS_NOT_READY");

@@ -91,6 +91,26 @@ class AccountFlowIT {
     }
 
     @Test
+    void avatarIsChosenFromTheBuiltInSetAndPersistsPerAccount() throws Exception {
+        MockHttpSession session = register(email());
+        String bearer = "Bearer " + session.getAttribute("accessToken");
+        mvc.perform(get("/api/accounts/me").header("Authorization", bearer))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.avatar").value(org.hamcrest.Matchers.nullValue()));
+        mvc.perform(put("/api/accounts/me/avatar").header("Authorization", bearer)
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"avatar\":\"OWL\"}"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.avatar").value("OWL"));
+        for (String body : new String[] {"{\"avatar\":\"https://example.com/me.png\"}", "{\"avatar\":null}", "{}"}) {
+            mvc.perform(put("/api/accounts/me/avatar").header("Authorization", bearer)
+                            .contentType(MediaType.APPLICATION_JSON).content(body))
+                    .andExpect(status().isBadRequest());
+        }
+        mvc.perform(get("/api/accounts/me").header("Authorization", bearer))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.avatar").value("OWL"));
+        mvc.perform(put("/api/accounts/me/avatar").contentType(MediaType.APPLICATION_JSON)
+                .content("{\"avatar\":\"FOX\"}")).andExpect(status().isUnauthorized());
+    }
+
+    @Test
     void normalizationDuplicateAndHashAreEnforced() throws Exception {
         String email = email();
         register("  " + email.toUpperCase(java.util.Locale.ROOT) + "  ");
@@ -301,7 +321,7 @@ class AccountFlowIT {
                 .andExpect(jsonPath("$.learningLevels.length()").value(4))
                 .andExpect(jsonPath("$.studyAreas.length()").value(5));
         assertThat(flyway.validateWithResult().validationSuccessful).isTrue();
-        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("13");
+        assertThat(flyway.info().current().getVersion().toString()).isEqualTo("16");
         mvc.perform(get("/v3/api-docs")).andExpect(status().isOk())
                 .andExpect(jsonPath("$.paths['/api/auth/register'].post").exists())
                 .andExpect(jsonPath("$.paths['/api/auth/logout'].post.responses['204']").exists())

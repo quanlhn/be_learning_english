@@ -1,5 +1,7 @@
 # Account and learning preferences
 
+2026-12-23 UI-OVERHAUL-001: V15 adds nullable `learner_account.avatar`; `PUT /api/accounts/me/avatar` accepts only the keys in AvatarKey and AccountResponse returns the current one (null until chosen). [RESULT](../../tasks/UI-OVERHAUL-001/RESULT.md).
+
 2026-12-01 ADMIN-AUTHORING-001: V12 persists LEARNER/ADMIN roles and seeds existing accounts as LEARNER. Login/profile expose roles; JWT contains a snapshot while each request resolves current authorities from DB. Public registration cannot assign ADMIN. First admin uses default-disabled secret-protected serialized bootstrap; later admin creation requires ADMIN. [Guide](../../../docs/ADMIN-AUTHORING.md), [module](../admin-authoring/SUMMARY.md).
 
 2026-12-01 ACCESS-TOKEN-TTL-030: default and maximum access-token lifetime are 30 days (2,592,000 seconds). Existing issued tokens retain their original expiry; ACCESS_TOKEN_TTL can override the default within 1s–30d. [Source](../../../src/main/java/com/learningenglish/account/security/AccessTokenService.java), [guide](../../../docs/AUTHENTICATION.md), [result](../../tasks/ACCESS-TOKEN-TTL-030/RESULT.md).
