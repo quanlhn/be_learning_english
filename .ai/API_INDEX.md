@@ -10,7 +10,7 @@ Canonical [Swagger](../docs/swagger.json) has all routes, Vietnamese summaries/p
 - /api/learning: catalog/lesson/start/continue/attempt/question/submission/result, owned immutable assignments and idempotent responses.
 - /api/review: own items/history/summary/sessions/hints/responses/results, shared schedule and replay semantics.
 - /api/matches/rooms: create/join/config/ready/start/shared timeline/answer/leaderboard/own mistakes; member/host and deadline guards.
-- /api/telegram: own settings/link/schedule/pause/history. Exact POST webhook uses separate Telegram secret; no Bearer required there.
+- /api/telegram: own settings/link/schedule/pause/history/statistics. Exact POST webhook uses separate Telegram secret; no Bearer required there.
 - GET /actuator/health public. Local Swagger/docs public resources, disabled base/prod.
 - Optional /api/reference/items: technical example only with reference artifact/profile outside prod; Bearer required.
 

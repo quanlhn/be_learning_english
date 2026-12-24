@@ -25,6 +25,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
         "app.telegram.bot-token=123:abcdefghijklmnopqrstuvwxyz","app.telegram.bot-username=learn_test_bot","app.telegram.webhook-secret=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"})
 class TelegramFlowIT extends ReviewMatchSupport {
     @Autowired TelegramService service;
+    @Autowired TelegramUpdateService updates;
+    @Autowired TelegramQueue queue;
     @Autowired TelegramLinkRepository links;
     @Autowired TelegramLinkTokenRepository tokens;
     @Autowired TelegramDeliveryRepository deliveries;
@@ -41,16 +43,16 @@ class TelegramFlowIT extends ReviewMatchSupport {
     @BeforeEach void setupTelegram() {
         now.set(now.get().plusSeconds(TEST_DAY.incrementAndGet()*10*86400));
         when(gateway.send(anyString(),anyLong(),anyString())).thenAnswer(call->IDS.incrementAndGet());
-        worker=new TelegramWorker(service,gateway);
+        worker=new TelegramWorker(service,queue,gateway);
     }
     long update() { return IDS.incrementAndGet(); }
     TelegramDtos.Update message(long user,String text,Long reply) {
         return new TelegramDtos.Update(update(),new TelegramDtos.Message(update(),new TelegramDtos.Sender(user,false,"learner"),
-                new TelegramDtos.Chat(user,"private"),text,reply==null?null:new TelegramDtos.Reply(reply)));
+                new TelegramDtos.Chat(user,"private"),text,reply==null?null:new TelegramDtos.Reply(reply)),null);
     }
     void connect(UUID account,long user) {
         var challenge=service.challenge(account);String token=challenge.deepLink().split("start=")[1];
-        service.process(message(user,"/start "+token,null));worker.flush();assertThat(service.settings(account).linked()).isTrue();
+        updates.process(message(user,"/start "+token,null));worker.flush();assertThat(service.settings(account).linked()).isTrue();
     }
     TelegramDtos.ScheduleRequest config(TelegramDtos.Purpose purpose,int count,StudyArea area) {
         return new TelegramDtos.ScheduleRequest(EnumSet.allOf(DayOfWeek.class),LocalTime.of(0,1),"UTC",area,EnglishLevel.B2,purpose,count,true);
@@ -58,31 +60,35 @@ class TelegramFlowIT extends ReviewMatchSupport {
     QuestionVersion choice() { return fixtures.question(StudyArea.GRAMMAR,EnglishLevel.B2,LearningFixtures.choice(),"telegram-"+UUID.randomUUID()); }
     void selectNew(List<QuestionVersion> versions) {
         doReturn(versions.stream().map(q->bank.get(q.getId())).toList()).when(bank).newQuestions(eq(owner),any(),any(),anyInt(),anySet());
+        doReturn(List.of()).when(bank).furtherQuestions(any(),any(),anyInt(),anySet(),anyList());doReturn(true).when(bank).telegramReady(any(),any());
     }
     TelegramDelivery run(TelegramDtos.Purpose purpose,int count) {
         service.saveSchedule(owner,config(purpose,count,StudyArea.GRAMMAR));
         now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);worker.flush();
         return deliveries.findByAccountIdOrderByCreatedAtDescIdDesc(owner,org.springframework.data.domain.PageRequest.of(0,1)).getContent().get(0);
     }
+    TelegramDtos.AssignedSet assigned(TelegramDelivery d) { return service.assigned(deliveries.findById(d.getId()).orElseThrow()); }
+    List<TelegramOutgoing> sent(long chat) { return outgoing.findByChatIdAndStatusOrderByAvailableAtAscIdAsc(chat,"SENT"); }
+    List<String> sentTexts(long chat) { return sent(chat).stream().filter(o->o.getMethod().equals("sendMessage")).map(o->TelegramMessage.body(o.getContent()).get("text").toString()).toList(); }
     long questionMessage(TelegramDelivery d) {
         return outgoing.findByDeliveryId(d.getId()).stream().filter(o->o.getMethod().equals("sendMessage")&&o.getMessageId()!=null).findFirst().orElseThrow().getMessageId();
     }
     @Test void linkCodesAreHashedSingleUseExpiringAndCannotStealLinkedTelegramIdentity() {
         long user=update();var challenge=service.challenge(owner);String token=challenge.deepLink().split("start=")[1];
         assertThat(tokens.findById(token)).isEmpty();
-        var request=message(user,"/start "+token,null);service.process(request);service.process(request);
+        var request=message(user,"/start "+token,null);updates.process(request);updates.process(request);
         assertThat(service.settings(owner).linked()).isTrue();
         UUID other=account();var otherToken=service.challenge(other).deepLink().split("start=")[1];
-        service.process(message(user,"/start "+otherToken,null));assertThat(service.settings(other).linked()).isFalse();
-        service.disconnect(owner);service.process(message(user,"/start "+token,null));assertThat(service.settings(owner).linked()).isFalse();
+        updates.process(message(user,"/start "+otherToken,null));assertThat(service.settings(other).linked()).isFalse();
+        service.disconnect(owner);updates.process(message(user,"/start "+token,null));assertThat(service.settings(owner).linked()).isFalse();
         var expired=service.challenge(owner).deepLink().split("start=")[1];now.set(now.get().plusSeconds(600));
-        service.process(message(user,"/start "+expired,null));assertThat(service.settings(owner).linked()).isFalse();
+        updates.process(message(user,"/start "+expired,null));assertThat(service.settings(owner).linked()).isFalse();
     }
     @Test void replacementTokenRevokesOldOneAndOnlyPrivateHumanStartIsAccepted() {
         String old=service.challenge(owner).deepLink().split("start=")[1];String fresh=service.challenge(owner).deepLink().split("start=")[1];
-        service.process(message(update(),"/start "+old,null));assertThat(service.settings(owner).linked()).isFalse();
-        long user=update();service.process(new TelegramDtos.Update(update(),new TelegramDtos.Message(update(),new TelegramDtos.Sender(user,false,null),new TelegramDtos.Chat(-1L,"group"),"/start "+fresh,null)));
-        assertThat(service.settings(owner).linked()).isFalse();service.process(message(user,"/start "+fresh,null));assertThat(service.settings(owner).linked()).isTrue();
+        updates.process(message(update(),"/start "+old,null));assertThat(service.settings(owner).linked()).isFalse();
+        long user=update();updates.process(new TelegramDtos.Update(update(),new TelegramDtos.Message(update(),new TelegramDtos.Sender(user,false,null),new TelegramDtos.Chat(-1L,"group"),"/start "+fresh,null),null));
+        assertThat(service.settings(owner).linked()).isFalse();updates.process(message(user,"/start "+fresh,null));assertThat(service.settings(owner).linked()).isTrue();
     }
     @Test void webhookSecretIsExactAndBrowserRoutesKeepSessionCsrfAndOwnership() throws Exception {
         String body=mapper.writeValueAsString(message(update(),"/start",null));
@@ -114,45 +120,57 @@ class TelegramFlowIT extends ReviewMatchSupport {
         long user=update();connect(owner,user);var first=choice();selectNew(List.of(first));var old=run(TelegramDtos.Purpose.NEW_LEARNING,1);
         selectNew(List.of(fixtures.question(StudyArea.GRAMMAR,EnglishLevel.B2,LearningFixtures.text(),"newer-"+UUID.randomUUID())));
         var recent=run(TelegramDtos.Purpose.NEW_LEARNING,1);
-        var response=message(user,"B",questionMessage(old));service.process(response);service.process(response);
+        var response=message(user,"B",questionMessage(old));updates.process(response);updates.process(response);
         assertThat(service.delivery(owner,old.getId()).result().answers().get(0).questionVersionId()).isEqualTo(first.getId());
         assertThat(service.delivery(owner,recent.getId()).result()).isNull();
         var item=items.findByAccountIdAndKnowledgeKey(owner,first.getKnowledgeKey()).orElseThrow();assertThat(item.getWrongCount()).isEqualTo(1);
         assertThat(inbox.history(owner,item.getId(),0,20).totalElements()).isEqualTo(1);
-        service.process(message(user,"A",questionMessage(old)));assertThat(service.delivery(owner,old.getId()).result().correctAnswers()).isZero();
+        updates.process(message(user,"A",questionMessage(old)));assertThat(service.delivery(owner,old.getId()).result().correctAnswers()).isZero();
         assertThat(items.findById(item.getId()).orElseThrow().getWrongCount()).isEqualTo(1);
     }
-    @Test void ac0503IncompleteOrRepeatedNumberDoesNotGradeAndCompleteRetryAddsOnlyWrongQuestionsToReview() {
+    @Test void ac0503RepeatedNumberIsRejectedIncompleteAnswersWaitAndOnlyWrongQuestionsEnterReview() {
         long user=update();connect(owner,user);var qs=List.of(choice(),choice(),choice());selectNew(qs);var d=run(TelegramDtos.Purpose.NEW_LEARNING,3);
-        service.process(message(user,"1=A\n2=B",questionMessage(d)));assertThat(service.delivery(owner,d.getId()).result()).isNull();
-        service.process(message(user,"1=A\n1=B\n3=A",questionMessage(d)));assertThat(service.delivery(owner,d.getId()).result()).isNull();
-        assertThat(inbox.summary(owner).totalItems()).isZero();
-        service.process(message(user,"1=A\n2=B\n3=A",questionMessage(d)));
+        updates.process(message(user,"1=A\n1=B\n3=A",questionMessage(d)));assertThat(assigned(d).answers()).isEmpty();
+        updates.process(message(user,"1=A\n2=B",questionMessage(d)));assertThat(service.delivery(owner,d.getId()).result()).isNull();
+        assertThat(assigned(d).open()).containsExactly(3);assertThat(inbox.summary(owner).totalItems()).isZero();
+        updates.process(message(user,"1=A\n2=B\n3=A",questionMessage(d)));
         assertThat(service.delivery(owner,d.getId()).result().correctAnswers()).isEqualTo(2);assertThat(inbox.summary(owner).totalItems()).isEqualTo(1);
     }
     @Test void wrongWebAndTelegramAggregateThenCorrectTelegramReviewMovesSharedDueDate() {
         long user=update();connect(owner,user);var q=choice();var lesson=fixtures.lesson(StudyArea.GRAMMAR,EnglishLevel.B2,"tg-"+UUID.randomUUID(),List.of(q));
         var attempt=learning.start(owner,lesson.getId(),UUID.randomUUID());
         learning.submit(owner,attempt.id(),1,new LearningDtos.SubmitRequest(UUID.randomUUID(),new LearningDtos.Answer("b",null,null,null,null,null)));
-        selectNew(List.of(q));var d=run(TelegramDtos.Purpose.NEW_LEARNING,1);service.process(message(user,"B",questionMessage(d)));
+        selectNew(List.of(q));var d=run(TelegramDtos.Purpose.NEW_LEARNING,1);updates.process(message(user,"B",questionMessage(d)));
         var item=items.findByAccountIdAndKnowledgeKey(owner,q.getKnowledgeKey()).orElseThrow();assertThat(item.getWrongCount()).isEqualTo(2);
         assertThat(inbox.history(owner,item.getId(),0,20).items()).extracting(ReviewInboxService.History::source).containsExactly(ReviewSource.WEB_LESSON,ReviewSource.TELEGRAM);
-        var reviewDelivery=run(TelegramDtos.Purpose.REVIEW,1);service.process(message(user,"A",questionMessage(reviewDelivery)));
+        var reviewDelivery=run(TelegramDtos.Purpose.REVIEW,1);updates.process(message(user,"A",questionMessage(reviewDelivery)));
         assertThat(inbox.summary(owner).dueItems()).isZero();
         service.saveSchedule(owner,new TelegramDtos.ScheduleRequest(EnumSet.allOf(DayOfWeek.class),LocalTime.of(0,2),"UTC",StudyArea.GRAMMAR,EnglishLevel.B2,TelegramDtos.Purpose.REVIEW,1,true));
         now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);worker.flush();
         assertThat(service.history(owner,0,20).items().get(0).reason()).isEqualTo("NO_MATCHING_DUE_ITEMS");
     }
-    @Test void emptyContentSkipsWithReasonAndDoesNotCreatePartialTest() {
-        connect(owner,update());selectNew(List.of(choice()));var d=run(TelegramDtos.Purpose.NEW_LEARNING,3);
-        assertThat(service.delivery(owner,d.getId()).status()).isEqualTo("SKIPPED");assertThat(outgoing.findByDeliveryId(d.getId())).isEmpty();
+    @Test void shortContentStillSendsWhatIsAvailable() {
+        long user=update();connect(owner,user);selectNew(List.of(choice()));var d=run(TelegramDtos.Purpose.NEW_LEARNING,3);
+        assertThat(service.delivery(owner,d.getId()).status()).isEqualTo("SENT");
+        assertThat(sentTexts(user)).last().asString().contains("Chỉ còn 1 câu mới phù hợp");
+        updates.process(message(user,"A",null));assertThat(service.delivery(owner,d.getId()).status()).isEqualTo("GRADED");
+    }
+    @Test void emptyContentSkipsAndTellsTheLearnerOnceUntilTheReasonOrScheduleChanges() {
+        long user=update();connect(owner,user);selectNew(List.of());int before=sentTexts(user).size();
+        var d=run(TelegramDtos.Purpose.NEW_LEARNING,3);
+        assertThat(service.delivery(owner,d.getId()).reason()).isEqualTo("INSUFFICIENT_NEW_CONTENT");assertThat(outgoing.findByDeliveryId(d.getId())).isEmpty();
         assertThat(service.settings(owner).schedule().nextRunAt()).isAfter(now.get());
+        assertThat(sentTexts(user)).hasSize(before+1).last().asString().contains("hết câu mới","Ngữ pháp B2");
+        run(TelegramDtos.Purpose.NEW_LEARNING,3);assertThat(sentTexts(user)).hasSize(before+1);
+        run(TelegramDtos.Purpose.REVIEW,3);assertThat(sentTexts(user)).hasSize(before+2).last().asString().contains("chưa có mục ôn");
+        selectNew(List.of(choice()));run(TelegramDtos.Purpose.NEW_LEARNING,1);selectNew(List.of());run(TelegramDtos.Purpose.NEW_LEARNING,1);
+        assertThat(sentTexts(user)).hasSize(before+4);
     }
     @Test void simultaneousWebhookCopiesAndSimultaneousScheduleTicksDoNotDuplicateEffects() throws Exception {
         long user=update();connect(owner,user);var q=choice();selectNew(List.of(q));service.saveSchedule(owner,config(TelegramDtos.Purpose.NEW_LEARNING,1,StudyArea.GRAMMAR));
         now.set(service.settings(owner).schedule().nextRunAt());parallel(()->{service.prepare(owner);return true;},()->{service.prepare(owner);return true;});worker.flush();
         assertThat(service.history(owner,0,20).totalElements()).isEqualTo(1);var d=deliveries.findById(service.history(owner,0,20).items().get(0).id()).orElseThrow();
-        var response=message(user,"B",questionMessage(d));parallel(()->{service.process(response);return true;},()->{service.process(response);return true;});
+        var response=message(user,"B",questionMessage(d));parallel(()->{updates.process(response);return true;},()->{updates.process(response);return true;});
         assertThat(items.findByAccountIdAndKnowledgeKey(owner,q.getKnowledgeKey()).orElseThrow().getWrongCount()).isEqualTo(1);
     }
     @Test void gradeFailureRollsBackHistoryAndUpdateReceiptThenWebhookCanRetry() {
@@ -160,34 +178,34 @@ class TelegramFlowIT extends ReviewMatchSupport {
         var response=message(user,"B",questionMessage(d));ReviewInboxService target=AopTestUtils.getUltimateTargetObject(inbox);
         doAnswer(call->{call.callRealMethod();throw new IllegalStateException("simulated failure after history write");})
                 .when(target).recordTelegramResult(eq(owner),any(),any(),anyBoolean());
-        assertThatThrownBy(()->service.process(response)).isInstanceOf(IllegalStateException.class);
+        assertThatThrownBy(()->updates.process(response)).isInstanceOf(IllegalStateException.class);
         assertThat(service.delivery(owner,d.getId()).result()).isNull();assertThat(inbox.summary(owner).totalItems()).isZero();
         doCallRealMethod().when(target).recordTelegramResult(eq(owner),any(),any(),anyBoolean());
-        service.process(response);assertThat(service.delivery(owner,d.getId()).status()).isEqualTo("GRADED");
+        updates.process(response);assertThat(service.delivery(owner,d.getId()).status()).isEqualTo("GRADED");
     }
     @Test void explicitRateLimitRetriesButAmbiguousSendIsNotAutomaticallyRepeated() {
         connect(owner,update());selectNew(List.of(choice()));service.saveSchedule(owner,config(TelegramDtos.Purpose.NEW_LEARNING,1,StudyArea.GRAMMAR));
         now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);
-        var command=service.claim().orElseThrow();service.acknowledge(command.id(),null,new TelegramGateway.SendFailure("RATE_LIMITED",12,false));
-        assertThat(service.claim()).isEmpty();now.set(now.get().plusSeconds(12));var retry=service.claim().orElseThrow();assertThat(retry.id()).isEqualTo(command.id());
-        service.acknowledge(retry.id(),null,new TelegramGateway.SendFailure("TRANSPORT_UNKNOWN",null,true));
-        assertThat(service.claim()).isEmpty();assertThat(service.history(owner,0,20).items().get(0).status()).isEqualTo("UNCERTAIN");
+        var command=queue.claim().orElseThrow();queue.acknowledge(command.id(),null,new TelegramGateway.SendFailure("RATE_LIMITED",12,false));
+        assertThat(queue.claim()).isEmpty();now.set(now.get().plusSeconds(12));var retry=queue.claim().orElseThrow();assertThat(retry.id()).isEqualTo(command.id());
+        queue.acknowledge(retry.id(),null,new TelegramGateway.SendFailure("TRANSPORT_UNKNOWN",null,true));
+        assertThat(queue.claim()).isEmpty();assertThat(service.history(owner,0,20).items().get(0).status()).isEqualTo("UNCERTAIN");
     }
     @Test void crashAfterClaimIsMarkedUncertainAndOldBindingCannotAnswerAfterRelink() {
         long user=update();connect(owner,user);selectNew(List.of(choice()));var d=run(TelegramDtos.Purpose.NEW_LEARNING,1);
         long oldMessage=questionMessage(d);service.disconnect(owner);UUID other=account();connect(other,user);
-        service.process(message(user,"A",oldMessage));assertThat(service.delivery(owner,d.getId()).result()).isNull();
+        updates.process(message(user,"A",oldMessage));assertThat(service.delivery(owner,d.getId()).result()).isNull();
         service.disconnect(other);connect(owner,user);selectNew(List.of(choice()));service.saveSchedule(owner,config(TelegramDtos.Purpose.NEW_LEARNING,1,StudyArea.GRAMMAR));
-        now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);service.claim().orElseThrow();
-        now.set(now.get().plusSeconds(61));assertThat(service.claim()).isEmpty();assertThat(service.history(owner,0,20).items().get(0).status()).isEqualTo("UNCERTAIN");
+        now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);queue.claim().orElseThrow();
+        now.set(now.get().plusSeconds(61));assertThat(queue.claim()).isEmpty();assertThat(service.history(owner,0,20).items().get(0).status()).isEqualTo("UNCERTAIN");
     }
-    @Test void listeningPublicMp3QueuesAudioAndMissingReplyCannotGrade() {
+    @Test void listeningPublicMp3QueuesAudioAndPlainMessageAnswersTheOpenLesson() {
         long user=update();connect(owner,user);var definition=LearningFixtures.listening();var p=definition.prompt();
         var audio=new QuestionDefinition(definition.type(),new QuestionDefinition.Prompt(p.instruction(),p.text(),p.context(),p.options(),p.tiles(),p.sentences(),p.errorSegments(),"https://media.example.com/test.mp3"),definition.rules(),definition.explanation(),definition.example(),definition.transcript());
         var q=fixtures.question(StudyArea.LISTENING,EnglishLevel.B2,audio,"listen-"+UUID.randomUUID());selectNew(List.of(q));
         service.saveSchedule(owner,config(TelegramDtos.Purpose.NEW_LEARNING,1,StudyArea.LISTENING));now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);worker.flush();
         var d=service.history(owner,0,20).items().get(0);verify(gateway).send(eq("sendAudio"),eq(user),eq("https://media.example.com/test.mp3"));
-        service.process(message(user,"A",null));assertThat(service.delivery(owner,d.id()).result()).isNull();
+        updates.process(message(user,"A",null));assertThat(service.delivery(owner,d.id()).result().correctAnswers()).isEqualTo(1);
     }
     @Test void reviewPreparationUsesVariantAndUnavailableReviewedContentSkipsWithoutAHotRetryLoop() {
         long user=update();connect(owner,user);var q=choice();
@@ -196,7 +214,7 @@ class TelegramFlowIT extends ReviewMatchSupport {
         var sent=run(TelegramDtos.Purpose.REVIEW,1);
         var snapshot=mapper.convertValue(readJson(sent.getQuestionsJson()),TelegramDtos.AssignedSet.class);
         assertThat(snapshot.questions().get(0).versionId()).isEqualTo(alternative.getId());
-        service.process(message(user,"make",questionMessage(sent)));assertThat(inbox.summary(owner).dueItems()).isZero();
+        updates.process(message(user,"make",questionMessage(sent)));assertThat(inbox.summary(owner).dueItems()).isZero();
         now.set(now.get().plusSeconds(86400));
         doReturn(Optional.empty()).when(bank).availableVariant(eq(q.getKnowledgeKey()),any(),any(),any());
         var skipped=run(TelegramDtos.Purpose.REVIEW,1);
@@ -209,7 +227,7 @@ class TelegramFlowIT extends ReviewMatchSupport {
     @Test void permanentProviderFailureStopsDeliveryInsteadOfLeavingItPreparedForever() {
         connect(owner,update());selectNew(List.of(choice()));service.saveSchedule(owner,config(TelegramDtos.Purpose.NEW_LEARNING,1,StudyArea.GRAMMAR));
         now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);
-        var command=service.claim().orElseThrow();service.acknowledge(command.id(),null,new TelegramGateway.SendFailure("BOT_BLOCKED",null,false));
-        assertThat(service.history(owner,0,20).items().get(0).status()).isEqualTo("FAILED");assertThat(service.claim()).isEmpty();
+        var command=queue.claim().orElseThrow();queue.acknowledge(command.id(),null,new TelegramGateway.SendFailure("BOT_BLOCKED",null,false));
+        assertThat(service.history(owner,0,20).items().get(0).status()).isEqualTo("FAILED");assertThat(queue.claim()).isEmpty();
     }
 }

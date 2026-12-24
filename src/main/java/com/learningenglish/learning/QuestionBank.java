@@ -25,6 +25,8 @@ public class QuestionBank {
         var version=repository.findById(id).orElseThrow(QuestionCodec::unavailable);
         if(!version.isLearnerVisible()) { throw QuestionCodec.unavailable(); } return reviewed(version);
     }
+    /** Empty when the version was withdrawn; unlike get, it leaves the caller's transaction usable. */
+    public java.util.Optional<ReviewedQuestion> find(UUID id) { return repository.findById(id).map(this::optional); }
     /** Prompt for showing a past answer; empty when that version is no longer visible to learners. */
     public java.util.Optional<QuestionDefinition.Prompt> prompt(UUID id) {
         return repository.findById(id).map(this::optional).map(question -> question.definition().prompt());
@@ -99,6 +101,45 @@ public class QuestionBank {
             if(batch.size()<64) { break; }
         }
         return List.copyOf(result);
+    }
+    /**
+     * Unused questions on knowledge the learner has met, for when newQuestions runs out.
+     * Takes one question per knowledge in turn: first knowledge missing from recentKeys, then the oldest entries.
+     * @param used versions that must not be sent again
+     * @param recentKeys knowledge keys sent before, least recent first
+     */
+    public List<ReviewedQuestion> furtherQuestions(StudyArea area, EnglishLevel level, int count, java.util.Set<UUID> used, List<String> recentKeys) {
+        java.util.Map<String, java.util.ArrayDeque<ReviewedQuestion>> byKey = new java.util.LinkedHashMap<>();
+        for (ReviewedQuestion question : telegramQuestions(area, level, Integer.MAX_VALUE)) {
+            if (!used.contains(question.id())) { byKey.computeIfAbsent(question.knowledgeKey(), key -> new java.util.ArrayDeque<>()).add(question); }
+        }
+        List<String> order = new ArrayList<>(byKey.keySet());
+        order.sort(java.util.Comparator.comparingInt(recentKeys::indexOf));
+        List<ReviewedQuestion> result = new ArrayList<>();
+        for (boolean found = true; found && result.size() < count; ) {
+            found = false;
+            for (String key : order) {
+                var next = byKey.get(key).poll();
+                if (next != null && result.size() < count) { result.add(next); found = true; }
+            }
+        }
+        return List.copyOf(result);
+    }
+    /** False when every question of this skill and level needs the web, for example private recordings. */
+    public boolean telegramReady(StudyArea area, EnglishLevel level) { return !telegramQuestions(area, level, 1).isEmpty(); }
+    private List<ReviewedQuestion> telegramQuestions(StudyArea area, EnglishLevel level, int limit) {
+        List<ReviewedQuestion> result = new ArrayList<>();
+        for (int page = 0; ; page++) {
+            var batch = repository.findByAreaAndLevelAndApprovedTrueAndRetiredFalseOrderByIdAsc(area, level, org.springframework.data.domain.PageRequest.of(page, 64));
+            for (QuestionVersion candidate : batch) {
+                ReviewedQuestion question = optional(candidate);
+                if (question != null && question.definition().type() != QuestionType.SELF_RECORDING && telegramMedia(question)) {
+                    result.add(question);
+                    if (result.size() == limit) { return result; }
+                }
+            }
+            if (batch.size() < 64) { return result; }
+        }
     }
     public Evaluation evaluate(UUID id, Answer answer) {
         ReviewedQuestion question = get(id);

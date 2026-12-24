@@ -26,14 +26,14 @@
                 "request" : {
                   "summary" : "Representative request",
                   "value" : {
-                    "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
-                    "level" : "B2",
-                    "timezone" : "Asia/Ho_Chi_Minh",
-                    "questionCount" : 1,
-                    "time" : "20:30:00",
                     "area" : "GRAMMAR",
-                    "purpose" : "NEW_LEARNING",
-                    "enabled" : true
+                    "time" : "20:30:00",
+                    "questionCount" : 1,
+                    "timezone" : "Asia/Ho_Chi_Minh",
+                    "level" : "B2",
+                    "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
+                    "enabled" : true,
+                    "purpose" : "NEW_LEARNING"
                   }
                 }
               }
@@ -183,9 +183,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/schedule",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/schedule",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -202,14 +202,14 @@
             "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
-            "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
-            "level" : "B2",
-            "timezone" : "Asia/Ho_Chi_Minh",
-            "questionCount" : 1,
-            "time" : "20:30:00",
             "area" : "GRAMMAR",
-            "purpose" : "NEW_LEARNING",
-            "enabled" : true
+            "time" : "20:30:00",
+            "questionCount" : 1,
+            "timezone" : "Asia/Ho_Chi_Minh",
+            "level" : "B2",
+            "daysOfWeek" : [ "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY" ],
+            "enabled" : true,
+            "purpose" : "NEW_LEARNING"
           }
         }
       }
@@ -391,9 +391,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/ready",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/ready",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -623,9 +623,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/configuration",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/configuration",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -763,9 +763,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons/{lessonId}/note",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons/{lessonId}/note",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -912,9 +912,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons/{lessonId}/note",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons/{lessonId}/note",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -977,10 +977,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -988,8 +984,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -1159,9 +1159,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -1215,10 +1215,6 @@
                       "definition" : {
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -1226,8 +1222,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "rules" : {
                           "acceptedText" : [ ],
@@ -1285,10 +1285,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -1296,8 +1292,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -1467,9 +1467,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -1497,10 +1497,6 @@
               "definition" : {
                 "type" : "SINGLE_CHOICE",
                 "prompt" : {
-                  "sentences" : [ ],
-                  "text" : "She ___ a decision yesterday.",
-                  "instruction" : "Choose one option.",
-                  "context" : "Past simple.",
                   "options" : [ {
                     "text" : "made",
                     "id" : "a"
@@ -1508,8 +1504,12 @@
                     "text" : "make",
                     "id" : "b"
                   } ],
-                  "tiles" : [ ],
-                  "errorSegments" : [ ]
+                  "context" : "Past simple.",
+                  "instruction" : "Choose one option.",
+                  "text" : "She ___ a decision yesterday.",
+                  "sentences" : [ ],
+                  "errorSegments" : [ ],
+                  "tiles" : [ ]
                 },
                 "rules" : {
                   "acceptedText" : [ ],
@@ -1716,9 +1716,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -1939,9 +1939,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -1988,10 +1988,10 @@
                 "request" : {
                   "summary" : "Representative request",
                   "value" : {
-                    "defaultLevel" : "B2",
                     "areaLevels" : {
                       "READING" : "C1"
-                    }
+                    },
+                    "defaultLevel" : "B2"
                   }
                 }
               }
@@ -2017,10 +2017,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
-                        "READING" : "C1",
                         "PRONUNCIATION" : "B2",
+                        "READING" : "C1",
+                        "LISTENING" : "B2",
+                        "VOCABULARY" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -2109,9 +2109,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/accounts/me/learning-preferences",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/accounts/me/learning-preferences",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -2128,10 +2128,10 @@
             "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
-            "defaultLevel" : "B2",
             "areaLevels" : {
               "READING" : "C1"
-            }
+            },
+            "defaultLevel" : "B2"
           }
         }
       }
@@ -2178,10 +2178,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
-                        "READING" : "C1",
                         "PRONUNCIATION" : "B2",
+                        "READING" : "C1",
+                        "LISTENING" : "B2",
+                        "VOCABULARY" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -2270,9 +2270,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/accounts/me/avatar",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/accounts/me/avatar",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -2298,7 +2298,7 @@
       "post" : {
         "tags" : [ "05 Telegram" ],
         "summary" : "Nhận update và reply từ Telegram",
-        "description" : "Chỉ Telegram/server gọi bằng X-Telegram-Bot-Api-Secret-Token, không dùng Bearer của người học. Xử lý Start/reply private chat theo binding/message/version. Update trùng bỏ qua; bài sai cú pháp được hướng dẫn sửa, chưa chấm. 200 ok sau durable transaction; 5xx có thể retry.",
+        "description" : "Chỉ Telegram/server gọi bằng X-Telegram-Bot-Api-Secret-Token, không dùng Bearer của người học. Xử lý Start, lệnh, tin trả lời (có hoặc không Reply) và callback_query của nút bấm trong private chat theo binding/generation/version. Đáp án lưu từng câu, đủ câu mới chấm một lần. Update trùng bỏ qua; bài sai cú pháp được hướng dẫn sửa, chưa chấm. Với nút bấm, body trả về là lời gọi answerCallbackQuery; còn lại là ok=true. 200 sau durable transaction; 5xx có thể retry.",
         "operationId" : "webhook",
         "requestBody" : {
           "content" : {
@@ -2312,18 +2312,18 @@
                   "value" : {
                     "update_id" : 10001,
                     "message" : {
-                      "reply_to_message" : {
-                        "message_id" : 8001
-                      },
-                      "text" : "B",
-                      "from" : {
-                        "id" : 123456789,
-                        "username" : "mai_demo",
-                        "is_bot" : false
-                      },
                       "chat" : {
                         "type" : "private",
                         "id" : 123456789
+                      },
+                      "from" : {
+                        "username" : "mai_demo",
+                        "id" : 123456789,
+                        "is_bot" : false
+                      },
+                      "text" : "B",
+                      "reply_to_message" : {
+                        "message_id" : 8001
                       },
                       "message_id" : 9001
                     }
@@ -2334,17 +2334,38 @@
                   "value" : {
                     "update_id" : 10002,
                     "message" : {
+                      "text" : "/start AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                      "message_id" : 9002,
                       "from" : {
                         "is_bot" : false,
                         "id" : 123456789
                       },
-                      "message_id" : 9002,
-                      "text" : "/start AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                       "chat" : {
                         "type" : "private",
                         "id" : 123456789
                       }
                     }
+                  }
+                },
+                "button" : {
+                  "summary" : "Tapped answer button; the response body answers the callback query",
+                  "value" : {
+                    "callback_query" : {
+                      "data" : "a:EREREREREREREREREREREQ:1:1",
+                      "id" : "4382bfdwdsb323b2d9",
+                      "from" : {
+                        "is_bot" : false,
+                        "id" : 123456789
+                      },
+                      "message" : {
+                        "chat" : {
+                          "type" : "private",
+                          "id" : 123456789
+                        },
+                        "message_id" : 8001
+                      }
+                    },
+                    "update_id" : 10003
                   }
                 }
               }
@@ -2447,9 +2468,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/webhook",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/webhook",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -2468,18 +2489,18 @@
           "body" : {
             "update_id" : 10001,
             "message" : {
-              "reply_to_message" : {
-                "message_id" : 8001
-              },
-              "text" : "B",
-              "from" : {
-                "id" : 123456789,
-                "username" : "mai_demo",
-                "is_bot" : false
-              },
               "chat" : {
                 "type" : "private",
                 "id" : 123456789
+              },
+              "from" : {
+                "username" : "mai_demo",
+                "id" : 123456789,
+                "is_bot" : false
+              },
+              "text" : "B",
+              "reply_to_message" : {
+                "message_id" : 8001
               },
               "message_id" : 9001
             }
@@ -2491,7 +2512,7 @@
       "post" : {
         "tags" : [ "05 Telegram" ],
         "summary" : "Tạm dừng lịch Telegram",
-        "description" : "Đặt enabled=false và nextRunAt=null; hủy đề chưa claim, không xóa history. Bật lại bằng PUT schedule đầy đủ với enabled=true. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
+        "description" : "Đặt enabled=false và nextRunAt=null; hủy đề theo lịch chưa claim, giữ đề người học tự lấy bằng /hoc hoặc /on, không xóa history. Bật lại bằng PUT schedule đầy đủ với enabled=true. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
         "operationId" : "pause",
         "responses" : {
           "200" : {
@@ -2556,9 +2577,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/schedule/pause",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/schedule/pause",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -2676,9 +2697,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/link-token",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/link-token",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -2963,9 +2984,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/takes",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/takes",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -3294,9 +3315,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/takes",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/takes",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -3569,9 +3590,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/takes/{id}/assessments",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/takes/{id}/assessments",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -3640,10 +3661,6 @@
                         "lessonId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -3651,8 +3668,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "hintAvailable" : true,
                         "hintUsed" : false,
@@ -3772,9 +3793,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/sessions",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/sessions",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -3874,8 +3895,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "text" : "for",
-                      "segmentId" : "since"
+                      "segmentId" : "since",
+                      "text" : "for"
                     }
                   }
                 },
@@ -4079,9 +4100,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/sessions/{id}/questions/{position}/responses",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/sessions/{id}/questions/{position}/responses",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -4271,9 +4292,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/sessions/{id}/questions/{position}/hint",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/sessions/{id}/questions/{position}/hint",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -4390,9 +4411,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/reference/items",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/reference/items",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -4574,9 +4595,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -4664,10 +4685,6 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -4675,8 +4692,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         }
                       },
                       "ownSubmission" : null
@@ -4816,9 +4837,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/start",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/start",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -4911,8 +4932,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "text" : "for",
-                      "segmentId" : "since"
+                      "segmentId" : "since",
+                      "text" : "for"
                     }
                   }
                 },
@@ -5115,9 +5136,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/questions/{position}/answers",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/questions/{position}/answers",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -5264,9 +5285,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/leave",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/leave",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -5473,9 +5494,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/join",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/join",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -5560,10 +5581,6 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -5571,8 +5588,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "submission" : null
                       },
@@ -5701,9 +5722,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons/{lessonId}/attempts",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons/{lessonId}/attempts",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -5800,8 +5821,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "text" : "for",
-                      "segmentId" : "since"
+                      "segmentId" : "since",
+                      "text" : "for"
                     }
                   }
                 },
@@ -6037,9 +6058,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -6176,9 +6197,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/auth/register",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/auth/register",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -6240,9 +6261,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/auth/logout",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/auth/logout",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -6306,10 +6327,10 @@
                           "READING" : "C1"
                         },
                         "effectiveLevels" : {
-                          "VOCABULARY" : "B2",
-                          "LISTENING" : "B2",
-                          "READING" : "C1",
                           "PRONUNCIATION" : "B2",
+                          "READING" : "C1",
+                          "LISTENING" : "B2",
+                          "VOCABULARY" : "B2",
                           "GRAMMAR" : "B2"
                         },
                         "levelConfigured" : true,
@@ -6382,9 +6403,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/auth/login",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/auth/login",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -6455,10 +6476,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
-                        "READING" : "C1",
                         "PRONUNCIATION" : "B2",
+                        "READING" : "C1",
+                        "LISTENING" : "B2",
+                        "VOCABULARY" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -6557,9 +6578,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/auth/admin/bootstrap",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/auth/admin/bootstrap",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -6674,10 +6695,6 @@
                           "definition" : {
                             "type" : "SINGLE_CHOICE",
                             "prompt" : {
-                              "sentences" : [ ],
-                              "text" : "She ___ a decision yesterday.",
-                              "instruction" : "Choose one option.",
-                              "context" : "Past simple.",
                               "options" : [ {
                                 "text" : "made",
                                 "id" : "a"
@@ -6685,8 +6702,12 @@
                                 "text" : "make",
                                 "id" : "b"
                               } ],
-                              "tiles" : [ ],
-                              "errorSegments" : [ ]
+                              "context" : "Past simple.",
+                              "instruction" : "Choose one option.",
+                              "text" : "She ___ a decision yesterday.",
+                              "sentences" : [ ],
+                              "errorSegments" : [ ],
+                              "tiles" : [ ]
                             },
                             "rules" : {
                               "acceptedText" : [ ],
@@ -6839,9 +6860,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -6891,10 +6912,6 @@
                     "definition" : {
                       "type" : "SINGLE_CHOICE",
                       "prompt" : {
-                        "sentences" : [ ],
-                        "text" : "She ___ a decision yesterday.",
-                        "instruction" : "Choose one option.",
-                        "context" : "Past simple.",
                         "options" : [ {
                           "text" : "made",
                           "id" : "a"
@@ -6902,8 +6919,12 @@
                           "text" : "make",
                           "id" : "b"
                         } ],
-                        "tiles" : [ ],
-                        "errorSegments" : [ ]
+                        "context" : "Past simple.",
+                        "instruction" : "Choose one option.",
+                        "text" : "She ___ a decision yesterday.",
+                        "sentences" : [ ],
+                        "errorSegments" : [ ],
+                        "tiles" : [ ]
                       },
                       "rules" : {
                         "acceptedText" : [ ],
@@ -6960,10 +6981,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -6971,8 +6988,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7121,9 +7142,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -7149,10 +7170,6 @@
             "definition" : {
               "type" : "SINGLE_CHOICE",
               "prompt" : {
-                "sentences" : [ ],
-                "text" : "She ___ a decision yesterday.",
-                "instruction" : "Choose one option.",
-                "context" : "Past simple.",
                 "options" : [ {
                   "text" : "made",
                   "id" : "a"
@@ -7160,8 +7177,12 @@
                   "text" : "make",
                   "id" : "b"
                 } ],
-                "tiles" : [ ],
-                "errorSegments" : [ ]
+                "context" : "Past simple.",
+                "instruction" : "Choose one option.",
+                "text" : "She ___ a decision yesterday.",
+                "sentences" : [ ],
+                "errorSegments" : [ ],
+                "tiles" : [ ]
               },
               "rules" : {
                 "acceptedText" : [ ],
@@ -7250,10 +7271,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7261,8 +7278,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7432,9 +7453,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}/submit",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}/submit",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -7517,10 +7538,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7528,8 +7545,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7699,9 +7720,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}/reject",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}/reject",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -7783,10 +7804,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7794,8 +7811,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7965,9 +7986,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}/copy",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}/copy",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -8049,10 +8070,6 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "sentences" : [ ],
-                            "text" : "She ___ a decision yesterday.",
-                            "instruction" : "Choose one option.",
-                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -8060,8 +8077,12 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "tiles" : [ ],
-                            "errorSegments" : [ ]
+                            "context" : "Past simple.",
+                            "instruction" : "Choose one option.",
+                            "text" : "She ___ a decision yesterday.",
+                            "sentences" : [ ],
+                            "errorSegments" : [ ],
+                            "tiles" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -8231,9 +8252,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}/approve",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}/approve",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -8282,10 +8303,6 @@
                       "definition" : {
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -8293,8 +8310,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "rules" : {
                           "acceptedText" : [ ],
@@ -8344,10 +8365,6 @@
                       "definition" : {
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -8355,8 +8372,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "rules" : {
                           "acceptedText" : [ ],
@@ -8494,9 +8515,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/preview",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/preview",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -8523,10 +8544,6 @@
               "definition" : {
                 "type" : "SINGLE_CHOICE",
                 "prompt" : {
-                  "sentences" : [ ],
-                  "text" : "She ___ a decision yesterday.",
-                  "instruction" : "Choose one option.",
-                  "context" : "Past simple.",
                   "options" : [ {
                     "text" : "made",
                     "id" : "a"
@@ -8534,8 +8551,12 @@
                     "text" : "make",
                     "id" : "b"
                   } ],
-                  "tiles" : [ ],
-                  "errorSegments" : [ ]
+                  "context" : "Past simple.",
+                  "instruction" : "Choose one option.",
+                  "text" : "She ___ a decision yesterday.",
+                  "sentences" : [ ],
+                  "errorSegments" : [ ],
+                  "tiles" : [ ]
                 },
                 "rules" : {
                   "acceptedText" : [ ],
@@ -8726,9 +8747,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/bulk-approve",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/bulk-approve",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -8932,9 +8953,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/media",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/media",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -9163,9 +9184,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -9362,9 +9383,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -9591,9 +9612,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons/{id}/publish",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons/{id}/publish",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -9774,9 +9795,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons/bulk-publish",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons/bulk-publish",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -9841,10 +9862,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
-                        "READING" : "C1",
                         "PRONUNCIATION" : "B2",
+                        "READING" : "C1",
+                        "LISTENING" : "B2",
+                        "VOCABULARY" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -9965,9 +9986,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/accounts",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/accounts",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -9986,6 +10007,92 @@
           "body" : {
             "email" : "mai@example.com",
             "password" : "ExamplePass123!"
+          }
+        }
+      }
+    },
+    "/api/telegram/statistics" : {
+      "get" : {
+        "tags" : [ "05 Telegram" ],
+        "summary" : "Xem thống kê học qua Telegram",
+        "description" : "Tính từ các đề đã chấm của chính người gọi: số đề, số câu, số câu đúng, chuỗi ngày hiện tại/dài nhất và 7 ngày gần nhất. Ngày tính theo múi giờ của lịch, chưa có lịch thì dùng Asia/Ho_Chi_Minh. Chỉ đọc, xem được khi module tắt. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
+        "operationId" : "statistics",
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/TelegramStatistics"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "timezone" : "Asia/Ho_Chi_Minh",
+                      "gradedDeliveries" : 12,
+                      "answeredQuestions" : 36,
+                      "correctAnswers" : 27,
+                      "currentStreakDays" : 4,
+                      "longestStreakDays" : 6,
+                      "practisedToday" : true,
+                      "lastSevenDays" : [ {
+                        "date" : "2030-01-07",
+                        "questions" : 3,
+                        "correct" : 2
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/telegram/statistics",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/statistics",
+                  "status" : 500,
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "GET",
+          "path" : "/api/telegram/statistics",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -10059,9 +10166,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/settings",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/settings",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -10220,9 +10327,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/deliveries",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/deliveries",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -10386,9 +10493,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/deliveries/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/deliveries/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -10664,9 +10771,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/takes/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/takes/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -10893,9 +11000,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/takes/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/takes/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -11133,9 +11240,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/takes/{id}/audio",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/takes/{id}/audio",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -11373,9 +11480,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/exercises/{id}/audio",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/exercises/{id}/audio",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -11641,9 +11748,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/attempts/{attemptId}/questions/{position}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/attempts/{attemptId}/questions/{position}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -11905,9 +12012,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/shadowing/assessments/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/shadowing/assessments/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -11984,9 +12091,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/summary",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/summary",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -12045,10 +12152,6 @@
                         "lessonId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12056,8 +12159,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "hintAvailable" : true,
                         "hintUsed" : false,
@@ -12146,9 +12253,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/sessions/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/sessions/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -12231,10 +12338,6 @@
                       "prompts" : [ {
                         "position" : 1,
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12242,8 +12345,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         }
                       } ]
                     }
@@ -12350,9 +12457,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/sessions/{id}/result",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/sessions/{id}/result",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -12400,10 +12507,6 @@
                         "lessonId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12411,8 +12514,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "hintAvailable" : true,
                         "hintUsed" : false,
@@ -12476,9 +12583,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/sessions/continue",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/sessions/continue",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -12621,9 +12728,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/items",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/items",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -12709,14 +12816,10 @@
                           "optionId" : "b"
                         },
                         "feedback" : {
-                          "correctOptionIds" : [ "a" ],
-                          "explanation" : "Use past simple."
+                          "explanation" : "Use past simple.",
+                          "correctOptionIds" : [ "a" ]
                         },
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12724,8 +12827,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         }
                       } ],
                       "page" : 0,
@@ -12813,9 +12920,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/review/items/{id}/history",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/review/items/{id}/history",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -12949,9 +13056,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/reference/items/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/reference/items/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13103,9 +13210,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13160,10 +13267,6 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -13171,8 +13274,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "status" : "WRONG",
                         "answer" : {
@@ -13293,9 +13400,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/me/mistakes",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/me/mistakes",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13459,9 +13566,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/matches/rooms/{id}/leaderboard",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/matches/rooms/{id}/leaderboard",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13588,9 +13695,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/topics",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/topics",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13681,9 +13788,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/recommendations",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/recommendations",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13761,9 +13868,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/overview",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/overview",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -13891,9 +13998,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/media/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/media/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14088,9 +14195,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14259,9 +14366,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons/{lessonId}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons/{lessonId}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14415,9 +14522,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons/{lessonId}/theory",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons/{lessonId}/theory",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14480,10 +14587,6 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -14491,8 +14594,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "submission" : null
                       },
@@ -14579,9 +14686,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/lessons/{lessonId}/continue",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/lessons/{lessonId}/continue",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14634,10 +14741,6 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -14645,8 +14748,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "submission" : null
                       },
@@ -14708,9 +14815,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/continue",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/continue",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14848,9 +14955,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/attempts",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/attempts",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -14918,10 +15025,6 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "sentences" : [ ],
-                          "text" : "She ___ a decision yesterday.",
-                          "instruction" : "Choose one option.",
-                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -14929,8 +15032,12 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "tiles" : [ ],
-                          "errorSegments" : [ ]
+                          "context" : "Past simple.",
+                          "instruction" : "Choose one option.",
+                          "text" : "She ___ a decision yesterday.",
+                          "sentences" : [ ],
+                          "errorSegments" : [ ],
+                          "tiles" : [ ]
                         },
                         "submission" : null
                       },
@@ -15017,9 +15124,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/attempts/{attemptId}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/attempts/{attemptId}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -15241,9 +15348,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/attempts/{attemptId}/result",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/attempts/{attemptId}/result",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -15304,10 +15411,6 @@
                       "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                       "type" : "SINGLE_CHOICE",
                       "prompt" : {
-                        "sentences" : [ ],
-                        "text" : "She ___ a decision yesterday.",
-                        "instruction" : "Choose one option.",
-                        "context" : "Past simple.",
                         "options" : [ {
                           "text" : "made",
                           "id" : "a"
@@ -15315,8 +15418,12 @@
                           "text" : "make",
                           "id" : "b"
                         } ],
-                        "tiles" : [ ],
-                        "errorSegments" : [ ]
+                        "context" : "Past simple.",
+                        "instruction" : "Choose one option.",
+                        "text" : "She ___ a decision yesterday.",
+                        "sentences" : [ ],
+                        "errorSegments" : [ ],
+                        "tiles" : [ ]
                       },
                       "submission" : null
                     }
@@ -15423,9 +15530,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -15477,9 +15584,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/auth/csrf",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/auth/csrf",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -15668,9 +15775,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/vocabulary",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/vocabulary",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -15867,9 +15974,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/vocabulary/{id}/alternatives",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/vocabulary/{id}/alternatives",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -16060,9 +16167,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/{id}/events",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/{id}/events",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -16254,9 +16361,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/questions/ids",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/questions/ids",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -16409,9 +16516,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/question-templates",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/question-templates",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -16598,9 +16705,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/media/{id}",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/media/{id}",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -16782,9 +16889,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/media/{id}/audio",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/media/{id}/audio",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -16966,9 +17073,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/lessons/ids",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/lessons/ids",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -17183,9 +17290,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/admin/content-sources",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/admin/content-sources",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -17234,10 +17341,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "VOCABULARY" : "B2",
-                        "LISTENING" : "B2",
-                        "READING" : "C1",
                         "PRONUNCIATION" : "B2",
+                        "READING" : "C1",
+                        "LISTENING" : "B2",
+                        "VOCABULARY" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -17279,9 +17386,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/accounts/me",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/accounts/me",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -17355,9 +17462,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/accounts/learning-options",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/accounts/learning-options",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -17420,9 +17527,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/api/telegram/link",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/api/telegram/link",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -17484,9 +17591,9 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "status" : 500,
-                  "path" : "/actuator/health",
                   "timestamp" : "2030-01-07T13:30:00Z",
+                  "path" : "/actuator/health",
+                  "status" : 500,
                   "error" : "Internal Server Error"
                 }
               }
@@ -18221,6 +18328,23 @@
         },
         "required" : [ "avatar" ]
       },
+      "TelegramCallbackQuery" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string"
+          },
+          "from" : {
+            "$ref" : "#/components/schemas/TelegramSender"
+          },
+          "message" : {
+            "$ref" : "#/components/schemas/TelegramMessage"
+          },
+          "data" : {
+            "type" : "string"
+          }
+        }
+      },
       "TelegramChat" : {
         "type" : "object",
         "properties" : {
@@ -18288,6 +18412,9 @@
           },
           "message" : {
             "$ref" : "#/components/schemas/TelegramMessage"
+          },
+          "callback_query" : {
+            "$ref" : "#/components/schemas/TelegramCallbackQuery"
           }
         },
         "required" : [ "update_id" ]
@@ -18297,6 +18424,15 @@
         "properties" : {
           "ok" : {
             "type" : "boolean"
+          },
+          "method" : {
+            "type" : "string"
+          },
+          "callback_query_id" : {
+            "type" : "string"
+          },
+          "text" : {
+            "type" : "string"
           }
         }
       },
@@ -19167,6 +19303,60 @@
           "sizeBytes" : {
             "type" : "integer",
             "format" : "int32"
+          }
+        }
+      },
+      "TelegramDayActivity" : {
+        "type" : "object",
+        "properties" : {
+          "date" : {
+            "type" : "string",
+            "format" : "date"
+          },
+          "questions" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "correct" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "TelegramStatistics" : {
+        "type" : "object",
+        "properties" : {
+          "timezone" : {
+            "type" : "string"
+          },
+          "gradedDeliveries" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "answeredQuestions" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "correctAnswers" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "currentStreakDays" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "longestStreakDays" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "practisedToday" : {
+            "type" : "boolean"
+          },
+          "lastSevenDays" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/TelegramDayActivity"
+            }
           }
         }
       },

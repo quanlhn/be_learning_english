@@ -1,113 +1,198 @@
 package com.learningenglish.telegram;
 
+import java.nio.ByteBuffer;
+import java.time.*;
+import java.time.format.DateTimeFormatter;
 import java.util.*;
+import java.util.function.Function;
 import java.util.regex.Pattern;
+import java.util.stream.Collectors;
+import com.learningenglish.account.*;
 import com.learningenglish.learning.*;
 import com.learningenglish.learning.LearningDtos.Answer;
-import com.learningenglish.learning.QuestionDefinition.Part;
+import com.learningenglish.learning.QuestionDefinition.*;
 import org.springframework.stereotype.Component;
 
-/** Plain text only; no parse_mode and no private rules/transcript in an unanswered message. */
+/** Vietnamese chat messages as escaped Telegram HTML; an unanswered message never carries rules, explanation or transcript. */
 @Component
 public class TelegramFormat {
-    public List<String> questions(UUID delivery, List<QuestionBank.ReviewedQuestion> questions) {
-        StringBuilder text = new StringBuilder("Lượt " + delivery + "\n");
-        for (int i=0; i<questions.size(); i++) {
-            var d=questions.get(i).definition(); var p=d.prompt();
-            text.append("\nCâu ").append(i+1).append(" — ").append(p.instruction()).append('\n').append(p.text()).append('\n');
-            if (p.context()!=null) { text.append(p.context()).append('\n'); }
-            parts(text,p.options(),true); parts(text,p.tiles(),false); parts(text,p.sentences(),false); parts(text,p.errorSegments(),false);
-            if (p.audioUrl()!=null) { text.append("Audio: ").append(p.audioUrl()).append('\n'); }
-            text.append("Cú pháp: ").append(syntax(d.type())).append('\n');
+    static final Pattern CHOICE=Pattern.compile("^a:([A-Za-z0-9_-]{22}):(\\d{1,2}):(\\d{1,2})$");
+    /** Buttons under the notice about questions that did not arrive: send again, or grade what was seen. */
+    static final Pattern PARTIAL=Pattern.compile("^([df]):([A-Za-z0-9_-]{22})$");
+    static final String MORE_NEW="hoc",MORE_REVIEW="on";
+    private static final DateTimeFormatter MOMENT=DateTimeFormatter.ofPattern("HH:mm, dd/MM/yyyy"),DAY=DateTimeFormatter.ofPattern("dd/MM");
+    private static final List<List<TelegramMessage.Button>> NEXT=List.of(List.of(new TelegramMessage.Button("Học tiếp",MORE_NEW),new TelegramMessage.Button("Ôn tập",MORE_REVIEW)));
+
+    /** One message per question, so each has its own buttons and can be answered alone. */
+    public List<TelegramMessage> questions(UUID delivery,String intro,List<QuestionBank.ReviewedQuestion> questions,List<Integer> positions) {
+        List<TelegramMessage> result=new ArrayList<>();
+        for(int position:positions) {
+            String body=question(questions.get(position-1).definition(),position,questions.size());
+            var parts=TelegramHtml.split(result.isEmpty()?intro+"\n\n"+body:body);
+            for(int i=0;i<parts.size();i++) {
+                boolean last=i==parts.size()-1;
+                result.add(new TelegramMessage(parts.get(i),last?choices(delivery,position,questions.get(position-1).definition()):List.of(),position,!last));
+            }
         }
-        text.append("\nReply vào tin đề của lượt này. ");
-        if (questions.size()>1) { text.append("Mỗi câu một dòng dạng 1=B, 2=made; đủ mọi số câu, không lặp số. Không dùng dấu phẩy để tách các dòng."); }
-        else { text.append("Gửi trực tiếp đáp án, ví dụ B hoặc made."); }
-        return chunks(text.toString());
+        return List.copyOf(result);
     }
-    private void parts(StringBuilder b, List<Part> parts, boolean letters) {
-        for(int i=0;i<parts.size();i++) { b.append(letters?label(i):parts.get(i).id()).append(": ").append(parts.get(i).text()).append('\n'); }
+    /** @param area null when a review mixes skills */
+    public String intro(TelegramDtos.Purpose purpose,StudyArea area,EnglishLevel level,int count,int requested) {
+        String title="<b>"+label(purpose)+(area==null?"":": "+topic(area,level))+"</b>";
+        String size=count<requested?(purpose==TelegramDtos.Purpose.REVIEW?"Lần này có "+count+" mục cần ôn.":"Chỉ còn "+count+" câu mới phù hợp."):count>1?"Đề có "+count+" câu.":"";
+        return title+(size.isEmpty()?"":"\n"+size)+(count>1?" Trả lời câu nào trước cũng được, đủ câu bot sẽ chấm.":"");
     }
-    private String syntax(QuestionType type) {
+    private String question(QuestionDefinition definition,int position,int total) {
+        var prompt=definition.prompt();StringBuilder text=new StringBuilder();
+        if(total>1) { text.append("<b>Câu ").append(position).append('/').append(total).append("</b>\n"); }
+        // Web wording such as "Bấm các thẻ" has no tiles to tap here; the guide below explains typing instead.
+        if(prompt.tiles().isEmpty() || prompt.instruction()==null || !prompt.instruction().contains("Bấm")) { block(text,"i",prompt.instruction()); }
+        if(prompt.context()!=null && !shownAsSentences(prompt)) { text.append(TelegramHtml.escape(prompt.context().strip())).append("\n\n"); }
+        list(text,prompt.sentences());
+        block(text,"b",prompt.text());
+        for(int i=0;i<prompt.options().size();i++) { text.append("<b>").append(letter(i)).append(".</b> ").append(TelegramHtml.escape(prompt.options().get(i).text())).append('\n'); }
+        if(!prompt.options().isEmpty()) { text.append('\n'); }
+        list(text,prompt.tiles());list(text,prompt.errorSegments());
+        if(prompt.audioUrl()!=null) {
+            text.append(prompt.audioUrl().matches("(?i)^https://\\S+$")?"<a href=\""+TelegramHtml.escape(prompt.audioUrl())+"\">Nghe bản ghi</a>":"Phần nghe của câu này chỉ mở được trên web.").append("\n\n");
+        }
+        boolean numbered=total>1;
+        if(definition.type()==QuestionType.SINGLE_CHOICE) { return text.append("Bấm nút bên dưới hoặc nhắn <code>").append(numbered?position+"=":"").append("B</code>.").toString(); }
+        text.append(numbered?"Reply tin này với ":"Nhắn ").append(guide(definition.type(),position));
+        if(numbered) { text.append(" Không Reply thì thêm <code>").append(position).append("=</code> ở đầu."); }
+        return text.toString();
+    }
+    private void block(StringBuilder text,String tag,String value) { if(value!=null && !value.isBlank()) { text.append(TelegramHtml.wrap(tag,value)).append("\n\n"); } }
+    private void list(StringBuilder text,List<Part> parts) {
+        for(int i=0;i<parts.size();i++) { text.append("<b>").append(TelegramHtml.escape(number(parts,i))).append(".</b> ").append(TelegramHtml.escape(parts.get(i).text())).append('\n'); }
+        if(!parts.isEmpty()) { text.append('\n'); }
+    }
+    /** Reading passages often repeat every numbered evidence sentence. */
+    private boolean shownAsSentences(Prompt prompt) { return !prompt.sentences().isEmpty() && prompt.sentences().stream().allMatch(part->prompt.context().contains(part.text())); }
+    /** Example digits differ from the question number, so the two are not mixed up. */
+    private String guide(QuestionType type,int position) {
+        String order=position==3?"2 1 3":"3 1 2",part=position==2?"1":"2";
         return switch(type) {
-            case SINGLE_CHOICE -> "B (mã phương án)";
-            case TEXT_INPUT -> "made (nội dung điền từ)";
-            case WORD_ASSEMBLY, SENTENCE_ORDER -> "t1,t2,t3 (mã từng mảnh theo thứ tự, dùng đủ một lần)";
-            case ERROR_CORRECTION -> "segmentId|nội dung sửa";
-            case READING_EVIDENCE -> "B|sentenceId";
-            case SELF_RECORDING -> throw new IllegalArgumentException("Unscored Telegram content.");
+            case TEXT_INPUT -> "phần cần điền.";
+            case WORD_ASSEMBLY -> "thứ tự các mảnh, ví dụ <code>"+order+"</code>, hoặc gõ cả từ.";
+            case SENTENCE_ORDER -> "thứ tự các mảnh, ví dụ <code>"+order+"</code>, hoặc gõ cả câu.";
+            case ERROR_CORRECTION -> "số của phần sai và cách sửa, ví dụ <code>"+part+" cách sửa</code>.";
+            case READING_EVIDENCE -> "chữ của đáp án và số câu chứng minh, ví dụ <code>B "+part+"</code>.";
+            case SINGLE_CHOICE, SELF_RECORDING -> throw new IllegalArgumentException("Unscored Telegram content.");
         };
     }
-    public List<Answer> parse(String text, List<QuestionBank.ReviewedQuestion> questions) {
-        if (text==null || text.isBlank() || text.length()>10000) { throw syntaxError("Gửi đáp án văn bản không trống, tối đa 10000 ký tự."); }
-        Map<Integer,String> values=new HashMap<>();
-        if(questions.size()==1) { values.put(1,text.strip()); }
-        else {
-            var pattern=Pattern.compile("^(\\d+)\\s*=\\s*(.+)$");
-            for(String line:text.strip().split("\\R",-1)) {
-                var matcher=pattern.matcher(line.strip());
-                if(!matcher.matches() || matcher.group(1).length()>2) { throw syntaxError("Mỗi dòng phải có dạng số=đáp án, ví dụ 1=B."); }
-                int number=Integer.parseInt(matcher.group(1));
-                if(number<1 || number>questions.size() || values.putIfAbsent(number,matcher.group(2).strip())!=null) {
-                    throw syntaxError("Số câu ngoài đề hoặc bị lặp: " + number + ".");
-                }
-            }
-            for(int i=1;i<=questions.size();i++) { if(!values.containsKey(i)) { throw syntaxError("Thiếu đáp án câu " + i + ". Gửi lại toàn bộ bài."); } }
+    private List<List<TelegramMessage.Button>> choices(UUID delivery,int position,QuestionDefinition definition) {
+        if(definition.type()!=QuestionType.SINGLE_CHOICE) { return List.of(); }
+        List<List<TelegramMessage.Button>> rows=new ArrayList<>();
+        for(int i=0;i<definition.prompt().options().size();i++) {
+            if(i%4==0) { rows.add(new ArrayList<>()); }
+            rows.get(rows.size()-1).add(new TelegramMessage.Button(letter(i),"a:"+shortId(delivery)+":"+position+":"+i));
         }
-        List<Answer> result=new ArrayList<>();
-        for(int i=0;i<questions.size();i++) {
-            var d=questions.get(i).definition(); String value=values.get(i+1);
-            if(value.length()>2000) { throw syntaxError("Đáp án câu " + (i+1) + " quá dài."); }
-            String option=null, answer=null, segment=null, evidence=null; List<String> tiles=List.of();
-            switch(d.type()) {
-                case SINGLE_CHOICE -> option=option(value,d.prompt().options());
-                case TEXT_INPUT -> answer=value;
-                case WORD_ASSEMBLY, SENTENCE_ORDER -> tiles=Arrays.stream(value.split(",",-1)).map(String::strip).toList();
-                case ERROR_CORRECTION, READING_EVIDENCE -> {
-                    var pair=value.split("\\|",2);
-                    if(pair.length!=2 || pair[0].isBlank() || pair[1].isBlank()) { throw syntaxError("Câu " + (i+1) + " cần hai phần ngăn bằng |."); }
-                    if(d.type()==QuestionType.ERROR_CORRECTION) { segment=pair[0].strip(); answer=pair[1].strip(); }
-                    else { option=option(pair[0].strip(),d.prompt().options()); evidence=pair[1].strip(); }
-                }
-                default -> throw syntaxError("Dạng câu chưa hỗ trợ.");
-            }
-            result.add(new Answer(option,answer,tiles,segment,evidence,null));
-        }
-        return List.copyOf(result);
+        return rows;
     }
-    private String option(String value,List<Part> parts) {
-        for(int i=0;i<parts.size();i++) { if(label(i).equalsIgnoreCase(value)) { return parts.get(i).id(); } }
-        throw syntaxError("Chọn mã phương án hiển thị trong đề (A, B, ...).");
-    }
-    private String label(int index) { return index<26?String.valueOf((char)('A'+index)):"A"+(char)('A'+index-26); }
-    public List<String> feedback(TelegramDtos.Result result) {
-        StringBuilder b=new StringBuilder("Kết quả: " + result.correctAnswers() + "/" + result.totalQuestions() + "\n");
-        for(var value:result.answers()) {
-            b.append("Câu ").append(value.position()).append(value.correct()?": Đúng. ":": Sai. ");
-            b.append(value.feedback().explanation()).append('\n');
-            b.append("Đáp án: ").append(value.expectedAnswer()).append('\n');
-            if(value.nextDueAt()!=null) { b.append("Lần ôn tiếp: ").append(value.nextDueAt()).append('\n'); }
+    static String shortId(UUID id) { return Base64.getUrlEncoder().withoutPadding().encodeToString(ByteBuffer.allocate(16).putLong(id.getMostSignificantBits()).putLong(id.getLeastSignificantBits()).array()); }
+    static UUID longId(String value) { var bytes=ByteBuffer.wrap(Base64.getUrlDecoder().decode(value));return new UUID(bytes.getLong(),bytes.getLong()); }
+    static String letter(int index) { return index<26?String.valueOf((char)('A'+index)):"A"+(char)('A'+index-26); }
+    /** Shown number of a tile, sentence or segment; ids that are numbers themselves are kept to stay unambiguous. */
+    static String number(List<Part> parts,int index) { return parts.stream().anyMatch(part->part.id().matches("\\d+"))?parts.get(index).id():String.valueOf(index+1); }
+
+    /**
+     * @param dropped questions that never arrived and were not graded
+     * @param prompts reads the question of a graded version; empty when it is no longer available
+     */
+    public List<TelegramMessage> feedback(TelegramDtos.Result result,Collection<Integer> dropped,ZoneId zone,Function<UUID,Optional<Prompt>> prompts) {
+        StringBuilder text=new StringBuilder();boolean several=result.totalQuestions()+dropped.size()>1;
+        if(several) { text.append("<b>Kết quả: đúng ").append(result.correctAnswers()).append('/').append(result.totalQuestions()).append(" câu</b>\n\n"); }
+        for(var item:result.answers()) {
+            text.append(item.correct()?"✅ ":"❌ ").append("<b>").append(several?"Câu "+item.position()+": ":"").append(item.correct()?(several?"đúng":"Đúng rồi"):(several?"chưa đúng":"Chưa đúng")).append("</b>\n");
+            if(!item.correct()) { prompts.apply(item.questionVersionId()).ifPresent(prompt->text.append("Bạn trả lời: ").append(TelegramHtml.escape(given(item.answer(),prompt))).append('\n')); }
+            text.append("Đáp án: ").append(TelegramHtml.escape(item.expectedAnswer())).append('\n');
+            line(text,"Vì sao: ",item.feedback().explanation());line(text,"Ví dụ: ",item.feedback().example());
+            if(item.nextDueAt()!=null) { text.append(item.nextDueAt().isAfter(result.submittedAt())?"Ôn lại lúc "+moment(item.nextDueAt(),zone):"Ôn lại được ngay: gõ /on").append('\n'); }
+            text.append('\n');
         }
-        return chunks(b.toString());
+        if(!dropped.isEmpty()) { text.append("Câu ").append(numbers(dropped)).append(" không gửi được nên không tính.\n"); }
+        var parts=TelegramHtml.split(text.toString());List<TelegramMessage> messages=new ArrayList<>();
+        for(int i=0;i<parts.size();i++) { messages.add(new TelegramMessage(parts.get(i),i==parts.size()-1?NEXT:List.of(),null)); }
+        return List.copyOf(messages);
     }
-    public List<String> chunks(String text) {
-        List<String> result=new ArrayList<>();
-        for(int start=0;start<text.length();) {
-            int remaining=text.codePointCount(start,text.length());
-            int end=text.offsetByCodePoints(start,Math.min(3900,remaining));
-            result.add(text.substring(start,end)); start=end;
-        }
-        return List.copyOf(result);
+    private void line(StringBuilder text,String label,String value) { if(value!=null && !value.isBlank()) { text.append(label).append(TelegramHtml.escape(value.strip())).append('\n'); } }
+    private String given(Answer answer,Prompt prompt) {
+        List<String> parts=new ArrayList<>();
+        if(answer.optionId()!=null) { parts.add(choice(prompt.options(),answer.optionId())); }
+        if(!answer.tileIds().isEmpty()) { parts.add(answer.tileIds().stream().map(id->text(prompt.tiles(),id)).collect(Collectors.joining(" "))); }
+        if(answer.segmentId()!=null) { parts.add(text(prompt.errorSegments(),answer.segmentId())+" →"); }
+        if(answer.text()!=null) { parts.add(answer.text()); }
+        if(answer.evidenceId()!=null) { parts.add("câu chứng minh "+position(prompt.sentences(),answer.evidenceId())); }
+        return String.join(" ",parts);
     }
     public String solution(QuestionDefinition definition) {
-        var r=definition.rules();var p=definition.prompt();
-        if(definition.type()==QuestionType.SINGLE_CHOICE || definition.type()==QuestionType.READING_EVIDENCE) {
-            List<String> labels=new ArrayList<>();
-            for(int i=0;i<p.options().size();i++) { if(r.correctOptionIds().contains(p.options().get(i).id())) { labels.add(label(i)+" ("+p.options().get(i).text()+")"); } }
-            return String.join(" / ",labels)+(definition.type()==QuestionType.READING_EVIDENCE?" | "+String.join(",",r.correctEvidenceIds()):"");
-        }
-        if(definition.type()==QuestionType.SENTENCE_ORDER) { return r.acceptedOrders().stream().map(order->String.join(",",order)).reduce((a,b)->a+" / "+b).orElse(""); }
-        return (definition.type()==QuestionType.ERROR_CORRECTION?r.errorSegmentId()+"|":"")+String.join(" / ",r.acceptedText());
+        var rules=definition.rules();var prompt=definition.prompt();
+        return switch(definition.type()) {
+            case SINGLE_CHOICE -> rules.correctOptionIds().stream().map(id->choice(prompt.options(),id)).collect(Collectors.joining(" / "));
+            case READING_EVIDENCE -> rules.correctOptionIds().stream().map(id->choice(prompt.options(),id)).collect(Collectors.joining(" / "))
+                    +", câu chứng minh "+rules.correctEvidenceIds().stream().map(id->position(prompt.sentences(),id)).collect(Collectors.joining(" hoặc "));
+            case SENTENCE_ORDER -> rules.acceptedOrders().stream().map(order->order.stream().map(id->text(prompt.tiles(),id)).collect(Collectors.joining(" "))).distinct().collect(Collectors.joining(" / "));
+            case ERROR_CORRECTION -> text(prompt.errorSegments(),rules.errorSegmentId())+" → "+String.join(" / ",rules.acceptedText());
+            default -> String.join(" / ",rules.acceptedText());
+        };
     }
-    private LearningProblem syntaxError(String detail) { return LearningProblem.invalid("answer",detail); }
+    private String choice(List<Part> options,String id) {
+        for(int i=0;i<options.size();i++) { if(options.get(i).id().equals(id)) { return letter(i)+" ("+options.get(i).text()+")"; } }
+        return id;
+    }
+    private String text(List<Part> parts,String id) { return parts.stream().filter(part->part.id().equals(id)).map(Part::text).findFirst().orElse(id); }
+    private String position(List<Part> parts,String id) {
+        for(int i=0;i<parts.size();i++) { if(parts.get(i).id().equals(id)) { return number(parts,i); } }
+        return id;
+    }
+
+    /** @param finished every question that did arrive has an answer */
+    public TelegramMessage partlySent(UUID delivery,Collection<Integer> lost,boolean finished) {
+        List<TelegramMessage.Button> buttons=new ArrayList<>(List.of(new TelegramMessage.Button("Gửi lại","d:"+shortId(delivery))));
+        if(finished) { buttons.add(new TelegramMessage.Button("Chấm câu đã làm","f:"+shortId(delivery))); }
+        return new TelegramMessage("Câu "+numbers(lost)+" của đề này không gửi được. Đáp án bạn đã trả lời vẫn được giữ. "
+                +(finished?"Gửi lại câu thiếu, hoặc chấm các câu đã làm?":"Bấm nút để nhận lại, hoặc trả lời các câu đã nhận, bot sẽ chấm những câu đó."),List.of(buttons),null);
+    }
+    /** @param lead line shown above the guide, may be empty */
+    public TelegramMessage help(String lead) {
+        return new TelegramMessage((lead.isEmpty()?"":TelegramHtml.escape(lead)+"\n\n")+"""
+                <b>Cách trả lời</b>
+                Câu trắc nghiệm: bấm nút A, B, C, D. Câu khác: nhắn đáp án vào khung chat.
+                Đề nhiều câu: thêm số câu, ví dụ <code>2=made</code>, hoặc Reply đúng tin của câu đó. Trả lời từng câu, đủ câu bot sẽ chấm.
+                Tin không Reply được tính cho đề chưa xong bot gửi gần nhất, trong 24 giờ.
+
+                <b>Lệnh</b>
+                /hoc: lấy đề mới ngay. Chọn thêm được: <code>/hoc ngữ pháp C1 3</code>
+                /on: ôn các mục đến hạn
+                /de: gửi lại câu chưa trả lời
+                /thongke: kết quả và chuỗi ngày học
+                /lich: xem lịch gửi bài
+                /tamdung: tạm dừng lịch
+                /tieptuc: bật lại lịch
+                /help: xem hướng dẫn này""",NEXT,null);
+    }
+    public TelegramMessage schedule(TelegramDtos.ScheduleView schedule) {
+        String days=schedule.daysOfWeek().size()==7?"mỗi ngày":schedule.daysOfWeek().stream().sorted().map(TelegramFormat::day).collect(Collectors.joining(", "));
+        return TelegramMessage.html("<b>Lịch gửi bài: "+(schedule.enabled()?"đang bật":"đang tạm dừng")+"</b>\n"+schedule.time()+", "+days+" (múi giờ "+TelegramHtml.escape(schedule.timezone())+")\n"
+                +label(schedule.purpose())+": "+topic(schedule.area(),schedule.level())+", "+schedule.questionCount()+" câu mỗi lượt\n"
+                +(schedule.nextRunAt()==null?"Gõ /tieptuc để bật lại.":"Lần gửi tới: "+moment(schedule.nextRunAt(),ZoneId.of(schedule.timezone()))+". Gõ /tamdung để tạm dừng.")+"\nĐổi giờ, kỹ năng hoặc số câu trong trang Telegram trên web.");
+    }
+    public TelegramMessage statistics(TelegramDtos.Statistics stats,long due) {
+        if(stats.gradedDeliveries()==0) { return TelegramMessage.text("Bạn chưa làm xong đề nào qua Telegram. Gõ /hoc để bắt đầu."); }
+        StringBuilder text=new StringBuilder("<b>Thống kê Telegram</b>\nChuỗi ngày học: "+stats.currentStreakDays()+" ngày (dài nhất "+stats.longestStreakDays()+" ngày)\n");
+        if(stats.currentStreakDays()>0 && !stats.practisedToday()) { text.append("Hôm nay chưa làm đề nào. Làm một đề để giữ chuỗi.\n"); }
+        text.append("Đã làm ").append(stats.gradedDeliveries()).append(" đề, ").append(stats.answeredQuestions()).append(" câu, đúng ").append(stats.correctAnswers()).append(" câu (").append(Math.round(100.0*stats.correctAnswers()/Math.max(1,stats.answeredQuestions()))).append("%)\n");
+        text.append("Mục đến hạn ôn: ").append(due).append(due>0?". Gõ /on để ôn.":"").append("\n\n<b>7 ngày qua</b>\n");
+        for(var day:stats.lastSevenDays()) { text.append(DAY.format(day.date())).append(": ").append(day.questions()==0?"không làm":"đúng "+day.correct()+"/"+day.questions()+" câu").append('\n'); }
+        return TelegramMessage.html(text.toString().strip());
+    }
+    static String moment(Instant at,ZoneId zone) { return MOMENT.format(at.atZone(zone)); }
+    static String numbers(Collection<Integer> positions) { return positions.stream().sorted().map(String::valueOf).collect(Collectors.joining(", ")); }
+    static String topic(StudyArea area,EnglishLevel level) { return label(area)+" "+level; }
+    static String label(TelegramDtos.Purpose purpose) { return purpose==TelegramDtos.Purpose.REVIEW?"Ôn tập":"Học mới"; }
+    static String label(StudyArea area) {
+        return switch(area) { case VOCABULARY -> "Từ vựng";case GRAMMAR -> "Ngữ pháp";case PRONUNCIATION -> "Phát âm";case READING -> "Đọc";case LISTENING -> "Nghe"; };
+    }
+    private static String day(DayOfWeek day) { return day==DayOfWeek.SUNDAY?"Chủ nhật":"Thứ "+List.of("Hai","Ba","Tư","Năm","Sáu","Bảy").get(day.ordinal()); }
 }

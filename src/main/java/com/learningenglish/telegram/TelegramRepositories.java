@@ -23,11 +23,23 @@ interface TelegramDeliveryRepository extends JpaRepository<TelegramDelivery,UUID
     Page<TelegramDelivery> findByAccountIdOrderByCreatedAtDescIdDesc(UUID owner, Pageable page);
     Optional<TelegramDelivery> findByIdAndAccountId(UUID id, UUID owner);
     List<TelegramDelivery> findByAccountIdAndStatusIn(UUID owner, Collection<String> statuses);
+    List<TelegramDelivery> findByAccountIdAndGenerationAndStatusInOrderByCreatedAtDescIdDesc(UUID owner, UUID generation, Collection<String> statuses, Pageable page);
+    List<TelegramDelivery> findByAccountIdAndCreatedAtGreaterThanEqualOrderByCreatedAtDescIdDesc(UUID owner, Instant from);
+    boolean existsByAccountIdAndScheduledAt(UUID owner, Instant slot);
+    @Query("select distinct s.questionVersionId from LearningSubmission s where s.accountId=:owner")
+    List<UUID> answeredOnWeb(UUID owner);
+    @Query("select d.gradedAt as gradedAt, d.resultJson as resultJson from TelegramDelivery d where d.accountId=:owner and d.status='GRADED'")
+    List<GradedRow> graded(UUID owner);
+    interface GradedRow { Instant getGradedAt(); String getResultJson(); }
 }
 interface TelegramOutgoingRepository extends JpaRepository<TelegramOutgoing,UUID> {
     List<TelegramOutgoing> findByStatusAndAvailableAtLessThanEqualOrderByAvailableAtAscIdAsc(String status, Instant at, Pageable page);
     List<TelegramOutgoing> findByStatusAndClaimedAtLessThan(String status, Instant at);
     List<TelegramOutgoing> findByDeliveryId(UUID delivery);
+    List<TelegramOutgoing> findByDeliveryIdIn(Collection<UUID> deliveries);
+    List<TelegramOutgoing> findByChatIdAndStatusOrderByAvailableAtAscIdAsc(long chat, String status);
+    long countByAccountIdAndAvailableAtGreaterThan(UUID owner, Instant from);
+    List<TelegramOutgoing> findByStatusAndReasonStartingWithOrderByAvailableAtAscIdAsc(String status, String reason);
     List<TelegramOutgoing> findByAccountIdAndStatus(UUID owner, String status);
     Optional<TelegramOutgoing> findByChatIdAndMessageId(long chat, long message);
 }

@@ -181,6 +181,9 @@ final class ApiExampleValues {
             case "TelegramItemResult" -> object("position",1,"questionVersionId",UUID_VALUE,"answer",answer(),"correct",false,"feedback",curated("LearningFeedback"),"expectedAnswer","A (made)","nextDueAt",AT);
             case "TelegramResult" -> object("totalQuestions",1,"correctAnswers",0,"submittedAt",AT,"answers",List.of(curated("TelegramItemResult")));
             case "TelegramDeliveryView" -> object("id",UUID_VALUE,"purpose","NEW_LEARNING","status","GRADED","reason",null,"scheduledAt",AT,"createdAt",AT,"gradedAt",AT,"result",curated("TelegramResult"));
+            case "TelegramStatistics" -> object("timezone","Asia/Ho_Chi_Minh","gradedDeliveries",12,"answeredQuestions",36,"correctAnswers",27,"currentStreakDays",4,"longestStreakDays",6,"practisedToday",true,
+                    "lastSevenDays",List.of(object("date","2030-01-07","questions",3,"correct",2)));
+            case "TelegramWebhookAck" -> object("ok",true);
             case "TelegramHistory" -> object("items",List.of(curated("TelegramDeliveryView")),"page",0,"size",20,"totalElements",1);
             case "ReferenceItemRequest" -> object("name","Sample");
             case "ReferenceItemResponse" -> object("id",1,"name","Sample");

@@ -33,5 +33,6 @@ public class TelegramSchedule {
     public Instant getNextRunAt() { return nextRunAt; }
     public boolean isEnabled() { return enabled; }
     public void advance(Instant next) { nextRunAt=next; }
+    public void resume(Instant next) { enabled=true; nextRunAt=next; }
     public void pause() { enabled=false; nextRunAt=null; }
 }

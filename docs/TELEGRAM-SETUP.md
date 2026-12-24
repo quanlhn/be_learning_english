@@ -1,6 +1,6 @@
 # Telegram trên Ubuntu VM qua Cloudflare Tunnel
 
-Cập nhật **03/12/2026**, đối chiếu mã nguồn BE hiện tại. Áp dụng cho **systemd + Nginx + cloudflared**, theo [deploy Ubuntu VM](../../UBUNTU-VM-DEPLOYMENT.md) và [cập nhật BE/FE/DB](../../UPDATE-UBUNTU-VM.md). Các khối `bash` chạy trong phiên **SSH Ubuntu**, không chạy trong PowerShell. Từ Windows có thể SSH NAT bằng `ssh -p 2222 deploy@127.0.0.1`.
+Cập nhật **24/12/2026**, đối chiếu mã nguồn BE hiện tại. Áp dụng cho **systemd + Nginx + cloudflared**, theo [deploy Ubuntu VM](../../UBUNTU-VM-DEPLOYMENT.md) và [cập nhật BE/FE/DB](../../UPDATE-UBUNTU-VM.md). Các khối `bash` chạy trong phiên **SSH Ubuntu**, không chạy trong PowerShell. Từ Windows có thể SSH NAT bằng `ssh -p 2222 deploy@127.0.0.1`.
 
 | Thành phần | Cấu hình theo dự án |
 |---|---|
@@ -13,11 +13,13 @@ Cập nhật **03/12/2026**, đối chiếu mã nguồn BE hiện tại. Áp d�
 
 Luồng nhận: Telegram → HTTPS Cloudflare → connector Ubuntu → BE → DB của VM. Luồng gửi: BE → `https://api.telegram.org`. Tunnel token, bot token và webhook secret là ba giá trị khác nhau. Module mặc định tắt; BE không tự gọi `setWebhook` khi startup/build/test. API web dùng [Bearer access token](AUTHENTICATION.md); webhook có header secret riêng.
 
+> **Đang chạy bản cũ và vừa cập nhật BE lên bản có nút bấm?** Triển khai BE mới trước, rồi chép lại helper ở mục 3 và chạy `telegram_admin setWebhook`, `telegram_admin setMyCommands`. Telegram giữ `allowed_updates` cũ (`["message"]`) cho tới khi đăng ký lại; khi đó nút A/B/C/D vẫn hiện nhưng bấm không có tác dụng. Trả lời bằng chữ vẫn chạy. Không cần liên kết lại tài khoản, không cần đổi token/secret, không có migration mới.
+
 ## 1. Bot và cấu hình BE trên VM
 
 Tạo bot bằng `/newbot` tại [@BotFather](https://t.me/BotFather); lấy token và username. Username cấu hình **không có `@`**. Nếu đã có bot, dùng lại thông tin hiện có. [BotFather chính thức](https://core.telegram.org/bots/features#botfather).
 
-BE/DB phải hoạt động trước; bản hiện tại có schema tới V13, phần Telegram bắt đầu từ V7. Flyway của BE áp dụng migration còn thiếu; không nhập lại DB Windows hoặc reset schema chỉ để bật bot. Cần nội dung đúng level/kỹ năng đã duyệt **và xuất bản cho learner**. Bắt đầu thử với VOCABULARY hoặc GRAMMAR.
+BE/DB phải hoạt động trước; bản hiện tại có schema tới V16, phần Telegram bắt đầu từ V7. Flyway của BE áp dụng migration còn thiếu; không nhập lại DB Windows hoặc reset schema chỉ để bật bot. Cần nội dung đúng level/kỹ năng đã duyệt **và xuất bản cho learner**. Bắt đầu thử với VOCABULARY hoặc GRAMMAR.
 
 ```bash
 sudo systemctl status learning-english --no-pager
@@ -89,8 +91,8 @@ telegram_admin() {
 import json, pathlib, re, sys, urllib.error, urllib.request
 
 method = sys.argv[1] if len(sys.argv) == 2 else ''
-if method not in {'getMe', 'setWebhook', 'getWebhookInfo', 'deleteWebhook'}:
-    raise SystemExit('Use: telegram_admin getMe|setWebhook|getWebhookInfo|deleteWebhook')
+if method not in {'getMe', 'setWebhook', 'setMyCommands', 'getWebhookInfo', 'deleteWebhook'}:
+    raise SystemExit('Use: telegram_admin getMe|setWebhook|setMyCommands|getWebhookInfo|deleteWebhook')
 keys = {'TELEGRAM_BOT_TOKEN', 'TELEGRAM_BOT_USERNAME', 'TELEGRAM_WEBHOOK_SECRET'}
 config = {}
 for line in pathlib.Path('/etc/learning-english/app.env').read_text().splitlines():
@@ -114,8 +116,14 @@ if not re.fullmatch(r'[A-Za-z0-9_-]{32,256}', secret):
 payload = {}
 if method == 'setWebhook':
     payload = {'url': 'https://api.quanlhn.com/api/telegram/webhook',
-               'secret_token': secret, 'allowed_updates': ['message'],
+               'secret_token': secret, 'allowed_updates': ['message', 'callback_query'],
                'max_connections': 10, 'drop_pending_updates': False}
+elif method == 'setMyCommands':
+    commands = [('hoc', 'Lấy đề mới ngay'), ('on', 'Ôn các mục đến hạn'), ('de', 'Gửi lại câu chưa trả lời'),
+                ('thongke', 'Kết quả và chuỗi ngày học'), ('lich', 'Xem lịch gửi bài'), ('tamdung', 'Tạm dừng lịch'),
+                ('tieptuc', 'Bật lại lịch'), ('help', 'Cách trả lời và danh sách lệnh')]
+    payload = {'commands': [{'command': name, 'description': text} for name, text in commands],
+               'scope': {'type': 'all_private_chats'}}
 elif method == 'deleteWebhook':
     payload = {'drop_pending_updates': False}
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -153,9 +161,10 @@ Chỉ tiếp tục nếu username khớp. Nếu sửa `app.env`, restart BE trư
 ```bash
 telegram_admin setWebhook
 telegram_admin getWebhookInfo
+telegram_admin setMyCommands
 ```
 
-`setWebhook` cần trả `ok:true,result:true`; `getWebhookInfo.url` đúng bảng đầu. Telegram gửi secret qua `X-Telegram-Bot-Api-Secret-Token`; không dùng JWT hay bot token cho header này. Không dùng `getUpdates` khi webhook đang đăng ký. Helper giữ `drop_pending_updates:false` để không bỏ tin chờ. [setWebhook](https://core.telegram.org/bots/api#setwebhook), [getWebhookInfo](https://core.telegram.org/bots/api#getwebhookinfo).
+`setWebhook` cần trả `ok:true,result:true`; `getWebhookInfo.url` đúng bảng đầu và `allowed_updates` có đủ **`message` và `callback_query`**. `setMyCommands` chỉ để Telegram gợi ý lệnh khi gõ `/`; bỏ qua thì lệnh vẫn chạy. Chạy lại lệnh này khi danh sách lệnh đổi. [setMyCommands](https://core.telegram.org/bots/api#setmycommands). Telegram gửi secret qua `X-Telegram-Bot-Api-Secret-Token`; không dùng JWT hay bot token cho header này. Không dùng `getUpdates` khi webhook đang đăng ký. Helper giữ `drop_pending_updates:false` để không bỏ tin chờ. [setWebhook](https://core.telegram.org/bots/api#setwebhook), [getWebhookInfo](https://core.telegram.org/bots/api#getwebhookinfo).
 
 Nếu dùng domain khác, thay URL trong helper và route tương ứng trước khi đăng ký. Giữ bot/webhook cho đúng môi trường, không đăng ký lại bot này từ Windows sang backend khác trong lúc VM đang phục vụ.
 
@@ -189,26 +198,28 @@ Trên web chọn kỹ năng, cấp độ, ngày/giờ/múi giờ rồi bật l�
 
 - Mỗi tài khoản một lịch; phải liên kết Telegram và cấu hình cấp độ trước khi lưu. Ngày MONDAY…SUNDAY; seconds/nanoseconds của `time` phải bằng 0. Múi giờ IANA, ví dụ `Asia/Ho_Chi_Minh`, `Asia/Bangkok`.
 - Level: B1/B2/C1/C2; kỹ năng: VOCABULARY/GRAMMAR/PRONUNCIATION/READING/LISTENING, tùy nội dung bot đủ điều kiện bên dưới.
-- `questionCount` chỉ **1 hoặc 3/4/5**, khác lesson web 15–20 câu. Không có chế độ 2 câu. Bot chọn theo kỹ năng/level/kiến thức, không gửi nguyên lesson web.
-- `NEW_LEARNING`: kiến thức chưa trả lời trên web và chưa được gửi/giữ chỗ trong lượt Telegram khác. `REVIEW`: mục ôn đến hạn trong lịch ôn chung; không có mục đến hạn có thể SKIPPED.
+- `questionCount` của lịch chỉ **1 hoặc 3/4/5**, khác lesson web 15–20 câu. Muốn 2 câu thì gõ `/hoc 2`; mở rộng cho lịch cần đổi schema, xem [đề xuất](TELEGRAM-SCHEMA-PROPOSAL.md). Bot chọn theo kỹ năng/level/kiến thức, không gửi nguyên lesson web.
+- Không đủ số câu thì bot gửi số câu đang có. Không có câu nào thì lượt đó là SKIPPED, bot nhắn lý do **một lần** và chỉ nhắn lại khi lý do hoặc kỹ năng/cấp độ/loại bài của lịch thay đổi.
+- `NEW_LEARNING`: kiến thức chưa trả lời trên web và chưa được gửi/giữ chỗ trong lượt Telegram khác. `REVIEW`: mục ôn đến hạn trong lịch ôn chung; mục không có câu gửi được qua bot bị bỏ qua, các mục khác vẫn gửi. Còn đề ôn chưa trả lời thì bot gửi lại các câu đó trước, rồi thêm một đề mới cho đủ số câu của lịch; không câu nào bị gửi hai bản.
+- Hết kiến thức mới thì `NEW_LEARNING` tiếp tục bằng câu chưa làm của kiến thức đã gặp, kiến thức lâu chưa gửi nhất đi trước. Trả lời đúng một mục chưa đến hạn không dời lịch ôn của mục đó.
 - Settings trả `schedule.nextRunAt` UTC. Kiểm tra đúng ngày và giờ tương lai theo timezone. Worker mặc định tick 1 giây; downtime không dồn gửi mọi slot đã bỏ lỡ. DST được xử lý trong bộ tính lịch.
-- POST `/api/telegram/schedule/pause` tạm dừng; bật lại bằng PUT lịch đầy đủ. Đổi lịch hủy đề chưa claim theo cấu hình cũ. Tin đã claim/đang gửi có thể hoàn tất sau khi pause/unlink.
+- POST `/api/telegram/schedule/pause` tạm dừng; bật lại bằng PUT lịch đầy đủ hoặc `/tieptuc` trong bot. Đổi lịch hủy đề chưa claim theo cấu hình cũ, nhưng giữ đề người học tự lấy bằng `/hoc`, `/on` và đề đã gửi được ít nhất một câu. Tin đã claim/đang gửi có thể hoàn tất sau khi pause/unlink.
 
-**Giới hạn audio hiện tại:** bot bỏ qua `SELF_RECORDING`/shadowing và câu có audio riêng `/api/learning/media/...`. Câu Listening/Phát âm bytea của bộ 800 có thể không đủ điều kiện gửi qua bot dù học được trên web. Cần nội dung bot phù hợp; `sendAudio` hiện chỉ dùng URL **HTTPS công khai MP3/M4A**. Không đổi URL bytea riêng thành public hoặc đặt JWT vào URL để ép truy cập. Với đợt C1 đã xuất bản, dùng Từ vựng/Ngữ pháp/Reading để thử trước. Câu mới chỉ duyệt, chưa nằm trong lesson đã publish cũng chưa được chọn cho learner/bot.
+**Giới hạn audio hiện tại:** bot bỏ qua `SELF_RECORDING`/shadowing và câu có audio riêng `/api/learning/media/...`. Toàn bộ câu Nghe và Phát âm hiện có đều dùng audio riêng, nên hai kỹ năng này **chỉ học được trên web**; bot và form lịch đều báo điều đó. Cần nội dung bot phù hợp; `sendAudio` hiện chỉ dùng URL **HTTPS công khai MP3/M4A**. Không đổi URL bytea riêng thành public hoặc đặt JWT vào URL để ép truy cập. Với đợt C1 đã xuất bản, dùng Từ vựng/Ngữ pháp/Reading để thử trước. Câu mới chỉ duyệt, chưa nằm trong lesson đã publish cũng chưa được chọn cho learner/bot.
 
 ## 6. Trả lời và xem lịch sử
 
-**Reply đúng tin đề**. Với đề dài chia tin, reply một tin của lượt sau khi đề gửi xong. Có thể trả lời đề cũ sau khi bot gửi lượt mới.
+Mỗi câu là một tin riêng. Câu trắc nghiệm có nút **A/B/C/D**, bấm là xong. Các dạng khác thì nhắn chữ, **không cần Reply**:
 
-| Dạng | Reply một câu |
+| Dạng | Nhắn khi đề có một câu |
 |---|---|
-| Trắc nghiệm | `B` |
+| Trắc nghiệm | bấm nút, hoặc `B` |
 | Điền từ | `made` |
-| Ghép từ / sắp xếp câu | `t1,t2,t3` — đủ mỗi mã một lần |
-| Sửa lỗi | `segmentId|for` |
-| Reading: đáp án + bằng chứng | `B|s1` |
+| Ghép từ / sắp xếp câu | số thứ tự các mảnh `3 1 2`, hoặc gõ cả từ/cả câu |
+| Sửa lỗi | `2 for` (số của phần sai, cách sửa) |
+| Reading: đáp án + bằng chứng | `B 1` (chữ đáp án, số câu chứng minh) |
 
-Test 3–5 câu gửi đủ đáp án trong một reply, mỗi dòng một số câu:
+Đề nhiều câu: thêm số câu, ví dụ `2=made`, hoặc Reply đúng tin của câu đó thì không cần số. Trả lời từng câu hay gộp nhiều dòng đều được:
 
 ```text
 1=B
@@ -216,7 +227,27 @@ Test 3–5 câu gửi đủ đáp án trong một reply, mỗi dòng một số 
 3=C
 ```
 
-Sai cú pháp/thiếu câu: sửa và reply lại toàn bộ bài. Chỉ lần nộp hợp lệ đầu được chấm; update trùng không tạo kết quả thứ hai. Trả lời lại đề đã chấm sẽ nhận kết quả cũ. Bot trả điểm, đáp án/giải thích và lịch ôn khi có; cùng kiến thức sai trên web/bot được gộp vào mục ôn chung.
+- Bot nhớ từng đáp án và báo còn câu nào. Đổi đáp án được cho tới khi trả lời câu cuối; đủ câu bot chấm **một lần**. Bấm lại nút của đề đã chấm chỉ hiện điểm cũ.
+- Tin không Reply được tính cho đề chưa xong bot gửi gần nhất, **trong 24 giờ**. Đề cũ hơn: bấm nút, Reply tin câu hỏi, hoặc gõ `/de` để nhận lại rồi trả lời.
+- Khi không Reply, bot không chấm: lời chào, câu trò chuyện ngắn (`ok`, `sorry`, `skip`, `khong biet`, `bo qua`...), biểu tượng cảm xúc, tên lệnh thiếu dấu `/`. Ở câu điền từ còn thêm: tin có dấu tiếng Việt, có dấu hỏi, hoặc dài hơn 4 từ. Bot nhắc cách trả lời và không cho biết tin đó đúng hay sai. Nếu đó là đáp án thật thì Reply tin câu hỏi hoặc nhắn `1=đáp án`. `on`, `help`, `start` vẫn được chấm ở câu điền từ, vì đó là đáp án tiếng Anh hợp lý.
+- Khi Reply một câu, cả tin là đáp án của câu đó; chỉ `2=...` mới chuyển sang câu 2. Ghi lại số của chính câu đó cũng được: Reply câu 2 với `2. made` hay `2 made` đều là `made`.
+- Có câu không gửi được: các câu đã nhận vẫn làm được. Bấm **Gửi lại** (hoặc `/de`) để nhận câu thiếu, hoặc **Chấm câu đã làm**. Trả lời hết câu đã nhận thì bot chấm luôn và ghi rõ câu nào không tính.
+- Mã cũ (`t1,t2,t3`, `e2|for`, `2|for`, `B|s1`) vẫn dùng được.
+- Sai cú pháp thì bot chỉ cách sửa và chưa chấm. Đáp án tiếng Anh lẫn dấu tiếng Việt bị hỏi lại, vì thường do quên tắt bộ gõ.
+- Update trùng không tạo kết quả thứ hai. Bot trả điểm, đáp án, giải thích và giờ ôn lại theo múi giờ của lịch; kiến thức sai trên web/bot gộp vào mục ôn chung.
+
+| Lệnh | Việc |
+|---|---|
+| `/hoc` | Lấy đề mới ngay, **cả khi lịch đang tạm dừng**. Chọn thêm: `/hoc ngữ pháp C1 3` (1–5 câu). Không ghi gì thì theo lịch; chưa có lịch thì Từ vựng, 3 câu, cấp độ trong hồ sơ |
+| `/on` | Ôn mục đến hạn, mọi kỹ năng; lọc được như `/hoc`. Mục đến hạn đang nằm trong đề ôn chưa trả lời thì gửi lại câu đó |
+| `/de` | Gửi lại câu chưa trả lời của đề gần nhất |
+| `/thongke` | Số đề, tỉ lệ đúng, chuỗi ngày, 7 ngày gần nhất, mục đến hạn |
+| `/lich`, `/tamdung`, `/tieptuc` | Xem, tạm dừng, bật lại lịch |
+| `/help` | Cách trả lời và danh sách lệnh |
+
+Giới hạn: hai lần lấy đề cách nhau 10 giây; tối đa 100 câu tự lấy mỗi ngày (theo múi giờ của lịch); `/de` dừng khi đã có 20 tin trong một phút. Đề theo lịch không tính vào các giới hạn này.
+
+Chuỗi ngày đếm các ngày có ít nhất một đề được chấm trên Telegram, theo múi giờ của lịch (chưa có lịch thì `Asia/Ho_Chi_Minh`). Web xem cùng số liệu ở trang Telegram; GET `/api/telegram/statistics`.
 
 Lịch sử ở trang Telegram trên web; GET `/api/telegram/deliveries`, `/api/telegram/deliveries/{id}`. Mục ôn ở `/api/review/items`, `/api/review/summary`.
 
@@ -241,10 +272,14 @@ Không gửi env, token, deep link hoặc dữ liệu chat riêng khi chia sẻ 
 | Web API 401/403 | Đăng nhập bằng tài khoản DB VM và JWT; không dùng webhook secret |
 | Không liên kết sau Start | Deep link còn hạn, chat riêng, webhook đúng, getWebhookInfo, ngắt tài khoản cũ |
 | Liên kết được nhưng không nhận đề | Lịch enabled, ngày/giờ/timezone/nextRunAt, worker, nội dung phù hợp đã publish |
+| Bấm nút không có phản hồi, nút xoay mãi | `getWebhookInfo.allowed_updates` thiếu `callback_query`: chép lại helper mục 3, chạy `setWebhook` |
+| Bấm nút báo "Không tìm thấy đề" | Đề thuộc lần liên kết cũ; gõ `/hoc` lấy đề mới |
 | SKIPPED | `INSUFFICIENT_NEW_CONTENT`, `NO_MATCHING_DUE_ITEMS`, `CONTENT_UNAVAILABLE`; xem level, knowledge đã học và giới hạn audio |
 | FAILED | Telegram từ chối, có thể token sai/bot bị block; kiểm tra provider/chat rồi thử slot sau |
 | 429 | Queue dùng retry_after, tối đa 5 lần; không tự chạy vòng lặp gửi dồn |
-| UNCERTAIN | Có thể đã gửi nhưng mất ACK; không ép gửi lại để tránh trùng, kiểm tra riêng và slot sau |
+| UNCERTAIN | Có thể đã gửi nhưng mất ACK; bot không tự gửi lại để tránh trùng. Câu nào thấy trong chat vẫn trả lời được; thiếu câu thì gõ `/de` |
+| Mất mạng tới api.telegram.org | Thử lại sau 1 phút, giãn dần tới 5 phút một lần, không giới hạn số lần. Có mạng lại thì gửi ngay. Các tin cũ giữ thứ tự với nhau, nhưng câu trả lời cho lệnh vừa gõ có thể tới trước chúng. Quá **12 giờ** thì bỏ (`PROVIDER_UNREACHABLE`) để không dồn vào đề hôm sau |
+| SENT + PARTLY_SENT | Một số câu bị từ chối hoặc quá hạn; phần còn lại vẫn làm và chấm được |
 | SENT + AUDIO_UNAVAILABLE | Đề văn bản đã gửi; kiểm tra audio HTTPS MP3/M4A công khai |
 
 Database dedup update/chấm một lần; gửi tin không bảo đảm exactly-once khi mất ACK. Khi chuyển VM/backup dữ liệu có sẵn liên kết và lịch, đối chiếu đúng bot trước khi bật lại để lịch cũ không gửi nhầm môi trường.
@@ -260,4 +295,4 @@ telegram_admin getWebhookInfo
 
 Lệnh giữ update chờ, không xóa lịch sử/DB. Đăng ký lại bằng `setWebhook` khi sẵn sàng; giữ bot token/secret ổn định. [deleteWebhook](https://core.telegram.org/bots/api#deletewebhook).
 
-Hướng dẫn đã đối chiếu source/tài liệu chính thức; chưa đăng ký/gửi bot thật trên VM trong lần cập nhật tài liệu này. Kiểm tra thực tế một vòng **liên kết → nhận đề → reply → lịch sử** bằng tài khoản thử. [Kiểm thử BE](../.ai/TESTING.md).
+Hướng dẫn đã đối chiếu source/tài liệu chính thức; chưa đăng ký/gửi bot thật trên VM trong lần cập nhật tài liệu này. Kiểm tra thực tế một vòng **liên kết → `/hoc` → bấm nút → trả lời chữ → `/thongke` → lịch sử** bằng tài khoản thử. [Kiểm thử BE](../.ai/TESTING.md).

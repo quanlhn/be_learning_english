@@ -30,5 +30,7 @@ public class TelegramController {
             @RequestParam(defaultValue="20") @Min(1) @Max(50) int size) { return service.history(owner(p),page,size); }
     @GetMapping("/deliveries/{id}")
     public TelegramDtos.DeliveryView delivery(Principal p,@PathVariable UUID id) { return service.delivery(owner(p),id); }
+    @GetMapping("/statistics")
+    public TelegramDtos.Statistics statistics(Principal p) { return service.statistics(owner(p)); }
     private UUID owner(Principal p) { return UUID.fromString(p.getName()); }
 }

@@ -6,6 +6,8 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class TelegramTimes {
+    /** Used until the learner saves a schedule with their own time zone. */
+    static final ZoneId DEFAULT_ZONE = ZoneId.of("Asia/Ho_Chi_Minh");
     public Instant next(TelegramDtos.ScheduleRequest request, Instant after) {
         if (!java.util.Set.of(1,3,4,5).contains(request.questionCount()) || request.time().getSecond() != 0
                 || request.time().getNano() != 0 || request.daysOfWeek().size() > 7) {

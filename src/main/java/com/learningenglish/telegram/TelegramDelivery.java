@@ -24,6 +24,7 @@ public class TelegramDelivery {
         scheduledAt=slot; createdAt=at; this.purpose=purpose; questionsJson=questions; status="PREPARED";
     }
     public void state(String value, String why) { if (!"GRADED".equals(status)) { status=value; reason=why; } }
+    public void assign(String questions) { questionsJson=questions; }
     public void grade(String result, Instant at) { resultJson=result; gradedAt=at; status="GRADED"; reason=null; }
     public UUID getId() { return id; }
     public UUID getAccountId() { return accountId; }

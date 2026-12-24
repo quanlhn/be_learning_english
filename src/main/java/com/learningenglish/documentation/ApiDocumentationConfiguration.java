@@ -49,7 +49,9 @@ public class ApiDocumentationConfiguration {
                         Object value=ApiExampleValues.value(media.getSchema(),schemas,"request",0);
                         media.addExamples("request",new Example().summary("Representative request").value(value));request.put("body",value);
                         if(path.endsWith("/submissions")||path.endsWith("/responses")||path.endsWith("/answers")) { answerExamples(media,path); }
-                        if(webhook) { media.addExamples("start",new Example().summary("One-time link issued by the web account").value(Map.of("update_id",10002,"message",Map.of("message_id",9002,"from",Map.of("id",123456789,"is_bot",false),"chat",Map.of("id",123456789,"type","private"),"text","/start "+"A".repeat(43))))); }
+                        if(webhook) { media.addExamples("start",new Example().summary("One-time link issued by the web account").value(Map.of("update_id",10002,"message",Map.of("message_id",9002,"from",Map.of("id",123456789,"is_bot",false),"chat",Map.of("id",123456789,"type","private"),"text","/start "+"A".repeat(43)))));
+                            media.addExamples("button",new Example().summary("Tapped answer button; the response body answers the callback query").value(Map.of("update_id",10003,"callback_query",Map.of("id","4382bfdwdsb323b2d9","from",Map.of("id",123456789,"is_bot",false),
+                                    "message",Map.of("message_id",8001,"chat",Map.of("id",123456789,"type","private")),"data","a:EREREREREREREREREREREQ:1:1")))); }
                     });
                 }
                 if(operation.getParameters()!=null) {

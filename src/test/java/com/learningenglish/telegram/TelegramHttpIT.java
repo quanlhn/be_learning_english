@@ -26,6 +26,7 @@ class TelegramHttpIT {
     @LocalServerPort int port;
     @Autowired ObjectMapper mapper;
     @Autowired TelegramService telegram;
+    @Autowired TelegramQueue queue;
     @Autowired QuestionVersionRepository questions;
     @Autowired LearningLessonRepository lessons;
     @MockitoBean Clock clock;
@@ -54,8 +55,8 @@ class TelegramHttpIT {
             doReturn(List.of(bank.get(q.getId()))).when(bank).newQuestions(eq(owner),any(),any(),anyInt(),anySet());
             call(browser,"PUT","/api/telegram/schedule",Map.of("daysOfWeek",List.of("TUESDAY"),"time","00:01:00","timezone","UTC","area","GRAMMAR","level","B2","purpose","NEW_LEARNING","questionCount",1,"enabled",true),200,false);
             now.set(Instant.parse("2030-01-01T00:01:00Z"));
-            new TelegramWorker(telegram,gateway).flush(); // Connection confirmation is message 8001.
-            telegram.prepare(owner);new TelegramWorker(telegram,gateway).flush(); // Question is message 8002.
+            new TelegramWorker(telegram,queue,gateway).flush(); // Connection confirmation is message 8001.
+            telegram.prepare(owner);new TelegramWorker(telegram,queue,gateway).flush(); // Question is message 8002.
             var update=Map.of("update_id",90003,"message",Map.of("message_id",90004,"from",Map.of("id",123456789,"is_bot",false),"chat",Map.of("id",123456789,"type","private"),"text","B","reply_to_message",Map.of("message_id",8002)));
             call(browser,"POST","/api/telegram/webhook",update,200,true);call(browser,"POST","/api/telegram/webhook",update,200,true);
             var history=call(browser,"GET","/api/telegram/deliveries",null,200,false);
