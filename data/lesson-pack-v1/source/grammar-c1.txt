@@ -1,0 +1,181 @@
+# inversion-negative | C1 | emphasis | Đảo ngữ với trạng từ phủ định | Nhấn mạnh bằng cách đưa cụm phủ định lên đầu câu.
+R Cấu trúc :: Never / Rarely / Seldom / Not only / Under no circumstances + trợ động từ + chủ ngữ + động từ.
+R Hardly và No sooner :: Hardly had … when …; No sooner had … than …
+R Only :: Only then / Only when / Only by + đảo ngữ ở mệnh đề chính, không phải ở mệnh đề when.
+V Never have I seen such a beautiful view. = Chưa bao giờ tôi thấy cảnh đẹp đến thế.
+V Only when he left did she cry. = Chỉ khi anh ấy đi rồi cô ấy mới khóc.
+X Rarely she complains. > Rarely does she complain. :: Có trạng từ phủ định đứng đầu thì phải thêm trợ động từ.
+C Rarely ___ such a talented musician. | have I heard | I have heard | I heard | did I heard | "Rarely" đứng đầu câu nên đảo trợ động từ "have" lên trước chủ ngữ. "Did I heard" sai vì sau "did" là nguyên mẫu.
+C No sooner had we sat down ___ the bell rang. | than | when | that | then | "No sooner… than" là cặp cố định. "When" đi với "hardly/scarcely".
+C Under no circumstances ___ this door. | should you open | you should open | you open | should open you | Cụm phủ định đứng đầu nên đảo "should" trước chủ ngữ "you". "You should open" là trật tự câu thường, chỉ dùng khi cụm này không đứng đầu.
+C Only when I got home ___ that my bag was missing. | did I realise | I realised | I did realise | realised I | Với "Only when", đảo ngữ nằm ở mệnh đề chính: did + I + realise. Mệnh đề "when I got home" giữ nguyên.
+G Not only ___ she sing, but she also writes her own songs. (one word) | does / can / did | Đảo ngữ cần trợ động từ trước "she"; vế sau ở hiện tại nên thường dùng "does".
+G Hardly had the match started ___ it began to rain. (one word) | when / before | "Hardly… when" nghĩa là vừa mới… thì. "Before" cũng được dùng.
+G Never before ___ so many people voted. (one word) | have / had | Động từ "voted" là V3 nên cần trợ động từ hoàn thành "have" (hoặc "had" nếu kể chuyện quá khứ).
+O At no time / did / he / admit / his mistake | "At no time" mang nghĩa phủ định nên đảo "did" lên trước, "admit" ở nguyên mẫu.
+O Not until midnight / did / the guests / leave | "Not until + thời gian" đứng đầu thì đảo ngữ ở phần sau. Nghĩa: mãi tới nửa đêm khách mới về.
+F Seldom / *we see* / foxes / in this part of town. | do we see | "Seldom" mang nghĩa phủ định, đứng đầu câu nên phải đảo: do we see.
+
+# inversion-conditional | C1 | conditionals | Đảo ngữ trong câu điều kiện | Bỏ if trong văn phong trang trọng.
+R Should :: Should you need help, call me = If you should need help (loại 1).
+R Were :: Were I in your position… = If I were (loại 2). Với động từ khác: Were he to resign…
+R Had :: Had I known… = If I had known (loại 3). Phủ định: Had it not been for…
+V Should you have any questions, please contact us. = Nếu có câu hỏi, xin liên hệ với chúng tôi.
+V Had we left earlier, we would have caught the train. = Nếu đi sớm hơn thì chúng tôi đã kịp tàu.
+X Hadn't it been for you, I would have failed. > Had it not been for you, I would have failed. :: Khi đảo, "not" đứng sau chủ ngữ, không rút gọn.
+C ___ you require further information, please email us. | Should | Would | Had | Were | Lời hướng dẫn về khả năng trong tương lai: "Should you + động từ". "Were" cần "to require".
+C ___ I known about the delay, I would have taken a taxi. | Had | If | Should | Have | "Known" là V3 và vế sau là "would have" nên đây là loại 3 đảo: Had I known. Dùng "If" phải thêm "had".
+C Were the company ___ its prices, customers would leave. | to raise | raise | raised | raising | Loại 2 đảo với động từ thường: Were + chủ ngữ + to + động từ.
+C "Had it not been for the map, we would have got lost." This means | The map saved us from getting lost | We got lost because of the map | We had no map | We lost the map | "Had it not been for" nghĩa là nếu không nhờ có. Thực tế có bản đồ nên không bị lạc.
+G ___ I you, I would accept the offer. (one word) | were | Loại 2 đảo với "be": Were I you = If I were you. Dùng "were" cho mọi ngôi, không dùng "was".
+G Had she ___ harder, she would have passed. (work) | worked | Had + chủ ngữ + V3: Had she worked. Câu đầy đủ là "If she had worked harder".
+G Should the alarm ___, leave the building immediately. (sound) | sound | Sau "Should + chủ ngữ" là động từ nguyên mẫu, không thêm -s.
+O Had / they / asked, / we / would have / helped | Had + chủ ngữ + V3 thay cho "If they had asked". Thực tế là họ đã không hỏi nên chúng tôi không giúp.
+O Were / he / to apologise, / I / would forgive him | Were + chủ ngữ + to + động từ, vế chính dùng "would". Câu đầy đủ là "If he were to apologise".
+F *Hadn't it been* / for the doctor, / he / would have died. | had it not been | Khi đảo ngữ không dùng dạng rút gọn "hadn't"; "not" đứng sau chủ ngữ "it".
+
+# cleft-sentences | C1 | emphasis | Câu chẻ: It is… that và What… is | Làm nổi bật đúng phần thông tin muốn nhấn.
+R It is/was … that/who :: It was Lan who called: nhấn vào "Lan".
+R What … is/was :: What I need is a rest: nhấn vào "a rest".
+R All / The thing / The reason :: All I want is peace. The reason why he left was money.
+V It was in Hue that they met. = Chính ở Huế họ đã gặp nhau.
+V What surprised me was his age. = Điều làm tôi ngạc nhiên là tuổi của anh ấy.
+X It was in 2010 when we met. > It was in 2010 that we met. :: Trong câu chẻ nên dùng "that" cả với thời gian và nơi chốn.
+C It was my sister ___ broke the vase, not me. | who | which | whom | what | Nhấn vào người và làm chủ ngữ của "broke" nên dùng "who" (hoặc that).
+C ___ I really need is a long holiday. | What | That | It | Which | "What I really need" = điều tôi thật sự cần, làm chủ ngữ của "is". "That" không có nghĩa này.
+C It was not until 1990 ___ the law changed. | that | when | then | which | "It was not until… that" là mẫu cố định: mãi đến năm 1990. "When" và "then" không dùng trong mẫu này; "which" cần một danh từ đứng trước.
+C Which sentence emphasises the place? | It was in Da Lat that they got married. | It was they who got married in Da Lat. | What they did in Da Lat was get married. | It was last year that they got married. | Phần đứng giữa "It was" và "that" là phần được nhấn: "in Da Lat". Các câu kia nhấn người, hành động, thời gian.
+G All I want ___ a little more time. (one word) | is | "All I want" (tất cả những gì tôi muốn) được coi là số ít nên dùng "is".
+G What he did was ___ the police. (call) | call / to call | Sau "What he did was" dùng động từ nguyên mẫu, có hoặc không có "to".
+G ___ was because of the rain that we cancelled the trip. (one word) | it | Câu chẻ nhấn nguyên nhân: It was because of… that… Chủ ngữ giả luôn là "It", không dùng "This" hay "That".
+O What / annoys me / is / his / lack of respect | Mệnh đề "What annoys me" làm chủ ngữ, "is" nối với phần được nhấn.
+O It / was / the noise / that / woke me up | It was + phần nhấn + that + phần còn lại. Câu gốc: The noise woke me up.
+F *That* / worries me / is / the cost / of the project. | what | Cần "What" với nghĩa "điều mà" để mở đầu mệnh đề làm chủ ngữ.
+
+# participle-clauses | C1 | clauses | Mệnh đề phân từ | Gộp hai câu có cùng chủ ngữ cho gọn.
+R V-ing :: Nguyên nhân hoặc hành động đồng thời: Feeling tired, she went home.
+R V3 :: Nghĩa bị động: Built in 1900, the house needs repairs.
+R Having + V3 :: Việc xảy ra trước hẳn: Having finished, he left.
+R Cùng chủ ngữ :: Chủ ngữ của mệnh đề phân từ phải trùng chủ ngữ câu chính.
+V Not knowing what to say, I kept quiet. = Không biết nói gì, tôi im lặng.
+V Having lived abroad, he speaks three languages. = Vì từng sống ở nước ngoài, anh ấy nói ba thứ tiếng.
+X Walking home, the rain started. > While I was walking home, the rain started. :: Mưa không đi bộ, chủ ngữ hai vế khác nhau.
+C ___ the key, she couldn't open the door. | Having lost | Losing to | Lost | Being lost | Mất chìa khóa xảy ra trước nên dùng "Having + V3". "Lost" một mình sẽ nghĩa là cô ấy bị lạc.
+C ___ from the hill, the village looks tiny. | Seen | Seeing | Having seen | To see | Ngôi làng được nhìn (bị động) nên dùng V3 "Seen". "Seeing" sẽ thành ngôi làng tự nhìn.
+C ___ what to do, he asked for advice. | Not knowing | Knowing not | Don't knowing | Not known | Phủ định đặt "not" trước V-ing: Not knowing. Không dùng "don't" với V-ing; "not known" mang nghĩa bị động.
+C Which sentence is correct? | Opening the letter, she began to cry. | Opening the letter, her hands shook. | Opening the letter, tears came to her eyes. | Opening the letter, it was bad news. | Người mở thư phải là chủ ngữ câu chính: "she". Ở các câu kia, tay, nước mắt và "it" không thể mở thư.
+G ___ in simple English, the book is easy to read. (write) | written | Cuốn sách được viết nên dùng V3 "Written". "Writing" sẽ thành cuốn sách tự viết.
+G Having ___ the film before, I knew the ending. (see) | seen | Having + V3: seen. Việc xem phim xảy ra trước. "Saw" là quá khứ đơn nên không đi sau "having".
+G He sat by the window, ___ the rain. (watch) | watching | Hai hành động cùng lúc của "he" nên dùng V-ing. Dấu phẩy cho biết đây là mệnh đề phân từ, không cần "and".
+O Having / finished / her work, / she / went for a walk | "Having + V3" chỉ việc hoàn tất trước, dấu phẩy rồi tới câu chính.
+O Compared with / last year, / this summer / is / much cooler | "Compared with" là V3 mang nghĩa bị động: khi được so với. "Comparing" sẽ thành mùa hè tự đi so sánh.
+F *Damaging* / by the storm, / the roof / had to be replaced. | damaged / having been damaged | Mái nhà bị bão làm hỏng (bị động, có "by") nên dùng "Damaged".
+
+# subjunctive | C1 | clauses | Thức giả định | Dùng sau động từ và tính từ chỉ yêu cầu, sự cần thiết.
+R Cấu trúc :: suggest / insist / recommend / demand that + chủ ngữ + động từ nguyên mẫu (không -s, không lùi thì).
+R Tính từ :: It is essential / vital / important that he be told.
+R Lựa chọn khác :: should + động từ nguyên mẫu thường dùng trong tiếng Anh Anh.
+V They insisted that he stay. = Họ khăng khăng đòi anh ấy ở lại.
+V It is vital that everyone be on time. = Điều quan trọng là mọi người phải đúng giờ.
+X I suggest that he goes now. > I suggest that he go now. :: Giả định dùng nguyên mẫu "go" cho mọi ngôi.
+C The doctor recommended that she ___ more rest. | get | gets | got | getting | Sau "recommend that" dùng động từ nguyên mẫu, kể cả với "she".
+C It is essential that the form ___ before Friday. | be signed | is signing | signs | to be signed | Giả định bị động: be + V3. Văn viết trang trọng không dùng "is".
+C He insisted that we ___ late. | not be | don't be | not are | weren't be | Phủ định của giả định: not + động từ nguyên mẫu, không cần trợ động từ "do".
+C In which sentence does "insist" need the subjunctive? | She insists that he leave at once. | She insists that he left at six. | She insists on paying. | She insists that she is right. | Chỉ câu này là yêu cầu (đòi anh ta đi). Hai câu có "that" còn lại là khẳng định sự thật nên dùng thì bình thường.
+G The board demanded that he ___ immediately. (resign) | resign / should resign | "Demand that" là yêu cầu nên động từ giữ nguyên mẫu, không thêm -s.
+G It is important that every student ___ present. (one word: be) | be | Với "be", thức giả định giữ nguyên "be" cho mọi ngôi. Không chia thành "is" dù chủ ngữ số ít.
+G I suggest that she ___ to a lawyer. (speak) | speak / should speak | Sau "suggest that" dùng "speak" hoặc "should speak". Không thêm -s dù chủ ngữ là "she".
+O They / requested / that / the meeting / be / postponed | "Request that" + chủ ngữ + be + V3. Bị động giả định vì cuộc họp được hoãn.
+O It / is vital / that / he / not / know | Phủ định "not" đứng ngay trước động từ nguyên mẫu "know". Không thêm "does" như câu phủ định thường.
+F The teacher suggested / that Nam / *takes* / an extra class. | take / should take | Đề nghị nên dùng giả định: "take", không thêm -s. "Takes" chỉ dùng khi thuật lại một sự thật.
+
+# ellipsis-substitution | C1 | cohesion | Tỉnh lược và thay thế | Tránh lặp từ mà câu vẫn rõ.
+R So / not :: I think so. I hope not. (thay cho cả mệnh đề)
+R Trợ động từ :: She works harder than he does. I haven't, but she has.
+R One / ones, that / those :: Thay cho danh từ đã nhắc: the climate of Hue and that of Hanoi.
+R So do I / Neither do I :: Đồng ý với câu khẳng định hoặc phủ định.
+V Is he coming? – I'm afraid not. = Anh ấy có tới không? – Tôi e là không.
+V He promised to call but didn't. = Anh ấy hứa gọi nhưng không gọi.
+X I don't like it. – So do I. > I don't like it. – Neither do I. :: Đồng ý với câu phủ định dùng "neither".
+C Will it rain? – I hope ___. We have a picnic. | not | don't | no | isn't | "I hope not" thay cho "I hope it won't rain". Không nói "I don't hope so".
+C My salary is lower than ___ of my colleague. | that | this | it | one | Thay cho "the salary" có phần "of" phía sau thì dùng "that of".
+C I can't swim. – ___. | Neither can I | So can I | Neither I can | Nor I can't | Đồng ý với câu phủ định: Neither + trợ động từ + chủ ngữ, đảo ngữ.
+C These shoes are too small. Do you have bigger ___? | ones | one | those | them | Thay cho danh từ số nhiều "shoes" đứng sau tính từ nên dùng "ones".
+G She said she would help, and she ___. (one word) | did | "Did" thay cho "helped" để khỏi lặp lại động từ. Nghĩa là cô ấy đã giúp thật.
+G You can go if you want ___. (one word) | to | Giữ lại "to" và bỏ động từ "go" đã rõ nghĩa. Không thể dừng ở "if you want go".
+G I love jazz. – So ___ I. (one word) | do | "Love" ở hiện tại đơn nên trợ động từ thay thế là "do": So do I.
+O He / runs / faster / than / I / do | "Do" thay cho "run", tránh lặp. Nếu bỏ hẳn động từ, có thể nói "faster than me" (thân mật).
+O The results / are better / than / those / of last year | "Those" thay cho "the results" (số nhiều). Với danh từ số ít thì dùng "that".
+F The population of China / is larger than / *it* / of Japan. | that | Cần "that" thay cho "the population" trước cụm "of Japan"; "it" không đi với "of".
+
+# nominalisation | C1 | academic-style | Danh từ hóa trong văn học thuật | Chuyển động từ, tính từ thành danh từ để viết cô đọng.
+R Từ động từ :: decide → decision, analyse → analysis, fail → failure, grow → growth.
+R Từ tính từ :: able → ability, strong → strength, important → importance.
+R Lưu ý :: Dùng vừa phải; quá nhiều danh từ làm câu nặng và khó hiểu.
+V The rapid growth of cities has created problems. = Sự phát triển nhanh của các thành phố đã gây ra vấn đề.
+V His refusal to sign surprised everyone. = Việc anh ấy từ chối ký làm ai cũng ngạc nhiên.
+X The arrive of the train was late. > The arrival of the train was late. :: Sau "the" cần danh từ "arrival".
+C "They decided quickly" can become "Their ___ was quick." | decision | decide | decisive | decidedly | Sau tính từ sở hữu "their" cần danh từ: decision. "Decisive" là tính từ.
+C There has been a sharp ___ in prices. | increase | increasing | increased | increasingly | Sau "a sharp" (tính từ) cần danh từ: an increase in. "Increasing/increased" là phân từ, "increasingly" là trạng từ.
+C Which version is the most formal? | The failure of the bank caused widespread concern. | The bank failed and people got worried. | People were worried because the bank failed. | The bank went bust, which was scary. | Câu này dùng danh từ "failure", "concern" nên cô đọng và khách quan. Các câu kia dùng mệnh đề và từ thân mật.
+C The ___ of the data took three months. | analysis | analyse | analytic | analytically | Giữa "the" và "of" là vị trí của danh từ: analysis. "Analyse" là động từ, "analytic" tính từ, "analytically" trạng từ.
+G The ___ of the new road will begin in May. (construct) | construction | Danh từ của "construct" là "construction", đuôi -tion. Sau "the" không dùng động từ "construct".
+G We were impressed by the ___ of her argument. (strong) | strength | Danh từ của "strong" là "strength", đổi nguyên âm o thành e.
+G His sudden ___ shocked his colleagues. (resign) | resignation | Danh từ của "resign" là "resignation". Sau tính từ "sudden" phải là danh từ.
+O The discovery / of penicillin / changed / modern / medicine | Cụm danh từ "The discovery of penicillin" thay cho "Fleming discovered penicillin".
+O There / is / a growing / need / for clean water | "Need" là danh từ, đi với giới từ "for". Cách nói này trang trọng hơn "People need more clean water".
+F The *develop* / of new vaccines / requires / time and money. | development | Giữa "the" và "of" cần danh từ "development". "Develop" là động từ nên không đứng sau mạo từ.
+
+# hedging | C1 | academic-style | Ngôn ngữ thận trọng (hedging) | Đưa ra nhận định mà không khẳng định quá mức.
+R Động từ :: seem to, appear to, tend to, suggest, indicate.
+R Động từ khuyết thiếu và trạng từ :: may, might, could; probably, possibly, largely, relatively.
+R Cụm từ :: It is likely that…; To some extent…; There is some evidence that…
+V The results suggest that sleep affects memory. = Kết quả gợi ý rằng giấc ngủ ảnh hưởng tới trí nhớ.
+V Prices tend to rise in summer. = Giá có xu hướng tăng vào mùa hè.
+X This proves that coffee is always good. > This suggests that coffee may be beneficial. :: Một nghiên cứu hiếm khi chứng minh điều đúng trong mọi trường hợp.
+C Which sentence is the most cautious? | The drug may reduce pain in some patients. | The drug reduces pain. | The drug will stop all pain. | The drug always works. | "May" và "some patients" giới hạn nhận định. Các câu kia khẳng định cho mọi trường hợp.
+C Older people ___ need less sleep than teenagers. | tend to | tend | are tending | tendency to | "Tend to + động từ" nghĩa là có xu hướng. "Tend" thiếu "to".
+C The findings ___ that diet plays a role, but more research is needed. | suggest | prove | guarantee | demand | "But more research is needed" cho thấy chưa chắc chắn nên hợp với "suggest", không phải "prove".
+C It is ___ that temperatures will continue to rise. | likely | probably | maybe | perhaps | "It is + tính từ + that": "likely" là tính từ. "Probably", "maybe", "perhaps" là trạng từ.
+G The plan appears ___ be working. (one word) | to | "Appear to + động từ nguyên mẫu" nghĩa là dường như. Tác giả chưa khẳng định chắc kế hoạch có hiệu quả.
+G To some ___, the critics are right. (one word) | extent | "To some extent" (ở mức độ nào đó) là cụm cố định; "extend" là động từ.
+G There is little ___ that the method works. (evident) | evidence | Sau "little" cần danh từ không đếm được: evidence. "Evident" là tính từ. "Little" ở đây nghĩa là hầu như không có.
+O This / could / be / one / possible explanation | "Could be" và "possible" cùng làm nhẹ nhận định. Người viết để ngỏ các cách giải thích khác.
+O The problem / seems / to have been / largely / solved | "Seems to have been + V3" nói việc dường như đã được giải quyết; "largely" giới hạn mức độ.
+F It / *can be seem* / that / the theory is wrong. | may seem / might seem / can seem | "Seem" là động từ thường, đứng ngay sau động từ khuyết thiếu, không cần "be".
+
+# advanced-conditionals | C1 | conditionals | Provided that, unless, otherwise, but for | Diễn đạt điều kiện mà không chỉ dùng if.
+R Điều kiện bắt buộc :: provided (that), as long as, on condition that + hiện tại đơn.
+R But for / Without :: But for your help = nếu không có sự giúp đỡ của bạn.
+R Khác :: in case (phòng khi), otherwise (nếu không thì), supposing (giả sử).
+V You can stay as long as you are quiet. = Bạn có thể ở lại miễn là giữ yên lặng.
+V Take an umbrella in case it rains. = Hãy mang ô phòng khi trời mưa.
+X Take a map in case you will get lost. > Take a map in case you get lost. :: Sau "in case" dùng hiện tại đơn khi nói về tương lai.
+C You may borrow the car ___ you fill the tank. | provided that | unless | in case | otherwise | Đổ đầy bình là điều kiện để được mượn xe: "provided that". "Unless" làm nghĩa bị ngược.
+C ___ her quick thinking, the fire would have spread. | But for | Because of | In case of | As long as | "But for + danh từ" = nếu không nhờ, đi với "would have". "Because of" cho kết quả thật, không giả định.
+C Write it down; ___ you'll forget. | otherwise | unless | provided | in case | "Otherwise" nghĩa là nếu không thì, nối hai mệnh đề độc lập.
+C I'll take some cash ___ they don't accept cards. | in case | if | unless | so that | Mang tiền để phòng tình huống có thể xảy ra: "in case". Dùng "if" nghĩa là chỉ mang khi biết họ không nhận thẻ.
+G As ___ as you tell the truth, nobody will be angry. (one word) | long | "As long as" là miễn là. Mệnh đề theo sau dùng hiện tại đơn dù nói về tương lai.
+G ___ your support, I would have given up. (one word) | without | "Without + danh từ" có thể thay mệnh đề điều kiện loại 3. Nghĩa là nhờ có ủng hộ nên tôi đã không bỏ cuộc.
+G They agreed to help on ___ that we paid in advance. (one word) | condition | "On condition that" là với điều kiện rằng. Cụm này trang trọng, hay gặp trong hợp đồng.
+O Supposing / you / won / the lottery, / what / would you do? | "Supposing" thay cho "if", theo sau là quá khứ đơn vì là giả định.
+O Take / a sandwich / in case / you / get / hungry | "In case" + hiện tại đơn nói việc đề phòng. Mang bánh theo trước, dù chưa biết có đói hay không.
+F You can go out / *unless* / you / are back by ten. | provided / provided that / as long as / if | Về trước mười giờ là điều kiện để được đi nên dùng "as long as" hoặc "provided". "Unless" ngược nghĩa.
+
+# emphasis-fronting | C1 | emphasis | Nhấn mạnh bằng do, very, so và such | Tăng sức nặng cho lời nói mà không cần lên giọng.
+R Do/does/did + nguyên mẫu :: I do like it. She did call you.
+R So / Such đảo ngữ :: So great was the noise that…; Such was his anger that…
+R Trạng ngữ nơi chốn đứng đầu :: On the hill stood a castle. (đảo động từ, trừ khi chủ ngữ là đại từ)
+V I do understand your problem. = Tôi thật sự hiểu vấn đề của bạn.
+V So tired was he that he fell asleep at once. = Anh ấy mệt đến nỗi ngủ thiếp ngay.
+X She did called you. > She did call you. :: Sau "did" nhấn mạnh vẫn là động từ nguyên mẫu.
+C I ___ believe you, but nobody else will. | do | am | does | have | "Do" + nguyên mẫu nhấn mạnh động từ "believe" ở hiện tại với "I".
+C ___ was the demand that tickets sold out in minutes. | Such | So | Very | Much | "Such + be + danh từ + that": Such was the demand. "So" cần tính từ: So great was the demand.
+C On the wall ___ a portrait of the queen. | hung | was hang | it hung | did hung | Trạng ngữ nơi chốn đứng đầu, chủ ngữ là danh từ nên đảo động từ: hung a portrait.
+C "He did lock the door!" The speaker wants to | insist that it really happened | ask a question | describe a habit | give an order | "Did" trong câu khẳng định dùng để nhấn mạnh hoặc phản bác người nghĩ là chưa khóa.
+G She ___ look tired today, doesn't she? (one word) | does | Câu hỏi đuôi "doesn't she" cho biết hiện tại, ngôi thứ ba: does look.
+G ___ difficult was the exam that half the class failed. (one word) | so | Trước tính từ "difficult" dùng "So" rồi đảo "was". "Such" phải đi với danh từ, ví dụ "Such was the difficulty".
+G This is the ___ book I was looking for! (one word: exactly this one) | very / exact | "The very + danh từ" nghĩa là đúng cái đó, dùng để nhấn mạnh.
+O Here / comes / the bus | "Here/There" đứng đầu, chủ ngữ là danh từ thì đảo động từ: comes the bus.
+O Such / was / his talent / that / he became famous at ten | Such + was + danh từ + that + kết quả. Câu gốc: His talent was so great that he became famous at ten.
+F I / *did wrote* / to you, / but you never answered. | did write | Sau "did" nhấn mạnh phải là động từ nguyên mẫu "write". Bản thân "did" đã mang thì quá khứ.

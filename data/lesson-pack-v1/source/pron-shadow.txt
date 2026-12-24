@@ -1,0 +1,31 @@
+# shadow-daily | B1 | shadowing | Nhại theo mẫu: chuyện hằng ngày | Bắt chước nhịp và ngữ điệu câu ngắn.
+R Cách luyện :: Nghe một lần, rồi nói theo ngay sau người đọc, giữ đúng nhịp.
+R Chú ý :: Nhấn từ mang nghĩa (danh từ, động từ), lướt nhanh a, the, to, of.
+H Good morning. How are you today? | Hạ giọng ở "morning", nhấn "are" hoặc "today" ở câu hỏi. ;; I usually get up at six o'clock. | Nhấn "get UP" và "SIX"; "at" đọc yếu. ;; Then I have breakfast with my family. | Nhấn "BREAKfast", "FAMily"; "have" lướt nhẹ.
+H Excuse me, where is the bus stop? | "BUS stop" là danh từ ghép, nhấn phần đầu. ;; Go straight and turn left at the corner. | Nhấn "STRAIGHT", "LEFT", "CORner". ;; Thank you very much for your help. | Đặt lưỡi giữa răng ở "thank"; bật /p/ ở "help".
+H I would like a cup of coffee, please. | "Cup of" nối thành "cu-pəv"; lên giọng nhẹ ở "please". ;; Do you want milk and sugar? | Lên giọng ở cuối câu hỏi có/không. ;; No, thanks. Just black coffee. | Nhấn "BLACK" vì là thông tin mới.
+H What are you doing this weekend? | "What are you" nói liền; hạ giọng ở cuối câu hỏi với "what". ;; I am going to visit my grandparents. | "Going to" lướt nhanh, nhấn "VISit" và "GRANDparents". ;; That sounds like a lot of fun. | "Lot of" nối thành "lo-təv"; nhấn "FUN".
+
+# shadow-work | B2 | shadowing | Nhại theo mẫu: công việc và học tập | Giữ nhịp trong câu dài hơn.
+R Ngắt cụm :: Chia câu dài thành từng cụm nghĩa, nghỉ rất ngắn giữa các cụm.
+R Ngữ điệu :: Lên nhẹ ở cuối cụm chưa hết ý, hạ xuống ở cuối câu.
+H Thank you for coming to the meeting today. | Nhấn "COMing" và "MEETing"; "for", "to" đọc yếu. ;; I would like to begin with a short summary. | Ngắt nhẹ sau "begin"; nhấn "SHORT SUMmary". ;; Please feel free to ask questions at any time. | "Feel free" kéo dài hai âm /iː/.
+H We have finished the first part of the project. | "Finished" kết thúc bằng /t/; "part of" nối âm. ;; However, there is still a lot of work to do. | Ngắt sau "However" và lên giọng nhẹ. ;; We need to finish everything by Friday. | Nhấn "EVerything" và "FRIday".
+H I have been studying English for five years. | "Have been" đọc yếu; nhấn "STUDying" và "FIVE". ;; My reading is good, but my speaking needs practice. | Nhấn tương phản "READing" và "SPEAKing". ;; I try to speak English for ten minutes every day. | Nhấn "TEN" và "EVery".
+H Could you explain that again, please? | "Could you" nói liền; lên giọng lịch sự ở cuối. ;; I am not sure I understood the last point. | Nhấn "SURE" và "LAST". ;; Let me give you another example. | "Give you" nối âm; nhấn "exAMple".
+
+# shadow-story | B2 | shadowing | Nhại theo mẫu: kể chuyện | Dùng giọng điệu để giữ người nghe.
+R Kể chuyện :: Chậm lại trước chi tiết quan trọng, nhanh hơn ở phần phụ.
+R Quá khứ :: Đọc rõ đuôi -ed: walked /t/, opened /d/, wanted /ɪd/.
+H Last summer, I travelled to the mountains with two friends. | Ngắt sau "summer"; "travelled" kết thúc bằng /d/. ;; We walked for hours and looked at the view. | "Walked" và "looked" kết thúc bằng /t/. ;; Suddenly, the sky turned completely dark. | Nhấn "SUDdenly", chậm lại ở "completely dark".
+H We heard thunder, and it started to rain. | "Thunder" bắt đầu bằng /θ/; "started" đọc /ɪd/. ;; There was nobody else on the path. | Nhấn "NObody"; "else on" nối âm. ;; Luckily, we found a small wooden house. | Ngắt sau "Luckily"; nhấn "FOUND".
+H An old man opened the door and smiled. | "An old" nối thành "a-nold"; "opened" và "smiled" kết thúc bằng /d/. ;; He gave us hot soup and dry clothes. | Nhấn "HOT SOUP", "DRY CLOTHES". ;; We never forgot his kindness. | Nhấn "NEVer" và "KINDness".
+H When the rain stopped, we said goodbye. | Lên giọng ở "stopped", hạ ở "goodbye". ;; The next year, we went back to thank him. | "Next year" đọc liền; nhấn "BACK". ;; But the house was not there anymore. | Chậm lại, nhấn "NOT" và "THERE".
+
+# shadow-opinion | C1 | shadowing | Nhại theo mẫu: nêu quan điểm | Nhấn đúng từ để lập luận rõ ràng.
+R Từ nối :: However, therefore, on the other hand: ngắt nhẹ sau từ nối.
+R Nhấn tương phản :: Nâng giọng ở từ mang ý đối lập: not CHEAP, but WORTH it.
+H Many people believe that technology makes us less social. | Nhấn "techNOLogy" và "LESS". ;; On the other hand, it connects families across the world. | Ngắt sau "hand"; nhấn "conNECTS". ;; In my view, the problem is how we use it. | Nhấn "HOW", từ mang ý chính.
+H There is growing evidence that sleep improves memory. | Nhấn "EVidence", "SLEEP", "MEMory". ;; Students who sleep well tend to learn faster. | "Tend to" lướt nhanh; nhấn "WELL" và "FASTer". ;; Therefore, schools should consider starting later. | Ngắt sau "Therefore"; nhấn "LATer".
+H I understand your concern, but I see it differently. | Nhấn "conCERN" và "DIFferently". ;; The cost is high, but the benefits are even higher. | Tương phản "COST" và "BENefits". ;; We should not judge the plan by its price alone. | Nhấn "NOT" và "aLONE".
+H If we do nothing, the situation will only get worse. | Nhấn "NOTHing" và "WORSE". ;; Small changes can make a significant difference. | "Can" đọc yếu; nhấn "sigNIFicant". ;; That is why I support this proposal. | Nhấn "WHY" và "supPORT".

@@ -1,0 +1,1659 @@
+{
+ "lessons": [
+  {
+   "key": "pronunciation-stress-neutral",
+   "area": "PRONUNCIATION",
+   "level": "C1",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 1,
+   "title": "Hậu tố không làm đổi trọng âm",
+   "objective": "Giữ trọng âm của từ gốc với -ment, -ness, -ful, -less, -ly.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "-ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     {
+      "title": "Tiền tố",
+      "body": "un-, dis-, over-, re- cũng thường giữ trọng âm của từ gốc."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "development",
+     "title": "development",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "comfortably",
+     "title": "comfortably",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "friendliness",
+     "title": "friendliness",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "embarrassment",
+     "title": "embarrassment",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "unexpected",
+     "title": "unexpected",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "leadership",
+     "title": "leadership",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "meaningful",
+     "title": "meaningful",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "accomplishment",
+     "title": "accomplishment",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"development\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"development\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "de-ˈVEL-op-ment"
+        },
+        {
+         "id": "o2",
+         "text": "ˈDE-vel-op-ment"
+        },
+        {
+         "id": "o3",
+         "text": "de-vel-ˈOP-ment"
+        },
+        {
+         "id": "o4",
+         "text": "de-vel-op-ˈMENT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"development\" đọc là /dɪˈveləpmənt/. Giữ trọng âm của \"develop\": nhấn \"vel\".",
+      "example": "development",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-d6ea2599bc4020a0a4a5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"comfortably\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"comfortably\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈCOM-fort-a-bly"
+        },
+        {
+         "id": "o2",
+         "text": "com-ˈFORT-a-bly"
+        },
+        {
+         "id": "o3",
+         "text": "com-fort-ˈA-bly"
+        },
+        {
+         "id": "o4",
+         "text": "com-fort-a-ˈBLY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"comfortably\" đọc là /ˈkʌmfərtəbli/. Giữ trọng âm của \"comfort\" ở âm đầu.",
+      "example": "comfortably",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-42eb53e70caf56b1c414.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"friendliness\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"friendliness\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈFRIEND-li-ness"
+        },
+        {
+         "id": "o2",
+         "text": "friend-ˈLI-ness"
+        },
+        {
+         "id": "o3",
+         "text": "friend-li-ˈNESS"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"friendliness\" đọc là /ˈfrendlinəs/. Từ gốc \"friend\", các hậu tố -ly, -ness không mang trọng âm.",
+      "example": "friendliness",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-8db58de3d6057ffb5fbd.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"embarrassment\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"embarrassment\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "em-ˈBAR-rass-ment"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEM-bar-rass-ment"
+        },
+        {
+         "id": "o3",
+         "text": "em-bar-ˈRASS-ment"
+        },
+        {
+         "id": "o4",
+         "text": "em-bar-rass-ˈMENT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"embarrassment\" đọc là /ɪmˈbærəsmənt/. Giữ trọng âm của \"embarrass\": nhấn \"bar\".",
+      "example": "embarrassment",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-308f01047284d2b2c0fa.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"unexpected\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"unexpected\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "un-ex-ˈPECT-ed"
+        },
+        {
+         "id": "o2",
+         "text": "ˈUN-ex-pect-ed"
+        },
+        {
+         "id": "o3",
+         "text": "un-ˈEX-pect-ed"
+        },
+        {
+         "id": "o4",
+         "text": "un-ex-pect-ˈED"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"unexpected\" đọc là /ˌʌnɪkˈspektɪd/. Giữ trọng âm của \"expect\": nhấn \"pect\".",
+      "example": "unexpected",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-de741e82b2cbf91d02d5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"leadership\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"leadership\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈLEAD-er-ship"
+        },
+        {
+         "id": "o2",
+         "text": "lead-ˈER-ship"
+        },
+        {
+         "id": "o3",
+         "text": "lead-er-ˈSHIP"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"leadership\" đọc là /ˈliːdərʃɪp/. Giữ trọng âm của \"lead\"; -ship không nhấn.",
+      "example": "leadership",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-7ec3a0f47d7622f13e8a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"meaningful\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"meaningful\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈMEAN-ing-ful"
+        },
+        {
+         "id": "o2",
+         "text": "mean-ˈING-ful"
+        },
+        {
+         "id": "o3",
+         "text": "mean-ing-ˈFUL"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"meaningful\" đọc là /ˈmiːnɪŋfl/. Giữ trọng âm của \"mean\".",
+      "example": "meaningful",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-d6392136cfefd96e8ac6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"accomplishment\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"accomplishment\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ac-ˈCOM-plish-ment"
+        },
+        {
+         "id": "o2",
+         "text": "ˈAC-com-plish-ment"
+        },
+        {
+         "id": "o3",
+         "text": "ac-com-ˈPLISH-ment"
+        },
+        {
+         "id": "o4",
+         "text": "ac-com-plish-ˈMENT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"accomplishment\" đọc là /əˈkɑːmplɪʃmənt/. Giữ trọng âm của \"accomplish\": nhấn \"com\".",
+      "example": "accomplishment",
+      "transcript": null,
+      "hint": "Quy tắc: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-cdd04755a0d6bb103279.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-neutral",
+     "knowledgeTitle": "Hậu tố không làm đổi trọng âm"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-ial-ious",
+   "area": "PRONUNCIATION",
+   "level": "C1",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 2,
+   "title": "Từ có đuôi -ial, -ious, -ian, -ient",
+   "objective": "Nhấn ngay trước đuôi.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     {
+      "title": "Cách đọc",
+      "body": "-cial, -tial đọc /ʃl/; -cious, -tious đọc /ʃəs/."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "essential",
+     "title": "essential",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "musician",
+     "title": "musician",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "suspicious",
+     "title": "suspicious",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "efficient",
+     "title": "efficient",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "controversial",
+     "title": "controversial",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "advantageous",
+     "title": "advantageous",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "experience",
+     "title": "experience",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "beneficial",
+     "title": "beneficial",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"essential\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"essential\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "es-ˈSEN-tial"
+        },
+        {
+         "id": "o2",
+         "text": "ˈES-sen-tial"
+        },
+        {
+         "id": "o3",
+         "text": "es-sen-ˈTIAL"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"essential\" đọc là /ɪˈsenʃl/. Âm trước -tial là \"sen\".",
+      "example": "essential",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-1779753faeffb8c0ac64.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"musician\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"musician\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "mu-ˈSI-cian"
+        },
+        {
+         "id": "o2",
+         "text": "ˈMU-si-cian"
+        },
+        {
+         "id": "o3",
+         "text": "mu-si-ˈCIAN"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"musician\" đọc là /mjuˈzɪʃn/. Âm trước -cian là \"si\", dời so với \"music\".",
+      "example": "musician",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-770c76d165fbe5dc7642.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"suspicious\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"suspicious\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "sus-ˈPI-cious"
+        },
+        {
+         "id": "o2",
+         "text": "ˈSUS-pi-cious"
+        },
+        {
+         "id": "o3",
+         "text": "sus-pi-ˈCIOUS"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"suspicious\" đọc là /səˈspɪʃəs/. Âm trước -cious là \"pi\".",
+      "example": "suspicious",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-97c80bcc0712d57eb844.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"efficient\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"efficient\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ef-ˈFI-cient"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEF-fi-cient"
+        },
+        {
+         "id": "o3",
+         "text": "ef-fi-ˈCIENT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"efficient\" đọc là /ɪˈfɪʃnt/. Âm trước -cient là \"fi\".",
+      "example": "efficient",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-a31b6d89112193da3898.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"controversial\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"controversial\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "con-tro-ˈVER-sial"
+        },
+        {
+         "id": "o2",
+         "text": "ˈCON-tro-ver-sial"
+        },
+        {
+         "id": "o3",
+         "text": "con-ˈTRO-ver-sial"
+        },
+        {
+         "id": "o4",
+         "text": "con-tro-ver-ˈSIAL"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"controversial\" đọc là /ˌkɑːntrəˈvɜːrʃl/. Âm trước -sial là \"ver\", khác với \"controversy\".",
+      "example": "controversial",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-e841ad815a536303c6a9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"advantageous\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"advantageous\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ad-van-ˈTA-geous"
+        },
+        {
+         "id": "o2",
+         "text": "ˈAD-van-ta-geous"
+        },
+        {
+         "id": "o3",
+         "text": "ad-ˈVAN-ta-geous"
+        },
+        {
+         "id": "o4",
+         "text": "ad-van-ta-ˈGEOUS"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"advantageous\" đọc là /ˌædvənˈteɪdʒəs/. Âm trước -geous là \"ta\", dời so với \"advantage\".",
+      "example": "advantageous",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-d6eb8c9a7e3bc5ea7914.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"experience\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"experience\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ex-ˈPE-ri-ence"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEX-pe-ri-ence"
+        },
+        {
+         "id": "o3",
+         "text": "ex-pe-ˈRI-ence"
+        },
+        {
+         "id": "o4",
+         "text": "ex-pe-ri-ˈENCE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"experience\" đọc là /ɪkˈspɪriəns/. Âm trước -ience là \"pe\".",
+      "example": "experience",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-24eb26697509867c9c28.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"beneficial\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"beneficial\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ben-e-ˈFI-cial"
+        },
+        {
+         "id": "o2",
+         "text": "ˈBEN-e-fi-cial"
+        },
+        {
+         "id": "o3",
+         "text": "ben-ˈE-fi-cial"
+        },
+        {
+         "id": "o4",
+         "text": "ben-e-fi-ˈCIAL"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"beneficial\" đọc là /ˌbenɪˈfɪʃl/. Âm trước -cial là \"fi\", dời so với \"benefit\".",
+      "example": "beneficial",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience."
+     },
+     "segments": [],
+     "audio": "tts-c35b955da0f550232a5c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ial-ious",
+     "knowledgeTitle": "Từ có đuôi -ial, -ious, -ian, -ient"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-academic",
+   "area": "PRONUNCIATION",
+   "level": "C1",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 3,
+   "title": "Từ học thuật dài",
+   "objective": "Áp dụng nhiều quy tắc trên từ bốn đến sáu âm tiết.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách làm",
+      "body": "Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     {
+      "title": "Trọng âm phụ",
+      "body": "Từ dài có thêm trọng âm phụ yếu hơn ở phần đầu, ký hiệu ˌ."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "hypothesis",
+     "title": "hypothesis",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "characteristic",
+     "title": "characteristic",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "simultaneously",
+     "title": "simultaneously",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "environmental",
+     "title": "environmental",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "interpretation",
+     "title": "interpretation",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "philosophical",
+     "title": "philosophical",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "methodology",
+     "title": "methodology",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "alternative",
+     "title": "alternative",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"hypothesis\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"hypothesis\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "hy-ˈPOTH-e-sis"
+        },
+        {
+         "id": "o2",
+         "text": "ˈHY-poth-e-sis"
+        },
+        {
+         "id": "o3",
+         "text": "hy-poth-ˈE-sis"
+        },
+        {
+         "id": "o4",
+         "text": "hy-poth-e-ˈSIS"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"hypothesis\" đọc là /haɪˈpɑːθəsɪs/. Nhấn âm thứ ba từ cuối: \"poth\".",
+      "example": "hypothesis",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-4a8594df50b6c72f0d48.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"characteristic\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"characteristic\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "char-ac-ter-ˈIS-tic"
+        },
+        {
+         "id": "o2",
+         "text": "ˈCHAR-ac-ter-is-tic"
+        },
+        {
+         "id": "o3",
+         "text": "char-ˈAC-ter-is-tic"
+        },
+        {
+         "id": "o4",
+         "text": "char-ac-ˈTER-is-tic"
+        },
+        {
+         "id": "o5",
+         "text": "char-ac-ter-is-ˈTIC"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"characteristic\" đọc là /ˌkærəktəˈrɪstɪk/. Đuôi -ic nên nhấn ngay trước nó: \"is\".",
+      "example": "characteristic",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-7543c1f6bbafbb628dcf.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"simultaneously\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"simultaneously\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "si-mul-ˈTA-ne-ous-ly"
+        },
+        {
+         "id": "o2",
+         "text": "ˈSI-mul-ta-ne-ous-ly"
+        },
+        {
+         "id": "o3",
+         "text": "si-ˈMUL-ta-ne-ous-ly"
+        },
+        {
+         "id": "o4",
+         "text": "si-mul-ta-ˈNE-ous-ly"
+        },
+        {
+         "id": "o5",
+         "text": "si-mul-ta-ne-ˈOUS-ly"
+        },
+        {
+         "id": "o6",
+         "text": "si-mul-ta-ne-ous-ˈLY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"simultaneously\" đọc là /ˌsaɪmlˈteɪniəsli/. Đuôi -eous nhấn ngay trước: \"ta\"; -ly không làm đổi trọng âm.",
+      "example": "simultaneously",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-297189f993c788f0a0fb.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"environmental\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"environmental\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "en-vi-ron-ˈMEN-tal"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEN-vi-ron-men-tal"
+        },
+        {
+         "id": "o3",
+         "text": "en-ˈVI-ron-men-tal"
+        },
+        {
+         "id": "o4",
+         "text": "en-vi-ˈRON-men-tal"
+        },
+        {
+         "id": "o5",
+         "text": "en-vi-ron-men-ˈTAL"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"environmental\" đọc là /ɪnˌvaɪrənˈmentl/. Đuôi -al sau \"-ment\" làm trọng âm chuyển tới \"men\".",
+      "example": "environmental",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-d0ac0a87baa3b599fab3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"interpretation\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"interpretation\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "in-ter-pre-ˈTA-tion"
+        },
+        {
+         "id": "o2",
+         "text": "ˈIN-ter-pre-ta-tion"
+        },
+        {
+         "id": "o3",
+         "text": "in-ˈTER-pre-ta-tion"
+        },
+        {
+         "id": "o4",
+         "text": "in-ter-ˈPRE-ta-tion"
+        },
+        {
+         "id": "o5",
+         "text": "in-ter-pre-ta-ˈTION"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"interpretation\" đọc là /ɪnˌtɜːrprɪˈteɪʃn/. Nhấn ngay trước -tion: \"ta\".",
+      "example": "interpretation",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-b990f5960ce99f74e72e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"philosophical\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"philosophical\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "phil-o-ˈSOPH-i-cal"
+        },
+        {
+         "id": "o2",
+         "text": "ˈPHIL-o-soph-i-cal"
+        },
+        {
+         "id": "o3",
+         "text": "phil-ˈO-soph-i-cal"
+        },
+        {
+         "id": "o4",
+         "text": "phil-o-soph-ˈI-cal"
+        },
+        {
+         "id": "o5",
+         "text": "phil-o-soph-i-ˈCAL"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"philosophical\" đọc là /ˌfɪləˈsɑːfɪkl/. Nhấn ngay trước -ical: \"soph\".",
+      "example": "philosophical",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-8b37ab1d34470bcc54b4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"methodology\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"methodology\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "meth-o-ˈDOL-o-gy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈMETH-o-dol-o-gy"
+        },
+        {
+         "id": "o3",
+         "text": "meth-ˈO-dol-o-gy"
+        },
+        {
+         "id": "o4",
+         "text": "meth-o-dol-ˈO-gy"
+        },
+        {
+         "id": "o5",
+         "text": "meth-o-dol-o-ˈGY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"methodology\" đọc là /ˌmeθəˈdɑːlədʒi/. Đuôi -logy: nhấn âm thứ ba từ cuối \"dol\".",
+      "example": "methodology",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-440819ab44d2500831da.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"alternative\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"alternative\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "al-ˈTER-na-tive"
+        },
+        {
+         "id": "o2",
+         "text": "ˈAL-ter-na-tive"
+        },
+        {
+         "id": "o3",
+         "text": "al-ter-ˈNA-tive"
+        },
+        {
+         "id": "o4",
+         "text": "al-ter-na-ˈTIVE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"alternative\" đọc là /ɔːlˈtɜːrnətɪv/. Nhấn \"ter\", âm thứ ba từ cuối.",
+      "example": "alternative",
+      "transcript": null,
+      "hint": "Cách làm: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ."
+     },
+     "segments": [],
+     "audio": "tts-09a6224b47231d43302d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-academic",
+     "knowledgeTitle": "Từ học thuật dài"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-shadow-opinion",
+   "area": "PRONUNCIATION",
+   "level": "C1",
+   "topicKey": "shadowing",
+   "topicTitle": "Nhại theo mẫu",
+   "topicPosition": 6,
+   "lessonPosition": 1,
+   "title": "Nhại theo mẫu: nêu quan điểm",
+   "objective": "Nhấn đúng từ để lập luận rõ ràng.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Từ nối",
+      "body": "However, therefore, on the other hand: ngắt nhẹ sau từ nối."
+     },
+     {
+      "title": "Nhấn tương phản",
+      "body": "Nâng giọng ở từ mang ý đối lập: not CHEAP, but WORTH it."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Many people believe that technology makes us less social. On the other hand, it connects families across the world. In my view, the problem is how we ",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Many people believe that technology makes us less social. On the other hand, it connects families across the world. In my view, the problem is how we use it."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Many people believe that technology makes us less social. On the other hand, it connects families across the world. In my view, the problem is how we use it.",
+      "hint": "Từ nối: However, therefore, on the other hand: ngắt nhẹ sau từ nối."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4310,
+       "text": "Many people believe that technology makes us less social.",
+       "focusNote": "Nhấn \"techNOLogy\" và \"LESS\"."
+      },
+      {
+       "startMs": 5010,
+       "endMs": 9585,
+       "text": "On the other hand, it connects families across the world.",
+       "focusNote": "Ngắt sau \"hand\"; nhấn \"conNECTS\"."
+      },
+      {
+       "startMs": 10285,
+       "endMs": 13970,
+       "text": "In my view, the problem is how we use it.",
+       "focusNote": "Nhấn \"HOW\", từ mang ý chính."
+      }
+     ],
+     "audio": "tts-89d0f5d8de0c05c57101.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-opinion",
+     "knowledgeTitle": "Nhại theo mẫu: nêu quan điểm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "There is growing evidence that sleep improves memory. Students who sleep well tend to learn faster. Therefore, schools should consider starting later.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "There is growing evidence that sleep improves memory. Students who sleep well tend to learn faster. Therefore, schools should consider starting later."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "There is growing evidence that sleep improves memory. Students who sleep well tend to learn faster. Therefore, schools should consider starting later.",
+      "hint": "Từ nối: However, therefore, on the other hand: ngắt nhẹ sau từ nối."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3880,
+       "text": "There is growing evidence that sleep improves memory.",
+       "focusNote": "Nhấn \"EVidence\", \"SLEEP\", \"MEMory\"."
+      },
+      {
+       "startMs": 4580,
+       "endMs": 8175,
+       "text": "Students who sleep well tend to learn faster.",
+       "focusNote": "\"Tend to\" lướt nhanh; nhấn \"WELL\" và \"FASTer\"."
+      },
+      {
+       "startMs": 8875,
+       "endMs": 13070,
+       "text": "Therefore, schools should consider starting later.",
+       "focusNote": "Ngắt sau \"Therefore\"; nhấn \"LATer\"."
+      }
+     ],
+     "audio": "tts-18b8796dde87a49bfb80.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-opinion",
+     "knowledgeTitle": "Nhại theo mẫu: nêu quan điểm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "I understand your concern, but I see it differently. The cost is high, but the benefits are even higher. We should not judge the plan by its price alo",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "I understand your concern, but I see it differently. The cost is high, but the benefits are even higher. We should not judge the plan by its price alone."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "I understand your concern, but I see it differently. The cost is high, but the benefits are even higher. We should not judge the plan by its price alone.",
+      "hint": "Từ nối: However, therefore, on the other hand: ngắt nhẹ sau từ nối."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4430,
+       "text": "I understand your concern, but I see it differently.",
+       "focusNote": "Nhấn \"conCERN\" và \"DIFferently\"."
+      },
+      {
+       "startMs": 5130,
+       "endMs": 9210,
+       "text": "The cost is high, but the benefits are even higher.",
+       "focusNote": "Tương phản \"COST\" và \"BENefits\"."
+      },
+      {
+       "startMs": 9910,
+       "endMs": 13650,
+       "text": "We should not judge the plan by its price alone.",
+       "focusNote": "Nhấn \"NOT\" và \"aLONE\"."
+      }
+     ],
+     "audio": "tts-b8fc339a142196ade3f6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-opinion",
+     "knowledgeTitle": "Nhại theo mẫu: nêu quan điểm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "If we do nothing, the situation will only get worse. Small changes can make a significant difference. That is why I support this proposal.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "If we do nothing, the situation will only get worse. Small changes can make a significant difference. That is why I support this proposal."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "If we do nothing, the situation will only get worse. Small changes can make a significant difference. That is why I support this proposal.",
+      "hint": "Từ nối: However, therefore, on the other hand: ngắt nhẹ sau từ nối."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4530,
+       "text": "If we do nothing, the situation will only get worse.",
+       "focusNote": "Nhấn \"NOTHing\" và \"WORSE\"."
+      },
+      {
+       "startMs": 5230,
+       "endMs": 9035,
+       "text": "Small changes can make a significant difference.",
+       "focusNote": "\"Can\" đọc yếu; nhấn \"sigNIFicant\"."
+      },
+      {
+       "startMs": 9735,
+       "endMs": 12865,
+       "text": "That is why I support this proposal.",
+       "focusNote": "Nhấn \"WHY\" và \"supPORT\"."
+      }
+     ],
+     "audio": "tts-99de8651335f8b836564.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-opinion",
+     "knowledgeTitle": "Nhại theo mẫu: nêu quan điểm"
+    }
+   ]
+  }
+ ]
+}

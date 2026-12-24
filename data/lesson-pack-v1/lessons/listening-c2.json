@@ -1,0 +1,1680 @@
+{
+ "lessons": [
+  {
+   "key": "listening-noaa-aug17-nop10-reef-resilience-1",
+   "area": "LISTENING",
+   "level": "C2",
+   "topicKey": "nature-science",
+   "topicTitle": "Thiên nhiên và khoa học",
+   "topicPosition": 5,
+   "lessonPosition": 1,
+   "title": "Coral Reefs Under Stress",
+   "objective": "Nghe chuyên gia dùng phép so sánh để giải thích khả năng phục hồi.",
+   "estimatedMinutes": 13,
+   "theory": {
+    "points": [],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "threat",
+      "ipa": null,
+      "meaning": "mối đe dọa"
+     },
+     {
+      "term": "sedimentation",
+      "ipa": null,
+      "meaning": "sự lắng đọng trầm tích"
+     },
+     {
+      "term": "bleach",
+      "ipa": null,
+      "meaning": "tẩy trắng"
+     },
+     {
+      "term": "nutrient",
+      "ipa": null,
+      "meaning": "chất dinh dưỡng"
+     },
+     {
+      "term": "optimal",
+      "ipa": null,
+      "meaning": "tối ưu"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "AUDIO",
+     "key": "noaa-aug17-nop10-reef-resilience",
+     "title": "Reef Resilience",
+     "credit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "url": "https://oceanservice.noaa.gov/podcast/aug17/nop10-reef-resilience.html"
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What is the central idea of the interview?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What is the central idea of the interview?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Reefs can recover if other pressures on them are reduced"
+        },
+        {
+         "id": "o2",
+         "text": "Coral bleaching cannot be survived"
+        },
+        {
+         "id": "o3",
+         "text": "Reefs are harmed only by fishing"
+        },
+        {
+         "id": "o4",
+         "text": "Corals should be moved to colder water"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "San hô có thể hồi phục, và cơ hội tốt nhất khi mọi điều kiện khác thuận lợi.",
+      "example": "And it has the best chance of recovery when all other conditions are optimal for reefs.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:1",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "Which of these is described as a local threat?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Which of these is described as a local threat?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Pollution from the land"
+        },
+        {
+         "id": "o2",
+         "text": "Rising ocean temperatures"
+        },
+        {
+         "id": "o3",
+         "text": "Ocean acidification"
+        },
+        {
+         "id": "o4",
+         "text": "Carbon dioxide in the atmosphere"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đánh bắt quá mức và ô nhiễm từ đất liền là \"local\". Ba phương án kia thuộc nhóm \"global threats\".",
+      "example": "So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:2",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What happens when a coral bleaches?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What happens when a coral bleaches?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "It pushes out the algae living inside it"
+        },
+        {
+         "id": "o2",
+         "text": "It turns into rock"
+        },
+        {
+         "id": "o3",
+         "text": "It produces more food"
+        },
+        {
+         "id": "o4",
+         "text": "It attracts more fish"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Eject\" là đẩy ra. Tảo sống trong mô san hô bị đẩy ra khi nước quá nóng.",
+      "example": "And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:3",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "Why is losing the algae so serious?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Why is losing the algae so serious?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They provide much of the coral's food"
+        },
+        {
+         "id": "o2",
+         "text": "They protect it from fish"
+        },
+        {
+         "id": "o3",
+         "text": "They keep the water warm"
+        },
+        {
+         "id": "o4",
+         "text": "They give it a hard skeleton"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tảo là nguồn thức ăn chính, mất lâu ngày thì san hô \"can actually starve and die\".",
+      "example": "And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:4",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "If bleaching lasts a long time, the coral can actually ___ and die. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "If bleaching lasts a long time, the coral can actually ___ and die. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "starve"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Starve\" là chết đói, vì mất nguồn thức ăn từ tảo.",
+      "example": "So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:5",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "Why does the expert talk about catching a cold?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Why does the expert talk about catching a cold?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "To compare a stressed coral with a tired person"
+        },
+        {
+         "id": "o2",
+         "text": "To warn listeners about viruses"
+        },
+        {
+         "id": "o3",
+         "text": "To explain why divers get sick"
+        },
+        {
+         "id": "o4",
+         "text": "To describe her own health"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người khỏe ít bệnh nặng; san hô trong môi trường tốt cũng chịu được và hồi phục nhanh hơn.",
+      "example": "So, when I think about this, I like to think about our health as human beings.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:6",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What does she say corals can sometimes do besides recover?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What does she say corals can sometimes do besides recover?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Resist bleaching in the first place"
+        },
+        {
+         "id": "o2",
+         "text": "Move to deeper water"
+        },
+        {
+         "id": "o3",
+         "text": "Change their color at will"
+        },
+        {
+         "id": "o4",
+         "text": "Feed on other corals"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Resist the event and not bleach or not bleach as badly\": chống chịu ngay từ đầu.",
+      "example": "It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:7",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "Once the thermal stress ___ and temperatures go back to normal, the coral can recover. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "Once the thermal stress ___ and temperatures go back to normal, the coral can recover. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "subsides"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Subside\" là giảm dần, lắng xuống. Chủ ngữ số ít nên thêm -s.",
+      "example": "And so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover.",
+      "transcript": "It's time for a NOAA Ocean Science Moment! I'm Kate Nielsen and in today's science moment we'll talk about coral reef health, specifically how reefs respond to stressful events like coral bleaching. Listen in as we revisit an earlier interview with Britt Parker from NOAA's Coral Reef Conservation Program.\n\nBritt, to start off, can you share with us some of the threats our coral reefs are facing today?\n\nSure. We think about threats kind of both locally as well as globally. So some of the local threats we're really concerned with are things like unsustainable fishing practices or land-based sources of pollution, this could be both things like fertilizers and excess nutrients as well as sedimentation, so run-off from the land. We're also very concerned with the global threats related to carbon dioxide in the atmosphere including global climate change and the warming of both the atmosphere and the oceans and ocean acidification which is a related problem. And so all of these things, both on their own as well as taken together, can have great impact on the health of coral reef ecosystems around the world.\n\nGreat, thank you. In the introduction, I mentioned how we're going to talk a little bit today about how reefs respond to stressful events, like coral bleaching. Just to get everybody on the same page, can you tell us what happens to a coral when it bleaches?\n\nCertainly. So one of the main impacts of climate change again that increasing atmospheric and ocean temperatures is something we call coral bleaching. Coral reefs as an organism actually have these tiny algae called zooxanthellae which live within their tissue. And when a coral is exposed to temperatures above the normal warmest temperatures its use to, especially when conditions are really hot and still and lots of high intensity light, the coral will actually eject those algae. And the problem with that is that those algae are actually the source for much of the food and nutrients that the coral requires to survive. So, in this case, the stressful event that we're talking about, this coral bleaching, if the coral are in these conditions where they are bleached and these last a long time, then the coral can actually starve and die.\n\nBritt, is it possible for a coral reef to recover from a stressful event maybe coral bleaching like we talked about or another one of the threats you mentioned from your first response?\n\nAbsolutely. It is possible for a coral to recover, and in fact it's also possible in some cases for them to resist the event and not bleach or not bleach as badly. So, when I think about this, I like to think about our health as human beings. When we are under really stressful conditions—we haven't gotten enough sleep, we're not eating well, we're not exercising, work's tough, there's a lot going on with family—and we're exposed to a cold virus or something similar, we can get pretty sick from that, be kind of down and out for a number of days. But if conditions are really good for us and we're not really stressed, we may actually not get the virus once we're exposed or we may only have a small cold that only lasts for a couple days.\n\nAnd so, coral reefs are very similar in that, if conditions are right, they have good water quality, we've taken care of those land-based sources of pollution and sedimentation, if they have the right types of fish on the reef (and we can go into that a bit later), but we've controlled some of the unsustainable fishing practices, even though a coral is exposed to higher than normal temperatures and might bleach, once those thermal stress subsides and water temperatures go back to normal, it actually can recover. And it has the best chance of recovery when all other conditions are optimal for reefs.\n\nWe hope you've enjoyed this NOAA Ocean Science Moment! If you liked this podcast and want to hear more, search for The NOAA Ocean Podcast in your podcast catcher of choice or visit oceanservice.noaa.gov.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-aug17-nop10-reef-resilience.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-aug17-nop10-reef-resilience-1:8",
+     "knowledgeTitle": "Coral Reefs Under Stress"
+    }
+   ]
+  },
+  {
+   "key": "listening-noaa-jan16-os14-invasives-1",
+   "area": "LISTENING",
+   "level": "C2",
+   "topicKey": "nature-science",
+   "topicTitle": "Thiên nhiên và khoa học",
+   "topicPosition": 5,
+   "lessonPosition": 2,
+   "title": "How Invasive Species Travel",
+   "objective": "Nghe và ghi lại các con đường xâm nhập.",
+   "estimatedMinutes": 12,
+   "theory": {
+    "points": [],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "divergent",
+      "ipa": null,
+      "meaning": "khác nhau"
+     },
+     {
+      "term": "outweigh",
+      "ipa": null,
+      "meaning": "lớn hơn, vượt trội"
+     },
+     {
+      "term": "ballast water",
+      "ipa": null,
+      "meaning": "nước dằn tàu"
+     },
+     {
+      "term": "aquaculture",
+      "ipa": null,
+      "meaning": "nuôi trồng thủy sản"
+     },
+     {
+      "term": "nuisance",
+      "ipa": null,
+      "meaning": "điều phiền toái"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "AUDIO",
+     "key": "noaa-jan16-os14-invasives",
+     "title": "Invasive Species",
+     "credit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "url": "https://oceanservice.noaa.gov/podcast/jan16/os14-invasives.html"
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What does most of the interview describe?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What does most of the interview describe?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The ways invasive species reach new places"
+        },
+        {
+         "id": "o2",
+         "text": "The cost of removing invasive plants"
+        },
+        {
+         "id": "o3",
+         "text": "The best way to farm oysters"
+        },
+        {
+         "id": "o4",
+         "text": "The history of shipping"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau phần định nghĩa, chuyên gia liệt kê nhiều con đường du nhập: tàu biển, nuôi trồng, bể cá, rác biển.",
+      "example": "And Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:1",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What does Amy say about the definition of invasive species?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What does Amy say about the definition of invasive species?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Experts do not all agree on it"
+        },
+        {
+         "id": "o2",
+         "text": "It was decided last year"
+        },
+        {
+         "id": "o3",
+         "text": "It includes only animals"
+        },
+        {
+         "id": "o4",
+         "text": "It is too long to explain"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Divergent perceptions\" là quan điểm khác nhau, dù phần lớn cơ quan liên bang theo một định nghĩa chung.",
+      "example": "There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:2",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "When is a non-native species considered invasive?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "When is a non-native species considered invasive?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "When its harm is greater than its benefits"
+        },
+        {
+         "id": "o2",
+         "text": "When it is found in the ocean"
+        },
+        {
+         "id": "o3",
+         "text": "When it grows larger than usual"
+        },
+        {
+         "id": "o4",
+         "text": "When people cannot eat it"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tác hại phải \"outweigh\" (lớn hơn) lợi ích mà loài đó mang lại.",
+      "example": "So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:3",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "Ships take on ___ water to balance the way the cargo is distributed. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "Ships take on ___ water to balance the way the cargo is distributed. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "ballast"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Ballast water\" là nước dằn giúp tàu cân bằng. Xả nước này ở cảng đến là con đường du nhập chính.",
+      "example": "In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:4",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "Why might aquarium owners release fish?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Why might aquarium owners release fish?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They no longer want them"
+        },
+        {
+         "id": "o2",
+         "text": "They want to help wild fish"
+        },
+        {
+         "id": "o3",
+         "text": "The fish become ill"
+        },
+        {
+         "id": "o4",
+         "text": "The law requires it"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Họ không muốn nuôi nữa hoặc cá trở nên phiền toái, nên thả ra sông hồ gần nhà.",
+      "example": "Another common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:5",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "How did an Asian seagrass reach the West Coast?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "How did an Asian seagrass reach the West Coast?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "It was used as packing for oysters"
+        },
+        {
+         "id": "o2",
+         "text": "It was planted by farmers"
+        },
+        {
+         "id": "o3",
+         "text": "It floated across the ocean"
+        },
+        {
+         "id": "o4",
+         "text": "It was sold for aquariums"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cỏ biển dùng để chèn khi đóng gói hàu; mở hàng ra thì hạt và mảnh cỏ lọt ra biển.",
+      "example": "And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:6",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "Species can also get here by ___ on marine debris. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "Species can also get here by ___ on marine debris. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "hitchhiking"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Hitchhike\" là đi nhờ xe; ở đây dùng hình ảnh sinh vật bám theo rác biển.",
+      "example": "Species can get here also by hitchhiking on marine debris.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:7",
+     "knowledgeTitle": "How Invasive Species Travel"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What do the oyster farm and the packing examples share?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What do the oyster farm and the packing examples share?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The species arrived by accident"
+        },
+        {
+         "id": "o2",
+         "text": "The species were food for ships"
+        },
+        {
+         "id": "o3",
+         "text": "The species died quickly"
+        },
+        {
+         "id": "o4",
+         "text": "The species were native"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cả hai đều không cố ý: trứng hàu thoát ra ngoài, còn cỏ biển lẫn trong vật liệu đóng gói.",
+      "example": "So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore invasive species. In February 2015, I was joined by Amy Uhrin, formerly with NOAA's National Centers for Coastal Ocean Science, to talk about this topic.\n\nLet's listen in.\n\nAmy, let's just start off with the basics here first, what is an invasive species?\n\nThat's a really good question Kate. There are some divergent perceptions on exactly what constitutes an invasive species, but most federal organizations follow a definition that goes something like this, it would be any living organism, it can be plant or animal, that is not native to the particular area under consideration, the species has been introduced or is non-native, and the species has a tendency to spread very rapidly, and can cause economic or environmental harm or harm to human beings or animals or other plants. So to be considered invasive, the negative impacts that are caused by the particular non-native species have to outweigh any benefits that that species may be providing in an area.\n\nAnd Amy, I'm sure this varies for each instance, but can you share with us some ways that an invasive species might be introduced into an area?\n\nSure, one of the major pathways for the introduction of invasive species comes through shipping, particularly ships that are crossing oceans. In their homeport, ships take on water, they take on ballast water, and that is to offset the way that the cargo of the ship is distributed throughout the ship, like a weight balancing game. But then when the ship crosses and gets to its destination point, that ballast water is typically just released from the ship into the waterway that it is transited to. So that is one of the major pathways of the introduction of invasive species.\n\nAnother way that species could be introduced is accidental or intentional releases from the aquaculture industry. So many aquaculture species, particularly many shellfish species are actually not native. So for example, here in the U.S., there are a lot of aquaculture facilities for Pacific oysters, so those oysters somehow spawn and the spawn escapes from a contained area, those species could be introduced accidentally.\n\nAnother common way people might hear about is the aquarium trade or people have particular fish species in their aquarium that they don't want anymore or are becoming a nuisance in the aquarium and they just release them into a local waterway.\n\nSpecies can get here also by hitchhiking on marine debris. Particularly for some marine plants, just floating fragments can invade another area. And an interesting mechanism, and this is a mechanism how an invasive seagrass got to the West Coast of the United States and that was it was used in packing oysters from Asia that were sent over to the West Coast for aquaculture there and the seagrass seedlings and fragments in that packing material actually got released when the oysters were unpacked and that seagrass was able to invade parts of the West Coast of the United States.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on invasive species, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-jan16-os14-invasives.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-jan16-os14-invasives-1:8",
+     "knowledgeTitle": "How Invasive Species Travel"
+    }
+   ]
+  },
+  {
+   "key": "listening-noaa-mar15-os8-tsunami-1",
+   "area": "LISTENING",
+   "level": "C2",
+   "topicKey": "nature-science",
+   "topicTitle": "Thiên nhiên và khoa học",
+   "topicPosition": 5,
+   "lessonPosition": 3,
+   "title": "What Causes a Tsunami?",
+   "objective": "Nghe giải thích cơ chế và các con số lớn.",
+   "estimatedMinutes": 12,
+   "theory": {
+    "points": [],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "tectonic plate",
+      "ipa": null,
+      "meaning": "mảng kiến tạo"
+     },
+     {
+      "term": "landslide",
+      "ipa": null,
+      "meaning": "lở đất"
+     },
+     {
+      "term": "devastate",
+      "ipa": null,
+      "meaning": "tàn phá"
+     },
+     {
+      "term": "amplitude",
+      "ipa": null,
+      "meaning": "biên độ"
+     },
+     {
+      "term": "slope",
+      "ipa": null,
+      "meaning": "độ dốc"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "AUDIO",
+     "key": "noaa-mar15-os8-tsunami",
+     "title": "Tsunamis",
+     "credit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "url": "https://oceanservice.noaa.gov/podcast/mar15/os8-tsunami.html"
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What does the speaker mainly explain?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What does the speaker mainly explain?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "How tsunamis form and grow"
+        },
+        {
+         "id": "o2",
+         "text": "How to escape from a tsunami"
+        },
+        {
+         "id": "o3",
+         "text": "How earthquakes are measured"
+        },
+        {
+         "id": "o4",
+         "text": "Why volcanoes are useful"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu hỏi mở đầu là nguyên nhân; phần sau nói vì sao sóng lớn lên khi vào bờ.",
+      "example": "Russell, so what causes tsunamis?",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:1",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What usually produces a tsunami?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What usually produces a tsunami?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "A strong earthquake under the sea"
+        },
+        {
+         "id": "o2",
+         "text": "A heavy storm"
+        },
+        {
+         "id": "o3",
+         "text": "A change in the tides"
+        },
+        {
+         "id": "o4",
+         "text": "A ship sinking"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Phần lớn do động đất lớn (trên 7 độ Richter) khi các mảng dịch chuyển.",
+      "example": "Well Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:2",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What was unusual about the 1998 event in Papua New Guinea?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What was unusual about the 1998 event in Papua New Guinea?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The earthquake alone should not have caused such big waves"
+        },
+        {
+         "id": "o2",
+         "text": "No earthquake happened"
+        },
+        {
+         "id": "o3",
+         "text": "The waves were very small"
+        },
+        {
+         "id": "o4",
+         "text": "It took place in a lake"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Động đất khoảng 7.0 \"usually would not generate a huge tsunami\", nhưng gây lở đất ngầm nên sóng rất cao.",
+      "example": "It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:3",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "That earthquake apparently caused an underwater ___. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "That earthquake apparently caused an underwater ___. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "landslide"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Landslide\" là lở đất. Chính vụ lở ngầm này tạo sóng cao hơn 7 mét.",
+      "example": "It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:4",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What is Krakatoa?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What is Krakatoa?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "A volcano"
+        },
+        {
+         "id": "o2",
+         "text": "An asteroid"
+        },
+        {
+         "id": "o3",
+         "text": "An island village"
+        },
+        {
+         "id": "o4",
+         "text": "A type of wave"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Núi lửa ở Indonesia, phun trào năm 1883 gây sóng thần 30 mét.",
+      "example": "Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:5",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What is a tsunami like in the deep ocean?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What is a tsunami like in the deep ocean?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Low but very fast"
+        },
+        {
+         "id": "o2",
+         "text": "High but slow"
+        },
+        {
+         "id": "o3",
+         "text": "High and very fast"
+        },
+        {
+         "id": "o4",
+         "text": "Low and slow"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngoài khơi sóng chỉ cao vài bộ, nhưng tốc độ có thể tới 500 dặm một giờ.",
+      "example": "Well, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:6",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What happens as the waves come near land?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What happens as the waves come near land?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They slow down and become higher"
+        },
+        {
+         "id": "o2",
+         "text": "They speed up and become lower"
+        },
+        {
+         "id": "o3",
+         "text": "They lose all their energy"
+        },
+        {
+         "id": "o4",
+         "text": "They turn back"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Vào vùng nước nông: tốc độ giảm, chiều cao tăng. Bài nêu ví dụ: từ chưa tới 1 mét tăng lên hơn 15 mét.",
+      "example": "And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:7",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "Two important factors are the topography of the sea floor and the ___ of the shoreline. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "Two important factors are the topography of the sea floor and the ___ of the shoreline. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "slope"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Slope\" là độ dốc của bờ biển, quyết định sóng ập vào thế nào.",
+      "example": "Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.",
+      "transcript": "Welcome to Ocean Shorts where we revisit and share with you a few minutes from popular Making Waves and Diving Deeper podcasts. Today, I'll revisit our episode on tsunamis with Russell Jackson from the NOAA Office for Coastal Management.\n\nLet's listen in.\n\nRussell, so what causes tsunamis?\n\nWell Kate, tsunamis are commonly generated by earthquakes in coastal and marine regions. And most tsunamis are produced by large, usually greater than a seven on the Richter scale, earthquakes that are associated with movement along the oceanic and continental plates. They frequently occur in the Pacific Ocean, Pacific Basin, where there's dense oceanic plates that slide under the lighter continental plates. And when these plates fracture and move, the vertical movement of the plate actually transfers a lot of energy from the sea floor to the ocean and actually causes the wave to be created.\n\nSuch a tragic event. Are there other ways to generate tsunamis?\n\nYeah, there are a few other ways. One in particular that there's been a lot of experiences happened in the past are from underwater landslides associated with smaller earthquakes, they're also capable of generating destructive tsunamis. In Papua New Guinea in 1998, there was a tsunami that devastated that area. It was generated by an earthquake that registered about a 7.0, which usually would not generate a huge tsunami, but that earthquake apparently caused an underwater landslide that created waves over seven meters high that struck the coastline, devastated over three coastal villages, completely wiped it clean to where there was nothing but sand located on those islands, and killed over 2,200 people.\n\nOther large-scale disturbances of the sea floor can also generate tsunamis such as explosive volcanoes and even potentially asteroids making impact. Fortunately we don't have a whole lot of asteroids making impact here, but there was an eruption of a volcano in Indonesia called Krakatoa in 1883 that produced a 30-meter tsunami and it killed over 36,000 people.\n\nIf a tsunami wave is relatively small out in the deep ocean, what creates these larger coastal waves that we often hear about?\n\nWell, the height of the wave when generated, especially in the deep ocean, is very small, usually less than a few feet. And as these waves approach the coast, their speed starts to decrease and the amplitude, or height, increases. When the waves of a tsunami approach land, their appearance and behavior become dependent on several factors. Two of the most important factors are topography of the sea floor, or what we refer to as bathymetry, and the actual slope of the shoreline.\n\nSo as a tsunami encounters shallow waters surrounding the shoreline, its height can increase from less than a meter to rapidly over 15 meters. So depending on the depth of the water in which the tsunami is traveling, it can actually attain speeds of 500 miles an hour.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on tsunamis, see our show notes at oceanservice.noaa.gov/podcasts.html. Be sure to join us for our next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-mar15-os8-tsunami.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-mar15-os8-tsunami-1:8",
+     "knowledgeTitle": "What Causes a Tsunami?"
+    }
+   ]
+  },
+  {
+   "key": "listening-noaa-may16-os17-hab-forecast-1",
+   "area": "LISTENING",
+   "level": "C2",
+   "topicKey": "nature-science",
+   "topicTitle": "Thiên nhiên và khoa học",
+   "topicPosition": 5,
+   "lessonPosition": 4,
+   "title": "Forecasting Harmful Algal Blooms",
+   "objective": "Nghe thuật ngữ chuyên ngành và xác định đối tượng sử dụng thông tin.",
+   "estimatedMinutes": 11,
+   "theory": {
+    "points": [],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "harmful algal bloom",
+      "ipa": null,
+      "meaning": "tảo nở hoa có hại"
+     },
+     {
+      "term": "labor intensive",
+      "ipa": null,
+      "meaning": "tốn công sức"
+     },
+     {
+      "term": "tailor",
+      "ipa": null,
+      "meaning": "điều chỉnh cho phù hợp"
+     },
+     {
+      "term": "indicator",
+      "ipa": null,
+      "meaning": "chỉ báo"
+     },
+     {
+      "term": "bulletin",
+      "ipa": null,
+      "meaning": "bản tin"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "AUDIO",
+     "key": "noaa-may16-os17-hab-forecast",
+     "title": "Harmful Algal Bloom Forecasting",
+     "credit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "url": "https://oceanservice.noaa.gov/podcast/may16/os17-hab-forecast.html"
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What is the interview mainly about?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What is the interview mainly about?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Predicting blooms in order to reduce their impact"
+        },
+        {
+         "id": "o2",
+         "text": "Growing algae for food"
+        },
+        {
+         "id": "o3",
+         "text": "Cleaning beaches after storms"
+        },
+        {
+         "id": "o4",
+         "text": "Training research divers"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Dự báo sớm giúp có nhiều lựa chọn xử lý, giảm chi phí và thời gian phục hồi.",
+      "example": "Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:1",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What is the disadvantage of research cruises?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What is the disadvantage of research cruises?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They need a lot of time and resources"
+        },
+        {
+         "id": "o2",
+         "text": "They give wrong results"
+        },
+        {
+         "id": "o3",
+         "text": "They damage the environment"
+        },
+        {
+         "id": "o4",
+         "text": "They are forbidden in many areas"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chúng \"important and accurate\" nhưng tốn thời gian và nguồn lực. Vậy kết quả không sai.",
+      "example": "For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:2",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What action might managers take after a forecast?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What action might managers take after a forecast?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Close a beach"
+        },
+        {
+         "id": "o2",
+         "text": "Build a new port"
+        },
+        {
+         "id": "o3",
+         "text": "Release more fish"
+        },
+        {
+         "id": "o4",
+         "text": "Change the wind direction"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Issuing… closures\": ra lệnh đóng bãi biển hoặc khu nuôi nghêu sò.",
+      "example": "So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần đầu của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:3",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "Forecasts are really ___ to best address the issues in a particular location. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "Forecasts are really ___ to best address the issues in a particular location. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "tailored"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Tailored\" (may đo) nghĩa là điều chỉnh riêng cho từng nơi, vì đặc điểm mỗi vùng khác nhau.",
+      "example": "Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:4",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "Which indicator matters more in the Northeast?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Which indicator matters more in the Northeast?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Sea surface temperature"
+        },
+        {
+         "id": "o2",
+         "text": "Ocean color"
+        },
+        {
+         "id": "o3",
+         "text": "The number of fish"
+        },
+        {
+         "id": "o4",
+         "text": "The height of waves"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Vùng Đông Bắc dựa vào nhiệt độ mặt biển; màu nước quan trọng ở Vịnh Mexico.",
+      "example": "For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:5",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "How far ahead do the bulletins look?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "How far ahead do the bulletins look?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Three to seven days"
+        },
+        {
+         "id": "o2",
+         "text": "One day"
+        },
+        {
+         "id": "o3",
+         "text": "Two weeks"
+        },
+        {
+         "id": "o4",
+         "text": "Several months"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"For the next three to seven days\", tùy có đợt tảo đang hoạt động hay không.",
+      "example": "Our HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:6",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CLOZE",
+     "title": "They use satellite ___, field observations and models. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Nghe và điền vào chỗ trống.",
+       "text": "They use satellite ___, field observations and models. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "imagery"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Imagery\" là hình ảnh nói chung, không đếm được. \"Satellite imagery\" là ảnh vệ tinh.",
+      "example": "But in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần giữa của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:7",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    },
+    {
+     "templateKey": "LISTENING_CHOICE",
+     "title": "What is the \"public conditions\" section for?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "What is the \"public conditions\" section for?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Telling ordinary people about health effects"
+        },
+        {
+         "id": "o2",
+         "text": "Giving scientists detailed data"
+        },
+        {
+         "id": "o3",
+         "text": "Advertising beach hotels"
+        },
+        {
+         "id": "o4",
+         "text": "Reporting the cost of a bloom"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Geared more towards the public\": dành cho người dân, tập trung vào ảnh hưởng sức khỏe. Phần phân tích sâu dành cho người quản lý.",
+      "example": "There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.",
+      "transcript": "Welcome to Ocean Shorts where we revisit popular Making Waves and Diving Deeper episodes. I'm your host Kate Nielsen. Today, we'll take a few minutes to explore how we forecast harmful algal blooms. In November 2013, I was joined by Allison Allen with the Center for Operational Oceanographic Products and Services to talk about this topic.\n\nLet's listen in.\n\nSo, seeing as how HABs have a huge negative impact for coastal communities, what can we do about this? Can we prepare for these events in some way?\n\nWe can. Finding and measuring harmful algae has historically been difficult and labor intensive. For instance, research cruises to collect and analyze water samples, while both important and accurate, can be time and resource intensive, so it's been really important to develop methods for forecasting harmful algal blooms, particularly in the areas with the greatest ecosystem, health, and financial impacts. Advanced warning of HABs increases the options for managing these events and their impacts and it can decrease the cost of dealing with the event and the time it takes to rebound from the event as well. So to this end, NOAA is developing Harmful Algal Bloom forecasts and the forecasts are provided to state resource managers and other decision makers to take necessary action, for instance, issuing beach or shellfish bed closures.\n\nWhat kind of data do you need to create one of these harmful algal bloom forecasts?\n\nHAB forecasts rely on a range of different data types. Because there's such regional difference in HAB characteristics, forecasts are really tailored to best address the issues of concern in a particular location from the information they provide to the science and the tools used to develop that forecast. For instance, in the Gulf of Mexico, ocean color is a really important component to the forecasts while in the Northeast, sea surface temperature plays a larger role as an indicator.\n\nBut in general, the type of data we use includes satellite imagery, field observations such as samples, glider data, oceanographic and atmospheric monitoring platforms such as buoys or surface current mapping technology to help us determine the location, extent, and potential for development or movement of the bloom. We also rely on a range of models and forecasts such as wind forecasts or models of transport.\n\nAnd what kind of information does a forecast provide?\n\nOur HAB forecasts, which are issued as bulletins, include information on forecasted conditions for the next three to seven days depending on whether there's an active bloom underway including information on potential or confirmed HAB events, chlorophyll levels, and the forecasted winds. The bulletins also provide forecasts for potential human impacts associated with confirmed blooms, it also provides information on the bloom size, movement, intensification, and the potential for bloom formation.\n\nSo there's different sections of the forecast that we provide. There's public conditions that are geared more towards the public, focusing on those potential health impacts while a more in-depth analysis provides the detailed information on the likely changes in the bloom over the next few days such as changes in the intensity of the event or the extent, which is more helpful for informing necessary actions such as monitoring.\n\nThat's all for today's Ocean Shorts. Thanks for joining us! For more information on forecasting harmful algal blooms, see our show notes for links. Be sure to tune in for the next episode.",
+      "hint": "Nghe lại phần cuối của bài."
+     },
+     "segments": [],
+     "audio": "noaa-may16-os17-hab-forecast.wav",
+     "audioCredit": "NOAA National Ocean Service (oceanservice.noaa.gov)",
+     "locale": null,
+     "knowledgeKey": "listening:listening-noaa-may16-os17-hab-forecast-1:8",
+     "knowledgeTitle": "Forecasting Harmful Algal Blooms"
+    }
+   ]
+  }
+ ]
+}

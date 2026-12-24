@@ -1,0 +1,4807 @@
+{
+ "lessons": [
+  {
+   "key": "pronunciation-stress-noun-verb",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 1,
+   "title": "Danh từ nhấn đầu, động từ nhấn cuối",
+   "objective": "Nghe trọng âm để biết từ loại.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     {
+      "title": "Nguyên âm đổi theo",
+      "body": "Âm không nhấn thường yếu đi: record (n) /ˈrekərd/, record (v) /rɪˈkɔːrd/."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "record",
+     "title": "record",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "present",
+     "title": "present",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "object",
+     "title": "object",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "increase",
+     "title": "increase",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"record\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"record\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈREC-ord"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: re-ˈCORD"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈrekərd/. \"Record\" là danh từ (kỷ lục, bản ghi) khi nhấn âm đầu.",
+      "example": "record",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-69eb365527162afeb763.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"record\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"record\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: re-ˈCORD"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈREC-ord"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /rɪˈkɔːrd/. Nhấn âm hai nên là động từ (ghi âm).",
+      "example": "record",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-763061913080031409dc.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"present\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"present\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈPRES-ent"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: pre-ˈSENT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈprezənt/. Nhấn âm đầu là danh từ hoặc tính từ (món quà, hiện tại).",
+      "example": "present",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-0052ba05036c9ea6bf8c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"present\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"present\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: pre-ˈSENT"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈPRES-ent"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /prɪˈzent/. Nhấn âm hai là động từ (trình bày).",
+      "example": "present",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-41c2d7282bbd697b5291.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"object\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"object\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: ob-ˈJECT"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈOB-ject"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /əbˈdʒekt/. Nhấn âm hai là động từ (phản đối).",
+      "example": "object",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-744182cec679b8cd46cb.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"object\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"object\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈOB-ject"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: ob-ˈJECT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈɑːbdʒɪkt/. Nhấn âm đầu là danh từ (đồ vật).",
+      "example": "object",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-cf07952e51c08a68ff26.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"increase\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"increase\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈIN-crease"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: in-ˈCREASE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈɪnkriːs/. Nhấn âm đầu là danh từ (sự tăng).",
+      "example": "increase",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-b2bd0fcdf1f5937b6d01.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"increase\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"increase\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: in-ˈCREASE"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈIN-crease"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ɪnˈkriːs/. Nhấn âm hai là động từ (tăng lên).",
+      "example": "increase",
+      "transcript": null,
+      "hint": "Quy tắc: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD."
+     },
+     "segments": [],
+     "audio": "tts-0fb9076dd098bc2df183.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-noun-verb",
+     "knowledgeTitle": "Danh từ nhấn đầu, động từ nhấn cuối"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-ity",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 2,
+   "title": "Từ có đuôi -ity, -ety và -ify",
+   "objective": "Đặt trọng âm ngay trước đuôi.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     {
+      "title": "Hệ quả",
+      "body": "Trọng âm có thể dời so với từ gốc: ACtive → acTIVity."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "activity",
+     "title": "activity",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "ability",
+     "title": "ability",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "society",
+     "title": "society",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "electricity",
+     "title": "electricity",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "identify",
+     "title": "identify",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "university",
+     "title": "university",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "quality",
+     "title": "quality",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "responsibility",
+     "title": "responsibility",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"activity\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"activity\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ac-ˈTIV-i-ty"
+        },
+        {
+         "id": "o2",
+         "text": "ˈAC-tiv-i-ty"
+        },
+        {
+         "id": "o3",
+         "text": "ac-tiv-ˈI-ty"
+        },
+        {
+         "id": "o4",
+         "text": "ac-tiv-i-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"activity\" đọc là /ækˈtɪvəti/. Âm trước -ity là \"tiv\", dời so với \"active\".",
+      "example": "activity",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-f7d18d8b65f2d8f0a83b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"ability\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"ability\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a-ˈBIL-i-ty"
+        },
+        {
+         "id": "o2",
+         "text": "ˈA-bil-i-ty"
+        },
+        {
+         "id": "o3",
+         "text": "a-bil-ˈI-ty"
+        },
+        {
+         "id": "o4",
+         "text": "a-bil-i-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"ability\" đọc là /əˈbɪləti/. Âm trước -ity là \"bil\".",
+      "example": "ability",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-90e721134bbe204140de.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"society\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"society\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "so-ˈCI-e-ty"
+        },
+        {
+         "id": "o2",
+         "text": "ˈSO-ci-e-ty"
+        },
+        {
+         "id": "o3",
+         "text": "so-ci-ˈE-ty"
+        },
+        {
+         "id": "o4",
+         "text": "so-ci-e-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"society\" đọc là /səˈsaɪəti/. Âm trước -ety là \"ci\", đọc /saɪ/.",
+      "example": "society",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-5857538bd7e39e0d0325.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"electricity\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"electricity\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "e-lec-ˈTRIC-i-ty"
+        },
+        {
+         "id": "o2",
+         "text": "ˈE-lec-tric-i-ty"
+        },
+        {
+         "id": "o3",
+         "text": "e-ˈLEC-tric-i-ty"
+        },
+        {
+         "id": "o4",
+         "text": "e-lec-tric-ˈI-ty"
+        },
+        {
+         "id": "o5",
+         "text": "e-lec-tric-i-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"electricity\" đọc là /ɪˌlekˈtrɪsəti/. Âm trước -ity là \"tric\", và \"c\" đọc /s/.",
+      "example": "electricity",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-2d89572437ac062a83da.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"identify\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"identify\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "i-ˈDEN-ti-fy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈI-den-ti-fy"
+        },
+        {
+         "id": "o3",
+         "text": "i-den-ˈTI-fy"
+        },
+        {
+         "id": "o4",
+         "text": "i-den-ti-ˈFY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"identify\" đọc là /aɪˈdentɪfaɪ/. Âm trước -ify là \"den\".",
+      "example": "identify",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-98bdc9f0f3b81c2138a5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"university\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"university\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "u-ni-ˈVER-si-ty"
+        },
+        {
+         "id": "o2",
+         "text": "ˈU-ni-ver-si-ty"
+        },
+        {
+         "id": "o3",
+         "text": "u-ˈNI-ver-si-ty"
+        },
+        {
+         "id": "o4",
+         "text": "u-ni-ver-ˈSI-ty"
+        },
+        {
+         "id": "o5",
+         "text": "u-ni-ver-si-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"university\" đọc là /ˌjuːnɪˈvɜːrsəti/. Âm trước -ity là \"ver\".",
+      "example": "university",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-5992eef9873dc74f9c20.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"quality\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"quality\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈQUAL-i-ty"
+        },
+        {
+         "id": "o2",
+         "text": "qual-ˈI-ty"
+        },
+        {
+         "id": "o3",
+         "text": "qual-i-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"quality\" đọc là /ˈkwɑːləti/. Âm trước -ity cũng là âm đầu \"qual\".",
+      "example": "quality",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-d4e2018e39a8f54c0d98.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"responsibility\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"responsibility\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "re-spon-si-ˈBIL-i-ty"
+        },
+        {
+         "id": "o2",
+         "text": "ˈRE-spon-si-bil-i-ty"
+        },
+        {
+         "id": "o3",
+         "text": "re-ˈSPON-si-bil-i-ty"
+        },
+        {
+         "id": "o4",
+         "text": "re-spon-ˈSI-bil-i-ty"
+        },
+        {
+         "id": "o5",
+         "text": "re-spon-si-bil-ˈI-ty"
+        },
+        {
+         "id": "o6",
+         "text": "re-spon-si-bil-i-ˈTY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"responsibility\" đọc là /rɪˌspɑːnsəˈbɪləti/. Từ dài nhưng quy tắc vẫn đúng: nhấn \"bil\" ngay trước -ity.",
+      "example": "responsibility",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify."
+     },
+     "segments": [],
+     "audio": "tts-b07f5ee7918735006c4a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ity",
+     "knowledgeTitle": "Từ có đuôi -ity, -ety và -ify"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-ee-eer-ese",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 3,
+   "title": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette",
+   "objective": "Nhấn thẳng vào đuôi từ.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     {
+      "title": "Ngoại lệ",
+      "body": "*committee* và *coffee* không theo quy tắc."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "engineer",
+     "title": "engineer",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "japanese",
+     "title": "Japanese",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "employee",
+     "title": "employee",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "volunteer",
+     "title": "volunteer",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "committee",
+     "title": "committee",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "refugee",
+     "title": "refugee",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "cigarette",
+     "title": "cigarette",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "vietnamese",
+     "title": "Vietnamese",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"engineer\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"engineer\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "en-gi-ˈNEER"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEN-gi-neer"
+        },
+        {
+         "id": "o3",
+         "text": "en-ˈGI-neer"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"engineer\" đọc là /ˌendʒɪˈnɪr/. Đuôi -eer tự mang trọng âm.",
+      "example": "engineer",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-a9368ede3cfe82ce5744.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"Japanese\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"Japanese\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "jap-a-ˈNESE"
+        },
+        {
+         "id": "o2",
+         "text": "ˈJAP-a-nese"
+        },
+        {
+         "id": "o3",
+         "text": "jap-ˈA-nese"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Japanese\" đọc là /ˌdʒæpəˈniːz/. Đuôi -ese tự mang trọng âm, đọc /iːz/.",
+      "example": "Japanese",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-c55d4115768e5155513a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"employee\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"employee\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "em-ploy-ˈEE"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEM-ploy-ee"
+        },
+        {
+         "id": "o3",
+         "text": "em-ˈPLOY-ee"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"employee\" đọc là /ɪmˌplɔɪˈiː/. Đuôi -ee mang trọng âm, chỉ người được thuê.",
+      "example": "employee",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-342e070768f48966b366.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"volunteer\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"volunteer\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "vol-un-ˈTEER"
+        },
+        {
+         "id": "o2",
+         "text": "ˈVOL-un-teer"
+        },
+        {
+         "id": "o3",
+         "text": "vol-ˈUN-teer"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"volunteer\" đọc là /ˌvɑːlənˈtɪr/. Đuôi -eer mang trọng âm.",
+      "example": "volunteer",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-f1bc537c59f66e51d222.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"committee\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"committee\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "com-ˈMIT-tee"
+        },
+        {
+         "id": "o2",
+         "text": "ˈCOM-mit-tee"
+        },
+        {
+         "id": "o3",
+         "text": "com-mit-ˈTEE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"committee\" đọc là /kəˈmɪti/. Ngoại lệ: nhấn \"mit\", không nhấn đuôi -ee.",
+      "example": "committee",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-0c3c76814f50ed544e6a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"refugee\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"refugee\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ref-u-ˈGEE"
+        },
+        {
+         "id": "o2",
+         "text": "ˈREF-u-gee"
+        },
+        {
+         "id": "o3",
+         "text": "ref-ˈU-gee"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"refugee\" đọc là /ˌrefjuˈdʒiː/. Đuôi -ee mang trọng âm.",
+      "example": "refugee",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-01e8f70aca8e1279c7df.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"cigarette\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"cigarette\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cig-a-ˈRETTE"
+        },
+        {
+         "id": "o2",
+         "text": "ˈCIG-a-rette"
+        },
+        {
+         "id": "o3",
+         "text": "cig-ˈA-rette"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"cigarette\" đọc là /ˌsɪɡəˈret/. Đuôi -ette mang trọng âm trong cách đọc phổ biến.",
+      "example": "cigarette",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-1234a2cfb4501dc34fe1.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"Vietnamese\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"Vietnamese\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "vi-et-na-ˈMESE"
+        },
+        {
+         "id": "o2",
+         "text": "ˈVI-et-na-mese"
+        },
+        {
+         "id": "o3",
+         "text": "vi-ˈET-na-mese"
+        },
+        {
+         "id": "o4",
+         "text": "vi-et-ˈNA-mese"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Vietnamese\" đọc là /viˌetnəˈmiːz/. Đuôi -ese luôn tự mang trọng âm, giống ChiNESE và JapaNESE.",
+      "example": "Vietnamese",
+      "transcript": null,
+      "hint": "Quy tắc: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm."
+     },
+     "segments": [],
+     "audio": "tts-b979e860db5c2aa1fe9d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ee-eer-ese",
+     "knowledgeTitle": "Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-graphy",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 4,
+   "title": "Từ có đuôi -graphy, -logy, -nomy, -cracy",
+   "objective": "Đếm ngược ba âm tiết từ cuối.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     {
+      "title": "So sánh",
+      "body": "PHOtograph – phoTOgrapher – photoGRAphic: trọng âm dời theo đuôi."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "photography",
+     "title": "photography",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "biology",
+     "title": "biology",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "democracy",
+     "title": "democracy",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "economy",
+     "title": "economy",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "photograph",
+     "title": "photograph",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "technology",
+     "title": "technology",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "geography",
+     "title": "geography",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "photographic",
+     "title": "photographic",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"photography\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"photography\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "pho-ˈTOG-ra-phy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈPHO-tog-ra-phy"
+        },
+        {
+         "id": "o3",
+         "text": "pho-tog-ˈRA-phy"
+        },
+        {
+         "id": "o4",
+         "text": "pho-tog-ra-ˈPHY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"photography\" đọc là /fəˈtɑːɡrəfi/. Âm thứ ba từ cuối là \"tog\".",
+      "example": "photography",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-6bb043972c2479ac512a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"biology\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"biology\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "bi-ˈOL-o-gy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈBI-ol-o-gy"
+        },
+        {
+         "id": "o3",
+         "text": "bi-ol-ˈO-gy"
+        },
+        {
+         "id": "o4",
+         "text": "bi-ol-o-ˈGY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"biology\" đọc là /baɪˈɑːlədʒi/. Âm thứ ba từ cuối là \"ol\".",
+      "example": "biology",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-d63d710cd7f8ca397f90.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"democracy\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"democracy\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "de-ˈMOC-ra-cy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈDE-moc-ra-cy"
+        },
+        {
+         "id": "o3",
+         "text": "de-moc-ˈRA-cy"
+        },
+        {
+         "id": "o4",
+         "text": "de-moc-ra-ˈCY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"democracy\" đọc là /dɪˈmɑːkrəsi/. Âm thứ ba từ cuối là \"moc\".",
+      "example": "democracy",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-faa91ad4a0c6da13a80a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"economy\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"economy\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "e-ˈCON-o-my"
+        },
+        {
+         "id": "o2",
+         "text": "ˈE-con-o-my"
+        },
+        {
+         "id": "o3",
+         "text": "e-con-ˈO-my"
+        },
+        {
+         "id": "o4",
+         "text": "e-con-o-ˈMY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"economy\" đọc là /ɪˈkɑːnəmi/. Âm thứ ba từ cuối là \"con\", khác với \"economic\".",
+      "example": "economy",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-883f24d02e8ce1069076.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"photograph\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"photograph\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈPHO-to-graph"
+        },
+        {
+         "id": "o2",
+         "text": "pho-ˈTO-graph"
+        },
+        {
+         "id": "o3",
+         "text": "pho-to-ˈGRAPH"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"photograph\" đọc là /ˈfoʊtəɡræf/. Không có đuôi -y nên nhấn âm đầu.",
+      "example": "photograph",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-a1bd7f4766fb5d74be5e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"technology\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"technology\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "tech-ˈNOL-o-gy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈTECH-nol-o-gy"
+        },
+        {
+         "id": "o3",
+         "text": "tech-nol-ˈO-gy"
+        },
+        {
+         "id": "o4",
+         "text": "tech-nol-o-ˈGY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"technology\" đọc là /tekˈnɑːlədʒi/. Âm thứ ba từ cuối là \"nol\".",
+      "example": "technology",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-c79e72764580f4fbadcf.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"geography\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"geography\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ge-ˈOG-ra-phy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈGE-og-ra-phy"
+        },
+        {
+         "id": "o3",
+         "text": "ge-og-ˈRA-phy"
+        },
+        {
+         "id": "o4",
+         "text": "ge-og-ra-ˈPHY"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"geography\" đọc là /dʒiˈɑːɡrəfi/. Âm thứ ba từ cuối là \"og\".",
+      "example": "geography",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-2d4837451257746a20eb.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"photographic\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"photographic\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "pho-to-ˈGRAPH-ic"
+        },
+        {
+         "id": "o2",
+         "text": "ˈPHO-to-graph-ic"
+        },
+        {
+         "id": "o3",
+         "text": "pho-ˈTO-graph-ic"
+        },
+        {
+         "id": "o4",
+         "text": "pho-to-graph-ˈIC"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"photographic\" đọc là /ˌfoʊtəˈɡræfɪk/. Có đuôi -ic nên nhấn ngay trước nó: \"graph\".",
+      "example": "photographic",
+      "transcript": null,
+      "hint": "Quy tắc: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy."
+     },
+     "segments": [],
+     "audio": "tts-0781a2a1e665903b717c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-graphy",
+     "knowledgeTitle": "Từ có đuôi -graphy, -logy, -nomy, -cracy"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-ate",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 5,
+   "title": "Từ ba âm tiết trở lên có đuôi -ate, -ise",
+   "objective": "Đếm ngược ba âm tiết từ cuối.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     {
+      "title": "Cách đọc đuôi",
+      "body": "Động từ đọc /eɪt/; tính từ, danh từ đọc nhẹ /ət/."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "communicate",
+     "title": "communicate",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "celebrate",
+     "title": "celebrate",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "organize",
+     "title": "organize",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "appreciate",
+     "title": "appreciate",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "apologize",
+     "title": "apologize",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "demonstrate",
+     "title": "demonstrate",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "participate",
+     "title": "participate",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "investigate",
+     "title": "investigate",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"communicate\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"communicate\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "com-ˈMU-ni-cate"
+        },
+        {
+         "id": "o2",
+         "text": "ˈCOM-mu-ni-cate"
+        },
+        {
+         "id": "o3",
+         "text": "com-mu-ˈNI-cate"
+        },
+        {
+         "id": "o4",
+         "text": "com-mu-ni-ˈCATE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"communicate\" đọc là /kəˈmjuːnɪkeɪt/. Âm thứ ba từ cuối là \"mu\".",
+      "example": "communicate",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-6aa7e6a52c65e08947e7.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"celebrate\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"celebrate\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈCEL-e-brate"
+        },
+        {
+         "id": "o2",
+         "text": "cel-ˈE-brate"
+        },
+        {
+         "id": "o3",
+         "text": "cel-e-ˈBRATE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"celebrate\" đọc là /ˈselɪbreɪt/. Ba âm tiết nên âm thứ ba từ cuối là âm đầu.",
+      "example": "celebrate",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-1939c398b3318e583594.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"organize\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"organize\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈOR-ga-nize"
+        },
+        {
+         "id": "o2",
+         "text": "or-ˈGA-nize"
+        },
+        {
+         "id": "o3",
+         "text": "or-ga-ˈNIZE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"organize\" đọc là /ˈɔːrɡənaɪz/. Nhấn âm đầu, tức thứ ba từ cuối.",
+      "example": "organize",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-298edaccccd938b2c94a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"appreciate\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"appreciate\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ap-ˈPRE-ci-ate"
+        },
+        {
+         "id": "o2",
+         "text": "ˈAP-pre-ci-ate"
+        },
+        {
+         "id": "o3",
+         "text": "ap-pre-ˈCI-ate"
+        },
+        {
+         "id": "o4",
+         "text": "ap-pre-ci-ˈATE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"appreciate\" đọc là /əˈpriːʃieɪt/. Âm thứ ba từ cuối là \"pre\".",
+      "example": "appreciate",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-47377fe9226bbe1ecc45.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"apologize\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"apologize\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a-ˈPOL-o-gize"
+        },
+        {
+         "id": "o2",
+         "text": "ˈA-pol-o-gize"
+        },
+        {
+         "id": "o3",
+         "text": "a-pol-ˈO-gize"
+        },
+        {
+         "id": "o4",
+         "text": "a-pol-o-ˈGIZE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"apologize\" đọc là /əˈpɑːlədʒaɪz/. Âm thứ ba từ cuối là \"pol\".",
+      "example": "apologize",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-bc0a304aeb3a6b4ebc65.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"demonstrate\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"demonstrate\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈDEM-on-strate"
+        },
+        {
+         "id": "o2",
+         "text": "dem-ˈON-strate"
+        },
+        {
+         "id": "o3",
+         "text": "dem-on-ˈSTRATE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"demonstrate\" đọc là /ˈdemənstreɪt/. Nhấn âm đầu. Danh từ \"demonstration\" thì nhấn \"stra\".",
+      "example": "demonstrate",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-77eb47935a2f26901aac.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"participate\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"participate\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "par-ˈTIC-i-pate"
+        },
+        {
+         "id": "o2",
+         "text": "ˈPAR-tic-i-pate"
+        },
+        {
+         "id": "o3",
+         "text": "par-tic-ˈI-pate"
+        },
+        {
+         "id": "o4",
+         "text": "par-tic-i-ˈPATE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"participate\" đọc là /pɑːrˈtɪsɪpeɪt/. Âm thứ ba từ cuối là \"tic\".",
+      "example": "participate",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-066e413c2e5de7e7cd2d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"investigate\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"investigate\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "in-ˈVES-ti-gate"
+        },
+        {
+         "id": "o2",
+         "text": "ˈIN-ves-ti-gate"
+        },
+        {
+         "id": "o3",
+         "text": "in-ves-ˈTI-gate"
+        },
+        {
+         "id": "o4",
+         "text": "in-ves-ti-ˈGATE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"investigate\" đọc là /ɪnˈvestɪɡeɪt/. Âm thứ ba từ cuối là \"ves\".",
+      "example": "investigate",
+      "transcript": null,
+      "hint": "Quy tắc: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối."
+     },
+     "segments": [],
+     "audio": "tts-18dc94bd481ce549a57a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-ate",
+     "knowledgeTitle": "Từ ba âm tiết trở lên có đuôi -ate, -ise"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-final-voicing",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "final-sounds",
+   "topicTitle": "Âm cuối",
+   "topicPosition": 3,
+   "lessonPosition": 1,
+   "title": "Phụ âm cuối: cap – cab",
+   "objective": "Nghe độ dài nguyên âm để đoán phụ âm cuối.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     {
+      "title": "Lỗi thường gặp",
+      "body": "Người Việt hay nuốt phụ âm cuối nên \"seat\" và \"seed\" nghe như nhau."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "cab",
+     "title": "cab",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "cap",
+     "title": "cap",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "seat",
+     "title": "seat",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "seed",
+     "title": "seed",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bag",
+     "title": "bag",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "back",
+     "title": "back",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "price",
+     "title": "price",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "prize",
+     "title": "prize",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "leave",
+     "title": "leave",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "leaf",
+     "title": "leaf",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? cab / cap",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? cab / cap",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cab"
+        },
+        {
+         "id": "o2",
+         "text": "cap"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"cab\" /kæb/, không phải \"cap\" /kæp/. Nguyên âm kéo dài hơn trước /b/.",
+      "example": "cab",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-c38e24178a821c35f1d1.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? seat / seed",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? seat / seed",
+       "options": [
+        {
+         "id": "o1",
+         "text": "seat"
+        },
+        {
+         "id": "o2",
+         "text": "seed"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"seat\" /siːt/, không phải \"seed\" /siːd/. Nguyên âm bị ngắt ngắn trước /t/.",
+      "example": "seat",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-385f3c7c44f9bf59cb64.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? back / bag",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? back / bag",
+       "options": [
+        {
+         "id": "o1",
+         "text": "bag"
+        },
+        {
+         "id": "o2",
+         "text": "back"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"bag\" /bæɡ/, không phải \"back\" /bæk/. Nguyên âm dài trước /ɡ/.",
+      "example": "bag",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-d21b0211b6a192f34c8f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? price / prize",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? price / prize",
+       "options": [
+        {
+         "id": "o1",
+         "text": "price"
+        },
+        {
+         "id": "o2",
+         "text": "prize"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"price\" /praɪs/, không phải \"prize\" /praɪz/. Kết thúc bằng /s/ vô thanh, nguyên âm ngắn hơn.",
+      "example": "price",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-c9a9b6e294599d2286c9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? leaf / leave",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? leaf / leave",
+       "options": [
+        {
+         "id": "o1",
+         "text": "leave"
+        },
+        {
+         "id": "o2",
+         "text": "leaf"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"leave\" /liːv/, không phải \"leaf\" /liːf/. Kết thúc bằng /v/ rung, nguyên âm dài.",
+      "example": "leave",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-f01157e53300a53119fd.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She won the prize.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She won the prize."
+        },
+        {
+         "id": "o2",
+         "text": "She won the price."
+        },
+        {
+         "id": "o3",
+         "text": "She won the pride."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She won the prize.\" \"Prize\" kết thúc bằng /z/; \"pride\" kết thúc bằng /d/.",
+      "example": "She won the prize.",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-4baedc9da09408e1b62a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Put it in your bag.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Put it in your bag."
+        },
+        {
+         "id": "o2",
+         "text": "Put it in your back."
+        },
+        {
+         "id": "o3",
+         "text": "Put it in your bath."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Put it in your bag.\" \"Bag\" có nguyên âm dài và /ɡ/ cuối.",
+      "example": "Put it in your bag.",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-83f0fbc110432e7bd64f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I need a new seat.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I need a new seat."
+        },
+        {
+         "id": "o2",
+         "text": "I need a new seed."
+        },
+        {
+         "id": "o3",
+         "text": "I need a new scene."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I need a new seat.\" \"Seat\" ngắt nhanh ở /t/; \"seed\" kéo dài trước /d/.",
+      "example": "I need a new seat.",
+      "transcript": null,
+      "hint": "Quy tắc: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/)."
+     },
+     "segments": [],
+     "audio": "tts-458d161e75383785d630.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-voicing",
+     "knowledgeTitle": "Phụ âm cuối: cap – cab"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-final-clusters",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "final-sounds",
+   "topicTitle": "Âm cuối",
+   "topicPosition": 3,
+   "lessonPosition": 2,
+   "title": "Cụm phụ âm cuối",
+   "objective": "Nghe đủ các phụ âm ở cuối từ.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách luyện",
+      "body": "Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     {
+      "title": "Vì sao quan trọng",
+      "body": "Bỏ âm cuối làm mất thì, số nhiều hoặc đổi hẳn từ: \"learn\" và \"learned\"."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "build",
+     "title": "build",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bill",
+     "title": "bill",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "fine",
+     "title": "fine",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "find",
+     "title": "find",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "milk",
+     "title": "milk",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "mill",
+     "title": "mill",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "text",
+     "title": "text",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "test",
+     "title": "test",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "help",
+     "title": "help",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "hell",
+     "title": "hell",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? bill / build",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? bill / build",
+       "options": [
+        {
+         "id": "o1",
+         "text": "build"
+        },
+        {
+         "id": "o2",
+         "text": "bill"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"build\" /bɪld/, không phải \"bill\" /bɪl/. Có thêm /d/ sau /l/.",
+      "example": "build",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-37c0286d0179347cd170.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? find / fine",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? find / fine",
+       "options": [
+        {
+         "id": "o1",
+         "text": "fine"
+        },
+        {
+         "id": "o2",
+         "text": "find"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"fine\" /faɪn/, không phải \"find\" /faɪnd/. Kết thúc bằng /n/, không có /d/.",
+      "example": "fine",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-d024b0a79c1515d0cf28.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? milk / mill",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? milk / mill",
+       "options": [
+        {
+         "id": "o1",
+         "text": "milk"
+        },
+        {
+         "id": "o2",
+         "text": "mill"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"milk\" /mɪlk/, không phải \"mill\" /mɪl/. Có thêm /k/ bật ở cuối, sau /l/.",
+      "example": "milk",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-cf5bdf2b1a3fc00c24d4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? test / text",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? test / text",
+       "options": [
+        {
+         "id": "o1",
+         "text": "text"
+        },
+        {
+         "id": "o2",
+         "text": "test"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"text\" /tekst/, không phải \"test\" /test/. Có /ks/ trước /t/.",
+      "example": "text",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-eaedbc04b8d15befd1fb.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? hell / help",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? hell / help",
+       "options": [
+        {
+         "id": "o1",
+         "text": "help"
+        },
+        {
+         "id": "o2",
+         "text": "hell"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"help\" /help/, không phải \"hell\" /hel/. Có /p/ bật nhẹ sau /l/.",
+      "example": "help",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-87e23aeb3e5509486701.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "We learned a lot.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "We learned a lot."
+        },
+        {
+         "id": "o2",
+         "text": "We learn a lot."
+        },
+        {
+         "id": "o3",
+         "text": "We lent a lot."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"We learned a lot.\" \"Learned\" có /d/ cuối, nối sang \"a\": learne-da.",
+      "example": "We learned a lot.",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-c97576aa660d213af118.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "He asks for help.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He asks for help."
+        },
+        {
+         "id": "o2",
+         "text": "He asked for help."
+        },
+        {
+         "id": "o3",
+         "text": "He ask for help."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"He asks for help.\" \"Asks\" kết thúc bằng /sks/ rít, \"asked\" kết thúc bằng /skt/.",
+      "example": "He asks for help.",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-fce7a59270230827dac7.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "The tests were hard.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The tests were hard."
+        },
+        {
+         "id": "o2",
+         "text": "The test were hard."
+        },
+        {
+         "id": "o3",
+         "text": "The texts were hard."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"The tests were hard.\" \"Tests\" kết thúc bằng /sts/; \"texts\" có thêm /k/ ở giữa.",
+      "example": "The tests were hard.",
+      "transcript": null,
+      "hint": "Cách luyện: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks."
+     },
+     "segments": [],
+     "audio": "tts-c86e62a87eac40ccce2a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:final-clusters",
+     "knowledgeTitle": "Cụm phụ âm cuối"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-can-cant",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "connected-speech",
+   "topicTitle": "Nối âm và rút gọn",
+   "topicPosition": 5,
+   "lessonPosition": 1,
+   "title": "Can hay can't?",
+   "objective": "Nghe độ mạnh của nguyên âm, không chờ âm /t/.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Can (khẳng định)",
+      "body": "Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     {
+      "title": "Can't (phủ định)",
+      "body": "Luôn đọc mạnh /kænt/, nguyên âm rõ; /t/ thường không bật."
+     },
+     {
+      "title": "Trả lời ngắn",
+      "body": "\"Yes, I can\" ở cuối câu thì đọc mạnh /kæn/."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I can swim very well.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I can swim very well."
+        },
+        {
+         "id": "o2",
+         "text": "I can't swim very well."
+        },
+        {
+         "id": "o3",
+         "text": "I could swim very well."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I can swim very well.\" \"Can\" đọc yếu /kən/, tiếng \"swim\" mang trọng âm.",
+      "example": "I can swim very well.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-fc187bc0a3f2dd679fc9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She can't come tonight.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She can't come tonight."
+        },
+        {
+         "id": "o2",
+         "text": "She can come tonight."
+        },
+        {
+         "id": "o3",
+         "text": "She came tonight."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She can't come tonight.\" \"Can't\" có nguyên âm /æ/ rõ và mạnh.",
+      "example": "She can't come tonight.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-f8158cc122fd1b6a91c7.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "We can see the sea from here.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "We can see the sea from here."
+        },
+        {
+         "id": "o2",
+         "text": "We can't see the sea from here."
+        },
+        {
+         "id": "o3",
+         "text": "We could see the sea from here."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"We can see the sea from here.\" \"Can\" yếu và lướt nhanh, \"see\" được nhấn.",
+      "example": "We can see the sea from here.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-8ad3404b3de81d14a13f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "You can't park here.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "You can't park here."
+        },
+        {
+         "id": "o2",
+         "text": "You can park here."
+        },
+        {
+         "id": "o3",
+         "text": "You could park here."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"You can't park here.\" \"Can't\" được nhấn mạnh, nguyên âm /æ/ rõ.",
+      "example": "You can't park here.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-0392ff75e11dd94bb43e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "They can speak French.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They can speak French."
+        },
+        {
+         "id": "o2",
+         "text": "They can't speak French."
+        },
+        {
+         "id": "o3",
+         "text": "They speak French."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"They can speak French.\" Có âm yếu /kən/ giữa \"they\" và \"speak\".",
+      "example": "They can speak French.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-507ac61cfe0b3376a9d0.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I can't hear you.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I can't hear you."
+        },
+        {
+         "id": "o2",
+         "text": "I can hear you."
+        },
+        {
+         "id": "o3",
+         "text": "I could hear you."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I can't hear you.\" Nguyên âm /æ/ mạnh báo hiệu phủ định.",
+      "example": "I can't hear you.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-02989bcb523fe37a33f6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "He can drive a truck.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He can drive a truck."
+        },
+        {
+         "id": "o2",
+         "text": "He can't drive a truck."
+        },
+        {
+         "id": "o3",
+         "text": "He could drive a truck."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"He can drive a truck.\" \"Can\" yếu, \"drive\" mang trọng âm.",
+      "example": "He can drive a truck.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-cf7b540a59952dc97407.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "My parents can't use a computer.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "My parents can't use a computer."
+        },
+        {
+         "id": "o2",
+         "text": "My parents can use a computer."
+        },
+        {
+         "id": "o3",
+         "text": "My parents could use a computer."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"My parents can't use a computer.\" Nguyên âm rõ trong \"can't\", nối nhẹ sang \"use\".",
+      "example": "My parents can't use a computer.",
+      "transcript": null,
+      "hint": "Can (khẳng định): Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM."
+     },
+     "segments": [],
+     "audio": "tts-2296a186089181d13346.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:can-cant",
+     "knowledgeTitle": "Can hay can't?"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-contractions",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "connected-speech",
+   "topicTitle": "Nối âm và rút gọn",
+   "topicPosition": 5,
+   "lessonPosition": 2,
+   "title": "Dạng rút gọn: I'd, I'll, I've",
+   "objective": "Nghe phụ âm ngắn sau chủ ngữ.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "'ll",
+      "body": "Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     {
+      "title": "'d",
+      "body": "Nghe âm /d/ ngắn: I'd go (would), I'd gone (had)."
+     },
+     {
+      "title": "'ve và 's",
+      "body": "Nghe /v/ hoặc /z/: we've, she's."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I'll call you every day.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I'll call you every day."
+        },
+        {
+         "id": "o2",
+         "text": "I call you every day."
+        },
+        {
+         "id": "o3",
+         "text": "I'd call you every day."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I'll call you every day.\" Có âm /l/ sau \"I\" nên là \"I'll\" (will).",
+      "example": "I'll call you every day.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-ff3a58f7aca75e9fbc11.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "We've finished the work.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "We've finished the work."
+        },
+        {
+         "id": "o2",
+         "text": "We finished the work."
+        },
+        {
+         "id": "o3",
+         "text": "We'll finish the work."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"We've finished the work.\" Có âm /v/ ngắn trước \"finished\".",
+      "example": "We've finished the work.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-e8c7aa9338be4caa4f4f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She's worked here for years.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She's worked here for years."
+        },
+        {
+         "id": "o2",
+         "text": "She worked here for years."
+        },
+        {
+         "id": "o3",
+         "text": "She works here for years."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She's worked here for years.\" \"She's\" là \"she has\", nghe /z/ sau \"she\".",
+      "example": "She's worked here for years.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-8d8e91e9d3dd13c61698.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "They'd like some tea.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They'd like some tea."
+        },
+        {
+         "id": "o2",
+         "text": "They like some tea."
+        },
+        {
+         "id": "o3",
+         "text": "They'll like some tea."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"They'd like some tea.\" Có /d/ ngắn trước \"like\": they would like.",
+      "example": "They'd like some tea.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-40ceca9d27c2fffcb782.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "You're late again.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "You're late again."
+        },
+        {
+         "id": "o2",
+         "text": "You were late again."
+        },
+        {
+         "id": "o3",
+         "text": "You'll be late again."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"You're late again.\" \"You're\" chỉ có một âm tiết; \"you were\" có hai.",
+      "example": "You're late again.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-f1d594633ce570844ae4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "He'd already left.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He'd already left."
+        },
+        {
+         "id": "o2",
+         "text": "He already left."
+        },
+        {
+         "id": "o3",
+         "text": "He's already left."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"He'd already left.\" Có âm /d/ nối sang \"already\": he had.",
+      "example": "He'd already left.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-5e2b1a3a3a1b714bc2ca.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "It'll rain tomorrow.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "It'll rain tomorrow."
+        },
+        {
+         "id": "o2",
+         "text": "It rained tomorrow."
+        },
+        {
+         "id": "o3",
+         "text": "It'd rain tomorrow."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"It'll rain tomorrow.\" \"It'll\" có thêm âm tiết /əl/.",
+      "example": "It'll rain tomorrow.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-9c4fe76594ee978b5a57.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I've lost my keys.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I've lost my keys."
+        },
+        {
+         "id": "o2",
+         "text": "I lost my keys."
+        },
+        {
+         "id": "o3",
+         "text": "I'll lose my keys."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I've lost my keys.\" Có âm /v/ sau \"I\" nên là \"I have lost\".",
+      "example": "I've lost my keys.",
+      "transcript": null,
+      "hint": "'ll: Nghe âm /l/ nhẹ: I'll go, they'll come."
+     },
+     "segments": [],
+     "audio": "tts-93abc4b3673c8a74c87c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:contractions",
+     "knowledgeTitle": "Dạng rút gọn: I'd, I'll, I've"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-linking",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "connected-speech",
+   "topicTitle": "Nối âm và rút gọn",
+   "topicPosition": 5,
+   "lessonPosition": 3,
+   "title": "Nối âm giữa các từ",
+   "objective": "Tách từ khi người nói đọc liền.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Phụ âm + nguyên âm",
+      "body": "Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     {
+      "title": "Nguyên âm + nguyên âm",
+      "body": "Chèn /j/ hoặc /w/ nhẹ: I_/j/_am, go_/w/_out."
+     },
+     {
+      "title": "Hai phụ âm giống nhau",
+      "body": "Chỉ đọc một lần, giữ lâu hơn: big_game."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Turn it off, please.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Turn it off, please."
+        },
+        {
+         "id": "o2",
+         "text": "Turn it over, please."
+        },
+        {
+         "id": "o3",
+         "text": "Turning off, please."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Turn it off, please.\" \"Turn it off\" nối thành \"tur-ni-toff\".",
+      "example": "Turn it off, please.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-2333c1222438baeeca84.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Can I have an egg?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Can I have an egg?"
+        },
+        {
+         "id": "o2",
+         "text": "Can I have a neck?"
+        },
+        {
+         "id": "o3",
+         "text": "Can I have an edge?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Can I have an egg?\" \"An egg\" nối thành \"a-negg\"; \"neck\" kết thúc bằng /k/, \"edge\" bằng /dʒ/.",
+      "example": "Can I have an egg?",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-117c31633f76dd7c8c45.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She's an artist.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She's an artist."
+        },
+        {
+         "id": "o2",
+         "text": "She's a nartist."
+        },
+        {
+         "id": "o3",
+         "text": "She's on artist."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She's an artist.\" \"An artist\" nối /n/ sang \"artist\". Hai câu kia không phải tiếng Anh đúng.",
+      "example": "She's an artist.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-d36ad572a1fec546b849.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I need a pen and paper.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I need a pen and paper."
+        },
+        {
+         "id": "o2",
+         "text": "I need a pen on paper."
+        },
+        {
+         "id": "o3",
+         "text": "I need a pen in paper."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I need a pen and paper.\" \"And\" đọc yếu còn /ən/, nối sau \"pen\".",
+      "example": "I need a pen and paper.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-bdaf205a5b4a8f467d52.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Pick it up now.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Pick it up now."
+        },
+        {
+         "id": "o2",
+         "text": "Pick up it now."
+        },
+        {
+         "id": "o3",
+         "text": "Picked up now."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Pick it up now.\" \"Pick it up\" nối thành \"pi-ki-tup\".",
+      "example": "Pick it up now.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-0daa153f0c80c61d9d02.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "We live in an old house.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "We live in an old house."
+        },
+        {
+         "id": "o2",
+         "text": "We live in a cold house."
+        },
+        {
+         "id": "o3",
+         "text": "We live in a gold house."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"We live in an old house.\" \"An old\" nối thành \"a-nold\"; \"cold\" có /k/, \"gold\" có /ɡ/.",
+      "example": "We live in an old house.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-1c7da388f63423305bd6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Take care of it.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Take care of it."
+        },
+        {
+         "id": "o2",
+         "text": "Take care for it."
+        },
+        {
+         "id": "o3",
+         "text": "Take carrots."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Take care of it.\" \"Care of it\" nối liền: \"ca-ro-vit\".",
+      "example": "Take care of it.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-e1213a7c08315157905a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "That's a good idea.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "That's a good idea."
+        },
+        {
+         "id": "o2",
+         "text": "That's a good deal."
+        },
+        {
+         "id": "o3",
+         "text": "That's a good ideal."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"That's a good idea.\" \"Good idea\" nối /d/ sang /aɪ/ và kết thúc bằng nguyên âm; \"ideal\" có /l/ cuối.",
+      "example": "That's a good idea.",
+      "transcript": null,
+      "hint": "Phụ âm + nguyên âm: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như \"a napple\"."
+     },
+     "segments": [],
+     "audio": "tts-d9720e6a9b77d96dd386.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:linking",
+     "knowledgeTitle": "Nối âm giữa các từ"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-shadow-work",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "shadowing",
+   "topicTitle": "Nhại theo mẫu",
+   "topicPosition": 6,
+   "lessonPosition": 1,
+   "title": "Nhại theo mẫu: công việc và học tập",
+   "objective": "Giữ nhịp trong câu dài hơn.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Ngắt cụm",
+      "body": "Chia câu dài thành từng cụm nghĩa, nghỉ rất ngắn giữa các cụm."
+     },
+     {
+      "title": "Ngữ điệu",
+      "body": "Lên nhẹ ở cuối cụm chưa hết ý, hạ xuống ở cuối câu."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Thank you for coming to the meeting today. I would like to begin with a short summary. Please feel free to ask questions at any time.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Thank you for coming to the meeting today. I would like to begin with a short summary. Please feel free to ask questions at any time."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Thank you for coming to the meeting today. I would like to begin with a short summary. Please feel free to ask questions at any time.",
+      "hint": "Ngắt cụm: Chia câu dài thành từng cụm nghĩa, nghỉ rất ngắn giữa các cụm."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 2985,
+       "text": "Thank you for coming to the meeting today.",
+       "focusNote": "Nhấn \"COMing\" và \"MEETing\"; \"for\", \"to\" đọc yếu."
+      },
+      {
+       "startMs": 3685,
+       "endMs": 6765,
+       "text": "I would like to begin with a short summary.",
+       "focusNote": "Ngắt nhẹ sau \"begin\"; nhấn \"SHORT SUMmary\"."
+      },
+      {
+       "startMs": 7465,
+       "endMs": 11235,
+       "text": "Please feel free to ask questions at any time.",
+       "focusNote": "\"Feel free\" kéo dài hai âm /iː/."
+      }
+     ],
+     "audio": "tts-a1049b2ec62e3aff0cc4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-work",
+     "knowledgeTitle": "Nhại theo mẫu: công việc và học tập"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "We have finished the first part of the project. However, there is still a lot of work to do. We need to finish everything by Friday.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "We have finished the first part of the project. However, there is still a lot of work to do. We need to finish everything by Friday."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "We have finished the first part of the project. However, there is still a lot of work to do. We need to finish everything by Friday.",
+      "hint": "Ngắt cụm: Chia câu dài thành từng cụm nghĩa, nghỉ rất ngắn giữa các cụm."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3350,
+       "text": "We have finished the first part of the project.",
+       "focusNote": "\"Finished\" kết thúc bằng /t/; \"part of\" nối âm."
+      },
+      {
+       "startMs": 4050,
+       "endMs": 7785,
+       "text": "However, there is still a lot of work to do.",
+       "focusNote": "Ngắt sau \"However\" và lên giọng nhẹ."
+      },
+      {
+       "startMs": 8485,
+       "endMs": 11610,
+       "text": "We need to finish everything by Friday.",
+       "focusNote": "Nhấn \"EVerything\" và \"FRIday\"."
+      }
+     ],
+     "audio": "tts-c840c9f1f10be03d06e6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-work",
+     "knowledgeTitle": "Nhại theo mẫu: công việc và học tập"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "I have been studying English for five years. My reading is good, but my speaking needs practice. I try to speak English for ten minutes every day.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "I have been studying English for five years. My reading is good, but my speaking needs practice. I try to speak English for ten minutes every day."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "I have been studying English for five years. My reading is good, but my speaking needs practice. I try to speak English for ten minutes every day.",
+      "hint": "Ngắt cụm: Chia câu dài thành từng cụm nghĩa, nghỉ rất ngắn giữa các cụm."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3455,
+       "text": "I have been studying English for five years.",
+       "focusNote": "\"Have been\" đọc yếu; nhấn \"STUDying\" và \"FIVE\"."
+      },
+      {
+       "startMs": 4155,
+       "endMs": 8545,
+       "text": "My reading is good, but my speaking needs practice.",
+       "focusNote": "Nhấn tương phản \"READing\" và \"SPEAKing\"."
+      },
+      {
+       "startMs": 9245,
+       "endMs": 12905,
+       "text": "I try to speak English for ten minutes every day.",
+       "focusNote": "Nhấn \"TEN\" và \"EVery\"."
+      }
+     ],
+     "audio": "tts-c68b5bb9b88f18f46fc5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-work",
+     "knowledgeTitle": "Nhại theo mẫu: công việc và học tập"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Could you explain that again, please? I am not sure I understood the last point. Let me give you another example.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Could you explain that again, please? I am not sure I understood the last point. Let me give you another example."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Could you explain that again, please? I am not sure I understood the last point. Let me give you another example.",
+      "hint": "Ngắt cụm: Chia câu dài thành từng cụm nghĩa, nghỉ rất ngắn giữa các cụm."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3550,
+       "text": "Could you explain that again, please?",
+       "focusNote": "\"Could you\" nói liền; lên giọng lịch sự ở cuối."
+      },
+      {
+       "startMs": 4250,
+       "endMs": 7685,
+       "text": "I am not sure I understood the last point.",
+       "focusNote": "Nhấn \"SURE\" và \"LAST\"."
+      },
+      {
+       "startMs": 8385,
+       "endMs": 11200,
+       "text": "Let me give you another example.",
+       "focusNote": "\"Give you\" nối âm; nhấn \"exAMple\"."
+      }
+     ],
+     "audio": "tts-bbbcbb170894d005acf0.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-work",
+     "knowledgeTitle": "Nhại theo mẫu: công việc và học tập"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-shadow-story",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "shadowing",
+   "topicTitle": "Nhại theo mẫu",
+   "topicPosition": 6,
+   "lessonPosition": 2,
+   "title": "Nhại theo mẫu: kể chuyện",
+   "objective": "Dùng giọng điệu để giữ người nghe.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Kể chuyện",
+      "body": "Chậm lại trước chi tiết quan trọng, nhanh hơn ở phần phụ."
+     },
+     {
+      "title": "Quá khứ",
+      "body": "Đọc rõ đuôi -ed: walked /t/, opened /d/, wanted /ɪd/."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Last summer, I travelled to the mountains with two friends. We walked for hours and looked at the view. Suddenly, the sky turned completely dark.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Last summer, I travelled to the mountains with two friends. We walked for hours and looked at the view. Suddenly, the sky turned completely dark."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Last summer, I travelled to the mountains with two friends. We walked for hours and looked at the view. Suddenly, the sky turned completely dark.",
+      "hint": "Kể chuyện: Chậm lại trước chi tiết quan trọng, nhanh hơn ở phần phụ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4600,
+       "text": "Last summer, I travelled to the mountains with two friends.",
+       "focusNote": "Ngắt sau \"summer\"; \"travelled\" kết thúc bằng /d/."
+      },
+      {
+       "startMs": 5300,
+       "endMs": 8355,
+       "text": "We walked for hours and looked at the view.",
+       "focusNote": "\"Walked\" và \"looked\" kết thúc bằng /t/."
+      },
+      {
+       "startMs": 9055,
+       "endMs": 12995,
+       "text": "Suddenly, the sky turned completely dark.",
+       "focusNote": "Nhấn \"SUDdenly\", chậm lại ở \"completely dark\"."
+      }
+     ],
+     "audio": "tts-e216b334456308ca6c15.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-story",
+     "knowledgeTitle": "Nhại theo mẫu: kể chuyện"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "We heard thunder, and it started to rain. There was nobody else on the path. Luckily, we found a small wooden house.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "We heard thunder, and it started to rain. There was nobody else on the path. Luckily, we found a small wooden house."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "We heard thunder, and it started to rain. There was nobody else on the path. Luckily, we found a small wooden house.",
+      "hint": "Kể chuyện: Chậm lại trước chi tiết quan trọng, nhanh hơn ở phần phụ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3590,
+       "text": "We heard thunder, and it started to rain.",
+       "focusNote": "\"Thunder\" bắt đầu bằng /θ/; \"started\" đọc /ɪd/."
+      },
+      {
+       "startMs": 4290,
+       "endMs": 7190,
+       "text": "There was nobody else on the path.",
+       "focusNote": "Nhấn \"NObody\"; \"else on\" nối âm."
+      },
+      {
+       "startMs": 7890,
+       "endMs": 11685,
+       "text": "Luckily, we found a small wooden house.",
+       "focusNote": "Ngắt sau \"Luckily\"; nhấn \"FOUND\"."
+      }
+     ],
+     "audio": "tts-13647cd82a6b0e9232cd.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-story",
+     "knowledgeTitle": "Nhại theo mẫu: kể chuyện"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "An old man opened the door and smiled. He gave us hot soup and dry clothes. We never forgot his kindness.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "An old man opened the door and smiled. He gave us hot soup and dry clothes. We never forgot his kindness."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "An old man opened the door and smiled. He gave us hot soup and dry clothes. We never forgot his kindness.",
+      "hint": "Kể chuyện: Chậm lại trước chi tiết quan trọng, nhanh hơn ở phần phụ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3275,
+       "text": "An old man opened the door and smiled.",
+       "focusNote": "\"An old\" nối thành \"a-nold\"; \"opened\" và \"smiled\" kết thúc bằng /d/."
+      },
+      {
+       "startMs": 3975,
+       "endMs": 7215,
+       "text": "He gave us hot soup and dry clothes.",
+       "focusNote": "Nhấn \"HOT SOUP\", \"DRY CLOTHES\"."
+      },
+      {
+       "startMs": 7915,
+       "endMs": 10650,
+       "text": "We never forgot his kindness.",
+       "focusNote": "Nhấn \"NEVer\" và \"KINDness\"."
+      }
+     ],
+     "audio": "tts-39f66e259f7bed86275b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-story",
+     "knowledgeTitle": "Nhại theo mẫu: kể chuyện"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "When the rain stopped, we said goodbye. The next year, we went back to thank him. But the house was not there anymore.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "When the rain stopped, we said goodbye. The next year, we went back to thank him. But the house was not there anymore."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "When the rain stopped, we said goodbye. The next year, we went back to thank him. But the house was not there anymore.",
+      "hint": "Kể chuyện: Chậm lại trước chi tiết quan trọng, nhanh hơn ở phần phụ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3455,
+       "text": "When the rain stopped, we said goodbye.",
+       "focusNote": "Lên giọng ở \"stopped\", hạ ở \"goodbye\"."
+      },
+      {
+       "startMs": 4155,
+       "endMs": 7875,
+       "text": "The next year, we went back to thank him.",
+       "focusNote": "\"Next year\" đọc liền; nhấn \"BACK\"."
+      },
+      {
+       "startMs": 8575,
+       "endMs": 11450,
+       "text": "But the house was not there anymore.",
+       "focusNote": "Chậm lại, nhấn \"NOT\" và \"THERE\"."
+      }
+     ],
+     "audio": "tts-67d464273c2bea5c3629.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:shadow-story",
+     "knowledgeTitle": "Nhại theo mẫu: kể chuyện"
+    }
+   ]
+  }
+ ]
+}

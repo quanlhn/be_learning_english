@@ -1,0 +1,233 @@
+# past-perfect | B2 | tenses | Quá khứ hoàn thành | Chỉ ra việc nào xảy ra trước trong quá khứ.
+R Cấu trúc :: had + V3 cho mọi ngôi. Dùng cho việc xảy ra trước một việc hoặc mốc khác trong quá khứ.
+R Dấu hiệu :: by the time, already, before, after, when, because.
+R Khi không cần :: Nếu kể theo đúng thứ tự (and then), quá khứ đơn là đủ.
+V When we arrived, the film had started. = Khi chúng tôi đến, phim đã bắt đầu rồi.
+V She was nervous because she had never flown before. = Cô ấy lo vì chưa từng đi máy bay.
+X When I got home, my wife already left. > When I got home, my wife had already left. :: Việc rời đi xảy ra trước nên cần "had left".
+C By the time the police arrived, the thief ___. | had escaped | escaped | has escaped | was escaping | Tên trộm trốn trước khi cảnh sát đến, nên việc xảy ra trước dùng had + V3. "Has escaped" gắn với hiện tại.
+C I didn't recognise her because she ___ her hair. | had cut | has cut | cuts | would cut | Cắt tóc xảy ra trước lúc không nhận ra, và là nguyên nhân, nên dùng quá khứ hoàn thành.
+C What is the difference in meaning? "When I arrived, she had left." | She left before I arrived | She left after I arrived | We left at the same time | She never left | "Had left" cho biết việc rời đi hoàn tất trước. Nếu nói "she left" thì có thể hiểu là tôi đến rồi cô ấy mới đi.
+C He told me he ___ the book twice. | had read | reads | has been read | was read | Lời kể ở quá khứ (told) về việc đọc xảy ra trước đó nên dùng "had read".
+G We couldn't get in because I ___ my key. (forget) | had forgotten | Quên chìa khóa xảy ra trước lúc không vào được: had + forgotten.
+G She ___ never seen snow before she went to Canada. (one word) | had | Trải nghiệm tính tới một mốc trong quá khứ (went to Canada) nên dùng "had never seen".
+G After he ___ dinner, he washed the dishes. (finish) | had finished / finished | Ăn xong trước rồi mới rửa bát nên dùng "had finished". Vì "after" đã rõ thứ tự, "finished" cũng đúng.
+O The train / had / already left / when / we / reached the station | "Already" đứng giữa "had" và V3; việc xảy ra sau (reached) dùng quá khứ đơn.
+O Had / you / met / him / before / the party? | Câu hỏi đảo "had" lên trước chủ ngữ, theo sau là V3. "Before the party" là mốc quá khứ để tính ngược.
+F The streets / were wet / because it / *has rained* / during the night. | had rained / had been raining | Mưa xảy ra trước lúc đường ướt trong quá khứ nên dùng "had rained".
+
+# present-perfect-continuous | B2 | tenses | Hiện tại hoàn thành tiếp diễn | Nhấn mạnh quá trình kéo dài tới hiện tại.
+R Cấu trúc :: have/has been + V-ing. Nhấn mạnh việc kéo dài hoặc vừa dừng và còn dấu vết.
+R So với hoàn thành đơn :: Hoàn thành đơn nhấn mạnh kết quả, số lượng: I have written three emails.
+R Động từ trạng thái :: know, own, believe không dùng tiếp diễn: I have known her for years.
+V I've been waiting for an hour. = Tôi đã đợi cả tiếng rồi (vẫn đang đợi).
+V Your eyes are red. Have you been crying? = Mắt bạn đỏ. Bạn vừa khóc à?
+X I have been knowing him since 2010. > I have known him since 2010. :: "Know" là động từ trạng thái.
+C You're out of breath. ___? | Have you been running | Did you ran | Do you run | Had you run | Dấu vết hiện tại (thở dốc) là do việc vừa kéo dài, nên dùng have been + V-ing. "Did you ran" sai dạng động từ.
+C She ___ five chapters so far today. | has written | has been writing | is writing | writes | Có số lượng hoàn thành (five chapters) nên dùng hoàn thành đơn. Tiếp diễn nhấn mạnh quá trình, không đi với số lượng.
+C How long ___ English? | have you been learning | are you learning | do you learn | did you learning | "How long" hỏi về quá trình từ quá khứ đến nay nên dùng have been + V-ing.
+C We ___ this house for twenty years. | have owned | have been owning | own | are owning | "Own" là động từ trạng thái nên không dùng tiếp diễn; "for twenty years" yêu cầu hiện tại hoàn thành.
+G It has been ___ since early morning. (rain) | raining | Has been + V-ing: mưa từ sáng tới giờ chưa tạnh. "Since early morning" cho biết mốc bắt đầu.
+G They have ___ working on this project since May. (one word) | been | Cấu trúc have + been + V-ing cần "been" ở giữa. "Since May" cho biết việc bắt đầu từ tháng Năm và còn tiếp tục.
+G I've been learning to drive ___ three months. (one word) | for | "Three months" là khoảng thời gian nên dùng "for". "Since" cần mốc bắt đầu, ví dụ "since March".
+O He / has / been / playing / that game / all day | Thứ tự has + been + V-ing + tân ngữ; "all day" nhấn mạnh thời gian kéo dài.
+O What / have / you / been / doing / lately? | Câu hỏi: từ để hỏi + have + chủ ngữ + been + V-ing. "Lately" (dạo gần đây) thường đi với thì này.
+F I / *have been reading* / this novel / twice. | have read | "Twice" là số lần hoàn thành nên dùng hoàn thành đơn: "have read".
+
+# future-perfect | B2 | tenses | Tương lai hoàn thành và tiếp diễn | Nói việc sẽ xong hoặc đang diễn ra ở một mốc tương lai.
+R Tương lai hoàn thành :: will have + V3: việc sẽ xong trước một mốc (by Friday).
+R Tương lai tiếp diễn :: will be + V-ing: việc sẽ đang diễn ra tại một mốc (at 8 tomorrow).
+R Dấu hiệu :: by, by the time, before → hoàn thành; at this time tomorrow → tiếp diễn.
+V By June, I will have finished the course. = Đến tháng Sáu, tôi sẽ học xong khóa này.
+V This time tomorrow, we will be flying to Seoul. = Giờ này ngày mai, chúng tôi sẽ đang bay tới Seoul.
+X By 2030, they will finish it completely already. > By 2030, they will have finished it. :: "By" + mốc tương lai cần will have + V3.
+C By the end of this year, she ___ here for ten years. | will have worked | will work | works | has worked | Tính tới mốc cuối năm sẽ đủ mười năm nên dùng will have + V3.
+C Don't call at eight. We ___ dinner then. | will be having | will have had | have | had | Tại đúng 8 giờ việc ăn đang diễn ra nên dùng will be + V-ing. "Will have had" nghĩa là đã ăn xong.
+C The builders ___ the roof by Friday, so we can move in on Saturday. | will have repaired | will be repairing | repair | are repairing | Phải xong trước thứ Sáu thì thứ Bảy mới dọn vào được, nên dùng will have + V3.
+C "I will have read it by Monday" means | I will finish it before or on Monday | I will start it on Monday | I will be in the middle of it on Monday | I read it last Monday | "By Monday" là hạn chót; will have + V3 cho biết đã xong vào lúc đó.
+G At this time next week, I ___ be lying on a beach. (one word) | will / 'll | Will be + V-ing: hành động đang diễn ra tại mốc tương lai. "At this time next week" là dấu hiệu của tương lai tiếp diễn.
+G By the time you arrive, we will have ___. (leave) | left | Sau "will have" là V3: left. Khi bạn đến thì chúng tôi đã đi rồi.
+G They will have sold all the tickets ___ tonight. (one word) | by / before | "By" + mốc nghĩa là muộn nhất vào lúc đó; "before" cũng hợp nghĩa.
+O She / will / have / graduated / by / next summer | Thứ tự will + have + V3, mốc thời gian với "by" ở cuối. Nghĩa là muộn nhất tới hè sau thì đã tốt nghiệp.
+O What / will / you / be / doing / at noon tomorrow? | Câu hỏi tương lai tiếp diễn: will + chủ ngữ + be + V-ing. "At noon tomorrow" là thời điểm việc đang diễn ra.
+F By next month, / I / *will save* / enough money for a laptop. | will have saved | "By next month" là hạn để việc hoàn tất nên cần "will have saved".
+
+# conditional-third | B2 | conditionals | Câu điều kiện loại 3 | Tưởng tượng quá khứ đã khác đi.
+R Cấu trúc :: If + had + V3, would have + V3. Nói điều không xảy ra trong quá khứ.
+R Biến thể :: could have (đã có thể), might have (có lẽ đã) thay cho would have.
+R Rút gọn khi nói :: 'd có thể là had hoặc would: If I'd known, I'd have come.
+V If I had studied, I would have passed. = Nếu tôi đã học bài thì tôi đã đỗ (thực tế là trượt).
+V If you had told me, I could have helped. = Nếu bạn nói với tôi thì tôi đã có thể giúp.
+X If I would have known, I would have come. > If I had known, I would have come. :: Mệnh đề if không dùng "would have".
+C If we ___ earlier, we wouldn't have missed the flight. | had left | left | would have left | have left | Lỡ chuyến bay là việc đã qua nên mệnh đề if dùng had + V3. "Would have left" không đứng trong mệnh đề if; "left" thuộc loại 2, nói về hiện tại.
+C She ___ the accident if she had been more careful. | would have avoided | would avoid | will avoid | had avoided | Kết quả tưởng tượng trong quá khứ dùng would have + V3. "Would avoid" thuộc loại 2.
+C "If he had called, I would have gone." What really happened? | He didn't call and I didn't go | He called and I went | He called but I didn't go | He may call later | Loại 3 nói ngược thực tế quá khứ: không gọi, nên không đi. Hai câu có "called" trái với ý giả định.
+C If you had asked me, I ___ you the money. | could have lent | can lend | could lend | had lent | "Could have + V3" nghĩa là đã có thể cho mượn. "Could lend" nói về hiện tại.
+G If it hadn't rained, we would have ___ to the beach. (go) | gone | Sau "would have" là V3 của "go": gone. "Went" là dạng quá khứ đơn, không đi sau "have".
+G If I had ___ about the meeting, I would have been there. (know) | known | Had + V3: known. Thực tế là không biết về cuộc họp. "Knew" là quá khứ đơn, không đi sau "had".
+G They would ___ won if their best player hadn't been injured. (one word) | have | Would + have + V3 diễn tả kết quả không xảy ra trong quá khứ.
+O If / you / had / listened, / you / would have / understood | Mệnh đề if: had + V3 "listened"; mệnh đề chính: would have + "understood".
+O What / would / you / have done / in my place? | Câu hỏi loại 3: would + chủ ngữ + have + V3; điều kiện ẩn trong "in my place".
+F If / *she didn't lose* / her passport, / she would have travelled last week. | she hadn't lost / she had not lost | Việc mất hộ chiếu ở quá khứ, vế sau dùng "would have" nên cần "hadn't lost".
+
+# conditional-mixed | B2 | conditionals | Câu điều kiện hỗn hợp | Nối quá khứ với kết quả ở hiện tại và ngược lại.
+R Quá khứ → hiện tại :: If + had + V3, would + động từ nguyên mẫu (now).
+R Hiện tại → quá khứ :: If + quá khứ đơn, would have + V3: tính chất chung dẫn tới kết quả đã qua.
+R Cách chọn :: Hỏi riêng từng vế: điều kiện thuộc lúc nào? kết quả thuộc lúc nào?
+V If I had taken that job, I would be in Paris now. = Nếu hồi đó tôi nhận việc ấy thì giờ đã ở Paris.
+V If she were more careful, she wouldn't have broken it. = Nếu cô ấy vốn cẩn thận hơn thì đã không làm vỡ.
+X If I had slept well, I would not have been tired now. > If I had slept well, I would not be tired now. :: "Now" cần would + động từ nguyên mẫu.
+C If you had saved some money, you ___ so worried now. | wouldn't be | wouldn't have been | won't be | hadn't been | Điều kiện ở quá khứ, nhưng "now" cho biết kết quả ở hiện tại nên dùng would + be.
+C If I ___ afraid of flying, I would have gone with them last month. | weren't | hadn't been | am not | wouldn't be | Sợ bay là đặc điểm luôn đúng ở hiện tại nên dùng "weren't"; kết quả ở tháng trước dùng "would have gone".
+C If they had followed the map, they ___ lost now. | wouldn't be | wouldn't have been | aren't | weren't | "Now" chỉ kết quả hiện tại: would + be. Mệnh đề if nói việc đã qua.
+C "If I had learnt to drive, I would drive to work." This means | I can't drive, so I don't drive to work | I drove to work yesterday | I am learning to drive | I will buy a car soon | Quá khứ không học lái, nên hiện tại không tự lái đi làm. Cả hai vế đều trái thực tế.
+G If he had taken his medicine, he would ___ better today. (feel) | feel | "Today" là hiện tại nên sau "would" dùng động từ nguyên mẫu.
+G If I spoke French, I would have ___ for that job last year. (apply) | applied | "Last year" là quá khứ nên dùng would have + V3; vế if nói khả năng chung ở hiện tại.
+G If we ___ bought that house, we would be living by the sea now. (one word) | had / 'd | Việc mua nhà thuộc quá khứ nên dùng had + V3. Vế "would be living… now" là kết quả ở hiện tại.
+O If / I / had eaten / breakfast, / I / wouldn't be / hungry now | Vế if ở quá khứ hoàn thành, vế kết quả hiện tại dùng "wouldn't be".
+O She / would have / called / if / she / were / a real friend | "Were" nói bản chất ở hiện tại; "would have called" là việc đã không xảy ra.
+F If I / had won / the lottery last year, / I *would have been* rich now. | would be | "Now" cho biết kết quả ở hiện tại nên dùng "would be". "Would have been" chỉ dùng cho kết quả trong quá khứ.
+
+# wish-if-only | B2 | conditionals | Wish và if only | Nói điều ước trái với thực tế.
+R Ước cho hiện tại :: wish + quá khứ đơn: I wish I were taller.
+R Tiếc về quá khứ :: wish + had + V3: I wish I had listened.
+R Than phiền :: wish + would + động từ nguyên mẫu, về hành vi của người khác hoặc tình huống.
+V I wish I knew her name. = Ước gì tôi biết tên cô ấy.
+V If only we had left earlier! = Giá mà chúng ta đi sớm hơn!
+X I wish I can swim. > I wish I could swim. :: Sau "wish" phải lùi thì: can thành could.
+C I wish I ___ a bigger room. This one is tiny. | had | have | will have | have had | Ước trái với hiện tại (phòng đang nhỏ) nên lùi về quá khứ đơn "had".
+C I failed the test. I wish I ___ harder. | had studied | studied | would study | have studied | Tiếc về việc đã qua nên dùng had + V3. "Studied" chỉ ước cho hiện tại.
+C I wish you ___ that noise. It's so annoying! | would stop | will stop | stopped to | had stopped | Than phiền về hành vi đang diễn ra của người khác nên dùng "would + stop".
+C If only I ___ what to say to her now. | knew | know | had known | would know | "Now" chỉ hiện tại nên dùng quá khứ đơn. "Would" không dùng với chính người nói "I".
+G I wish it ___ raining. I want to go out. (one word) | weren't / wasn't | Trời đang mưa, ước ngược lại ở hiện tại nên dùng "weren't" (hoặc "wasn't" khi nói thân mật).
+G She wishes she ___ sold her old piano. Now she misses it. (one word) | hadn't | Cô ấy đã bán và giờ tiếc nên ước "hadn't sold". Tiếc về việc đã qua dùng had + V3.
+G I wish I ___ speak Japanese. (one word) | could | "Can" lùi thành "could" sau "wish". Câu này ước một khả năng mà hiện tại không có.
+O I / wish / we / lived / closer to / the school | Sau "wish" là chủ ngữ + quá khứ đơn "lived" để ước cho hiện tại.
+O If only / you / had told / me / the truth | "If only" + chủ ngữ + had + V3 diễn tả sự nuối tiếc về quá khứ.
+F I wish / I / *didn't eat* / so much last night. | hadn't eaten / had not eaten | "Last night" là quá khứ nên tiếc nuối bằng "hadn't eaten". "Didn't eat" chỉ dùng để ước cho hiện tại.
+
+# modals-deduction | B2 | modals | Suy đoán với must, might, can't | Nói mức độ chắc chắn về hiện tại và quá khứ.
+R Hiện tại :: must be (chắc hẳn), might/may/could be (có thể), can't be (không thể nào).
+R Quá khứ :: must have / might have / can't have + V3.
+R Trách cứ :: should have + V3: đáng lẽ nên làm mà đã không làm.
+V The lights are off. They must be asleep. = Đèn tắt rồi. Chắc họ đang ngủ.
+V She can't have seen us. = Cô ấy không thể nào đã thấy chúng ta.
+X He mustn't be at home; the car isn't there. > He can't be at home; the car isn't there. :: Suy đoán phủ định dùng "can't", "mustn't" là cấm.
+C You've been travelling all day. You ___ tired. | must be | can't be | should have been | must have | Có căn cứ rõ (đi cả ngày) nên suy đoán gần chắc chắn: "must be".
+C I can't find my wallet. I ___ it at the café, but I'm not sure. | might have left | must leave | can't have left | should have left | "I'm not sure" cho biết chỉ là khả năng nên dùng "might have left".
+C That ___ Tom. He's in Australia at the moment. | can't be | must be | might be | mustn't be | Tom đang ở Úc nên chắc chắn không phải. Suy đoán phủ định dùng "can't be".
+C The ground is wet. It ___ last night. | must have rained | must rain | should rain | can't have rained | Dấu vết hiện tại cho phép kết luận về việc đã qua: must have + V3.
+G You should have ___ me earlier. Now it's too late. (tell) | told | Should have + V3 trách việc đã không làm trong quá khứ. "Tell" bất quy tắc: tell – told – told.
+G She got full marks. She must ___ studied hard. (one word) | have | Must + have + V3: suy đoán chắc chắn về quá khứ. Căn cứ là điểm tuyệt đối.
+G He ___ have stolen it. He was with me all evening. (one word) | can't / couldn't / cannot | Có bằng chứng ngoại phạm nên chắc chắn không: can't/couldn't have + V3.
+O They / might / have / missed / the last bus | Might + have + V3: có thể họ đã lỡ chuyến cuối. "Might" cho thấy người nói không chắc.
+O There / must / be / some / mistake | "There must be" suy đoán chắc hẳn có gì đó nhầm. Sau "must" là động từ nguyên mẫu "be".
+F She / *must forget* / about our meeting; / she never came. | must have forgotten | Suy đoán về việc đã qua (never came) nên cần must have + V3.
+
+# causative | B2 | passive | Have something done | Nói về việc nhờ hoặc thuê người khác làm.
+R Have/get + vật + V3 :: Thuê, nhờ người khác làm: I had my hair cut.
+R Have + người + động từ nguyên mẫu :: Nhờ ai làm gì: I had him check it.
+R Get + người + to + động từ :: Thuyết phục ai làm gì: I got him to check it.
+V We are having the house painted. = Chúng tôi đang thuê người sơn nhà.
+V I'll get my brother to fix it. = Tôi sẽ nhờ anh trai sửa.
+X I cut my hair at the salon yesterday. > I had my hair cut at the salon yesterday. :: Thợ cắt chứ không phải mình tự cắt.
+C I can't repair my laptop myself. I'll have it ___. | repaired | repair | to repair | repairing | Laptop được người khác sửa nên dùng have + vật + V3. "Repair" chỉ đúng khi vật ở giữa là người thực hiện: have him repair it.
+C She ___ her eyes tested last week. | had | made | did | was | Cấu trúc have + vật + V3 ở quá khứ: had her eyes tested. "Made" không dùng theo mẫu này.
+C He got his friend ___ him to the airport. | to drive | drive | drove | driving | "Get" + người + to + động từ. Nếu dùng "had" thì mới bỏ "to".
+C "We had the windows cleaned" means | someone cleaned them for us | we cleaned them ourselves | they were already clean | we wanted to clean them | Have + vật + V3 cho biết người khác làm việc đó cho mình. Nếu tự làm thì nói "We cleaned the windows".
+G Where do you have your car ___? (service) | serviced | Xe được bảo dưỡng nên dùng V3 "serviced". Xe không tự làm việc đó nên không dùng "servicing".
+G The teacher had us ___ the essay again. (write) | write | Have + người + động từ nguyên mẫu không "to". Chỉ khi dùng "get" mới có "to": got us to write.
+G I need to ___ my passport renewed before the trip. (one word) | get / have | "Get/have + vật + V3" nghĩa là làm thủ tục để được gia hạn. Cơ quan cấp hộ chiếu làm việc đó, không phải mình.
+O They / are having / a new kitchen / installed / next week | Have + vật + V3 ở dạng tiếp diễn chỉ kế hoạch: are having … installed.
+O Did / you / have / your photo / taken? | Câu hỏi dùng "did", động từ "have" ở nguyên mẫu, V3 "taken" đứng sau vật.
+F I / had / my phone / *steal* / on the bus. | stolen | Have + vật + V3 còn nói điều không may xảy ra với mình: had my phone stolen.
+
+# passive-reporting | B2 | passive | It is said that… và He is said to… | Tường thuật ý kiến chung một cách khách quan.
+R It is + V3 + that :: It is said / believed / reported / expected that + mệnh đề.
+R Chủ ngữ + be + V3 + to :: He is said to live alone. Việc xảy ra trước: to have + V3.
+R Công dụng :: Dùng trong tin tức, văn học thuật khi không nêu nguồn cụ thể.
+V It is believed that the temple is 900 years old. = Người ta tin rằng ngôi đền đã 900 tuổi.
+V The company is reported to have lost millions. = Công ty được cho là đã mất hàng triệu.
+X He is said that he is rich. > He is said to be rich. :: Khi chủ ngữ là người, dùng "to + động từ", không dùng "that".
+C It ___ that the new law will help small businesses. | is hoped | hopes | is hoping | hoped | "It is + V3 + that" diễn tả hy vọng chung. "It" không thể tự hy vọng nên không dùng chủ động.
+C She is thought ___ the best player in the team. | to be | that she is | being | be | Chủ ngữ là người + is thought + to + động từ nguyên mẫu. "That she is" chỉ dùng với "It is thought that…".
+C The ancient city is believed ___ by an earthquake. | to have been destroyed | to destroy | that was destroyed | to be destroying | Thành phố bị phá hủy từ xưa nên cần dạng hoàn thành bị động: to have been + V3.
+C Why do writers use "It is reported that…"? | To avoid naming who said it | To show they were there | To give an order | To show the news is false | Cấu trúc này giữ giọng khách quan, không nêu người nói. Nó không khẳng định tin đúng hay sai.
+G It is ___ that over 5,000 people attended. (estimate) | estimated | Is + V3: "estimated" nghĩa là ước tính. "It is estimated that" thường đi với con số.
+G He is expected ___ win the race. (one word) | to | "Be expected to + động từ" là được kỳ vọng sẽ làm gì. Dạng "expected that" chỉ dùng khi chủ ngữ là "It".
+G The thieves are thought to ___ left the country already. (one word) | have | "Already" cho biết việc đã xảy ra nên dùng to have + V3. "To leave" sẽ thành việc chưa xảy ra.
+O It / is said / that / the house / is / haunted | It is said that + mệnh đề đầy đủ chủ ngữ, động từ. "Haunted" nghĩa là bị ma ám.
+O The bridge / is known / to be / very old | Chủ ngữ thật "the bridge" + is known + to be. Cách khác: "It is known that the bridge is very old".
+F The singer / is reported / *that has* / a new album ready. | to have | Sau "chủ ngữ + is reported" dùng to + động từ: "to have". "That" chỉ dùng khi câu bắt đầu bằng "It is reported".
+
+# relative-advanced | B2 | clauses | Mệnh đề quan hệ không xác định và rút gọn | Thêm thông tin phụ và viết câu gọn hơn.
+R Không xác định :: Có dấu phẩy, chỉ thêm thông tin. Không dùng "that" và không được bỏ đại từ.
+R Rút gọn :: Chủ động → V-ing (the man standing there); bị động → V3 (the car stolen last night).
+R Which chỉ cả câu :: He passed, which surprised us: "which" thay cho cả mệnh đề trước.
+V My uncle, who lives in Hue, is a doctor. = Chú tôi, người sống ở Huế, là bác sĩ.
+V The books written by her are very popular. = Những cuốn sách do cô ấy viết rất được ưa chuộng.
+X Hanoi, that is the capital, is busy. > Hanoi, which is the capital, is busy. :: Mệnh đề có dấu phẩy không dùng "that".
+C Mount Fuji, ___ is in Japan, is over 3,700 metres high. | which | that | where | what | Tên riêng đã rõ, mệnh đề nằm giữa hai dấu phẩy nên dùng "which". "That" không dùng sau dấu phẩy.
+C The man ___ next to me on the plane talked all night. | sitting | sat | sits | was sitting | Rút gọn từ "who was sitting" thành V-ing. "Was sitting" thiếu đại từ quan hệ.
+C He never apologised, ___ made me angry. | which | that | what | it | "Which" thay cho cả ý trước (việc không xin lỗi). "What" không có danh từ hay mệnh đề đứng trước.
+C The paintings ___ from the museum were found in a garage. | stolen | stealing | stole | were stolen | Tranh bị lấy trộm, rút gọn từ "which were stolen" nên còn V3.
+G My sister, ___ you met last week, is moving to Italy. (one word) | who / whom | Chỉ người, có dấu phẩy nên dùng "who" hoặc "whom" (tân ngữ), không dùng "that".
+G Anyone ___ to join should sign here. (want) | wanting | Rút gọn "who wants" thành V-ing: wanting. Động từ chính của câu là "should sign".
+G The company for ___ she works is very successful. (one word) | which | Sau giới từ chỉ dùng "which" cho vật, không dùng "that". Khi nói thân mật có thể viết "the company she works for".
+O The letter / sent / to the wrong address / was / returned | "Sent" là V3 rút gọn từ "which was sent"; động từ chính là "was returned".
+O Her car, / which / is / ten years old, / still / runs well | Mệnh đề giữa hai dấu phẩy chỉ thêm thông tin; động từ chính "runs" ở cuối.
+F The people / *lived* / in this area / need a new school. | living / who live / that live | Họ đang sống ở đây (chủ động) nên rút gọn thành "living" hoặc viết đủ "who live".
+
+# contrast-linkers | B2 | linkers | Although, despite, however, whereas | Nối hai ý trái ngược đúng cấu trúc.
+R Although / even though + mệnh đề :: Although it was late, we went out.
+R Despite / in spite of + danh từ/V-ing :: Despite the rain, we went out. Không có "of" sau despite.
+R However và whereas :: However nối hai câu, có dấu phẩy sau; whereas so sánh hai đối tượng trong một câu.
+V Even though he is rich, he lives simply. = Dù giàu, anh ấy sống giản dị.
+V She likes tea, whereas I prefer coffee. = Cô ấy thích trà, còn tôi thích cà phê.
+X Despite he was ill, he came. > Despite being ill, he came. :: Sau "despite" là danh từ hoặc V-ing, không phải mệnh đề.
+C ___ the heavy traffic, we arrived on time. | Despite | Although | However | Even though | "The heavy traffic" là cụm danh từ nên dùng "despite". "Although" và "even though" cần mệnh đề.
+C ___ she had little experience, she got the job. | Although | Despite | In spite of | However | Sau chỗ trống là mệnh đề có chủ ngữ và động từ nên dùng "although".
+C The flat is small. ___, it is very comfortable. | However | Although | Despite | Whereas | Nối hai câu riêng, có dấu phẩy phía sau nên dùng "However". "Although" và "whereas" nối hai vế trong cùng một câu; "despite" cần danh từ.
+C In spite of ___ hard, he failed the exam. | studying | he studied | studied | to study | "In spite of" là giới từ nên theo sau bằng V-ing. "He studied" là mệnh đề, chỉ đi với "although"; "to study" không đứng sau giới từ.
+G She went to work ___ though she felt terrible. (one word) | even | "Even though" nhấn mạnh sự trái ngược hơn "although". Theo sau là mệnh đề đầy đủ "she felt terrible".
+G In ___ of the cold weather, the children played outside. (one word) | spite | Cụm cố định "in spite of" đồng nghĩa với "despite". Theo sau là cụm danh từ "the cold weather".
+G My brother loves sport, ___ I prefer reading. (one word) | whereas / while / but | So sánh hai người khác nhau: "whereas" hoặc "while". "But" cũng đúng ngữ pháp.
+O Although / the exam / was hard, / most students / passed | "Although" + mệnh đề, dấu phẩy, rồi mệnh đề chính. Không thêm "but".
+O Despite / feeling / tired, / she / kept / working | "Despite" + V-ing "feeling"; "keep" cũng đi với V-ing. Có thể nói cách khác: "Although she felt tired".
+F *Despite of* / the noise, / he / slept well. | despite / in spite of | "Despite" không đi với "of". Chỉ "in spite of" mới có "of". Đây là lỗi do trộn hai cụm với nhau.
+
+# reported-speech | B2 | reported-speech | Câu tường thuật và động từ tường thuật | Thuật lại câu nói, câu hỏi và lời khuyên.
+R Lùi thì :: am/is → was, do → did, will → would, have done → had done khi động từ tường thuật ở quá khứ.
+R Câu hỏi :: ask + if/whether hoặc từ để hỏi + trật tự câu kể: He asked where I lived.
+R Động từ tường thuật :: advise/tell/ask + người + to; suggest/admit/deny + V-ing; promise/offer + to.
+V She said she was tired. = Cô ấy nói cô ấy mệt.
+V He asked me if I could drive. = Anh ấy hỏi tôi có biết lái xe không.
+X He asked me where did I live. > He asked me where I lived. :: Câu hỏi gián tiếp không đảo trợ động từ.
+C "I will call you." → She said she ___ me. | would call | will calls | called to | has called | "Will" lùi thành "would" khi thuật lại bằng "said". "Will calls" sai vì sau "will" là nguyên mẫu; "has called" đổi nghĩa thành đã gọi.
+C He asked me ___ I had seen his keys. | if | that | what | do | Câu hỏi có/không thuật lại bằng "if" hoặc "whether". "That" chỉ dùng cho câu kể.
+C The doctor ___ me to drink more water. | advised | suggested | said | denied | "Advise + người + to". "Suggest" và "say" không đi theo mẫu này.
+C She denied ___ the window. | breaking | to break | break | that break | "Deny" (phủ nhận) đi với V-ing. Không dùng "to break" hay nguyên mẫu "break" sau động từ này.
+G They wanted to know where the station ___. (be) | was | Câu hỏi gián tiếp giữ trật tự câu kể và lùi thì: the station was.
+G He told me ___ to worry. (one word) | not | Mệnh lệnh phủ định thuật lại bằng "not to + động từ". Câu gốc là "Don't worry".
+G She apologised ___ being late. (one word) | for | "Apologise for + V-ing" là xin lỗi vì điều gì. Muốn nói xin lỗi ai thì dùng "apologise to + người".
+O He / asked / me / what / I / was doing | Sau "what" là chủ ngữ rồi mới tới động từ, không đảo như câu hỏi trực tiếp.
+O Mai / suggested / going / to / the new café | "Suggest" + V-ing. Không nói "suggested to go". Địa điểm đứng cuối câu.
+F She asked me / *how old was I* / and / where I came from. | how old I was | Câu hỏi gián tiếp dùng trật tự câu kể: "how old I was". Không đảo "was" lên trước "I" như câu hỏi trực tiếp.
+
+# result-purpose | B2 | linkers | So, such, so that, in order to | Diễn tả kết quả và mục đích.
+R So + tính từ/trạng từ + that :: It was so hot that we stayed in.
+R Such + (a/an) + tính từ + danh từ + that :: It was such a hot day that we stayed in.
+R Mục đích :: to / in order to / so as to + động từ; so that + chủ ngữ + can/could/will/would.
+V He spoke so quickly that nobody understood. = Anh ấy nói nhanh đến mức không ai hiểu.
+V I wrote it down so that I wouldn't forget. = Tôi ghi lại để khỏi quên.
+X It was so a good film. > It was such a good film. :: Trước cụm danh từ dùng "such".
+C It was ___ boring lecture that I fell asleep. | such a | so | so a | such | "Boring lecture" là cụm danh từ đếm được số ít nên dùng "such a".
+C The soup was ___ hot that I couldn't eat it. | so | such | too | very | "Hot" là tính từ đứng một mình, có "that" chỉ kết quả nên dùng "so". "Too" không đi với "that".
+C She spoke slowly ___ everyone could follow. | so that | in order to | so as to | such that a | Theo sau là mệnh đề có "everyone could" nên dùng "so that". "In order to" cần động từ nguyên mẫu.
+C We left early ___ avoid the traffic. | in order to | so that | for | such as | Theo sau là động từ nguyên mẫu "avoid" nên dùng "in order to".
+G They are ___ nice people that everyone likes them. (one word) | such | "Nice people" là cụm danh từ số nhiều nên dùng "such", không có "a".
+G He closed the door quietly so as ___ to wake the baby. (one word) | not | Phủ định của "so as to" là "so as not to + động từ". Nghĩa là để khỏi làm em bé thức giấc.
+G There was so ___ noise that I couldn't sleep. (one word) | much | "Noise" ở đây không đếm được nên dùng "so much". "So many" chỉ đi với danh từ đếm được.
+O The box / was / so / heavy / that / I / couldn't lift it | So + tính từ + that + mệnh đề kết quả. "Heavy" là tính từ đứng một mình nên không dùng "such".
+O I'll / give you / my number / so that / you / can call me | "So that" + chủ ngữ + can để nói mục đích. Nếu dùng "to" thì không có chủ ngữ: "to call me".
+F It was / *so a beautiful* / day / that we had lunch outside. | such a beautiful | Có danh từ "day" nên dùng "such a + tính từ + danh từ". "So" chỉ đứng trước tính từ không kèm danh từ.

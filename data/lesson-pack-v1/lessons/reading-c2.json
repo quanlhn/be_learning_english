@@ -1,0 +1,1039 @@
+{
+ "lessons": [
+  {
+   "key": "reading-libritts-3570-5694-000010-000000-1",
+   "area": "READING",
+   "level": "C2",
+   "topicKey": "classics",
+   "topicTitle": "Văn bản kinh điển",
+   "topicPosition": 6,
+   "lessonPosition": 1,
+   "title": "The Theory of the Leisure Class: Conspicuous Consumption",
+   "objective": "Đọc văn xuôi học thuật thế kỷ 19 và nhận ra giọng mỉa mai.",
+   "estimatedMinutes": 9,
+   "theory": {
+    "points": [],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "connoisseur",
+      "ipa": null,
+      "meaning": "người sành sỏi"
+     },
+     {
+      "term": "viands",
+      "ipa": null,
+      "meaning": "thức ăn (từ cổ)"
+     },
+     {
+      "term": "seemly",
+      "ipa": null,
+      "meaning": "đúng mực"
+     },
+     {
+      "term": "opulence",
+      "ipa": null,
+      "meaning": "sự giàu sang"
+     },
+     {
+      "term": "ostentation",
+      "ipa": null,
+      "meaning": "sự phô trương"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "libritts-3570_5694_000010_000000",
+     "title": "Theory of the Leisure Class: 07 - Chapter IV - Conspicuous Consumption, Part One",
+     "credit": "Theory of the Leisure Class: 07 - Chapter IV - Conspicuous Consumption, Part One. Read by sarac for LibriVox. LibriTTS (Zen et al., 2019), from LibriVox recordings and Project Gutenberg texts; sentences joined into one passage",
+     "url": "https://www.gutenberg.org/ebooks/833"
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What is the author's central claim?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What is the author's central claim?",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Wealthy people consume in order to display their status"
+        },
+        {
+         "id": "o2",
+         "text": "Wealthy people have little interest in good food"
+        },
+        {
+         "id": "o3",
+         "text": "Good manners have disappeared from modern society"
+        },
+        {
+         "id": "o4",
+         "text": "Expensive goods are always better made"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"A means of reputability\" là phương tiện để có danh tiếng: tiêu dùng phô trương nhằm khẳng định địa vị, không phải vì chất lượng hàng.",
+      "example": "Conspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:1",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What new demand is placed on the gentleman of leisure?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What new demand is placed on the gentleman of leisure?",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He must learn to judge the quality of goods"
+        },
+        {
+         "id": "o2",
+         "text": "He must give up hunting and games"
+        },
+        {
+         "id": "o3",
+         "text": "He must earn his own living"
+        },
+        {
+         "id": "o4",
+         "text": "He must teach other people manners"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Incumbent on him\" là bổn phận của ông ta; \"discriminate\" ở đây là phân biệt tinh tế giữa thứ cao quý và tầm thường.",
+      "example": "In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:2",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What is ironic about the gentleman's life?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What is ironic about the gentleman's life?",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Living at leisure becomes hard work"
+        },
+        {
+         "id": "o2",
+         "text": "He has no money to spend"
+        },
+        {
+         "id": "o3",
+         "text": "He dislikes his friends"
+        },
+        {
+         "id": "o4",
+         "text": "He prefers simple food"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure."
+        },
+        {
+         "id": "s2",
+         "text": "He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity."
+        },
+        {
+         "id": "s3",
+         "text": "In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods."
+        },
+        {
+         "id": "s4",
+         "text": "He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics."
+        },
+        {
+         "id": "s5",
+         "text": "This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way."
+        },
+        {
+         "id": "s6",
+         "text": "Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner."
+        },
+        {
+         "id": "s7",
+         "text": "His life of leisure must be conducted in due form."
+        },
+        {
+         "id": "s8",
+         "text": "Hence arise good manners in the way pointed out in an earlier chapter."
+        },
+        {
+         "id": "s9",
+         "text": "High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s5"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cuộc sống nhàn hạ lại thành việc học \"arduous\" (nhọc nhằn) để tỏ ra nhàn hạ cho đúng cách. Đó là chỗ mỉa mai.",
+      "example": "This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:3",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "Which word in paragraph 1 describes someone who is an expert judge of fine things? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "Which word in paragraph 1 describes someone who is an expert judge of fine things? (one word)",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end."
+      },
+      "rules": {
+       "acceptedText": [
+        "connoisseur",
+        "a connoisseur"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Connoisseur\" là người sành sỏi, ở đây về món ăn, đồ uống, trang phục, kiến trúc.",
+      "example": "He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:4",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why does the wealthy man need other people?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why does the wealthy man need other people?",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He cannot show all his wealth by himself"
+        },
+        {
+         "id": "o2",
+         "text": "He is afraid of being alone"
+        },
+        {
+         "id": "o3",
+         "text": "He wants them to pay for his feasts"
+        },
+        {
+         "id": "o4",
+         "text": "He needs advice about money"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Unaided\" là không ai giúp. Của cải nhiều đến mức một mình tiêu không đủ để phô bày, nên cần khách mời.",
+      "example": "As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:5",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What part does the rival play at an expensive feast?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What part does the rival play at an expensive feast?",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He unknowingly helps his host show off"
+        },
+        {
+         "id": "o2",
+         "text": "He judges the quality of the food"
+        },
+        {
+         "id": "o3",
+         "text": "He pays for half of the feast"
+        },
+        {
+         "id": "o4",
+         "text": "He refuses to take part"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "His life of leisure must be conducted in due form."
+        },
+        {
+         "id": "s2",
+         "text": "Hence arise good manners in the way pointed out in an earlier chapter."
+        },
+        {
+         "id": "s3",
+         "text": "High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption."
+        },
+        {
+         "id": "s4",
+         "text": "Conspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure."
+        },
+        {
+         "id": "s5",
+         "text": "As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method."
+        },
+        {
+         "id": "s6",
+         "text": "The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments."
+        },
+        {
+         "id": "s7",
+         "text": "Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest."
+        },
+        {
+         "id": "s8",
+         "text": "Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end."
+        },
+        {
+         "id": "s9",
+         "text": "The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s9"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đối thủ được mời đến để làm nền so sánh, tức là trở thành phương tiện cho mục đích phô trương của chủ tiệc.",
+      "example": "The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:6",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "\"In a becoming way\" in this text means in a way that is",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "\"In a becoming way\" in this text means in a way that is",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "suitable and proper"
+        },
+        {
+         "id": "o2",
+         "text": "constantly changing"
+        },
+        {
+         "id": "o3",
+         "text": "quickly learned"
+        },
+        {
+         "id": "o4",
+         "text": "secretly planned"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Becoming\" làm tính từ nghĩa là phù hợp, đúng mực, không phải \"đang trở thành\".",
+      "example": "This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:7",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What does the author concede about presents and feasts?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What does the author concede about presents and feasts?",
+       "context": "This growth of punctilious discrimination as to qualitative excellence in eating, drinking, etc. presently affects not only the manner of life, but also the training and intellectual activity of the gentleman of leisure. He is no longer simply the successful, aggressive male,--the man of strength, resource, and intrepidity. In order to avoid stultification he must also cultivate his tastes, for it now becomes incumbent on him to discriminate with some nicety between the noble and the ignoble in consumable goods. He becomes a connoisseur in creditable viands of various degrees of merit, in manly beverages and trinkets, in seemly apparel and architecture, in weapons, games, dancers, and the narcotics. This cultivation of aesthetic faculty requires time and application, and the demands made upon the gentleman in this direction therefore tend to change his life of leisure into a more or less arduous application to the business of learning how to live a life of ostensible leisure in a becoming way. Closely related to the requirement that the gentleman must consume freely and of the right kind of goods, there is the requirement that he must know how to consume them in a seemly manner. His life of leisure must be conducted in due form. Hence arise good manners in the way pointed out in an earlier chapter. High-bred manners and ways of living are items of conformity to the norm of conspicuous leisure and conspicuous consumption.\n\nConspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure. As wealth accumulates on his hands, his own unaided effort will not avail to sufficiently put his opulence in evidence by this method. The aid of friends and competitors is therefore brought in by resorting to the giving of valuable presents and expensive feasts and entertainments. Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest. Costly entertainments, such as the potlatch or the ball, are peculiarly adapted to serve this end. The competitor with whom the entertainer wishes to institute a comparison is, by this method, made to serve as a means to the end.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They probably did not begin as a way of showing off"
+        },
+        {
+         "id": "o2",
+         "text": "They were invented by business rivals"
+        },
+        {
+         "id": "o3",
+         "text": "They have lost their usefulness today"
+        },
+        {
+         "id": "o4",
+         "text": "They cost less than they appear to"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tác giả thừa nhận nguồn gốc khác, \"but\" chúng sớm được dùng để phô trương và giữ vai trò đó đến nay.",
+      "example": "Presents and feasts had probably another origin than that of naive ostentation, but they required their utility for this purpose very early, and they have retained that character to the present; so that their utility in this respect has now long been the substantial ground on which these usages rest.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-3570-5694-000010-000000-1:8",
+     "knowledgeTitle": "The Theory of the Leisure Class: Conspicuous Consumption"
+    }
+   ]
+  },
+  {
+   "key": "reading-libritts-2300-131720-000018-000000-1",
+   "area": "READING",
+   "level": "C2",
+   "topicKey": "classics",
+   "topicTitle": "Văn bản kinh điển",
+   "topicPosition": 6,
+   "lessonPosition": 2,
+   "title": "Edison: Lighting Sunbury",
+   "objective": "Đọc văn bản kỹ thuật cổ và suy luận từ số liệu.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "dynamo",
+      "ipa": null,
+      "meaning": "máy phát điện"
+     },
+     {
+      "term": "reserve",
+      "ipa": null,
+      "meaning": "dự phòng"
+     },
+     {
+      "term": "meter",
+      "ipa": null,
+      "meaning": "đồng hồ đo"
+     },
+     {
+      "term": "premises",
+      "ipa": null,
+      "meaning": "khuôn viên, cơ sở"
+     },
+     {
+      "term": "rebate",
+      "ipa": null,
+      "meaning": "khoản hoàn lại"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "libritts-2300_131720_000018_000000",
+     "title": "Edison, His Life and Inventions: Other Early Stations -- the Meter",
+     "credit": "Edison, His Life and Inventions: Other Early Stations -- the Meter. Read by Mitchell L Leopard for LibriVox. LibriTTS (Zen et al., 2019), from LibriVox recordings and Project Gutenberg texts; sentences joined into one passage",
+     "url": "https://www.gutenberg.org/ebooks/820"
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why was Sunbury important in the history of electricity?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why was Sunbury important in the history of electricity?",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "It helped to develop the measuring of energy sold"
+        },
+        {
+         "id": "o2",
+         "text": "It was the first town to use arc lamps"
+        },
+        {
+         "id": "o3",
+         "text": "It produced the largest engine in the world"
+        },
+        {
+         "id": "o4",
+         "text": "It was where Edison was born"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngoài New York, Sunbury có đồng hồ điện hóa đầu tiên ở Mỹ, làm nổi bật việc \"measurement of the electrical energy supplied to customers\".",
+      "example": "Sunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:1",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What does the text suggest about the two dynamos?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What does the text suggest about the two dynamos?",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They were remarkably long-lasting"
+        },
+        {
+         "id": "o2",
+         "text": "They failed after one week"
+        },
+        {
+         "id": "o3",
+         "text": "They were too small for the town"
+        },
+        {
+         "id": "o4",
+         "text": "They were sold to New York"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chạy 20 năm, sau làm máy dự phòng, mà vẫn \"practically as good condition as when installed in 1883\".",
+      "example": "They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:2",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "Why did Edison stay for a week?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "Why did Edison stay for a week?",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "To deal with any problem that might appear"
+        },
+        {
+         "id": "o2",
+         "text": "To collect money from customers"
+        },
+        {
+         "id": "o3",
+         "text": "To repair a broken engine"
+        },
+        {
+         "id": "o4",
+         "text": "To give public lectures"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise."
+        },
+        {
+         "id": "s2",
+         "text": "Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury."
+        },
+        {
+         "id": "s3",
+         "text": "They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883."
+        },
+        {
+         "id": "s4",
+         "text": "Sunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers."
+        },
+        {
+         "id": "s5",
+         "text": "At this time and long after, all arc lighting was done on a \"flat rate\" basis."
+        },
+        {
+         "id": "s6",
+         "text": "The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident."
+        },
+        {
+         "id": "s7",
+         "text": "The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s1"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Unforeseen difficulty\" là trục trặc không lường trước. Câu sau nói không có gì xảy ra, nên không có máy hỏng.",
+      "example": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:3",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "What was the payment system for arc lighting called? Complete: \"a ___ rate basis\".",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "What was the payment system for arc lighting called? Complete: \"a ___ rate basis\".",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current."
+      },
+      "rules": {
+       "acceptedText": [
+        "flat"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Flat rate\" là giá cố định, trả theo số giờ và số đêm, không theo điện năng đo được.",
+      "example": "At this time and long after, all arc lighting was done on a \"flat rate\" basis.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:4",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "When would a customer get some money back?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "When would a customer get some money back?",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "When a lamp was out because of an accident"
+        },
+        {
+         "id": "o2",
+         "text": "When the lamp used less than 9 amperes"
+        },
+        {
+         "id": "o3",
+         "text": "When the street was already bright"
+        },
+        {
+         "id": "o4",
+         "text": "When the meter was read late"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Subject to rebate for hours when the lamp might be out\": được hoàn tiền cho những giờ đèn tắt do sự cố.",
+      "example": "The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:5",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "How did the stated brightness compare with the real one?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "How did the stated brightness compare with the real one?",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "It was about four times higher"
+        },
+        {
+         "id": "o2",
+         "text": "It was exactly the same"
+        },
+        {
+         "id": "o3",
+         "text": "It was slightly lower"
+        },
+        {
+         "id": "o4",
+         "text": "It was half as much"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise."
+        },
+        {
+         "id": "s2",
+         "text": "Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury."
+        },
+        {
+         "id": "s3",
+         "text": "They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883."
+        },
+        {
+         "id": "s4",
+         "text": "Sunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers."
+        },
+        {
+         "id": "s5",
+         "text": "At this time and long after, all arc lighting was done on a \"flat rate\" basis."
+        },
+        {
+         "id": "s6",
+         "text": "The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident."
+        },
+        {
+         "id": "s7",
+         "text": "The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s7"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Công bố 2000 c.p. do cộng bốn vị trí đo, thực tế khoảng 500 c.p., tức là gấp bốn lần.",
+      "example": "The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:6",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "\"It was all more or less a matter of guesswork\" implies that",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "\"It was all more or less a matter of guesswork\" implies that",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "the technical figures were not very reliable"
+        },
+        {
+         "id": "o2",
+         "text": "the managers did not care about service"
+        },
+        {
+         "id": "o3",
+         "text": "the customers calculated their own bills"
+        },
+        {
+         "id": "o4",
+         "text": "the lamps were chosen by chance"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Guesswork\" là phỏng đoán: số liệu ít được dùng và không chính xác. Vế sau lại nói người quản lý vẫn cố phục vụ tốt.",
+      "example": "The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:7",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What is the author's view of the station manager?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What is the author's view of the station manager?",
+       "context": "On July 4th the Sunbury plant was put into commercial operation by Edison, and he remained a week studying its conditions and watching for any unforeseen difficulty that might arise. Nothing happened, however, to interfere with the successful running of the station, and for twenty years thereafter the same two dynamos continued to furnish light in Sunbury. They were later used as reserve machines, and finally, with the engine, retired from service as part of the \"Collection of Edisonia\"; but they remain in practically as good condition as when installed in 1883.\n\nSunbury was also provided with the first electro-chemical meters used in the United States outside New York City, so that it served also to accentuate electrical practice in a most vital respect--namely, the measurement of the electrical energy supplied to customers. At this time and long after, all arc lighting was done on a \"flat rate\" basis. The arc lamp installed outside a customer's premises, or in a circuit for public street lighting, burned so many hours nightly, so many nights in the month; and was paid for at that rate, subject to rebate for hours when the lamp might be out through accident. The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He would try to keep the power steady"
+        },
+        {
+         "id": "o2",
+         "text": "He wanted to deceive the public"
+        },
+        {
+         "id": "o3",
+         "text": "He depended on Edison's daily advice"
+        },
+        {
+         "id": "o4",
+         "text": "He had little practical experience"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Aiming to give good service, would naturally see that the dynamos were so operated…\": tác giả nhìn nhận tích cực, người quản lý giữ điện áp ổn định.",
+      "example": "The early arc lamps were rated to require 9 to 10 amperes of current, at 45 volts pressure each, receiving which they were estimated to give 2000 c.p., which was arrived at by adding together the light found at four different positions, so that in reality the actual light was about 500 c.p. Few of these data were ever actually used, however; and it was all more or less a matter of guesswork, although the central-station manager, aiming to give good service, would naturally see that the dynamos were so operated as to maintain as steadily as possible the normal potential and current.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-libritts-2300-131720-000018-000000-1:8",
+     "knowledgeTitle": "Edison: Lighting Sunbury"
+    }
+   ]
+  }
+ ]
+}

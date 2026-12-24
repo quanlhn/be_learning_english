@@ -1,0 +1,354 @@
+# stress-2-nouns | B1 | word-stress | Danh từ và tính từ hai âm tiết | Nhận ra trọng âm thường gặp ở âm tiết đầu.
+R Quy tắc :: Phần lớn danh từ và tính từ hai âm tiết nhấn âm đầu: TA-ble, HAP-py.
+R Ngoại lệ :: Một số từ gốc Pháp nhấn âm hai: ho-TEL, ma-CHINE, po-LICE.
+R Cách nghe :: Âm tiết nhấn dài hơn, to hơn và cao hơn; âm không nhấn thường thành /ə/.
+S window | *win-dow | ˈwɪndoʊ | Danh từ hai âm tiết, theo quy tắc nhấn âm đầu.
+S hotel | ho-*tel | hoʊˈtel | Từ gốc Pháp, là ngoại lệ: nhấn âm thứ hai.
+S clever | *clev-er | ˈklevər | Tính từ hai âm tiết nhấn âm đầu; đuôi -er đọc nhẹ /ər/.
+S machine | ma-*chine | məˈʃiːn | Ngoại lệ gốc Pháp: âm đầu yếu /mə/, nhấn âm hai có nguyên âm dài /iː/.
+S busy | *bus-y | ˈbɪzi | Tính từ nhấn âm đầu. Chú ý "u" đọc là /ɪ/.
+S police | po-*lice | pəˈliːs | Ngoại lệ gốc Pháp: âm đầu yếu /pə/, nhấn âm hai.
+S mountain | *moun-tain | ˈmaʊntən | Danh từ nhấn âm đầu; -tain chỉ đọc nhẹ /tən/.
+S guitar | gui-*tar | ɡɪˈtɑːr | Ngoại lệ: nhấn âm hai có nguyên âm dài /ɑː/.
+
+# stress-2-verbs | B1 | word-stress | Động từ hai âm tiết | Nhận ra trọng âm thường gặp ở âm tiết thứ hai.
+R Quy tắc :: Nhiều động từ hai âm tiết nhấn âm hai: de-CIDE, for-GET, a-GREE.
+R Ngoại lệ :: Động từ kết thúc bằng -er, -en, -ish, -ow thường nhấn âm đầu: LIS-ten, FIN-ish, FOL-low.
+R Tiền tố :: be-, de-, re-, for-, a- ở động từ thường không nhấn.
+S decide | de-*cide | dɪˈsaɪd | Động từ có tiền tố de- không nhấn, trọng âm rơi vào âm hai.
+S listen | *lis-ten | ˈlɪsn | Kết thúc bằng -en nên nhấn âm đầu; chữ "t" câm.
+S forget | for-*get | fərˈɡet | Tiền tố for- không nhấn, nên nhấn âm hai.
+S finish | *fin-ish | ˈfɪnɪʃ | Động từ đuôi -ish nhấn âm đầu.
+S begin | be-*gin | bɪˈɡɪn | Tiền tố be- không nhấn, nên nhấn âm hai.
+S follow | *fol-low | ˈfɑːloʊ | Động từ đuôi -ow nhấn âm đầu.
+S arrive | ar-*rive | əˈraɪv | Âm đầu yếu /ə/, nhấn âm hai có nguyên âm đôi /aɪ/.
+S happen | *hap-pen | ˈhæpən | Kết thúc bằng -en nên nhấn âm đầu.
+
+# stress-tion | B1 | word-stress | Từ có đuôi -tion và -sion | Đặt trọng âm ngay trước đuôi.
+R Quy tắc :: Trọng âm rơi vào âm tiết ngay trước -tion / -sion.
+R Cách đọc đuôi :: -tion đọc /ʃn/; -sion đọc /ʃn/ hoặc /ʒn/ (decision).
+S education | ed-u-*ca-tion | ˌedʒuˈkeɪʃn | Âm tiết ngay trước -tion là "ca", nên nhấn vào đó.
+S decision | de-*ci-sion | dɪˈsɪʒn | Âm trước -sion là "ci". Đuôi ở đây đọc /ʒn/.
+S information | in-for-*ma-tion | ˌɪnfərˈmeɪʃn | Âm trước -tion là "ma", mang trọng âm chính.
+S attention | at-*ten-tion | əˈtenʃn | Âm trước -tion là "ten".
+S television | *tel-e-vi-sion | ˈtelɪvɪʒn | Ngoại lệ quen thuộc: "television" nhấn âm đầu, không theo quy tắc -sion.
+S population | pop-u-*la-tion | ˌpɑːpjuˈleɪʃn | Âm trước -tion là "la".
+S discussion | dis-*cus-sion | dɪˈskʌʃn | Âm trước -sion là "cus".
+S application | ap-pli-*ca-tion | ˌæplɪˈkeɪʃn | Âm trước -tion là "ca", dù động từ "apply" nhấn "ply".
+
+# stress-ic | B1 | word-stress | Từ có đuôi -ic và -ical | Đặt trọng âm trước đuôi -ic.
+R Quy tắc :: Trọng âm rơi vào âm tiết ngay trước -ic hoặc -ical.
+R Ngoại lệ :: *Arabic*, *politics*, *arithmetic* (danh từ) không theo quy tắc.
+S economic | ec-o-*nom-ic | ˌiːkəˈnɑːmɪk | Âm trước -ic là "nom". Danh từ "economy" lại nhấn "con".
+S historical | his-*tor-i-cal | hɪˈstɔːrɪkl | Âm trước -ical là "tor", dù "history" nhấn âm đầu.
+S fantastic | fan-*tas-tic | fænˈtæstɪk | Âm trước -ic là "tas".
+S politics | *pol-i-tics | ˈpɑːlətɪks | Ngoại lệ: nhấn âm đầu. Tính từ "political" thì theo quy tắc.
+S scientific | sci-en-*tif-ic | ˌsaɪənˈtɪfɪk | Âm trước -ic là "tif", khác với "science" nhấn âm đầu.
+S electric | e-*lec-tric | ɪˈlektrɪk | Âm trước -ic là "lec".
+S musical | *mu-si-cal | ˈmjuːzɪkl | Âm trước -ical là "mu", cũng là âm đầu.
+S romantic | ro-*man-tic | roʊˈmæntɪk | Âm trước -ic là "man".
+
+# stress-compound | B1 | word-stress | Danh từ ghép | Nhấn vào từ đầu của danh từ ghép.
+R Quy tắc :: Danh từ ghép thường nhấn phần đầu: AIR-port, BUS stop, HOME-work.
+R So sánh :: Cụm tính từ + danh từ nhấn phần sau: a green HOUSE (nhà màu xanh), a GREEN-house (nhà kính).
+S airport | *air-port | ˈerpɔːrt | Danh từ ghép nên nhấn phần đầu "air".
+S homework | *home-work | ˈhoʊmwɜːrk | Danh từ ghép, nhấn "home".
+S newspaper | *news-pa-per | ˈnuːzpeɪpər | Nhấn "news", phần "paper" đọc nhẹ hơn.
+S grandmother | *grand-moth-er | ˈɡrænmʌðər | Nhấn "grand". Chữ "d" thường không nghe rõ.
+S sunglasses | *sun-glass-es | ˈsʌnɡlæsɪz | Danh từ ghép nhấn "sun".
+S basketball | *bas-ket-ball | ˈbæskɪtbɔːl | Nhấn âm đầu của phần đầu "basket".
+S toothbrush | *tooth-brush | ˈtuːθbrʌʃ | Nhấn "tooth", đừng bỏ âm cuối /θ/.
+S understand | un-der-*stand | ˌʌndərˈstænd | Đây là động từ, không phải danh từ ghép, nên nhấn phần cuối "stand".
+
+# stress-noun-verb | B2 | word-stress | Danh từ nhấn đầu, động từ nhấn cuối | Nghe trọng âm để biết từ loại.
+R Quy tắc :: Cùng cách viết: danh từ nhấn âm đầu, động từ nhấn âm hai: a REcord, to reCORD.
+R Nguyên âm đổi theo :: Âm không nhấn thường yếu đi: record (n) /ˈrekərd/, record (v) /rɪˈkɔːrd/.
+P record | ˈrekərd | rɪˈkɔːrd | n | *rec-ord | "Record" là danh từ (kỷ lục, bản ghi) khi nhấn âm đầu.
+P record | ˈrekərd | rɪˈkɔːrd | v | re-*cord | Nhấn âm hai nên là động từ (ghi âm).
+P present | ˈprezənt | prɪˈzent | n | *pres-ent | Nhấn âm đầu là danh từ hoặc tính từ (món quà, hiện tại).
+P present | ˈprezənt | prɪˈzent | v | pre-*sent | Nhấn âm hai là động từ (trình bày).
+P object | ˈɑːbdʒɪkt | əbˈdʒekt | v | ob-*ject | Nhấn âm hai là động từ (phản đối).
+P object | ˈɑːbdʒɪkt | əbˈdʒekt | n | *ob-ject | Nhấn âm đầu là danh từ (đồ vật).
+P increase | ˈɪnkriːs | ɪnˈkriːs | n | *in-crease | Nhấn âm đầu là danh từ (sự tăng).
+P increase | ˈɪnkriːs | ɪnˈkriːs | v | in-*crease | Nhấn âm hai là động từ (tăng lên).
+
+# stress-ity | B2 | word-stress | Từ có đuôi -ity, -ety và -ify | Đặt trọng âm ngay trước đuôi.
+R Quy tắc :: Trọng âm rơi vào âm tiết ngay trước -ity, -ety, -ify.
+R Hệ quả :: Trọng âm có thể dời so với từ gốc: ACtive → acTIVity.
+S activity | ac-*tiv-i-ty | ækˈtɪvəti | Âm trước -ity là "tiv", dời so với "active".
+S ability | a-*bil-i-ty | əˈbɪləti | Âm trước -ity là "bil".
+S society | so-*ci-e-ty | səˈsaɪəti | Âm trước -ety là "ci", đọc /saɪ/.
+S electricity | e-lec-*tric-i-ty | ɪˌlekˈtrɪsəti | Âm trước -ity là "tric", và "c" đọc /s/.
+S identify | i-*den-ti-fy | aɪˈdentɪfaɪ | Âm trước -ify là "den".
+S university | u-ni-*ver-si-ty | ˌjuːnɪˈvɜːrsəti | Âm trước -ity là "ver".
+S quality | *qual-i-ty | ˈkwɑːləti | Âm trước -ity cũng là âm đầu "qual".
+S responsibility | re-spon-si-*bil-i-ty | rɪˌspɑːnsəˈbɪləti | Từ dài nhưng quy tắc vẫn đúng: nhấn "bil" ngay trước -ity.
+
+# stress-ee-eer-ese | B2 | word-stress | Đuôi tự mang trọng âm: -ee, -eer, -ese, -ette | Nhấn thẳng vào đuôi từ.
+R Quy tắc :: Các đuôi -ee, -eer, -ese, -ette, -esque tự mang trọng âm.
+R Ngoại lệ :: *committee* và *coffee* không theo quy tắc.
+S engineer | en-gi-*neer | ˌendʒɪˈnɪr | Đuôi -eer tự mang trọng âm.
+S Japanese | Jap-a-*nese | ˌdʒæpəˈniːz | Đuôi -ese tự mang trọng âm, đọc /iːz/.
+S employee | em-ploy-*ee | ɪmˌplɔɪˈiː | Đuôi -ee mang trọng âm, chỉ người được thuê.
+S volunteer | vol-un-*teer | ˌvɑːlənˈtɪr | Đuôi -eer mang trọng âm.
+S committee | com-*mit-tee | kəˈmɪti | Ngoại lệ: nhấn "mit", không nhấn đuôi -ee.
+S refugee | ref-u-*gee | ˌrefjuˈdʒiː | Đuôi -ee mang trọng âm.
+S cigarette | cig-a-*rette | ˌsɪɡəˈret | Đuôi -ette mang trọng âm trong cách đọc phổ biến.
+S Vietnamese | Vi-et-na-*mese | viˌetnəˈmiːz | Đuôi -ese luôn tự mang trọng âm, giống ChiNESE và JapaNESE.
+
+# stress-graphy | B2 | word-stress | Từ có đuôi -graphy, -logy, -nomy, -cracy | Đếm ngược ba âm tiết từ cuối.
+R Quy tắc :: Trọng âm ở âm tiết thứ ba từ cuối lên: phoTOgraphy, biOlogy.
+R So sánh :: PHOtograph – phoTOgrapher – photoGRAphic: trọng âm dời theo đuôi.
+S photography | pho-*tog-ra-phy | fəˈtɑːɡrəfi | Âm thứ ba từ cuối là "tog".
+S biology | bi-*ol-o-gy | baɪˈɑːlədʒi | Âm thứ ba từ cuối là "ol".
+S democracy | de-*moc-ra-cy | dɪˈmɑːkrəsi | Âm thứ ba từ cuối là "moc".
+S economy | e-*con-o-my | ɪˈkɑːnəmi | Âm thứ ba từ cuối là "con", khác với "economic".
+S photograph | *pho-to-graph | ˈfoʊtəɡræf | Không có đuôi -y nên nhấn âm đầu.
+S technology | tech-*nol-o-gy | tekˈnɑːlədʒi | Âm thứ ba từ cuối là "nol".
+S geography | ge-*og-ra-phy | dʒiˈɑːɡrəfi | Âm thứ ba từ cuối là "og".
+S photographic | pho-to-*graph-ic | ˌfoʊtəˈɡræfɪk | Có đuôi -ic nên nhấn ngay trước nó: "graph".
+
+# stress-ate | B2 | word-stress | Từ ba âm tiết trở lên có đuôi -ate, -ise | Đếm ngược ba âm tiết từ cuối.
+R Quy tắc :: Động từ từ ba âm tiết có đuôi -ate, -ise/-ize nhấn âm thứ ba từ cuối.
+R Cách đọc đuôi :: Động từ đọc /eɪt/; tính từ, danh từ đọc nhẹ /ət/.
+S communicate | com-*mu-ni-cate | kəˈmjuːnɪkeɪt | Âm thứ ba từ cuối là "mu".
+S celebrate | *cel-e-brate | ˈselɪbreɪt | Ba âm tiết nên âm thứ ba từ cuối là âm đầu.
+S organize | *or-ga-nize | ˈɔːrɡənaɪz | Nhấn âm đầu, tức thứ ba từ cuối.
+S appreciate | ap-*pre-ci-ate | əˈpriːʃieɪt | Âm thứ ba từ cuối là "pre".
+S apologize | a-*pol-o-gize | əˈpɑːlədʒaɪz | Âm thứ ba từ cuối là "pol".
+S demonstrate | *dem-on-strate | ˈdemənstreɪt | Nhấn âm đầu. Danh từ "demonstration" thì nhấn "stra".
+S participate | par-*tic-i-pate | pɑːrˈtɪsɪpeɪt | Âm thứ ba từ cuối là "tic".
+S investigate | in-*ves-ti-gate | ɪnˈvestɪɡeɪt | Âm thứ ba từ cuối là "ves".
+
+# stress-neutral | C1 | word-stress | Hậu tố không làm đổi trọng âm | Giữ trọng âm của từ gốc với -ment, -ness, -ful, -less, -ly.
+R Quy tắc :: -ment, -ness, -ful, -less, -ly, -er, -ing, -ship không làm dời trọng âm.
+R Tiền tố :: un-, dis-, over-, re- cũng thường giữ trọng âm của từ gốc.
+S development | de-*vel-op-ment | dɪˈveləpmənt | Giữ trọng âm của "develop": nhấn "vel".
+S comfortably | *com-fort-a-bly | ˈkʌmfərtəbli | Giữ trọng âm của "comfort" ở âm đầu.
+S friendliness | *friend-li-ness | ˈfrendlinəs | Từ gốc "friend", các hậu tố -ly, -ness không mang trọng âm.
+S embarrassment | em-*bar-rass-ment | ɪmˈbærəsmənt | Giữ trọng âm của "embarrass": nhấn "bar".
+S unexpected | un-ex-*pect-ed | ˌʌnɪkˈspektɪd | Giữ trọng âm của "expect": nhấn "pect".
+S leadership | *lead-er-ship | ˈliːdərʃɪp | Giữ trọng âm của "lead"; -ship không nhấn.
+S meaningful | *mean-ing-ful | ˈmiːnɪŋfl | Giữ trọng âm của "mean".
+S accomplishment | ac-*com-plish-ment | əˈkɑːmplɪʃmənt | Giữ trọng âm của "accomplish": nhấn "com".
+
+# stress-ial-ious | C1 | word-stress | Từ có đuôi -ial, -ious, -ian, -ient | Nhấn ngay trước đuôi.
+R Quy tắc :: Trọng âm rơi vào âm tiết ngay trước -ial, -ious, -eous, -ian, -ient, -ience.
+R Cách đọc :: -cial, -tial đọc /ʃl/; -cious, -tious đọc /ʃəs/.
+S essential | es-*sen-tial | ɪˈsenʃl | Âm trước -tial là "sen".
+S musician | mu-*si-cian | mjuˈzɪʃn | Âm trước -cian là "si", dời so với "music".
+S suspicious | sus-*pi-cious | səˈspɪʃəs | Âm trước -cious là "pi".
+S efficient | ef-*fi-cient | ɪˈfɪʃnt | Âm trước -cient là "fi".
+S controversial | con-tro-*ver-sial | ˌkɑːntrəˈvɜːrʃl | Âm trước -sial là "ver", khác với "controversy".
+S advantageous | ad-van-*ta-geous | ˌædvənˈteɪdʒəs | Âm trước -geous là "ta", dời so với "advantage".
+S experience | ex-*pe-ri-ence | ɪkˈspɪriəns | Âm trước -ience là "pe".
+S beneficial | ben-e-*fi-cial | ˌbenɪˈfɪʃl | Âm trước -cial là "fi", dời so với "benefit".
+
+# stress-academic | C1 | word-stress | Từ học thuật dài | Áp dụng nhiều quy tắc trên từ bốn đến sáu âm tiết.
+R Cách làm :: Nhìn đuôi trước, tìm quy tắc của đuôi, rồi mới đọc cả từ.
+R Trọng âm phụ :: Từ dài có thêm trọng âm phụ yếu hơn ở phần đầu, ký hiệu ˌ.
+S hypothesis | hy-*poth-e-sis | haɪˈpɑːθəsɪs | Nhấn âm thứ ba từ cuối: "poth".
+S characteristic | char-ac-ter-*is-tic | ˌkærəktəˈrɪstɪk | Đuôi -ic nên nhấn ngay trước nó: "is".
+S simultaneously | si-mul-*ta-ne-ous-ly | ˌsaɪmlˈteɪniəsli | Đuôi -eous nhấn ngay trước: "ta"; -ly không làm đổi trọng âm.
+S environmental | en-vi-ron-*men-tal | ɪnˌvaɪrənˈmentl | Đuôi -al sau "-ment" làm trọng âm chuyển tới "men".
+S interpretation | in-ter-pre-*ta-tion | ɪnˌtɜːrprɪˈteɪʃn | Nhấn ngay trước -tion: "ta".
+S philosophical | phil-o-*soph-i-cal | ˌfɪləˈsɑːfɪkl | Nhấn ngay trước -ical: "soph".
+S methodology | meth-o-*dol-o-gy | ˌmeθəˈdɑːlədʒi | Đuôi -logy: nhấn âm thứ ba từ cuối "dol".
+S alternative | al-*ter-na-tive | ɔːlˈtɜːrnətɪv | Nhấn "ter", âm thứ ba từ cuối.
+
+# pair-ship-sheep | B1 | vowels | Âm /ɪ/ và /iː/: ship – sheep | Phân biệt nguyên âm ngắn và dài.
+R /ɪ/ :: Ngắn, miệng thả lỏng, lưỡi thấp hơn: ship, live, fill.
+R /iː/ :: Dài, môi kéo ngang như mỉm cười: sheep, leave, feel.
+M ship | sheep | ʃɪp | ʃiːp | Âm /ɪ/ ngắn, môi thả lỏng.
+M leave | live | liːv | lɪv | Âm /iː/ kéo dài, môi kéo ngang.
+M fill | feel | fɪl | fiːl | Âm /ɪ/ ngắn và gọn.
+M seat | sit | siːt | sɪt | Âm /iː/ dài; "sit" ngắn hơn hẳn.
+M cheap | chip | tʃiːp | tʃɪp | Âm /iː/ dài trước /p/.
+D They want to leave. | They want to live. | They want to lift. | "Leave" có /iː/ dài và kết thúc bằng /v/; "live" có /ɪ/ ngắn; "lift" kết thúc bằng /ft/.
+D Look at that ship! | Look at that sheep! | Look at that shop! | "Ship" có /ɪ/ ngắn. "Sheep" kéo dài /iː/, "shop" mở miệng rộng /ɑː/.
+D Please don't sit there. | Please don't seat there. | Please don't set there. | Câu có "sit" /sɪt/: nguyên âm ngắn. "Set" có /e/, miệng mở rộng hơn.
+
+# pair-bed-bad | B1 | vowels | Âm /e/ và /æ/: bed – bad | Mở miệng đúng độ rộng.
+R /e/ :: Miệng mở vừa, gần giống "e" tiếng Việt: bed, men, said.
+R /æ/ :: Hạ hàm thấp, miệng mở rộng sang hai bên, hơi kéo dài: bad, man, sad.
+M bad | bed | bæd | bed | Âm /æ/ mở miệng rộng và kéo dài hơn /e/.
+M men | man | men | mæn | "Men" (số nhiều) có /e/, miệng mở vừa.
+M pan | pen | pæn | pen | Âm /æ/, hàm hạ thấp.
+M said | sad | sed | sæd | "Said" đọc /sed/, không đọc theo mặt chữ.
+M then | than | ðen | ðæn | "Then" có /e/; đọc rõ thì "than" có /æ/.
+D The man was waiting outside. | The men was waiting outside. | The moon was waiting outside. | "Man" /mæn/ có miệng mở rộng; "was" cũng cho biết chủ ngữ số ít.
+D Can I borrow your pen? | Can I borrow your pan? | Can I borrow your pin? | "Pen" có /e/; "pan" /æ/ mở rộng hơn; "pin" /ɪ/ hẹp hơn.
+D That was a bad idea. | That was a bed idea. | That was a bird idea. | "Bad" có /æ/ kéo dài và cũng hợp nghĩa của câu.
+
+# pair-cup-cop | B1 | vowels | Âm /ʌ/ và /æ/: cup – cap | Phân biệt hai âm hay bị đọc thành "a".
+R /ʌ/ :: Ngắn, miệng mở nhẹ, gần giống "ă/â": cup, much, run.
+R /æ/ :: Miệng mở rộng sang hai bên, dài hơn: cap, match, ran.
+M cup | cap | kʌp | kæp | Âm /ʌ/ ngắn, miệng chỉ mở nhẹ.
+M ran | run | ræn | rʌn | "Ran" (quá khứ) có /æ/, miệng mở rộng.
+M hut | hat | hʌt | hæt | Âm /ʌ/ ngắn gọn.
+M match | much | mætʃ | mʌtʃ | Âm /æ/ dài và rộng hơn.
+M bug | bag | bʌɡ | bæɡ | Âm /ʌ/ ngắn, trước /ɡ/.
+D I left my cap on the table. | I left my cup on the table. | I left my cape on the table. | "Cap" có /æ/; "cup" có /ʌ/; "cape" có nguyên âm đôi /eɪ/.
+D They run every morning. | They ran every morning. | They rang every morning. | "Run" /rʌn/ là hiện tại; "ran" /ræn/ là quá khứ; "rang" kết thúc bằng /ŋ/.
+D She has a bad cut. | She has a bad cat. | She has a bad cart. | "Cut" có /ʌ/ ngắn; "cat" có /æ/; "cart" có /ɑːr/ dài.
+
+# pair-full-fool | B1 | vowels | Âm /ʊ/ và /uː/: full – fool | Phân biệt u ngắn và u dài.
+R /ʊ/ :: Ngắn, môi hơi tròn, thả lỏng: full, look, pull.
+R /uː/ :: Dài, môi tròn và đưa ra trước: fool, Luke, pool.
+M full | fool | fʊl | fuːl | Âm /ʊ/ ngắn, môi không căng.
+M pool | pull | puːl | pʊl | Âm /uː/ dài, môi tròn.
+M look | Luke | lʊk | luːk | Âm /ʊ/ ngắn gọn.
+M suit | soot | suːt | sʊt | "Suit" có /uː/ dài, chữ "i" không đọc.
+M foot | food | fʊt | fuːd | "Foot" có /ʊ/ ngắn và kết thúc bằng /t/; "food" có /uː/ dài trước /d/.
+D The pool is closed today. | The pull is closed today. | The pole is closed today. | "Pool" có /uː/ dài; "pole" có nguyên âm đôi /oʊ/.
+D This glass is full. | This glass is a fool. | This glass is foul. | "Full" có /ʊ/ ngắn, và chỉ câu này hợp nghĩa với cái ly.
+D Could you look at this? | Could you luck at this? | Could you lock at this? | "Look" có /ʊ/; "luck" có /ʌ/; "lock" có /ɑː/.
+
+# pair-think-tink | B1 | consonants | Âm /θ/ và /t/, /s/: think – sink | Đặt đầu lưỡi giữa hai hàm răng.
+R /θ/ :: Đầu lưỡi chạm nhẹ giữa hai hàm răng, thổi hơi, không rung: think, thank, three.
+R Lỗi thường gặp :: Đọc thành "th" tiếng Việt, /t/ hoặc /s/.
+M three | tree | θriː | triː | Âm /θ/ có luồng hơi kéo dài; "tree" bật hơi mạnh ở /t/.
+M sink | think | sɪŋk | θɪŋk | Âm /s/ rít rõ, lưỡi ở sau răng.
+M thank | tank | θæŋk | tæŋk | Âm /θ/ là hơi nhẹ, không bật như /t/.
+M mouse | mouth | maʊs | maʊθ | Âm cuối /s/ rít rõ hơn /θ/.
+M thick | sick | θɪk | sɪk | Âm /θ/ nhẹ, không rít.
+D I need to think about it. | I need to sink about it. | I need to thing about it. | "Think" bắt đầu bằng /θ/ và kết thúc bằng /k/; "thing" không có /k/ cuối.
+D She has three brothers. | She has tree brothers. | She has free brothers. | "Three" có /θr/. "Tree" và "free" không hợp nghĩa trước "brothers".
+D My mouth hurts. | My mouse hurts. | My mouths hurt. | "Mouth" kết thúc bằng /θ/ nhẹ, không rít như "mouse".
+
+# pair-they-day | B1 | consonants | Âm /ð/ và /d/: they – day | Rung dây thanh khi lưỡi chạm răng.
+R /ð/ :: Đặt lưỡi như /θ/ nhưng rung dây thanh: they, then, breathe.
+R /d/ :: Đầu lưỡi chạm lợi rồi bật ra: day, den, breed.
+M they | day | ðeɪ | deɪ | Âm /ð/ mềm, hơi thoát liên tục.
+M den | then | den | ðen | Âm /d/ bật rõ ở đầu từ.
+M those | doze | ðoʊz | doʊz | Âm /ð/ mềm, không bật.
+M dare | there | der | ðer | Âm /d/ bật rõ.
+M breathe | breed | briːð | briːd | Kết thúc bằng /ð/ kéo dài, không bật như /d/.
+D They came early. | Day came early. | Theirs came early. | "They" có /ð/ và kết thúc bằng nguyên âm đôi; "theirs" có thêm /rz/.
+D Those are mine. | Doze are mine. | This are mine. | "Those" /ðoʊz/ là số nhiều, hợp với "are".
+D I'd like the other one. | I'd like the udder one. | I'd like the older one. | "Other" có /ð/ ở giữa; "older" có /ld/.
+
+# pair-sea-she | B1 | consonants | Âm /s/ và /ʃ/: sea – she | Tròn môi khi đọc /ʃ/.
+R /s/ :: Môi kéo ngang, lưỡi gần răng, tiếng rít cao: sea, same, sort.
+R /ʃ/ :: Môi tròn đưa ra trước, tiếng rít trầm hơn: she, shame, short.
+M she | sea | ʃiː | siː | Âm /ʃ/ trầm, môi tròn.
+M same | shame | seɪm | ʃeɪm | Âm /s/ cao và sắc.
+M short | sort | ʃɔːrt | sɔːrt | Âm /ʃ/ trầm, môi đưa ra trước.
+M save | shave | seɪv | ʃeɪv | Âm /s/, môi kéo ngang.
+M mash | mass | mæʃ | mæs | Âm cuối /ʃ/ trầm, đừng đọc thành /s/.
+D She showed me the seat. | She showed me the sheet. | She showed me the cheat. | "Seat" /s/; "sheet" /ʃ/; "cheat" bắt đầu bằng /tʃ/ có tiếng bật.
+D He shaved ten minutes ago. | He saved ten minutes ago. | He shared ten minutes ago. | "Shaved" có /ʃ/ và /v/; "saved" có /s/; "shared" có /r/.
+D I like this shop. | I like this sop. | I like this chop. | "Shop" có /ʃ/ kéo dài; "chop" có /tʃ/ bật.
+
+# pair-chair-share | B1 | consonants | Âm /tʃ/ và /ʃ/: chair – share | Thêm tiếng bật vào đầu âm.
+R /tʃ/ :: Bắt đầu như /t/ rồi bật sang /ʃ/: chair, cheese, watch.
+R /ʃ/ :: Không có tiếng bật, hơi kéo dài: share, she's, wash.
+M chair | share | tʃer | ʃer | Có tiếng bật ngắn ở đầu.
+M wash | watch | wɑːʃ | wɑːtʃ | Kết thúc bằng hơi kéo dài, không bật.
+M cheap | sheep | tʃiːp | ʃiːp | Có tiếng bật /t/ trước.
+M shoes | choose | ʃuːz | tʃuːz | Hơi kéo dài, không bật.
+M catch | cash | kætʃ | kæʃ | Kết thúc bằng tiếng bật /tʃ/.
+D Did you watch the car? | Did you wash the car? | Did you want the car? | "Watch" kết thúc bằng /tʃ/ bật; "wash" kéo dài /ʃ/.
+D We can share it. | We can chair it. | We can scare it. | "Share" có /ʃ/; "chair" có /tʃ/; "scare" có /sk/.
+D I need some cash. | I need some catch. | I need some cats. | "Cash" kết thúc bằng /ʃ/ kéo dài; "cats" kết thúc bằng /ts/.
+
+# pair-light-right | B1 | consonants | Âm /l/ và /r/: light – right | Vị trí lưỡi khác hẳn nhau.
+R /l/ :: Đầu lưỡi chạm lợi trên: light, long, glass.
+R /r/ :: Lưỡi cong lại, không chạm vào đâu, môi hơi tròn: right, wrong, grass.
+M light | right | laɪt | raɪt | Đầu lưỡi chạm lợi trên ở /l/.
+M wrong | long | rɔːŋ | lɔːŋ | Lưỡi cong, không chạm; chữ "w" câm.
+M glass | grass | ɡlæs | ɡræs | Có /l/ rõ sau /ɡ/.
+M road | load | roʊd | loʊd | Môi hơi tròn khi bắt đầu /r/.
+M collect | correct | kəˈlekt | kəˈrekt | Có /l/ ở giữa từ.
+D Turn on the light. | Turn on the right. | Turn on the ride. | "Light" có /l/ và kết thúc bằng /t/.
+D That is the wrong road. | That is the long road. | That is the wrong load. | Cả hai từ cuối đều bắt đầu bằng /r/: "wrong road".
+D They play on the grass. | They pray on the grass. | They play on the glass. | "Play" có /l/, "grass" có /r/. Hai câu kia đổi một trong hai âm.
+
+# final-voicing | B2 | final-sounds | Phụ âm cuối: cap – cab | Nghe độ dài nguyên âm để đoán phụ âm cuối.
+R Quy tắc :: Nguyên âm dài hơn khi đứng trước phụ âm hữu thanh (/b d ɡ v z/), ngắn hơn trước vô thanh (/p t k f s/).
+R Lỗi thường gặp :: Người Việt hay nuốt phụ âm cuối nên "seat" và "seed" nghe như nhau.
+M cab | cap | kæb | kæp | Nguyên âm kéo dài hơn trước /b/.
+M seat | seed | siːt | siːd | Nguyên âm bị ngắt ngắn trước /t/.
+M bag | back | bæɡ | bæk | Nguyên âm dài trước /ɡ/.
+M price | prize | praɪs | praɪz | Kết thúc bằng /s/ vô thanh, nguyên âm ngắn hơn.
+M leave | leaf | liːv | liːf | Kết thúc bằng /v/ rung, nguyên âm dài.
+D She won the prize. | She won the price. | She won the pride. | "Prize" kết thúc bằng /z/; "pride" kết thúc bằng /d/.
+D Put it in your bag. | Put it in your back. | Put it in your bath. | "Bag" có nguyên âm dài và /ɡ/ cuối.
+D I need a new seat. | I need a new seed. | I need a new scene. | "Seat" ngắt nhanh ở /t/; "seed" kéo dài trước /d/.
+
+# final-s | B1 | final-sounds | Đuôi -s, -es đọc /s/, /z/ hay /ɪz/ | Chọn cách đọc theo âm đứng trước.
+R /s/ :: Sau âm vô thanh /p t k f θ/: stops, books, laughs.
+R /ɪz/ :: Sau /s z ʃ ʒ tʃ dʒ/: buses, watches, changes. Thêm một âm tiết.
+R /z/ :: Sau nguyên âm và phụ âm hữu thanh còn lại: plays, dogs, rooms.
+N books | /s/ | bʊks | "Book" kết thúc bằng /k/ vô thanh nên đuôi đọc /s/.
+N dogs | /z/ | dɔːɡz | "Dog" kết thúc bằng /ɡ/ hữu thanh nên đuôi đọc /z/.
+N watches | /ɪz/ | ˈwɑːtʃɪz | "Watch" kết thúc bằng /tʃ/ nên đuôi đọc /ɪz/, thêm một âm tiết.
+N plays | /z/ | pleɪz | Kết thúc bằng nguyên âm nên đuôi đọc /z/.
+N laughs | /s/ | læfs | Chữ "gh" đọc là /f/ vô thanh nên đuôi đọc /s/.
+N changes | /ɪz/ | ˈtʃeɪndʒɪz | Kết thúc bằng /dʒ/ nên đuôi đọc /ɪz/.
+N rooms | /z/ | ruːmz | /m/ là phụ âm hữu thanh nên đuôi đọc /z/.
+N stops | /s/ | stɑːps | /p/ vô thanh nên đuôi đọc /s/.
+
+# final-ed | B1 | final-sounds | Đuôi -ed đọc /t/, /d/ hay /ɪd/ | Chọn cách đọc theo âm cuối của động từ.
+R /ɪd/ :: Chỉ sau /t/ và /d/: wanted, needed. Thêm một âm tiết.
+R /t/ :: Sau âm vô thanh /p k f s ʃ tʃ/: stopped, washed.
+R /d/ :: Sau nguyên âm và phụ âm hữu thanh: played, cleaned.
+E wanted | /ɪd/ | ˈwɑːntɪd | Động từ kết thúc bằng /t/ nên -ed đọc /ɪd/.
+E worked | /t/ | wɜːrkt | /k/ là âm vô thanh nên -ed đọc /t/, không thêm âm tiết.
+E played | /d/ | pleɪd | Kết thúc bằng nguyên âm nên -ed đọc /d/.
+E needed | /ɪd/ | ˈniːdɪd | Động từ kết thúc bằng /d/ nên -ed đọc /ɪd/.
+E washed | /t/ | wɑːʃt | /ʃ/ vô thanh nên -ed đọc /t/.
+E cleaned | /d/ | kliːnd | /n/ hữu thanh nên -ed đọc /d/.
+E laughed | /t/ | læft | "gh" đọc /f/ vô thanh nên -ed đọc /t/.
+E decided | /ɪd/ | dɪˈsaɪdɪd | "Decide" kết thúc bằng âm /d/ nên -ed đọc /ɪd/.
+
+# final-clusters | B2 | final-sounds | Cụm phụ âm cuối | Nghe đủ các phụ âm ở cuối từ.
+R Cách luyện :: Đọc từng phụ âm chậm rồi ghép lại: as-k → ask, as-ks → asks.
+R Vì sao quan trọng :: Bỏ âm cuối làm mất thì, số nhiều hoặc đổi hẳn từ: "learn" và "learned".
+M build | bill | bɪld | bɪl | Có thêm /d/ sau /l/.
+M fine | find | faɪn | faɪnd | Kết thúc bằng /n/, không có /d/.
+M milk | mill | mɪlk | mɪl | Có thêm /k/ bật ở cuối, sau /l/.
+M text | test | tekst | test | Có /ks/ trước /t/.
+M help | hell | help | hel | Có /p/ bật nhẹ sau /l/.
+D We learned a lot. | We learn a lot. | We lent a lot. | "Learned" có /d/ cuối, nối sang "a": learne-da.
+D He asks for help. | He asked for help. | He ask for help. | "Asks" kết thúc bằng /sks/ rít, "asked" kết thúc bằng /skt/.
+D The tests were hard. | The test were hard. | The texts were hard. | "Tests" kết thúc bằng /sts/; "texts" có thêm /k/ ở giữa.
+
+# can-cant | B2 | connected-speech | Can hay can't? | Nghe độ mạnh của nguyên âm, không chờ âm /t/.
+R Can (khẳng định) :: Thường đọc yếu /kən/, nhấn vào động từ sau: I can SWIM.
+R Can't (phủ định) :: Luôn đọc mạnh /kænt/, nguyên âm rõ; /t/ thường không bật.
+R Trả lời ngắn :: "Yes, I can" ở cuối câu thì đọc mạnh /kæn/.
+D I can swim very well. | I can't swim very well. | I could swim very well. | "Can" đọc yếu /kən/, tiếng "swim" mang trọng âm.
+D She can't come tonight. | She can come tonight. | She came tonight. | "Can't" có nguyên âm /æ/ rõ và mạnh.
+D We can see the sea from here. | We can't see the sea from here. | We could see the sea from here. | "Can" yếu và lướt nhanh, "see" được nhấn.
+D You can't park here. | You can park here. | You could park here. | "Can't" được nhấn mạnh, nguyên âm /æ/ rõ.
+D They can speak French. | They can't speak French. | They speak French. | Có âm yếu /kən/ giữa "they" và "speak".
+D I can't hear you. | I can hear you. | I could hear you. | Nguyên âm /æ/ mạnh báo hiệu phủ định.
+D He can drive a truck. | He can't drive a truck. | He could drive a truck. | "Can" yếu, "drive" mang trọng âm.
+D My parents can't use a computer. | My parents can use a computer. | My parents could use a computer. | Nguyên âm rõ trong "can't", nối nhẹ sang "use".
+
+# contractions | B2 | connected-speech | Dạng rút gọn: I'd, I'll, I've | Nghe phụ âm ngắn sau chủ ngữ.
+R 'll :: Nghe âm /l/ nhẹ: I'll go, they'll come.
+R 'd :: Nghe âm /d/ ngắn: I'd go (would), I'd gone (had).
+R 've và 's :: Nghe /v/ hoặc /z/: we've, she's.
+D I'll call you every day. | I call you every day. | I'd call you every day. | Có âm /l/ sau "I" nên là "I'll" (will).
+D We've finished the work. | We finished the work. | We'll finish the work. | Có âm /v/ ngắn trước "finished".
+D She's worked here for years. | She worked here for years. | She works here for years. | "She's" là "she has", nghe /z/ sau "she".
+D They'd like some tea. | They like some tea. | They'll like some tea. | Có /d/ ngắn trước "like": they would like.
+D You're late again. | You were late again. | You'll be late again. | "You're" chỉ có một âm tiết; "you were" có hai.
+D He'd already left. | He already left. | He's already left. | Có âm /d/ nối sang "already": he had.
+D It'll rain tomorrow. | It rained tomorrow. | It'd rain tomorrow. | "It'll" có thêm âm tiết /əl/.
+D I've lost my keys. | I lost my keys. | I'll lose my keys. | Có âm /v/ sau "I" nên là "I have lost".
+
+# linking | B2 | connected-speech | Nối âm giữa các từ | Tách từ khi người nói đọc liền.
+R Phụ âm + nguyên âm :: Phụ âm cuối nối sang nguyên âm đầu: an_apple nghe như "a napple".
+R Nguyên âm + nguyên âm :: Chèn /j/ hoặc /w/ nhẹ: I_/j/_am, go_/w/_out.
+R Hai phụ âm giống nhau :: Chỉ đọc một lần, giữ lâu hơn: big_game.
+D Turn it off, please. | Turn it over, please. | Turning off, please. | "Turn it off" nối thành "tur-ni-toff".
+D Can I have an egg? | Can I have a neck? | Can I have an edge? | "An egg" nối thành "a-negg"; "neck" kết thúc bằng /k/, "edge" bằng /dʒ/.
+D She's an artist. | She's a nartist. | She's on artist. | "An artist" nối /n/ sang "artist". Hai câu kia không phải tiếng Anh đúng.
+D I need a pen and paper. | I need a pen on paper. | I need a pen in paper. | "And" đọc yếu còn /ən/, nối sau "pen".
+D Pick it up now. | Pick up it now. | Picked up now. | "Pick it up" nối thành "pi-ki-tup".
+D We live in an old house. | We live in a cold house. | We live in a gold house. | "An old" nối thành "a-nold"; "cold" có /k/, "gold" có /ɡ/.
+D Take care of it. | Take care for it. | Take carrots. | "Care of it" nối liền: "ca-ro-vit".
+D That's a good idea. | That's a good deal. | That's a good ideal. | "Good idea" nối /d/ sang /aɪ/ và kết thúc bằng nguyên âm; "ideal" có /l/ cuối.

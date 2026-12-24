@@ -1,0 +1,251 @@
+# present-simple-continuous | B1 | tenses | Hiện tại đơn và hiện tại tiếp diễn | Chọn đúng thì khi nói về thói quen và việc đang diễn ra.
+R Hiện tại đơn :: Dùng cho thói quen, sự thật và lịch cố định. Động từ thêm -s/-es với he, she, it.
+R Hiện tại tiếp diễn :: am/is/are + V-ing. Dùng cho việc đang diễn ra lúc nói hoặc chỉ tạm thời trong giai đoạn này.
+R Động từ trạng thái :: know, like, want, need, believe, belong thường không dùng ở dạng tiếp diễn.
+V She works in a bank, but this week she is working from home. = Cô ấy làm ở ngân hàng, nhưng tuần này đang làm ở nhà.
+V I don't understand this question. = Tôi không hiểu câu hỏi này.
+X I am knowing the answer. > I know the answer. :: "Know" là động từ trạng thái nên không dùng V-ing.
+C Be quiet! The baby ___. | is sleeping | sleeps | sleep | slept | "Be quiet!" cho biết việc đang xảy ra lúc nói, nên dùng is + V-ing. "Sleeps" chỉ thói quen; "sleep" sai vì chủ ngữ số ít; "slept" là quá khứ.
+C My brother usually ___ to work by bus. | goes | is going | go | going | "Usually" chỉ thói quen nên dùng hiện tại đơn, chủ ngữ "my brother" số ít nên thêm -es. "Is going" dùng cho việc đang diễn ra.
+C I ___ what you mean. Can you explain it again? | don't understand | am not understanding | doesn't understand | not understand | "Understand" là động từ trạng thái, không dùng tiếp diễn. Với "I" dùng trợ động từ "don't", không phải "doesn't".
+C We ___ in a small flat this month because our house is being repaired. | are living | live | lives | lived | "This month" và lý do sửa nhà cho thấy việc tạm thời, nên dùng hiện tại tiếp diễn. "Live" nói về nơi ở lâu dài.
+G Water ___ at 100 degrees Celsius. (boil) | boils | Đây là sự thật khoa học nên dùng hiện tại đơn. "Water" không đếm được, đi với động từ số ít: boils.
+G Look! It ___ outside. (snow) | is snowing / 's snowing | "Look!" báo hiệu việc đang diễn ra trước mắt: is + snowing. Hiện tại đơn "snows" chỉ nói tuyết thường rơi.
+G This book ___ to my sister. (belong) | belongs | "Belong" (thuộc về) là động từ trạng thái nên chỉ dùng hiện tại đơn, thêm -s vì chủ ngữ số ít.
+O She / never / drinks / coffee / in the evening | Trạng từ tần suất "never" đứng trước động từ thường: never drinks. Thời gian đặt cuối câu.
+O What / are / you / doing / at the moment? | Câu hỏi tiếp diễn: từ để hỏi + are + chủ ngữ + V-ing. "At the moment" (lúc này) đứng cuối.
+F The train / *is leaving* / at 7 o'clock / every morning. | leaves | "Every morning" là lịch cố định lặp lại nên dùng hiện tại đơn: "leaves", không dùng tiếp diễn.
+
+# past-simple-continuous | B1 | tenses | Quá khứ đơn và quá khứ tiếp diễn | Kể chuyện: việc đang diễn ra và việc xen vào.
+R Quá khứ tiếp diễn :: was/were + V-ing. Tả việc đang diễn ra tại một thời điểm trong quá khứ, thường là bối cảnh.
+R Quá khứ đơn :: V2/V-ed. Tả việc xảy ra và kết thúc, thường là hành động xen vào.
+R When và while :: while + quá khứ tiếp diễn (việc kéo dài); when + quá khứ đơn (việc ngắn xen vào).
+V I was cooking when the phone rang. = Tôi đang nấu ăn thì điện thoại reo.
+V While they were walking home, it started to rain. = Khi họ đang đi bộ về thì trời bắt đầu mưa.
+X While I walked, I was seeing an accident. > While I was walking, I saw an accident. :: Việc kéo dài dùng tiếp diễn, việc xen vào dùng quá khứ đơn.
+C I ___ a shower when someone knocked on the door. | was having | had | have | am having | Việc tắm đang diễn ra thì có tiếng gõ cửa xen vào, nên dùng was + V-ing. "Had" sẽ hiểu là tắm sau khi có tiếng gõ cửa.
+C She ___ her leg while she was playing football. | broke | was breaking | breaks | has broken | Gãy chân là việc ngắn, xảy ra một lần giữa lúc chơi, nên dùng quá khứ đơn. "Was breaking" nghe như kéo dài.
+C What ___ at 9 p.m. last night? | were you doing | did you do | are you doing | have you done | Hỏi về việc đang diễn ra tại thời điểm cụ thể trong quá khứ (9 giờ tối qua) nên dùng were + V-ing.
+C ___ we were waiting for the bus, we met an old friend. | While | During | Until | Since | Sau chỗ trống là mệnh đề có động từ tiếp diễn nên dùng "while". "During" phải đi với danh từ: during the wait.
+G They ___ dinner when the lights went out. (eat) | were eating | Bữa tối đang diễn ra khi mất điện. Chủ ngữ "they" đi với "were".
+G He opened the door and ___ into the room. (walk) | walked | Hai hành động nối tiếp nhau, xong việc này tới việc kia, nên cả hai dùng quá khứ đơn.
+G It ___ hard, so we decided to stay at home. (rain) | was raining | Mưa là bối cảnh đang diễn ra lúc quyết định, nên dùng was + raining.
+O I / was reading / when / you / called | Việc kéo dài (was reading) đứng trước, "when" mở đầu việc xen vào (you called).
+O Were / you / sleeping / when / I / texted you? | Câu hỏi quá khứ tiếp diễn đảo "were" lên trước chủ ngữ, rồi tới V-ing và mệnh đề "when".
+F Yesterday / I *was losing* / my keys / on the way home. | lost | Làm mất chìa khóa là việc xảy ra một lần rồi kết thúc, có "yesterday", nên dùng quá khứ đơn "lost".
+
+# present-perfect-past-simple | B1 | tenses | Hiện tại hoàn thành và quá khứ đơn | Quyết định khi nào thời điểm là quan trọng.
+R Hiện tại hoàn thành :: have/has + V3. Việc trong quá khứ còn liên quan tới hiện tại, hoặc không nói rõ thời điểm.
+R Quá khứ đơn :: Dùng khi có thời điểm đã kết thúc: yesterday, last year, in 2019, ago.
+R For và since :: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020).
+V I have lived here for ten years. = Tôi đã sống ở đây mười năm (và vẫn đang sống).
+V I moved here ten years ago. = Tôi chuyển tới đây mười năm trước.
+X I have seen him yesterday. > I saw him yesterday. :: Có "yesterday" là thời điểm đã xong nên dùng quá khứ đơn.
+C I ___ that film last weekend. | saw | have seen | see | has seen | "Last weekend" là thời điểm đã kết thúc nên bắt buộc dùng quá khứ đơn. Hiện tại hoàn thành không đi với mốc này.
+C She ___ to Japan three times, and she wants to go again. | has been | went | was | have been | Kể trải nghiệm không nêu thời điểm, còn liên quan tới mong muốn hiện tại, nên dùng "has been". "Have" sai với "she".
+C We have known each other ___ we were children. | since | for | ago | during | "We were children" là mốc bắt đầu nên dùng "since". "For" cần một khoảng thời gian, ví dụ "for ten years".
+C ___ you ever eaten Vietnamese food? | Have | Did | Do | Were | "Ever" cùng V3 "eaten" là dấu hiệu của hiện tại hoàn thành. Nếu dùng "Did" thì động từ phải là "eat".
+G Lan isn't here. She ___ to the bank. (go) | has gone / 's gone | Kết quả là bây giờ Lan không có mặt, nên dùng has + gone. "Went" chỉ kể việc đã qua.
+G My parents got married 25 years ___. (one word) | ago | "Got" ở quá khứ đơn, và "ago" đứng sau khoảng thời gian để tính ngược từ hiện tại.
+G I ___ my homework yet. (not finish) | haven't finished / have not finished | "Yet" trong câu phủ định đi với hiện tại hoàn thành: việc chưa xong tính tới bây giờ.
+O Have / you / finished / your report / yet? | Câu hỏi hoàn thành: Have + chủ ngữ + V3 + tân ngữ. "Yet" đứng cuối câu hỏi.
+O She / has / worked / here / since 2020 | "Has worked" diễn tả việc bắt đầu năm 2020 và còn tiếp diễn; "since 2020" đứng cuối.
+F When / *have you bought* / that lovely / jacket? | did you buy | "When" hỏi về thời điểm cụ thể trong quá khứ nên dùng quá khứ đơn: "When did you buy".
+
+# used-to | B1 | tenses | Used to, be used to và get used to | Phân biệt thói quen cũ và sự quen thuộc.
+R Used to + động từ nguyên mẫu :: Thói quen hoặc trạng thái trong quá khứ, nay không còn. Câu hỏi và phủ định: did + use to.
+R Be used to + V-ing/danh từ :: Đã quen với điều gì. "To" ở đây là giới từ.
+R Get used to + V-ing/danh từ :: Đang dần quen với điều gì.
+V I used to live in Hue. = Tôi từng sống ở Huế.
+V I am used to getting up early. = Tôi đã quen dậy sớm.
+X I am used to wake up early. > I am used to waking up early. :: Sau "be used to" là V-ing vì "to" là giới từ.
+C My father ___ smoke, but he stopped five years ago. | used to | is used to | uses to | gets used to | Thói quen cũ đã chấm dứt nên dùng "used to + smoke". "Is used to" phải theo sau bằng V-ing và nghĩa là đã quen.
+C She is a nurse, so she is used to ___ at night. | working | work | worked | works | Sau "is used to" là V-ing vì "to" là giới từ. "Used to work" thì không có "is".
+C ___ you use to play in this park when you were little? | Did | Do | Were | Have | Câu hỏi về thói quen quá khứ dùng "Did… use to". Vì đã có "did" nên "use" không có -d.
+C Living abroad was hard at first, but I soon ___ it. | got used to | used to | was use to | get use to | "At first… soon" cho thấy quá trình quen dần, nên dùng "got used to". "Used to it" thiếu động từ "got" hoặc "was".
+G There ___ to be a cinema here, but now it is a supermarket. (one word) | used | "There used to be" là trước đây từng có, nay không còn. Sau chỗ trống có "to be" nên chỉ cần "used".
+G I didn't ___ to like vegetables, but now I love them. (one word) | use | Sau "didn't" động từ trở về nguyên mẫu nên viết "use", không có -d.
+G He isn't used to ___ spicy food. (eat) | eating | "Be used to" + V-ing: chưa quen ăn cay. "To" ở đây là giới từ nên không dùng "to eat".
+O We / used to / go fishing / every summer | "Used to" + động từ nguyên mẫu "go"; tần suất đứng cuối câu.
+O I / can't / get used to / this cold weather | "Get used to" đi với danh từ "this cold weather": không thể quen được.
+F She / *is used to live* / in Da Nang / before she moved to Hanoi. | used to live | Câu nói về nơi ở cũ trước khi chuyển đi, nên dùng "used to live", bỏ "is".
+
+# future-forms | B1 | tenses | Will, be going to và hiện tại tiếp diễn | Nói về tương lai theo ý định, dự đoán và lịch hẹn.
+R Will :: Quyết định ngay lúc nói, lời hứa, đề nghị giúp, hoặc dự đoán theo ý kiến riêng.
+R Be going to :: Dự định có từ trước, hoặc dự đoán dựa trên dấu hiệu thấy được.
+R Hiện tại tiếp diễn :: Cuộc hẹn, việc đã sắp xếp với thời gian hoặc người cụ thể.
+V I'm meeting Lan at six. = Tôi có hẹn gặp Lan lúc sáu giờ.
+V Look at those clouds! It's going to rain. = Nhìn mây kìa! Trời sắp mưa.
+X I will to help you. > I will help you. :: Sau "will" là động từ nguyên mẫu không "to".
+C The phone is ringing. – OK, I ___ it. | 'll answer | am going to answer | answer | am answering | Quyết định ngay khi nghe chuông nên dùng "will". "Am going to" chỉ dự định có trước khi điện thoại reo.
+C Look at that boy on the wall! He ___. | is going to fall | will fall | falls | fell | Có dấu hiệu nhìn thấy ngay trước mắt nên dùng "be going to". "Will" là dự đoán theo ý kiến, không dựa vào dấu hiệu.
+C We ___ to Hue on Friday. I have already booked the tickets. | are flying | fly to | will to fly | flew | Vé đã đặt là việc đã sắp xếp, nên dùng hiện tại tiếp diễn. "Will to fly" sai cấu trúc.
+C I promise I ___ anyone your secret. | won't tell | am not telling | don't tell | wasn't telling | Lời hứa dùng "will/won't". "I promise" là dấu hiệu rõ. Hiện tại đơn hay tiếp diễn không diễn tả lời hứa.
+G She has bought some paint. She ___ paint her room. (three words: be going to) | is going to / 's going to | Đã mua sơn chứng tỏ có dự định từ trước: is going to + động từ.
+G What ___ you doing this Saturday? (one word) | are | Hỏi kế hoạch đã sắp xếp bằng hiện tại tiếp diễn: What are you doing…?
+G I think Viet Nam ___ win the match tomorrow. (one word) | will | "I think" đưa ra dự đoán theo ý kiến riêng nên dùng "will". "Be going to" cần có dấu hiệu nhìn thấy được.
+O I'm / going to / study / medicine / at university | "Be going to" + động từ nguyên mẫu diễn tả dự định; nơi học đứng cuối.
+O Shall / I / carry / that bag / for you? | "Shall I…?" dùng để đề nghị giúp. Động từ "carry" ở nguyên mẫu.
+F What time / *will you meet to* / the dentist / tomorrow? | are you meeting / are you seeing | Lịch hẹn với nha sĩ đã sắp xếp nên dùng hiện tại tiếp diễn: "are you meeting". "Meet" cũng không đi với "to".
+
+# conditional-first | B1 | conditionals | Câu điều kiện loại 1 | Nói về điều có thể xảy ra và kết quả của nó.
+R Cấu trúc :: If + hiện tại đơn, will + động từ nguyên mẫu. Không dùng "will" trong mệnh đề if.
+R Unless :: unless = if … not. Đã có nghĩa phủ định nên không thêm "not".
+R Thay will :: Có thể dùng can, may, might, should hoặc câu mệnh lệnh ở mệnh đề chính.
+V If it rains, we will stay at home. = Nếu trời mưa, chúng tôi sẽ ở nhà.
+V You won't pass unless you study. = Bạn sẽ không đỗ nếu không học.
+X If it will rain, we will stay in. > If it rains, we will stay in. :: Mệnh đề if dùng hiện tại đơn dù nói về tương lai.
+C If you ___ now, you'll catch the bus. | leave | will leave | left | leaving | Mệnh đề if của loại 1 dùng hiện tại đơn. "Will leave" là lỗi thường gặp vì nghĩa là tương lai.
+C If she doesn't hurry, she ___ late. | will be | is | would be | was | Kết quả có thể xảy ra trong tương lai dùng "will + be". "Would be" thuộc loại 2, dùng khi điều kiện khó xảy ra.
+C ___ you wear a coat, you'll get cold. | Unless | If | When | Because | "Unless" nghĩa là nếu không: không mặc áo khoác thì sẽ lạnh. Dùng "If" thì nghĩa bị ngược.
+C If you see Mai, ___ her to call me. | tell | will tell | told | telling | Mệnh đề chính có thể là câu mệnh lệnh, bắt đầu bằng động từ nguyên mẫu "tell".
+G If we ___ the train, we'll take a taxi. (miss) | miss | Sau "if" dùng hiện tại đơn; chủ ngữ "we" nên động từ không thêm -es.
+G I ___ help you if I have time. (one word) | will / can / 'll | Mệnh đề chính dùng "will" (sẽ) hoặc "can" (có thể), vì điều kiện có khả năng xảy ra.
+G He won't come ___ you invite him. (one word) | unless | Cả câu nghĩa là anh ấy chỉ đến nếu được mời: "won't… unless".
+O If / you / heat / ice, / it / will melt | Mệnh đề if đứng trước nên có dấu phẩy sau "ice"; kết quả dùng "will melt".
+O We / will be / angry / if / you / don't call | Mệnh đề chính đứng trước thì không cần dấu phẩy trước "if". Mệnh đề if giữ hiện tại đơn "don't call".
+F If / *he will study* / harder, / he will pass the exam. | he studies | Sau "if" dùng hiện tại đơn, chủ ngữ "he" nên động từ là "studies".
+
+# conditional-second | B1 | conditionals | Câu điều kiện loại 2 | Tưởng tượng điều không có thật ở hiện tại.
+R Cấu trúc :: If + quá khứ đơn, would + động từ nguyên mẫu. Dạng quá khứ nhưng nghĩa là hiện tại hoặc tương lai.
+R Were cho mọi ngôi :: Trong văn trang trọng dùng "were" cho cả I, he, she, it: If I were you…
+R So với loại 1 :: Loại 1 nói điều có thể xảy ra; loại 2 nói điều tưởng tượng hoặc khó xảy ra.
+V If I had more money, I would travel the world. = Nếu có nhiều tiền hơn, tôi sẽ đi khắp thế giới (thực ra không có).
+V If I were you, I would talk to her. = Nếu tôi là bạn, tôi sẽ nói chuyện với cô ấy.
+X If I would be rich, I would buy a boat. > If I were rich, I would buy a boat. :: Không dùng "would" trong mệnh đề if.
+C If I ___ you, I would accept the job. | were | am | will be | have been | "If I were you" là cách khuyên quen thuộc, tưởng tượng mình là người khác. "Am" thuộc loại 1 và không hợp nghĩa.
+C What would you do if you ___ a wallet in the street? | found | find | would find | have found | Mệnh đề chính có "would" nên mệnh đề if dùng quá khứ đơn "found".
+C If he lived nearer, we ___ him more often. | would see | will see | saw | see | "Lived" cho biết đây là loại 2 (thực tế anh ấy ở xa), nên kết quả dùng "would + see".
+C I'm not tall. If I ___ taller, I could play basketball. | were | am | had | would be | Câu đầu xác nhận điều trái thực tế hiện tại nên dùng "were". "Had" sai vì "taller" là tính từ, cần "be".
+G If we ___ a car, we would drive to the beach. (have) | had | Thực tế không có xe, nên dùng quá khứ đơn "had" trong mệnh đề if.
+G She ___ be happier if she changed her job. (one word) | would / might / could | Kết quả tưởng tượng dùng "would" (sẽ); "might/could" cũng đúng nếu muốn nói có thể.
+G If I ___ the answer, I would tell you. (know) | knew | Thực tế là không biết. Quá khứ của "know" là "knew". Dùng "know" sẽ thành loại 1, không hợp với "would tell".
+O If / she / spoke / English, / she / would get / the job | Mệnh đề if dùng "spoke", mệnh đề chính "would get". Có dấu phẩy vì mệnh đề if đứng trước.
+O Where / would / you / live / if / you / could choose? | Câu hỏi loại 2: từ để hỏi + would + chủ ngữ + động từ, sau đó là mệnh đề if.
+F If / *I would have* / more free time, / I would learn the guitar. | I had | Trong mệnh đề if không dùng "would"; đổi thành quá khứ đơn "I had".
+
+# passive-basic | B1 | passive | Câu bị động ở hiện tại và quá khứ | Nói về việc được làm khi người làm không quan trọng.
+R Cấu trúc :: be + V3. Hiện tại: am/is/are + V3. Quá khứ: was/were + V3.
+R Khi nào dùng :: Khi không biết, không cần nói ai làm, hoặc muốn nhấn mạnh đối tượng nhận hành động.
+R By :: Thêm "by + người làm" khi thông tin đó quan trọng.
+V Rice is grown in Viet Nam. = Lúa được trồng ở Việt Nam.
+V This house was built in 1950. = Ngôi nhà này được xây năm 1950.
+X The letter was wrote by Nam. > The letter was written by Nam. :: Câu bị động cần V3 (written), không phải V2 (wrote).
+C This bridge ___ in 1902. | was built | built | is built | was building | Cây cầu được xây, và có mốc quá khứ 1902, nên dùng was + V3. "Built" một mình khiến cây cầu thành người xây.
+C English ___ in many countries. | is spoken | speaks | is speaking | spoke | Tiếng Anh được nói, sự thật ở hiện tại nên dùng is + V3. "Speaks" là chủ động, không hợp nghĩa.
+C The windows ___ every week. | are cleaned | is cleaned | clean | are cleaning | "The windows" số nhiều nên dùng "are", và chúng được lau nên cần V3 "cleaned".
+C The film was directed ___ a young woman from Hue. | by | from | with | of | "By" giới thiệu người thực hiện hành động trong câu bị động. "With" dùng cho công cụ.
+G My bike ___ stolen last night. (one word) | was | "Last night" là quá khứ, "my bike" số ít nên dùng "was" + stolen.
+G These shoes are ___ in Italy. (make) | made | Sau "are" trong câu bị động là V3: made. "Making" sẽ thành đôi giày tự làm ra thứ khác.
+G When ___ the telephone invented? (one word) | was | Câu hỏi bị động quá khứ đảo "was" lên trước chủ ngữ "the telephone".
+O The cake / was made / by / my grandmother | Chủ ngữ là vật nhận hành động, rồi was + V3, cuối cùng "by" + người làm.
+O Where / are / these phones / produced? | Câu hỏi bị động: từ để hỏi + are + chủ ngữ + V3. Chủ ngữ số nhiều "these phones" đi với "are".
+F The Mona Lisa / *painted* / by / Leonardo da Vinci. | was painted | Bức tranh không tự vẽ mà được vẽ, nên cần "was" trước V3 "painted".
+
+# comparatives | B1 | comparison | So sánh hơn, nhất và bằng | So sánh người và vật chính xác.
+R So sánh hơn :: Tính từ ngắn + -er + than; more + tính từ dài + than. Bất quy tắc: good – better, bad – worse, far – further.
+R So sánh nhất :: the + tính từ ngắn + -est; the most + tính từ dài.
+R So sánh bằng :: as + tính từ + as; not as … as nghĩa là không bằng.
+V This road is longer than that one. = Con đường này dài hơn con đường kia.
+V He is not as patient as his sister. = Anh ấy không kiên nhẫn bằng em gái.
+X She is more taller than me. > She is taller than me. :: Không dùng "more" cùng với đuôi -er.
+C This exercise is ___ than the last one. | easier | more easier | easy | the easiest | Có "than" nên là so sánh hơn. "Easy" đổi y thành i rồi thêm -er; "more easier" thừa một dấu hiệu so sánh.
+C It was ___ day of my life. | the happiest | happier | the most happy than | happiest than | So sánh trong cả cuộc đời là so sánh nhất: the + happiest. "Than" không đi với so sánh nhất.
+C My phone isn't as ___ as yours. | expensive | more expensive | most expensive | expensiver | Giữa "as… as" dùng tính từ nguyên dạng, không thêm more hay -er.
+C The traffic is getting ___ every year. | worse | badder | more bad | worst | "Bad" bất quy tắc: bad – worse – worst. Nói tăng dần theo năm thì dùng so sánh hơn "worse".
+G Today is ___ than yesterday. (hot) | hotter | Tính từ một âm tiết kết thúc bằng nguyên âm + phụ âm thì gấp đôi phụ âm: hot – hotter.
+G She is the ___ interesting person I have ever met. (one word) | most | "Interesting" là tính từ dài nên so sánh nhất dùng "the most".
+G I am the same age ___ you. (one word) | as | Cấu trúc "the same + danh từ + as", không dùng "than" hay "like".
+O My sister / is / two years / older than / me | Khoảng chênh lệch (two years) đứng ngay trước tính từ so sánh "older".
+O This is / the best / meal / I have / ever eaten | So sánh nhất thường đi với hiện tại hoàn thành và "ever": … I have ever eaten.
+F Ha Noi / is / *more big* / than Hue. | bigger | "Big" là tính từ ngắn nên thêm -er và gấp đôi g: bigger. "More" chỉ dùng cho tính từ dài như "expensive".
+
+# modals-obligation | B1 | modals | Must, have to, should và can | Nói về bắt buộc, lời khuyên và sự cho phép.
+R Must / have to :: Bắt buộc. Quá khứ của cả hai là "had to".
+R Mustn't và don't have to :: mustn't = cấm; don't have to = không cần, tùy bạn.
+R Should / ought to :: Lời khuyên. Sau should là động từ nguyên mẫu không "to".
+V You mustn't smoke here. = Bạn không được hút thuốc ở đây.
+V You don't have to come early. = Bạn không cần đến sớm.
+X You should to see a doctor. > You should see a doctor. :: Sau "should" không có "to".
+C You ___ wear a seat belt. It's the law. | must | should to | can | might | "It's the law" cho biết đây là bắt buộc nên dùng "must". "Can" chỉ sự cho phép, "might" chỉ khả năng.
+C It's free, so you ___ pay. | don't have to | mustn't | must | shouldn't to | Miễn phí thì không cần trả tiền: "don't have to". "Mustn't" sẽ thành bị cấm trả tiền.
+C You look tired. You ___ go to bed early. | should | mustn't | don't have to | had to | Đây là lời khuyên nên dùng "should". "Had to" nói về bắt buộc trong quá khứ.
+C You ___ touch that! It's very hot. | mustn't | don't have to | needn't | may | Cảnh báo nguy hiểm là cấm làm, nên dùng "mustn't". "Don't have to" và "needn't" chỉ nghĩa là không cần.
+G Yesterday I ___ to work until nine. (one word) | had | Quá khứ của "must/have to" là "had to". "Must" không có dạng quá khứ riêng.
+G ___ I use your phone, please? (one word) | can / may / could | Xin phép dùng Can, Could hoặc May. "Could" và "May" lịch sự hơn.
+G She doesn't ___ to get up early on Sundays. (one word) | have | Sau "doesn't" dùng nguyên mẫu "have": doesn't have to = không cần.
+O You / ought to / apologise / to / your teacher | "Ought to" + động từ nguyên mẫu; "apologise to" + người nhận lời xin lỗi.
+O Do / we / have to / bring / our passports? | "Have to" tạo câu hỏi bằng trợ động từ "do", không đảo "have" lên đầu.
+F You / *don't must* / park / in front of the hospital. | mustn't / must not | "Must" là động từ khuyết thiếu, phủ định bằng cách thêm "not" trực tiếp, không dùng "don't".
+
+# relative-basic | B1 | clauses | Mệnh đề quan hệ: who, which, that, where | Nối hai câu và nói rõ người, vật, nơi chốn.
+R Who, which, that :: who cho người, which cho vật, that thay được cho cả hai trong mệnh đề xác định.
+R Whose, where :: whose + danh từ chỉ sở hữu; where chỉ nơi chốn.
+R Bỏ đại từ :: Có thể bỏ who/which/that khi nó làm tân ngữ: the book (that) I bought.
+V The man who lives next door is a pilot. = Người đàn ông sống cạnh nhà là phi công.
+V This is the café where we first met. = Đây là quán cà phê nơi chúng tôi gặp nhau lần đầu.
+X The film that I saw it was good. > The film that I saw was good. :: "That" đã thay cho bộ phim nên bỏ "it".
+C The woman ___ helped me was very kind. | who | which | where | whose | "The woman" là người và làm chủ ngữ của "helped" nên dùng "who". "Which" chỉ dùng cho vật.
+C This is the town ___ I grew up. | where | which | who | that | Sau chỗ trống là câu đủ nghĩa "I grew up", chỉ thiếu nơi chốn nên dùng "where". Dùng "which" phải thêm "in".
+C I have a friend ___ father is a famous singer. | whose | who | which | who's | "Father" thuộc về người bạn, nên cần từ chỉ sở hữu "whose". "Who's" là viết tắt của "who is".
+C In which sentence can you leave out "that"? | The bag that I bought is heavy. | The bag that fell is heavy. | The dog that bit me was big. | The shop that sells tea is closed. | Chỉ ở câu này "that" làm tân ngữ của "bought" (đã có chủ ngữ "I"). Ba câu kia "that" làm chủ ngữ nên không bỏ được.
+G Do you know the boy ___ is sitting over there? (one word) | who / that | Thay cho người và làm chủ ngữ của "is sitting" nên dùng "who" hoặc "that".
+G The book ___ is on the table is mine. (one word) | which / that | "The book" là vật nên dùng "which" hoặc "that"; không bỏ được vì là chủ ngữ của "is".
+G 2020 was the year ___ we moved here. (one word) | when / that | "The year" chỉ thời gian nên dùng "when"; "that" cũng được chấp nhận.
+O The people / who / live upstairs / are / very noisy | Mệnh đề "who live upstairs" đứng ngay sau danh từ mà nó mô tả, trước động từ chính "are".
+O Is this / the pen / you / were / looking for? | Đại từ quan hệ được lược vì làm tân ngữ; giới từ "for" vẫn đứng cuối.
+F The car / *who* / he drives / is very old. | which / that | "The car" là vật nên dùng "which" hoặc "that", không dùng "who".
+
+# gerund-infinitive | B1 | verb-patterns | V-ing hay to + động từ? | Chọn dạng động từ sau động từ khác, giới từ và tính từ.
+R Theo sau là V-ing :: enjoy, finish, avoid, mind, suggest, keep, và sau mọi giới từ.
+R Theo sau là to + động từ :: want, decide, hope, plan, agree, refuse, promise, would like.
+R Mục đích và tính từ :: to + động từ chỉ mục đích (I came to see you) và sau tính từ (easy to learn).
+V I enjoy cooking for my friends. = Tôi thích nấu ăn cho bạn bè.
+V We decided to take a taxi. = Chúng tôi quyết định đi taxi.
+X She suggested to go out. > She suggested going out. :: "Suggest" đi với V-ing, không đi với "to".
+C Would you mind ___ the window? | opening | to open | open | opened | "Mind" theo sau bằng V-ing. "Would you mind opening…?" là lời nhờ lịch sự.
+C They decided ___ a new house. | to buy | buying | buy | bought | "Decide" theo sau bằng to + động từ nguyên mẫu. "Decide" không bao giờ đi với V-ing.
+C She is good at ___ problems. | solving | to solve | solve | solves | Sau giới từ "at" phải dùng V-ing. "To solve" không đứng được sau giới từ; "solve/solves" là động từ đã chia.
+C I went to the shop ___ some milk. | to buy | for buy | buying | for to buy | Nói mục đích dùng to + động từ. "For" chỉ đi với danh từ: "for some milk".
+G He finished ___ his homework at ten. (do) | doing | "Finish" luôn đi với V-ing. Nói "finished to do" là sai.
+G I hope ___ you again soon. (see) | to see | "Hope" đi với to + động từ nguyên mẫu. Không nói "hope seeing".
+G Thank you for ___ me. (help) | helping | Sau giới từ "for" dùng V-ing. "Thank you for" luôn đi với danh từ hoặc V-ing.
+O We / are planning / to visit / Da Lat / next month | "Plan" đi với "to visit"; nơi chốn đứng trước thời gian. Không nói "plan visiting".
+O It / is / difficult / to learn / Chinese | Cấu trúc It is + tính từ + to + động từ. "It" là chủ ngữ giả, thay cho việc "to learn Chinese".
+F My brother / refused / *lending* / me his bike. | to lend | "Refuse" (từ chối) đi với to + động từ nguyên mẫu: refused to lend.
+
+# articles | B1 | nouns | Mạo từ a, an, the và không mạo từ | Chọn mạo từ dựa vào người nghe đã biết hay chưa.
+R A / an :: Dùng khi nhắc lần đầu, hoặc nói một cái bất kỳ. An đứng trước âm nguyên âm: an hour, nhưng a university.
+R The :: Dùng khi người nghe biết đang nói về cái nào: đã nhắc rồi, chỉ có một, hoặc có phần xác định phía sau.
+R Không mạo từ :: Danh từ số nhiều hoặc không đếm được khi nói chung; tên người, hầu hết tên nước; go to school, by bus, at home.
+V I saw a dog. The dog was lost. = Tôi thấy một con chó. Con chó đó bị lạc.
+V Life is short. = Đời người ngắn ngủi (nói chung nên không có mạo từ).
+X She is engineer. > She is an engineer. :: Nói nghề nghiệp số ít phải có a/an.
+C I waited for ___ hour. | an | a | the | no article | "Hour" có h câm, đọc bắt đầu bằng nguyên âm /aʊ/ nên dùng "an".
+C ___ sun rises in the east. | The | A | An | no article | Chỉ có một mặt trời, ai cũng biết là cái nào, nên dùng "the".
+C I love ___ music. | no article | the | a | an | Nói về âm nhạc nói chung, danh từ không đếm được, nên không dùng mạo từ. "The music" là nhạc cụ thể nào đó.
+C She studies at ___ university in Hue. | a | an | no article | one of | "University" bắt đầu bằng âm phụ âm /j/ nên dùng "a", dù chữ đầu là nguyên âm.
+G He is ___ honest man. (one word) | an | "Honest" có h câm, bắt đầu bằng âm /ɒ/ nên dùng "an". Mạo từ chọn theo âm, không theo chữ cái.
+G We stayed at a hotel. ___ hotel was very clean. (one word) | the | Khách sạn đã được nhắc ở câu trước, người nghe biết là cái nào, nên dùng "The".
+G Can you play ___ piano? (one word) | the | Với nhạc cụ, "play the piano" là cách nói thông dụng: dùng "the".
+O The / book / you / gave me / is / wonderful | "You gave me" xác định cuốn sách nào, nên danh từ đi với "The".
+O He / usually / goes / to school / by bus | "Go to school" và "by bus" là cụm cố định không có mạo từ. Trạng từ "usually" đứng trước động từ thường "goes".
+F My mother / is / *teacher* / at a primary school. | a teacher | Nói nghề nghiệp của một người phải có mạo từ: "a teacher". Trong tiếng Việt không cần từ này nên người học hay quên.
+
+# quantifiers | B1 | nouns | Much, many, a few, a little | Chọn từ chỉ lượng theo danh từ đếm được hay không.
+R Đếm được số nhiều :: many, (a) few, several: many books, a few friends.
+R Không đếm được :: much, (a) little: much time, a little water.
+R Có a hay không :: a few / a little = một ít, đủ dùng; few / little = rất ít, hầu như không, mang ý phủ định.
+V I have a few minutes. Let's talk. = Tôi có vài phút. Ta nói chuyện nhé.
+V There is little hope. = Hầu như không còn hy vọng.
+X I don't have many money. > I don't have much money. :: "Money" không đếm được nên dùng "much".
+C How ___ water do you drink a day? | much | many | few | a few | "Water" không đếm được nên hỏi bằng "how much". "Many", "few", "a few" chỉ đi với danh từ đếm được số nhiều.
+C There are too ___ cars in the city. | many | much | little | a lot | "Cars" đếm được số nhiều nên dùng "many". "A lot" thiếu "of" và không đi sau "too".
+C He is lonely because he has ___ friends. | few | a few | little | much | "Lonely" cho biết hầu như không có bạn nên dùng "few". "A few" nghĩa là có vài người, trái với ý cô đơn.
+C Would you like ___ sugar in your coffee? | a little | a few | many | few | "Sugar" không đếm được nên dùng "a little" (một chút). "A few", "many", "few" chỉ đi với danh từ đếm được.
+G There isn't ___ time left. Hurry up! (one word) | much | "Time" không đếm được, câu phủ định nên dùng "much". "Many" chỉ dùng cho danh từ đếm được.
+G We need ___ more chairs: maybe three or four. (two words) | a few | Ghế đếm được và số lượng nhỏ (ba, bốn cái) nên dùng "a few".
+G There is plenty ___ food for everyone. (one word) | of | "Plenty of" là cụm cố định nghĩa là nhiều, đủ dư. Sau đó là danh từ đếm được hoặc không đếm được đều được.
+O I / don't / have / enough / money / for a taxi | "Enough" đứng trước danh từ: enough money. Với tính từ thì ngược lại: "good enough".
+O There / were / a lot of / people / at the concert | "A lot of" đi với cả danh từ đếm được và không đếm được; "people" là số nhiều nên dùng "were".
+F She gave me / *a few* / useful / advice. | some / a little | "Advice" không đếm được nên không dùng "a few". Dùng "some" hoặc "a little".
