@@ -76,6 +76,32 @@ class LearningFlowIT {
     }
 
     @Test
+    void overviewAndHistoryCountOnlyOwnAttempts() throws Exception {
+        var finished = lesson(StudyArea.GRAMMAR, EnglishLevel.C2, LearningFixtures.choice());
+        lesson(StudyArea.GRAMMAR, EnglishLevel.C2, LearningFixtures.choice());
+        long done = start(finished);
+        submit(done, 1, UUID.randomUUID(), Map.of("optionId", "a"), 200);
+        start(finished);
+        long open = start(finished);
+        String path = "$.levels[?(@.area=='GRAMMAR' && @.level=='C2')]";
+        mvc.perform(get("/api/learning/overview").with(learner(owner))).andExpect(status().isOk())
+                .andExpect(jsonPath(path + ".completedLessons").value(1))
+                .andExpect(jsonPath(path + ".lessons").value(org.hamcrest.Matchers.everyItem(org.hamcrest.Matchers.greaterThanOrEqualTo(2))));
+        mvc.perform(get("/api/learning/attempts").with(learner(owner)).param("size", "2")).andExpect(status().isOk())
+                .andExpect(jsonPath("$.totalElements").value(3)).andExpect(jsonPath("$.items.length()").value(2))
+                .andExpect(jsonPath("$.items[0].id").value(open)).andExpect(jsonPath("$.items[0].status").value("IN_PROGRESS"));
+        mvc.perform(get("/api/learning/attempts").with(learner(owner)).param("size", "2").param("page", "1"))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.items[0].id").value(done))
+                .andExpect(jsonPath("$.items[0].status").value("COMPLETED")).andExpect(jsonPath("$.items[0].totalQuestions").value(1))
+                .andExpect(jsonPath("$.items[0].gradedQuestions").value(1)).andExpect(jsonPath("$.items[0].correctAnswers").value(1));
+        UUID stranger = accounts.register(new RegistrationRequest("stranger-" + UUID.randomUUID() + "@example.com", "test-password-123")).id();
+        mvc.perform(get("/api/learning/attempts").with(learner(stranger))).andExpect(status().isOk())
+                .andExpect(jsonPath("$.items").isEmpty());
+        mvc.perform(get("/api/learning/overview").with(learner(stranger))).andExpect(status().isOk())
+                .andExpect(jsonPath(path + ".completedLessons").value(0));
+    }
+
+    @Test
     void emptyFiltersReturnEmptyPageAndInvalidFiltersAre400() throws Exception {
         mvc.perform(get("/api/learning/lessons").with(learner(owner)).param("area", "READING").param("topic", topic))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.items").isEmpty());

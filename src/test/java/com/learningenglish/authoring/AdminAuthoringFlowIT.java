@@ -122,6 +122,26 @@ class AdminAuthoringFlowIT {
         assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM learning_question_version WHERE question_key=?",Integer.class,draft.questionKey())).isEqualTo(1);
         assertThatThrownBy(()->service.saveLesson(a.id(),null,new SaveLesson(0,new LessonInput("Bad","Bad",StudyArea.READING,EnglishLevel.B1,"test","Test",List.of(draft.id()))))).isInstanceOf(LearningProblem.class);
     }
+    @Test void bulkReviewReportsEveryItemAndNeverStopsAtABadOne() throws Exception {
+        var admin=user(true);var learner=user(false);
+        var first=service.create(admin.id(),input(templates.find("GRAMMAR_CHOICE"),null));var second=service.create(admin.id(),input(templates.find("GRAMMAR_CHOICE"),null));
+        var done=approved(admin,input(templates.find("GRAMMAR_CHOICE"),null));
+        var waiting=service.create(admin.id(),input(templates.find("GRAMMAR_CHOICE"),null));var pending=service.submit(admin.id(),waiting.id(),new Review(waiting.version(),null));
+        service.reject(admin.id(),waiting.id(),new Review(pending.version(),"Rewrite it."));
+        UUID missing=UUID.randomUUID();String body=mapper.writeValueAsString(Map.of("ids",List.of(first.id(),missing,done.id(),waiting.id(),second.id())));
+        mvc.perform(post("/api/admin/questions/bulk-approve").header("Authorization","Bearer "+learner.token()).contentType("application/json").content(body)).andExpect(status().isForbidden());
+        mvc.perform(post("/api/admin/questions/bulk-approve").header("Authorization","Bearer "+admin.token()).contentType("application/json").content(body)).andExpect(status().isOk())
+                .andExpect(jsonPath("$.succeeded").value(2)).andExpect(jsonPath("$.failed").value(3)).andExpect(jsonPath("$.items[1].code").value("NOT_FOUND"))
+                .andExpect(jsonPath("$.items[2].code").value("ALREADY_APPROVED")).andExpect(jsonPath("$.items[3].code").value("NEEDS_CHANGES"));
+        assertThat(service.question(admin.id(),second.id()).status()).isEqualTo(Status.APPROVED);
+        var lesson=service.saveLesson(admin.id(),null,new SaveLesson(0,new LessonInput("Bulk lesson","Objective",StudyArea.GRAMMAR,EnglishLevel.B1,"bulk","Bulk",List.of(first.id(),second.id()))));
+        String drafts=mvc.perform(get("/api/admin/lessons/ids").param("status","DRAFT").header("Authorization","Bearer "+admin.token())).andExpect(status().isOk()).andReturn().getResponse().getContentAsString();
+        assertThat(drafts).contains(lesson.id().toString());
+        mvc.perform(post("/api/admin/lessons/bulk-publish").header("Authorization","Bearer "+admin.token()).contentType("application/json").content(mapper.writeValueAsString(Map.of("ids",List.of(lesson.id())))))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.succeeded").value(1));
+        assertThat(service.lesson(admin.id(),lesson.id()).status()).isEqualTo("PUBLISHED");
+        mvc.perform(post("/api/admin/questions/bulk-approve").header("Authorization","Bearer "+admin.token()).contentType("application/json").content("{\"ids\":[]}")).andExpect(status().isBadRequest());
+    }
     @Test void unpublishedAudioAndRejectedDraftsStayPrivate() throws Exception {
         var admin=user(true);var learner=user(false);var media=service.upload(admin.id(),"Not published","Test source",wav());
         mvc.perform(get("/api/learning/media/{id}",media.id()).header("Authorization","Bearer "+learner.token())).andExpect(status().isNotFound());

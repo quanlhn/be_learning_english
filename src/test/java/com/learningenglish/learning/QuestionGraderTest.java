@@ -95,4 +95,21 @@ class QuestionGraderTest {
     static Answer answer(String option, String text, List<String> tiles, String segment, String evidence, ActivityStatus status) {
         return new Answer(option, text, tiles, segment, evidence, status);
     }
+
+    @Test
+    void identicalTilesAreInterchangeable() {
+        var tiles = List.of(new QuestionDefinition.Part("t1", "you"), new QuestionDefinition.Part("t2", "win"),
+                new QuestionDefinition.Part("t3", "you"), new QuestionDefinition.Part("t4", "if"), new QuestionDefinition.Part("t5", "try"));
+        var definition = new QuestionDefinition(QuestionType.SENTENCE_ORDER, LearningFixtures.prompt("Order.", null, tiles, null, null, null),
+                new QuestionDefinition.Rules(List.of("you win if you try"), null, List.of(List.of("t1", "t2", "t4", "t3", "t5")), null, null, false, true), "Explanation.", null, null);
+        assertThat(grader.grade(definition, answer(null, null, List.of("t3", "t2", "t4", "t1", "t5"), null, null, null)).correct()).isTrue();
+        assertThat(grader.grade(definition, answer(null, null, List.of("t2", "t1", "t4", "t3", "t5"), null, null, null)).correct()).isFalse();
+    }
+
+    @Test
+    void phoneApostrophesMatchTypedOnes() {
+        var definition = new QuestionDefinition(QuestionType.TEXT_INPUT, LearningFixtures.prompt("I ___ go.", null, null, null, null, null),
+                new QuestionDefinition.Rules(List.of("won't"), null, null, null, null, false, true), "Explanation.", null, null);
+        assertThat(grader.grade(definition, answer(null, "won\u2019t", null, null, null, null)).correct()).isTrue();
+    }
 }

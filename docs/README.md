@@ -13,6 +13,7 @@ Cập nhật 27/11/2026. Đây là backend Spring Boot cho 5 luồng: tài kho�
 | Chạy backend và database trên máy cá nhân | [Chạy local](LOCAL-DEVELOPMENT.md) |
 | Tìm nguồn từ điển Anh–Việt, dịch và nhập bài từ vựng vào database | [Dữ liệu từ vựng](VOCABULARY-DATA.md) |
 | Xem schema kho từ vựng mới, nhập CSV và cách sinh câu hỏi | [Nhập kho từ vựng](VOCABULARY-IMPORT.md) |
+| Chuẩn bị file CSV từ vựng mới (từ, cụm từ, collocation, thành ngữ) khi cào dữ liệu | [Quy định CSV từ vựng v1](VOCABULARY-CSV-SPEC.md) |
 | Tạo câu hỏi và lesson bằng hàm/CLI, xem trước và xuất bản | [Sinh lesson từ vựng](VOCABULARY-GENERATION.md) |
 | Đọc `swagger.json` bằng giao diện, thử API có Bearer token | [Swagger UI](SWAGGER-UI.md) |
 | Chạy JAR trên Ubuntu, tự khởi động, có HTTPS qua Cloudflare | [Deploy server](SERVER-DEPLOYMENT.md) |

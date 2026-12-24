@@ -1,5 +1,8 @@
 # Testing — verified 2026-11-27, JWT-ACCESS-001
 
+2026-12-23 ACADEMIC-COLLOCATION-001: `mvn clean verify` passed 210 tests (89 unit + 121 integration), zero failures/errors/skips. The reference profile was not run.
+
+
 2026-11-30 VOCABULARY-GENERATION-001: `mvn clean verify` passed 172 tests (70 unit + 102 integration); `mvn -Preference clean verify` passed 180 (72 + 108), zero failures/errors/skips. Covers authoring transaction contract, deterministic plans, filters, drafts, hash review/tamper checks, replay/conflict, concurrent generate/publish, rollback and existing HTTP learning/pinned results. Actual local PostgreSQL V9→V10, preview/generation/replay/show and importer replay also passed; publication of unreviewed local content was not performed. [RESULT](tasks/VOCABULARY-GENERATION-001/RESULT.md). Earlier counts are historical.
 
 2026-11-30 VOCABULARY-IMPORT-001: `mvn clean verify` passed 158 tests (65 unit + 93 integration); `mvn -Preference clean verify` passed 166 (67 + 99), zero failures/errors/skips. Covers supplied CSVs, malformed input, rollback, concurrent replay and V8→V9 preservation. Packaged importer/check/replay also ran on actual PostgreSQL local `learning_english`. [RESULT](tasks/VOCABULARY-IMPORT-001/RESULT.md). Older counts below are historical.

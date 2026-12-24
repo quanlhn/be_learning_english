@@ -17,7 +17,11 @@ import org.springframework.web.bind.annotation.*;
 @SecurityRequirement(name = "bearerAuth")
 public class LearningController {
     private final LearningService service;
-    public LearningController(LearningService service) { this.service = service; }
+    private final LearningGuideService guide;
+    private final LessonNoteService notes;
+    public LearningController(LearningService service, LearningGuideService guide, LessonNoteService notes) {
+        this.service = service; this.guide = guide; this.notes = notes;
+    }
 
     @GetMapping("/lessons")
     public Catalog catalog(Principal principal, @RequestParam StudyArea area,
@@ -26,6 +30,28 @@ public class LearningController {
             @RequestParam(defaultValue = "0") @Min(0) @Max(100000) int page,
             @RequestParam(defaultValue = "20") @Min(1) @Max(50) int size) {
         return service.catalog(owner(principal), area, level, topic, page, size);
+    }
+    @GetMapping("/overview")
+    public Overview overview(Principal principal) { return service.overview(owner(principal)); }
+    @GetMapping("/attempts")
+    public AttemptHistory history(Principal principal, @RequestParam(defaultValue = "0") @Min(0) @Max(100000) int page,
+            @RequestParam(defaultValue = "20") @Min(1) @Max(50) int size) {
+        return service.history(owner(principal), page, size);
+    }
+    @GetMapping("/topics")
+    public TopicOutline topics(Principal principal, @RequestParam StudyArea area,
+            @RequestParam(required = false) EnglishLevel level) {
+        return guide.topics(owner(principal), area, level);
+    }
+    @GetMapping("/recommendations")
+    public Recommendations recommendations(Principal principal) { return guide.recommendations(owner(principal)); }
+    @GetMapping("/lessons/{lessonId}/theory")
+    public LessonTheory theory(@PathVariable UUID lessonId) { return guide.theory(lessonId); }
+    @GetMapping("/lessons/{lessonId}/note")
+    public Note note(Principal principal, @PathVariable UUID lessonId) { return notes.get(owner(principal), lessonId); }
+    @PutMapping("/lessons/{lessonId}/note")
+    public Note saveNote(Principal principal, @PathVariable UUID lessonId, @Valid @RequestBody NoteRequest request) {
+        return notes.save(owner(principal), lessonId, request.body());
     }
     @GetMapping("/lessons/{lessonId}")
     public LessonSummary lesson(Principal principal, @PathVariable UUID lessonId) {

@@ -35,6 +35,28 @@ public class AdminContentPublisher {
         versions.stream().sorted(Comparator.comparing(UUID::toString)).forEach(version->jdbc.update("UPDATE learning_question_version SET learner_visible=TRUE WHERE id=?",version));
         return id;
     }
+    public record PackLesson(String key,String contentHash,String title,String objective,StudyArea area,EnglishLevel level,String topicKey,String topicTitle,
+            int topicPosition,int lessonPosition,Integer estimatedMinutes,LearningDtos.Theory theory) { }
+    /** Creates or updates the lesson with this key. Past attempts keep their own pinned question versions. */
+    public UUID packLesson(PackLesson lesson,List<UUID> versions) {
+        transaction();
+        var known=jdbc.query("SELECT id FROM learning_lesson WHERE lesson_key=? FOR UPDATE",(rs,n)->rs.getObject(1,UUID.class),lesson.key());
+        UUID id=known.isEmpty()?UUID.nameUUIDFromBytes(("lesson:"+lesson.key()).getBytes(java.nio.charset.StandardCharsets.UTF_8)):known.get(0);
+        if(known.isEmpty()) {
+            jdbc.update("INSERT INTO learning_lesson(id,title,objective,topic_key,topic_title,area,english_level,published,lesson_key) VALUES (?,?,?,?,?,?,?,TRUE,?)",
+                    id,lesson.title(),lesson.objective(),lesson.topicKey(),lesson.topicTitle(),lesson.area().name(),lesson.level().name(),lesson.key());
+        }
+        jdbc.update("UPDATE learning_lesson SET title=?,objective=?,topic_key=?,topic_title=?,area=?,english_level=?,published=TRUE,content_hash=?,theory_json=?,topic_position=?,lesson_position=?,estimated_minutes=? WHERE id=?",
+                lesson.title(),lesson.objective(),lesson.topicKey(),lesson.topicTitle(),lesson.area().name(),lesson.level().name(),lesson.contentHash(),
+                lesson.theory()==null?null:json(lesson.theory()),lesson.topicPosition(),lesson.lessonPosition(),lesson.estimatedMinutes(),id);
+        jdbc.update("UPDATE learning_question_version SET retired=TRUE WHERE id IN (SELECT question_version_id FROM learning_lesson_question WHERE lesson_id=?)",id);
+        jdbc.update("DELETE FROM learning_lesson_question WHERE lesson_id=?",id);
+        for(int i=0;i<versions.size();i++) {
+            jdbc.update("INSERT INTO learning_lesson_question(lesson_id,position,question_version_id) VALUES (?,?,?)",id,i,versions.get(i));
+            jdbc.update("UPDATE learning_question_version SET learner_visible=TRUE,retired=FALSE WHERE id=?",versions.get(i));
+        }
+        return id;
+    }
     private String json(Object value) { try { return mapper.writeValueAsString(value); } catch(JsonProcessingException failure) { throw new IllegalArgumentException("Invalid content."); } }
     private void transaction() { if(!TransactionSynchronizationManager.isActualTransactionActive()) { throw new IllegalStateException("Publication requires a transaction."); } }
 }

@@ -57,6 +57,30 @@ public class LearningService {
                 page, size, found.getTotalElements(), found.getTotalPages());
     }
 
+    /** Published lesson counts plus the caller's own finished lessons; levels without lessons are omitted. */
+    public Overview overview(UUID accountId) {
+        Map<String, Long> completed = lessons.countAttempted(accountId, AttemptStatus.COMPLETED).stream()
+                .collect(Collectors.toMap(value -> value.getArea() + ":" + value.getLevel(), value -> value.getLessons()));
+        return new Overview(lessons.countPublished().stream()
+                .map(value -> new LevelOverview(value.getArea(), value.getLevel(), value.getLessons(),
+                        completed.getOrDefault(value.getArea() + ":" + value.getLevel(), 0L)))
+                .sorted(java.util.Comparator.comparing(LevelOverview::area).thenComparing(LevelOverview::level)).toList());
+    }
+
+    public AttemptHistory history(UUID accountId, int page, int size) {
+        var found = attempts.findByAccountIdOrderByIdDesc(accountId, PageRequest.of(page, size));
+        List<Long> ids = found.getContent().stream().map(LearningAttempt::getId).toList();
+        Map<Long, List<SubmissionResult>> answers = ids.isEmpty() ? Map.of() : submissions.findAllByAttemptIdIn(ids).stream()
+                .map(codec::result).collect(Collectors.groupingBy(SubmissionResult::attemptId));
+        return new AttemptHistory(found.stream().map(attempt -> {
+            List<SubmissionResult> own = answers.getOrDefault(attempt.getId(), List.of());
+            return new AttemptSummary(attempt.getId(), attempt.getLessonId(), attempt.getLessonTitle(), attempt.getArea(),
+                    attempt.getLevel(), attempt.getStartedAt(), attempt.getStatus(), attempt.getAnsweredCount(),
+                    attempt.getQuestionVersionIds().size(), (int) own.stream().filter(SubmissionResult::graded).count(),
+                    (int) own.stream().filter(answer -> Boolean.TRUE.equals(answer.correct())).count());
+        }).toList(), page, size, found.getTotalElements());
+    }
+
     public LessonSummary lesson(UUID accountId, UUID lessonId) {
         configured(accounts.getProfile(accountId));
         LearningLesson lesson = publishedLesson(lessonId);
@@ -182,7 +206,8 @@ public class LearningService {
     private LessonSummary summary(LearningLesson lesson, LearningAttempt latest) {
         return new LessonSummary(lesson.getId(), lesson.getTitle(), lesson.getObjective(), lesson.getExample(),
                 lesson.getTopicKey(), lesson.getArea(), lesson.getLevel(), lesson.getQuestionVersionIds().size(),
-                latest == null ? "NOT_STARTED" : latest.getStatus().name(), latest == null ? null : latest.getId());
+                latest == null ? "NOT_STARTED" : latest.getStatus().name(), latest == null ? null : latest.getId(),
+                lesson.getEstimatedMinutes(), lesson.getTheoryJson() != null);
     }
 
     private Progress progress(LearningAttempt attempt) {

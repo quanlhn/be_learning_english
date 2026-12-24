@@ -54,7 +54,11 @@ public class QuestionGrader {
             }
             case SENTENCE_ORDER -> {
                 validateTiles(answer.tileIds(), definition.prompt().tiles());
-                boolean correct = rules.acceptedOrders().contains(answer.tileIds());
+                // Two tiles can carry the same word; swapping them still gives the same sentence.
+                Map<String, String> text = new LinkedHashMap<>();
+                definition.prompt().tiles().forEach(part -> text.put(part.id(), part.text()));
+                List<String> words = answer.tileIds().stream().map(text::get).toList();
+                boolean correct = rules.acceptedOrders().stream().anyMatch(order -> order.stream().map(text::get).toList().equals(words));
                 yield new Grade(true, correct, correct, null, null);
             }
             case ERROR_CORRECTION -> {
@@ -104,7 +108,7 @@ public class QuestionGrader {
     }
 
     private String normalize(String text, Rules rules) {
-        String result = text.strip().replaceAll("\\s+", " ");
+        String result = text.replace('\u2019', '\'').replace('\u2018', '\'').strip().replaceAll("\\s+", " ");
         if (!rules.caseSensitive()) { result = result.toLowerCase(Locale.ROOT); }
         if (rules.ignoreTerminalPunctuation()) { result = result.replaceFirst("[.!?]+$", "").stripTrailing(); }
         return result;

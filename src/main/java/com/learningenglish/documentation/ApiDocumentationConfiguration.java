@@ -123,12 +123,12 @@ public class ApiDocumentationConfiguration {
         List<String> codes=new ArrayList<>();
         if(path.equals("/api/auth/register")) { codes.add("EMAIL_ALREADY_REGISTERED"); }
         if(path.equals("/api/auth/login")) { error(op,"401","INVALID_CREDENTIALS","Email or password is invalid.",path,Map.of()); }
-        if(path.endsWith("/learning-preferences")) { codes.add("CONCURRENT_UPDATE"); }
-        if(path.equals("/api/learning/lessons") || path.equals("/api/learning/lessons/{lessonId}") || path.endsWith("/attempts") || path.endsWith("/submissions")
+        if(path.endsWith("/learning-preferences")||path.endsWith("/me/avatar")) { codes.add("CONCURRENT_UPDATE"); }
+        if(path.equals("/api/learning/lessons") || path.equals("/api/learning/lessons/{lessonId}") || path.endsWith("/{lessonId}/attempts") || path.endsWith("/submissions")
                 || path.equals("/api/review/sessions") || path.endsWith("/responses") || path.endsWith("/hint")
                 || path.equals("/api/matches/rooms") || path.equals("/api/matches/rooms/join")) { codes.add("LEVEL_REQUIRED"); }
         if(path.equals("/api/review/sessions")) { codes.addAll(List.of("NO_DUE_ITEMS","REQUEST_ID_REUSED","CONTENT_UNAVAILABLE")); }
-        if(path.endsWith("/attempts")) { codes.addAll(List.of("REQUEST_ID_REUSED","CONTENT_UNAVAILABLE")); }
+        if(path.endsWith("/{lessonId}/attempts")) { codes.addAll(List.of("REQUEST_ID_REUSED","CONTENT_UNAVAILABLE")); }
         if(path.endsWith("/submissions")||path.endsWith("/responses")) { codes.addAll(List.of("REQUEST_ID_REUSED","QUESTION_NOT_CURRENT","CONTENT_UNAVAILABLE")); }
         if(path.endsWith("/submissions")) { codes.add("QUESTION_ALREADY_ANSWERED"); }
         if(path.startsWith("/api/learning/")&&path.endsWith("/{position}")&&method==PathItem.HttpMethod.GET) { codes.add("QUESTION_NOT_CURRENT"); }
@@ -138,7 +138,7 @@ public class ApiDocumentationConfiguration {
             if(path.endsWith("/rooms")) { codes.add("REQUEST_ID_REUSED"); }
             if(path.endsWith("/join")) { codes.addAll(List.of("ROOM_FULL","ROOM_STARTED")); }
             if(path.endsWith("/configuration")) { codes.addAll(List.of("ROOM_STARTED","ROOM_CAPACITY")); }
-            if(path.endsWith("/ready")) { codes.add("ROOM_STARTED"); }
+            if(path.endsWith("/ready")||path.endsWith("/leave")) { codes.add("ROOM_STARTED"); }
             if(path.endsWith("/start")) { codes.addAll(List.of("PLAYERS_NOT_READY","INSUFFICIENT_CONTENT")); }
             if(path.endsWith("/answers")) { codes.addAll(List.of("REQUEST_ID_REUSED","QUESTION_ALREADY_ANSWERED","QUESTION_NOT_CURRENT","ANSWER_DEADLINE_PASSED","MATCH_NOT_RUNNING","CONTENT_UNAVAILABLE")); }
             if(path.endsWith("/leaderboard")||path.endsWith("/me/mistakes")) { codes.add("MATCH_NOT_FINISHED"); }

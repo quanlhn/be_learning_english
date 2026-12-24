@@ -9,8 +9,11 @@ import com.learningenglish.account.StudyArea;
 public interface QuestionVersionRepository extends JpaRepository<QuestionVersion, UUID> {
     @org.springframework.data.jpa.repository.Query("select distinct q.knowledgeKey from LearningSubmission s, QuestionVersion q where s.accountId=:owner and s.questionVersionId=q.id")
     List<String> learnedKnowledge(UUID owner);
-    List<QuestionVersion> findByKnowledgeKeyAndAreaAndLevelAndApprovedTrueOrderByRevisionDescIdAsc(
+    List<QuestionVersion> findByKnowledgeKeyAndAreaAndLevelAndApprovedTrueAndRetiredFalseOrderByRevisionDescIdAsc(
             String knowledgeKey, StudyArea area, EnglishLevel level, org.springframework.data.domain.Pageable page);
-    List<QuestionVersion> findByAreaAndLevelAndApprovedTrueOrderByIdAsc(StudyArea area, EnglishLevel level,
+    /** Matches fall back to retired questions only when current ones are too long for a timed round. */
+    List<QuestionVersion> findByAreaAndLevelAndApprovedTrueOrderByRetiredAscIdAsc(StudyArea area, EnglishLevel level,
+            org.springframework.data.domain.Pageable page);
+    List<QuestionVersion> findByAreaAndLevelAndApprovedTrueAndRetiredFalseOrderByIdAsc(StudyArea area, EnglishLevel level,
             org.springframework.data.domain.Pageable page);
 }

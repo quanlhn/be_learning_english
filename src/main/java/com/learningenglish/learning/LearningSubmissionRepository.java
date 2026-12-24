@@ -9,4 +9,5 @@ public interface LearningSubmissionRepository extends JpaRepository<LearningSubm
     Optional<LearningSubmission> findByAccountIdAndRequestId(UUID accountId, UUID requestId);
     Optional<LearningSubmission> findByAttemptIdAndPosition(long attemptId, int position);
     List<LearningSubmission> findAllByAttemptIdOrderByPosition(long attemptId);
+    List<LearningSubmission> findAllByAttemptIdIn(List<Long> attemptIds);
 }

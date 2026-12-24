@@ -31,6 +31,14 @@ public class LearningLesson {
     private EnglishLevel level;
     @Column(nullable = false)
     private boolean published;
+    @Column(name = "theory_json", columnDefinition = "text")
+    private String theoryJson;
+    @Column(name = "topic_position", nullable = false)
+    private int topicPosition = 1000;
+    @Column(name = "lesson_position", nullable = false)
+    private int lessonPosition = 1000;
+    @Column(name = "estimated_minutes")
+    private Integer estimatedMinutes;
     @ElementCollection
     @org.hibernate.annotations.BatchSize(size = 50)
     @CollectionTable(name = "learning_lesson_question", joinColumns = @JoinColumn(name = "lesson_id"))
@@ -62,5 +70,9 @@ public class LearningLesson {
     public String getTopicTitle() { return topicTitle; }
     public StudyArea getArea() { return area; }
     public EnglishLevel getLevel() { return level; }
+    public String getTheoryJson() { return theoryJson; }
+    public int getTopicPosition() { return topicPosition; }
+    public int getLessonPosition() { return lessonPosition; }
+    public Integer getEstimatedMinutes() { return estimatedMinutes; }
     public List<UUID> getQuestionVersionIds() { return List.copyOf(questionVersionIds); }
 }

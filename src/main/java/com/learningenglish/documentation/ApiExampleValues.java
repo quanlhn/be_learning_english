@@ -84,8 +84,8 @@ final class ApiExampleValues {
         if(name.equals("LearningPreferencesRequest")) { return Map.of("defaultLevel","B2","areaLevels",Map.of("READING","C1")); }
         if(name.equals("TelegramUpdate")) { return Map.of("update_id",10001,"message",Map.of("message_id",9001,"from",Map.of("id",123456789,"is_bot",false,"username","mai_demo"),
                 "chat",Map.of("id",123456789,"type","private"),"text","B","reply_to_message",Map.of("message_id",8001))); }
-        if(name.equals("ReviewInboxHistory")) { return Map.of("id",UUID_VALUE,"source","TELEGRAM","questionVersionId",UUID_VALUE,"occurredAt",AT,
-                "outcome","WRONG","hintUsed",false,"nextDueAt","2030-01-07T13:45:00Z","answer",answer(),"feedback",Map.of("correctOptionIds",List.of("a"),"explanation","Use past simple.")); }
+        if(name.equals("ReviewInboxHistory")) { return object("id",UUID_VALUE,"source","TELEGRAM","questionVersionId",UUID_VALUE,"occurredAt",AT,
+                "outcome","WRONG","hintUsed",false,"nextDueAt","2030-01-07T13:45:00Z","answer",answer(),"feedback",Map.of("correctOptionIds",List.of("a"),"explanation","Use past simple."),"prompt",known("Prompt")); }
         return null;
     }
     private static Object authExample(Object account,String next) {
@@ -105,7 +105,7 @@ final class ApiExampleValues {
             @SuppressWarnings("unchecked") Map<String,Object> schedule=(Map<String,Object>)settings.get("schedule");schedule.put("enabled",false);schedule.put("nextRunAt",null);return settings;
         }
         if(path.equals("/api/auth/register")) {
-            return authExample(object("id",UUID_VALUE,"email","mai@example.com","defaultLevel",null,"areaLevels",Map.of(),"effectiveLevels",Map.of(),"levelConfigured",false,"roles",List.of("LEARNER")),"SELECT_LEVEL");
+            return authExample(object("id",UUID_VALUE,"email","mai@example.com","defaultLevel",null,"areaLevels",Map.of(),"effectiveLevels",Map.of(),"levelConfigured",false,"roles",List.of("LEARNER"),"avatar",null),"SELECT_LEVEL");
         }
         if(path.equals("/api/matches/rooms/{id}/start")||path.equals("/api/matches/rooms/join")||path.endsWith("/ready")) {
             @SuppressWarnings("unchecked") Map<String,Object> room=new LinkedHashMap<>((Map<String,Object>)curated("MatchRoom"));
@@ -121,7 +121,7 @@ final class ApiExampleValues {
     static Object curated(String name) {
         return switch(name) {
             case "AccountResponse" -> object("id",UUID_VALUE,"email","mai@example.com","defaultLevel","B2","areaLevels",Map.of("READING","C1"),
-                    "effectiveLevels",Map.of("VOCABULARY","B2","GRAMMAR","B2","PRONUNCIATION","B2","READING","C1","LISTENING","B2"),"levelConfigured",true,"roles",List.of("LEARNER"));
+                    "effectiveLevels",Map.of("VOCABULARY","B2","GRAMMAR","B2","PRONUNCIATION","B2","READING","C1","LISTENING","B2"),"levelConfigured",true,"roles",List.of("LEARNER"),"avatar","FOX");
             case "AuthenticationResponse" -> authExample(curated("AccountResponse"),"TODAY");
             case "LoginRequest" -> object("email","mai@example.com","password","ExamplePass123!","returnTo","TODAY");
             case "LearningOptionsResponse" -> object("learningLevels",List.of("B1","B2","C1","C2"),"studyAreas",List.of("VOCABULARY","GRAMMAR","PRONUNCIATION","READING","LISTENING"));
@@ -130,9 +130,22 @@ final class ApiExampleValues {
             case "LearningQuestionView" -> object("position",1,"questionVersionId",UUID_VALUE,"type","SINGLE_CHOICE","prompt",known("Prompt"),"submission",null);
             case "LearningProgress" -> object("status","IN_PROGRESS","answeredQuestions",0,"totalQuestions",1,"currentPosition",1);
             case "LearningLessonSummary" -> object("id",UUID_VALUE,"title","Past simple decisions","objective","Choose the correct past tense.","example","She made a decision.",
-                    "topicKey","daily-life","area","GRAMMAR","level","B2","questionCount",1,"status","NOT_STARTED","latestAttemptId",null);
+                    "topicKey","daily-life","area","GRAMMAR","level","B2","questionCount",1,"status","NOT_STARTED","latestAttemptId",null,"estimatedMinutes",6,"hasTheory",true);
+            case "LearningTopicProgress" -> object("key","tenses","title","Thì của động từ","lessons",6,"completedLessons",2,"inProgress",false,"gradedAnswers",20,"correctAnswers",16);
+            case "LearningTopicOutline" -> object("area","GRAMMAR","selectedLevel","B2","topics",List.of(curated("LearningTopicProgress")));
+            case "LearningRecommendation" -> object("kind","PRACTISE_AGAIN","area","GRAMMAR","level","B2","lessonId",UUID_VALUE,"lessonTitle","Mixed conditionals","topicTitle","Câu điều kiện và điều ước",
+                    "attemptId",null,"answeredQuestions",null,"totalQuestions",null,"gradedAnswers",10,"correctAnswers",4,"dueItems",null,"lastPractisedAt",null);
+            case "LearningRecommendations" -> object("items",List.of(curated("LearningRecommendation")));
+            case "LearningTheory" -> object("points",List.of(object("title","Cách dùng","body","Quá khứ đơn nói về việc đã kết thúc.")),"examples",List.of(object("english","She made a decision.","vietnamese","Cô ấy đã đưa ra quyết định.")),
+                    "pitfalls",List.of(object("wrong","She maked it.","right","She made it.","reason","Make là động từ bất quy tắc.")),"words",List.of(object("term","decision","ipa",null,"meaning","quyết định")));
+            case "LearningLessonTheory" -> object("lessonId",UUID_VALUE,"theory",curated("LearningTheory"),"sources",List.of(object("title","Sample story","credit","Example publisher","url","https://example.com/story")));
+            case "LearningNoteRequest" -> object("body","knee-jerk: phản ứng tức thì");
+            case "LearningNote" -> object("lessonId",UUID_VALUE,"body","knee-jerk: phản ứng tức thì","updatedAt",AT);
             case "LearningTopic" -> object("key","daily-life","title","Daily life");
             case "LearningCatalog" -> object("area","GRAMMAR","selectedLevel","B2","topics",List.of(curated("LearningTopic")),"items",List.of(curated("LearningLessonSummary")),"page",0,"size",20,"totalElements",1,"totalPages",1);
+            case "LearningOverview" -> object("levels",List.of(object("area","GRAMMAR","level","B2","lessons",12,"completedLessons",3)));
+            case "LearningAttemptHistory" -> object("items",List.of(object("id",1,"lessonId",UUID_VALUE,"lessonTitle","Past simple decisions","area","GRAMMAR","level","B2","startedAt",AT,
+                    "status","COMPLETED","answeredQuestions",5,"totalQuestions",5,"gradedQuestions",5,"correctAnswers",4)),"page",0,"size",20,"totalElements",1);
             case "LearningAttemptView" -> object("id",1,"lessonId",UUID_VALUE,"lessonTitle","Past simple decisions","area","GRAMMAR","level","B2","startedAt",AT,
                     "progress",curated("LearningProgress"),"currentQuestion",curated("LearningQuestionView"),"answers",List.of());
             case "LearningSubmissionResult" -> object("requestId",UUID_VALUE,"attemptId",1,"position",1,"questionVersionId",UUID_VALUE,"answer",answer(),"submittedAt",AT,
@@ -144,7 +157,9 @@ final class ApiExampleValues {
             case "ReviewSession" -> object("id",1,"startedAt",AT,"totalCount",1,"answeredCount",0,"status","IN_PROGRESS","currentQuestion",curated("ReviewQuestion"),"answers",List.of());
             case "ReviewResult" -> object("requestId",UUID_VALUE,"sessionId",1,"position",1,"reviewItemId",UUID_VALUE,"questionVersionId",UUID_VALUE,"lessonId",UUID_VALUE,"answer",answer(),"submittedAt",AT,
                     "correct",false,"hintUsed",false,"outcome","WRONG","feedback",curated("LearningFeedback"),"nextDueAt","2030-01-07T13:45:00Z","answeredCount",1,"sessionStatus","COMPLETED");
-            case "ReviewSummary" -> object("sessionId",1,"reviewedItems",1,"independentCorrect",0,"assistedCorrect",0,"wrong",1,"answers",List.of(curated("ReviewResult")));
+            case "ReviewSummary" -> object("sessionId",1,"reviewedItems",1,"independentCorrect",0,"assistedCorrect",0,"wrong",1,"answers",List.of(curated("ReviewResult")),
+                    "prompts",List.of(curated("ReviewAnsweredPrompt")));
+            case "ReviewAnsweredPrompt" -> object("position",1,"prompt",known("Prompt"));
             case "ReviewHint" -> object("position",1,"hint","The event happened yesterday. Use past simple.","hintUsed",true);
             case "ReviewInboxDueSummary" -> object("totalItems",1,"dueItems",1,"nextDueAt",null,"state","DUE","serverTime",AT);
             case "ReviewInboxItem" -> object("id",UUID_VALUE,"knowledgeKey","past-simple-make","knowledgeTitle","Past simple of make","area","GRAMMAR","level","B2","lessonId",UUID_VALUE,

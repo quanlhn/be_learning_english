@@ -33,7 +33,62 @@ public final class LearningDtos {
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningLessonSummary")
     public record LessonSummary(UUID id, String title, String objective, String example,
             String topicKey, StudyArea area, EnglishLevel level, int questionCount,
-            String status, Long latestAttemptId) { }
+            String status, Long latestAttemptId, Integer estimatedMinutes, boolean hasTheory) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheoryPoint")
+    public record TheoryPoint(String title, String body) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheoryExample")
+    public record TheoryExample(String english, String vietnamese) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheoryPitfall")
+    public record TheoryPitfall(String wrong, String right, String reason) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheoryWord")
+    public record TheoryWord(String term, String ipa, String meaning) { }
+
+    /** Shown before practice. Every list may be empty; it never contains an answer key. */
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheory")
+    public record Theory(List<TheoryPoint> points, List<TheoryExample> examples, List<TheoryPitfall> pitfalls,
+            List<TheoryWord> words) {
+        public Theory {
+            points = points == null ? List.of() : List.copyOf(points);
+            examples = examples == null ? List.of() : List.copyOf(examples);
+            pitfalls = pitfalls == null ? List.of() : List.copyOf(pitfalls);
+            words = words == null ? List.of() : List.copyOf(words);
+        }
+    }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningSourceCredit")
+    public record SourceCredit(String title, String credit, String url) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningLessonTheory")
+    public record LessonTheory(UUID lessonId, Theory theory, List<SourceCredit> sources) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningNoteRequest")
+    public record NoteRequest(@NotNull @Size(max = 5000) String body) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningNote")
+    public record Note(UUID lessonId, String body, Instant updatedAt) { }
+
+    /** correctAnswers/gradedAnswers come from the newest finished attempt of each lesson in the topic. */
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTopicProgress")
+    public record TopicProgress(String key, String title, int lessons, int completedLessons, boolean inProgress,
+            int gradedAnswers, int correctAnswers) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningTopicOutline")
+    public record TopicOutline(StudyArea area, EnglishLevel selectedLevel, List<TopicProgress> topics) { }
+
+    public enum RecommendationKind { CONTINUE, REVIEW, PRACTISE_AGAIN, NEXT }
+
+    /** The counts explain why this was suggested; fields that do not apply to the kind are null. */
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningRecommendation")
+    public record Recommendation(RecommendationKind kind, StudyArea area, EnglishLevel level, UUID lessonId,
+            String lessonTitle, String topicTitle, Long attemptId, Integer answeredQuestions, Integer totalQuestions,
+            Integer gradedAnswers, Integer correctAnswers, Long dueItems, Instant lastPractisedAt) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningRecommendations")
+    public record Recommendations(List<Recommendation> items) { }
 
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningCatalog")
     public record Catalog(StudyArea area, EnglishLevel selectedLevel, List<Topic> topics,
@@ -59,6 +114,20 @@ public final class LearningDtos {
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningAttemptView")
     public record AttemptView(long id, UUID lessonId, String lessonTitle, StudyArea area, EnglishLevel level,
             Instant startedAt, Progress progress, QuestionView currentQuestion, List<SubmissionResult> answers) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningLevelOverview")
+    public record LevelOverview(StudyArea area, EnglishLevel level, long lessons, long completedLessons) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningOverview")
+    public record Overview(List<LevelOverview> levels) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningAttemptSummary")
+    public record AttemptSummary(long id, UUID lessonId, String lessonTitle, StudyArea area, EnglishLevel level,
+            Instant startedAt, AttemptStatus status, int answeredQuestions, int totalQuestions,
+            int gradedQuestions, int correctAnswers) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="LearningAttemptHistory")
+    public record AttemptHistory(List<AttemptSummary> items, int page, int size, long totalElements) { }
 
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningLessonResult")
     public record LessonResult(long attemptId, UUID lessonId, String lessonTitle, int totalQuestions,

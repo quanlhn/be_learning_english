@@ -50,6 +50,18 @@ public final class AuthoringDtos {
     public record SaveLesson(@Min(0) int version,@NotNull @Valid LessonInput content) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="AdminLesson")
     public record Lesson(UUID id,int version,String status,LessonInput content,UUID publishedLessonId,Instant updatedAt) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="AdminBulkRequest")
+    public record BulkRequest(@NotEmpty @Size(max=100) List<@NotNull UUID> ids) { }
+    /** code is null on success; otherwise a stable reason the client can explain. */
+    @io.swagger.v3.oas.annotations.media.Schema(name="AdminBulkItem")
+    public record BulkItem(UUID id,String title,boolean success,String code) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="AdminBulkResult")
+    public record BulkResult(int succeeded,int failed,List<BulkItem> items) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="AdminUsedSource")
+    public record UsedSource(String kind,String key,String title,String credit,String url,UUID lessonId,String lessonTitle,
+            StudyArea area,EnglishLevel level,Instant usedAt) { }
+    @io.swagger.v3.oas.annotations.media.Schema(name="AdminUsedSourcePage")
+    public record SourcePage(List<UsedSource> items,int page,int size,long totalElements) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="AdminLessonPage")
     public record LessonPage(List<Lesson> items,int page,int size,long totalElements) { }
 }

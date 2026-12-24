@@ -28,11 +28,7 @@ public class AuthoringService {
         this.jdbc=jdbc;this.mapper=mapper;this.accounts=accounts;this.validator=validator;this.publisher=publisher;this.media=media;this.grader=grader;
     }
     public DraftPage questions(UUID actor,StudyArea area,EnglishLevel level,Status status,String query,int page,int size) {
-        accounts.requireAdmin(actor);var args=new ArrayList<Object>();String where=" WHERE 1=1";
-        if(area!=null) { where+=" AND area=?";args.add(area.name()); }
-        if(level!=null) { where+=" AND english_level=?";args.add(level.name()); }
-        if(status!=null) { where+=" AND status=?";args.add(status.name()); }
-        if(query!=null && !query.isBlank()) { where+=" AND LOWER(title) LIKE ? ESCAPE '!'";args.add(like(query)); }
+        accounts.requireAdmin(actor);var args=new ArrayList<Object>();String where=questionFilter(area,level,status,query,args);
         long count=jdbc.queryForObject("SELECT COUNT(*) FROM authoring_question"+where,Long.class,args.toArray());args.add(size);args.add((long)page*size);
         return new DraftPage(jdbc.query("SELECT * FROM authoring_question"+where+" ORDER BY updated_at DESC,id LIMIT ? OFFSET ?",this::mapDraft,args.toArray()),page,size,count);
     }
@@ -98,6 +94,67 @@ public class AuthoringService {
         var open=jdbc.query("SELECT * FROM authoring_question WHERE question_key=? AND status<>'APPROVED' ORDER BY created_at LIMIT 1",this::mapDraft,before.questionKey());
         return open.isEmpty()?insert(actor,before.content(),before.questionKey(),false):open.get(0);
     }
+    /** Trusted import: reuses an identical approved question, otherwise creates and approves the next version. */
+    @Transactional public Draft importApproved(UUID actor,String key,QuestionInput input) {
+        write(actor);validator.validate(input);
+        var latest=jdbc.query("SELECT * FROM authoring_question WHERE question_key=? AND status='APPROVED' ORDER BY reviewed_at DESC,id LIMIT 1",this::mapDraft,key);
+        if(!latest.isEmpty() && json(latest.get(0).content()).equals(json(input))) { return latest.get(0); }
+        boolean family=jdbc.queryForObject("SELECT COUNT(*) FROM authoring_question_family WHERE question_key=?",Integer.class,key)==0;
+        var draft=insert(actor,input,key,family);var pending=submit(actor,draft.id(),new Review(draft.version(),null));
+        var approved=approve(actor,draft.id(),new Review(pending.version(),"Imported lesson pack"));
+        jdbc.update("UPDATE learning_question_version SET retired=TRUE WHERE question_key=? AND id<>?",key,approved.publishedVersionId());
+        return approved;
+    }
+    @Transactional public Media importMedia(UUID actor,UUID id,String title,String credit,byte[] wav) {
+        write(actor);media.storeOnce(id,wav);
+        if(jdbc.queryForObject("SELECT COUNT(*) FROM authoring_media WHERE id=?",Integer.class,id)==0) {
+            jdbc.update("INSERT INTO authoring_media(id,uploaded_by,title,source_credit,created_at) VALUES (?,?,?,?,CURRENT_TIMESTAMP)",id,actor,title,credit);
+        }
+        return mediaInfo(id);
+    }
+    /** Keeps the published lesson ID across imports, so attempts, notes and links stay valid. */
+    @Transactional public UUID importLesson(UUID actor,AdminContentPublisher.PackLesson lesson,List<Draft> questions) {
+        write(actor);var input=new LessonInput(lesson.title(),lesson.objective(),lesson.area(),lesson.level(),lesson.topicKey(),lesson.topicTitle(),questions.stream().map(Draft::id).toList());
+        validateLesson(input);UUID published=publisher.packLesson(lesson,questions.stream().map(Draft::publishedVersionId).toList());
+        questions.stream().map(q->q.content().mediaId()).filter(Objects::nonNull).distinct().forEach(id->jdbc.update("UPDATE authoring_media SET published=TRUE WHERE id=?",id));
+        if(jdbc.update("UPDATE authoring_lesson SET title=?,body_json=?,version=version+1,updated_by=?,updated_at=CURRENT_TIMESTAMP WHERE published_lesson_id=?",input.title(),json(input),actor,published)==0) {
+            jdbc.update("INSERT INTO authoring_lesson(id,title,area,english_level,body_json,status,created_by,updated_by,published_lesson_id,created_at,updated_at) VALUES (?,?,?,?,?,'PUBLISHED',?,?,?,CURRENT_TIMESTAMP,CURRENT_TIMESTAMP)",
+                    UUID.randomUUID(),input.title(),input.area().name(),input.level().name(),json(input),actor,actor,published);
+        }
+        return published;
+    }
+    public List<UUID> questionIds(UUID actor,StudyArea area,EnglishLevel level,Status status,String query) {
+        accounts.requireAdmin(actor);var args=new ArrayList<Object>();String where=questionFilter(area,level,status,query,args);
+        return jdbc.query("SELECT id FROM authoring_question"+where+" ORDER BY updated_at DESC,id LIMIT 2000",(rs,n)->rs.getObject(1,UUID.class),args.toArray());
+    }
+    public List<UUID> lessonIds(UUID actor,StudyArea area,EnglishLevel level,String status) {
+        accounts.requireAdmin(actor);var args=new ArrayList<Object>();String where=lessonFilter(area,level,status,args);
+        return jdbc.query("SELECT id FROM authoring_lesson"+where+" ORDER BY updated_at DESC,id LIMIT 2000",(rs,n)->rs.getObject(1,UUID.class),args.toArray());
+    }
+    public SourcePage sources(UUID actor,String kind,String query,int page,int size) {
+        accounts.requireAdmin(actor);var args=new ArrayList<Object>();String where=" WHERE 1=1";
+        if(kind!=null) { where+=" AND s.source_kind=?";args.add(kind); }
+        if(query!=null && !query.isBlank()) { where+=" AND (LOWER(s.title) LIKE ? ESCAPE '!' OR LOWER(s.source_key) LIKE ? ESCAPE '!')";args.add(like(query));args.add(like(query)); }
+        long count=jdbc.queryForObject("SELECT COUNT(*) FROM learning_content_source s"+where,Long.class,args.toArray());args.add(size);args.add((long)page*size);
+        return new SourcePage(jdbc.query("SELECT s.*,l.title AS lesson_title,l.area,l.english_level FROM learning_content_source s JOIN learning_lesson l ON l.id=s.lesson_id"+where+" ORDER BY s.used_at DESC,s.source_kind,s.source_key,s.lesson_id LIMIT ? OFFSET ?",
+                (rs,n)->new UsedSource(rs.getString("source_kind"),rs.getString("source_key"),rs.getString("title"),rs.getString("credit"),rs.getString("source_url"),
+                        rs.getObject("lesson_id",UUID.class),rs.getString("lesson_title"),StudyArea.valueOf(rs.getString("area")),EnglishLevel.valueOf(rs.getString("english_level")),rs.getTimestamp("used_at").toInstant()),args.toArray()),page,size,count);
+    }
+    private String questionFilter(StudyArea area,EnglishLevel level,Status status,String query,List<Object> args) {
+        String where=" WHERE 1=1";
+        if(area!=null) { where+=" AND area=?";args.add(area.name()); }
+        if(level!=null) { where+=" AND english_level=?";args.add(level.name()); }
+        if(status!=null) { where+=" AND status=?";args.add(status.name()); }
+        if(query!=null && !query.isBlank()) { where+=" AND LOWER(title) LIKE ? ESCAPE '!'";args.add(like(query)); }
+        return where;
+    }
+    private String lessonFilter(StudyArea area,EnglishLevel level,String status,List<Object> args) {
+        String where=" WHERE 1=1";
+        if(area!=null) { where+=" AND area=?";args.add(area.name()); }
+        if(level!=null) { where+=" AND english_level=?";args.add(level.name()); }
+        if(status!=null) { where+=" AND status=?";args.add(status); }
+        return where;
+    }
     public Preview preview(UUID actor,PreviewRequest request) {
         accounts.requireAdmin(actor);validator.validate(request.content());return new Preview(request.content().definition(),request.answer()==null?null:grader.grade(request.content().definition(),request.answer()));
     }
@@ -115,9 +172,10 @@ public class AuthoringService {
     private Media mediaInfo(UUID id) {
         return jdbc.query("SELECT a.*,m.duration_ms,m.size_bytes FROM authoring_media a JOIN shadowing_media m ON m.id=a.id WHERE a.id=? AND m.deleted_at IS NULL",(rs,n)->new Media(id,rs.getString("title"),rs.getString("source_credit"),rs.getInt("duration_ms"),rs.getInt("size_bytes")),id).stream().findFirst().orElseThrow(this::missing);
     }
-    public LessonPage lessons(UUID actor,int page,int size) {
-        accounts.requireAdmin(actor);long count=jdbc.queryForObject("SELECT COUNT(*) FROM authoring_lesson",Long.class);
-        return new LessonPage(jdbc.query("SELECT * FROM authoring_lesson ORDER BY updated_at DESC,id LIMIT ? OFFSET ?",this::mapLesson,size,(long)page*size),page,size,count);
+    public LessonPage lessons(UUID actor,StudyArea area,EnglishLevel level,String status,int page,int size) {
+        accounts.requireAdmin(actor);var args=new ArrayList<Object>();String where=lessonFilter(area,level,status,args);
+        long count=jdbc.queryForObject("SELECT COUNT(*) FROM authoring_lesson"+where,Long.class,args.toArray());args.add(size);args.add((long)page*size);
+        return new LessonPage(jdbc.query("SELECT * FROM authoring_lesson"+where+" ORDER BY updated_at DESC,id LIMIT ? OFFSET ?",this::mapLesson,args.toArray()),page,size,count);
     }
     public Lesson lesson(UUID actor,UUID id) { accounts.requireAdmin(actor);return lesson(id,false); }
     @Transactional public Lesson saveLesson(UUID actor,UUID id,SaveLesson request) {

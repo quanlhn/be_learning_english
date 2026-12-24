@@ -21,6 +21,15 @@ public class ShadowingMediaAuthoringService {
         jdbc.update("INSERT INTO shadowing_media(id,content_type,size_bytes,duration_ms,sha256,created_at) VALUES (?,'audio/wav',?,?,?,?)",id,wav.length,duration,ShadowingService.hash(wav),Timestamp.from(Instant.now()));
         storage.write(id,wav);return new Audio(id,duration,wav.length);
     }
+    /** Imported recordings use an ID derived from their bytes, so the same file is stored only once. */
+    public Audio storeOnce(UUID id,byte[] wav) {
+        transaction();var existing=jdbc.query("SELECT duration_ms,size_bytes FROM shadowing_media WHERE id=? AND deleted_at IS NULL",(rs,n)->new Audio(id,rs.getInt(1),rs.getInt(2)),id);
+        if(!existing.isEmpty()) { return existing.get(0); }
+        if(wav.length>10485760) { throw ShadowingProblem.invalid("Model audio exceeds 10 MiB."); }
+        int duration=WavAudio.duration(wav,300,false);
+        jdbc.update("INSERT INTO shadowing_media(id,content_type,size_bytes,duration_ms,sha256,created_at) VALUES (?,'audio/wav',?,?,?,?)",id,wav.length,duration,ShadowingService.hash(wav),Timestamp.from(Instant.now()));
+        storage.write(id,wav);return new Audio(id,duration,wav.length);
+    }
     public byte[] bytes(UUID id) { return storage.read(id); }
     public void publish(UUID version,UUID media,String locale,String text,String credit,String hash,List<Segment> segments) {
         transaction();jdbc.update("INSERT INTO shadowing_exercise_version(question_version_id,media_id,locale,reference_text,content_hash,source_credit,created_at) VALUES (?,?,?,?,?,?,CURRENT_TIMESTAMP)",version,media,locale,text,hash,credit);

@@ -1,5 +1,9 @@
 # Learning catalog and lesson attempts
 
+2026-12-23 LEARNING-MODULE-002: LearningGuideService serves topics, recommendations, theory and sources; LessonNoteService keeps one private note per learner and lesson. Sentence-order grading compares tile text, so identical tiles are interchangeable. [RESULT](../../tasks/LEARNING-MODULE-002/RESULT.md).
+
+2026-12-23 UI-OVERHAUL-001: `GET /api/learning/overview` returns published lesson counts and completed counts per area and level; `GET /api/learning/attempts` lists the caller's own attempts. [RESULT](../../tasks/UI-OVERHAUL-001/RESULT.md).
+
 2026-12-01 ADMIN-AUTHORING-001: Learning-owned AdminContentPublisher appends approved versions and publishes assembled lessons. Newly authored admin questions remain learner_visible=false until lesson publication; QuestionBank respects that lifecycle while legacy/CLI content keeps previous visibility. Choice options are shuffled at publication without changing IDs or keys. [Guide](../../../docs/ADMIN-AUTHORING.md), [module](../admin-authoring/SUMMARY.md).
 
 2026-12-01 SHADOWING-001: reviewed shadowing lessons use SELF_RECORDING with immutable audio/segment versions. `ShadowingContentAuthoringService` owns publication writes; the shadowing module reads public question ownership/version checks. Existing completion/skipping stays unscored. [Guide](../../../docs/SHADOWING.md), [module](../shadowing/SUMMARY.md).
