@@ -1,6 +1,6 @@
 # TELEGRAM-SCHEDULE-003 — 2026-12-24
 
-The owner approved [the schema proposal](../../../docs/TELEGRAM-SCHEMA-PROPOSAL.md) on 2026-12-24. Working tree only: no commit, no deployment, no owner database touched.
+The owner approved [the schema proposal](../../../docs/TELEGRAM-SCHEMA-PROPOSAL.md) on 2026-12-24. Committed, applied to the local database and deployed to the Ubuntu VM later the same day, at the owner's request.
 
 **Done.** V17; 1–10 questions; 1–6 times a day; one reminder per scheduled lesson; quiet hours; check mark on the chosen button; Telegram page on the web; swagger.json exported. Behaviour: [LOGIC](../../modules/telegram/LOGIC.md), [guide](../../../docs/TELEGRAM-SETUP.md).
 
