@@ -1,0 +1,2628 @@
+{
+ "lessons": [
+  {
+   "key": "grammar-double-comparatives",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 101,
+   "title": "The more… the more…",
+   "objective": "Nói hai việc cùng tăng, cùng giảm.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Cấu trúc",
+      "body": "The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     {
+      "title": "Với danh từ",
+      "body": "Danh từ đứng ngay sau more/less/fewer: The more books you read, the more you learn."
+     },
+     {
+      "title": "Càng ngày càng",
+      "body": "So sánh hơn + and + so sánh hơn: colder and colder, more and more expensive."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The older I get, the less I worry.",
+      "vietnamese": "Càng lớn tuổi tôi càng ít lo."
+     },
+     {
+      "english": "The sooner, the better.",
+      "vietnamese": "Càng sớm càng tốt."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "The more you practise, you get better.",
+      "right": "The more you practise, the better you get.",
+      "reason": "Cả hai vế đều cần \"the + so sánh hơn\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The harder you work, ___ your results will be.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The harder you work, ___ your results will be.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "the best"
+        },
+        {
+         "id": "o2",
+         "text": "the better"
+        },
+        {
+         "id": "o3",
+         "text": "better"
+        },
+        {
+         "id": "o4",
+         "text": "the more good"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Vế sau cũng cần \"the + so sánh hơn\". So sánh hơn của \"good\" là \"better\", không phải \"more good\".",
+      "example": "The harder you work, the better your results will be.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ you leave, the less traffic you will meet.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ you leave, the less traffic you will meet.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The earlier"
+        },
+        {
+         "id": "o2",
+         "text": "Earlier"
+        },
+        {
+         "id": "o3",
+         "text": "The earliest"
+        },
+        {
+         "id": "o4",
+         "text": "The more early"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Early\" là tính từ/trạng từ hai âm tiết đuôi -y nên thành \"earlier\", kèm \"the\" ở đầu.",
+      "example": "The earlier you leave, the less traffic you will meet.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It's getting ___ to find a cheap flat here.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It's getting ___ to find a cheap flat here.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "the harder and harder"
+        },
+        {
+         "id": "o2",
+         "text": "harder and harder"
+        },
+        {
+         "id": "o3",
+         "text": "more hard and hard"
+        },
+        {
+         "id": "o4",
+         "text": "hard and hard"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Diễn tả càng ngày càng thì lặp so sánh hơn bằng \"and\". Cấu trúc này không có \"the\".",
+      "example": "It's getting harder and harder to find a cheap flat here.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The more expensive the hotel, ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The more expensive the hotel, ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "the better the service"
+        },
+        {
+         "id": "o2",
+         "text": "the best service"
+        },
+        {
+         "id": "o3",
+         "text": "the service is better"
+        },
+        {
+         "id": "o4",
+         "text": "better the service"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Động từ \"be\" có thể lược ở cả hai vế: the more expensive the hotel (is), the better the service (is).",
+      "example": "The more expensive the hotel, the better the service.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The ___ you drive, the more petrol you use. (fast)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The ___ you drive, the more petrol you use. (fast)"
+      },
+      "rules": {
+       "acceptedText": [
+        "faster"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Vế đầu cần \"the + so sánh hơn\": the faster. Lái nhanh hơn thì tốn xăng hơn.",
+      "example": "The faster you drive, the more petrol you use.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The less he slept, the ___ he felt. (bad)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The less he slept, the ___ he felt. (bad)"
+      },
+      "rules": {
+       "acceptedText": [
+        "worse"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Bad\" bất quy tắc: bad – worse – worst. Dạng đứng sau \"the\" ở cấu trúc này là so sánh hơn.",
+      "example": "The less he slept, the worse he felt.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Since the new road opened, the village has become more and ___ crowded. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Since the new road opened, the village has become more and ___ crowded. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "more"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tính từ dài lặp \"more and more\" + tính từ, không lặp cả tính từ.",
+      "example": "Since the new road opened, the village has become more and more crowded.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The more you practise, the easier it becomes.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "it"
+        },
+        {
+         "id": "t2",
+         "text": "you"
+        },
+        {
+         "id": "t3",
+         "text": "becomes"
+        },
+        {
+         "id": "t4",
+         "text": "The more"
+        },
+        {
+         "id": "t5",
+         "text": "the easier"
+        },
+        {
+         "id": "t6",
+         "text": "practise,"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The more you practise, the easier it becomes."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t2",
+         "t6",
+         "t5",
+         "t1",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Mỗi vế có \"the + so sánh hơn\" đứng đầu, sau đó mới tới chủ ngữ và động từ.",
+      "example": "The more you practise, the easier it becomes.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The fewer mistakes you make, the higher your score will be.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "The fewer"
+        },
+        {
+         "id": "t2",
+         "text": "your score"
+        },
+        {
+         "id": "t3",
+         "text": "the higher"
+        },
+        {
+         "id": "t4",
+         "text": "you make,"
+        },
+        {
+         "id": "t5",
+         "text": "mistakes"
+        },
+        {
+         "id": "t6",
+         "text": "will be"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The fewer mistakes you make, the higher your score will be."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t5",
+         "t4",
+         "t3",
+         "t2",
+         "t6"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Mistakes\" đếm được nên dùng \"fewer\" và đứng ngay sau từ này. Vế sau: the higher + chủ ngữ + will be.",
+      "example": "The fewer mistakes you make, the higher your score will be.",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The longer we waited, we became angrier .",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The longer we waited, we became angrier .",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The longer"
+        },
+        {
+         "id": "e2",
+         "text": "we waited,"
+        },
+        {
+         "id": "e3",
+         "text": "we became angrier"
+        },
+        {
+         "id": "e4",
+         "text": "."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "the angrier we became",
+        "the more angry we became",
+        "the angrier we got"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Vế thứ hai cũng phải mở đầu bằng \"the + so sánh hơn\", rồi mới tới chủ ngữ và động từ.",
+      "example": "The longer we waited, the angrier we became .",
+      "transcript": null,
+      "hint": "Cấu trúc: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:double-comparatives",
+     "knowledgeTitle": "The more… the more…"
+    }
+   ]
+  },
+  {
+   "key": "grammar-rather-better-time",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "conditionals",
+   "topicTitle": "Câu điều kiện và điều ước",
+   "topicPosition": 4,
+   "lessonPosition": 101,
+   "title": "Would rather, had better, it's time",
+   "objective": "Nêu ý thích, lời khuyên và điều đáng lẽ phải làm.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Would rather",
+      "body": "Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     {
+      "title": "Had better",
+      "body": "Had better (not) + nguyên mẫu: lời khuyên mạnh, có ý nếu không thì có hậu quả xấu."
+     },
+     {
+      "title": "It's (high) time",
+      "body": "It's time + chủ ngữ + quá khứ đơn: đáng lẽ phải làm rồi. Hoặc It's time to + động từ."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I'd rather you didn't smoke here.",
+      "vietnamese": "Tôi mong bạn đừng hút thuốc ở đây."
+     },
+     {
+      "english": "It's time we went home.",
+      "vietnamese": "Đến lúc chúng ta phải về rồi."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "You had better to go now.",
+      "right": "You had better go now.",
+      "reason": "Sau \"had better\" là nguyên mẫu không \"to\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I'd rather ___ at home tonight than go out.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I'd rather ___ at home tonight than go out.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "stay"
+        },
+        {
+         "id": "o2",
+         "text": "stayed"
+        },
+        {
+         "id": "o3",
+         "text": "to stay"
+        },
+        {
+         "id": "o4",
+         "text": "staying"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cùng chủ ngữ thì \"would rather\" + nguyên mẫu không \"to\". \"Than go out\" cũng ở nguyên mẫu.",
+      "example": "I'd rather stay at home tonight than go out.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I'd rather you ___ anyone about this.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I'd rather you ___ anyone about this.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "don't tell"
+        },
+        {
+         "id": "o2",
+         "text": "haven't told"
+        },
+        {
+         "id": "o3",
+         "text": "won't tell"
+        },
+        {
+         "id": "o4",
+         "text": "didn't tell"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Muốn người khác làm hay không làm gì thì dùng quá khứ đơn, dù nghĩa là hiện tại hoặc tương lai.",
+      "example": "I'd rather you didn't tell anyone about this.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It's high time you ___ looking for a job. You're thirty!",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It's high time you ___ looking for a job. You're thirty!",
+       "options": [
+        {
+         "id": "o1",
+         "text": "will start"
+        },
+        {
+         "id": "o2",
+         "text": "started"
+        },
+        {
+         "id": "o3",
+         "text": "start"
+        },
+        {
+         "id": "o4",
+         "text": "are starting"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"It's high time\" + chủ ngữ + quá khứ đơn, hàm ý lẽ ra phải làm từ lâu.",
+      "example": "It's high time you started looking for a job. You're thirty!",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "We'd better ___ too much noise. The baby is asleep.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "We'd better ___ too much noise. The baby is asleep.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "not make"
+        },
+        {
+         "id": "o2",
+         "text": "didn't make"
+        },
+        {
+         "id": "o3",
+         "text": "don't make"
+        },
+        {
+         "id": "o4",
+         "text": "not to make"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Phủ định của \"had better\" là \"had better not\" + nguyên mẫu, không dùng \"don't\".",
+      "example": "We'd better not make too much noise. The baby is asleep.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "You look ill. You ___ better see a doctor. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "You look ill. You ___ better see a doctor. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "had",
+        "'d"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Lời khuyên mạnh dùng \"had better\". Dạng này không đổi theo chủ ngữ và không chỉ quá khứ.",
+      "example": "You look ill. You had better see a doctor.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "It's time ___ the cake out of the oven, or it will burn. (take)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "It's time ___ the cake out of the oven, or it will burn. (take)"
+      },
+      "rules": {
+       "acceptedText": [
+        "to take",
+        "we took",
+        "you took",
+        "I took"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Không có chủ ngữ sau \"time\" thì dùng to + động từ. Nếu thêm chủ ngữ thì dùng quá khứ, cũng đúng: It's time we took it out.",
+      "example": "It's time to take the cake out of the oven, or it will burn.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Would you rather I ___ you a lift home, or do you want to walk? (give)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Would you rather I ___ you a lift home, or do you want to walk? (give)"
+      },
+      "rules": {
+       "acceptedText": [
+        "gave"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Would rather\" + chủ ngữ khác + quá khứ đơn. \"I\" khác với \"you\" nên động từ là \"gave\".",
+      "example": "Would you rather I gave you a lift home, or do you want to walk?",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "I'd rather drink tea than coffee.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "tea"
+        },
+        {
+         "id": "t2",
+         "text": "rather"
+        },
+        {
+         "id": "t3",
+         "text": "I'd"
+        },
+        {
+         "id": "t4",
+         "text": "than coffee"
+        },
+        {
+         "id": "t5",
+         "text": "drink"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "I'd rather drink tea than coffee."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t2",
+         "t5",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cấu trúc: would rather + nguyên mẫu + than. \"I'd\" ở đây là \"I would\".",
+      "example": "I'd rather drink tea than coffee.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "You'd better not be late again.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "late again"
+        },
+        {
+         "id": "t2",
+         "text": "be"
+        },
+        {
+         "id": "t3",
+         "text": "not"
+        },
+        {
+         "id": "t4",
+         "text": "better"
+        },
+        {
+         "id": "t5",
+         "text": "You'd"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "You'd better not be late again."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t5",
+         "t4",
+         "t3",
+         "t2",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Had better not\" + nguyên mẫu. \"Not\" đứng sau \"better\", không đứng sau \"had\".",
+      "example": "You'd better not be late again.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "It's about time they repair this road.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "It's about time they repair this road.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "It's about time"
+        },
+        {
+         "id": "e2",
+         "text": "they repair"
+        },
+        {
+         "id": "e3",
+         "text": "this road."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "they repaired",
+        "they were repairing",
+        "to repair"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"It's about time\" + chủ ngữ + quá khứ đơn, dù nói về việc nên làm ngay bây giờ.",
+      "example": "It's about time they repaired this road.",
+      "transcript": null,
+      "hint": "Would rather: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:rather-better-time",
+     "knowledgeTitle": "Would rather, had better, it's time"
+    }
+   ]
+  },
+  {
+   "key": "grammar-verb-meaning-change",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 101,
+   "title": "Stop, remember, try, regret: V-ing hay to?",
+   "objective": "Chọn dạng động từ theo nghĩa.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Stop và remember, forget",
+      "body": "Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     {
+      "title": "Try",
+      "body": "Try to do: cố gắng làm; try doing: thử một cách xem có hiệu quả không."
+     },
+     {
+      "title": "Regret và mean",
+      "body": "Regret doing: hối tiếc việc đã làm; regret to say: lấy làm tiếc phải báo. Mean to do: có ý định; mean doing: đồng nghĩa với việc phải."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I remember locking the door.",
+      "vietnamese": "Tôi nhớ là mình đã khóa cửa."
+     },
+     {
+      "english": "Remember to lock the door.",
+      "vietnamese": "Nhớ khóa cửa nhé."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I forgot posting the letter, so it's still in my bag.",
+      "right": "I forgot to post the letter, so it's still in my bag.",
+      "reason": "Việc cần làm mà quên thì dùng \"to\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "We were lost, so we stopped ___ at the map.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "We were lost, so we stopped ___ at the map.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "look"
+        },
+        {
+         "id": "o2",
+         "text": "looked"
+        },
+        {
+         "id": "o3",
+         "text": "to look"
+        },
+        {
+         "id": "o4",
+         "text": "looking"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Họ dừng lại để xem bản đồ vì lạc đường: stop to do. \"Stopped looking\" nghĩa là không xem nữa.",
+      "example": "We were lost, so we stopped to look at the map.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Please remember ___ the lights when you leave.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Please remember ___ the lights when you leave.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "turning off"
+        },
+        {
+         "id": "o2",
+         "text": "turned off"
+        },
+        {
+         "id": "o3",
+         "text": "turn off"
+        },
+        {
+         "id": "o4",
+         "text": "to turn off"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Việc cần làm trong tương lai: remember to do. \"Remember turning off\" là nhớ rằng đã tắt.",
+      "example": "Please remember to turn off the lights when you leave.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"I can't sleep.\" \"Have you tried ___ warm milk?\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"I can't sleep.\" \"Have you tried ___ warm milk?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "drink"
+        },
+        {
+         "id": "o2",
+         "text": "to drink"
+        },
+        {
+         "id": "o3",
+         "text": "drank"
+        },
+        {
+         "id": "o4",
+         "text": "drinking"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Gợi ý thử một cách: try doing. \"Try to drink\" là cố uống, như thể uống sữa rất khó.",
+      "example": "\"I can't sleep.\" \"Have you tried drinking warm milk?\"",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I'll never forget ___ the sea for the first time. I was six.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I'll never forget ___ the sea for the first time. I was six.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "see"
+        },
+        {
+         "id": "o2",
+         "text": "to see"
+        },
+        {
+         "id": "o3",
+         "text": "seeing"
+        },
+        {
+         "id": "o4",
+         "text": "saw"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Kỷ niệm đã xảy ra nên dùng V-ing. \"Forget to see\" là quên không đi xem.",
+      "example": "I'll never forget seeing the sea for the first time. I was six.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I really regret ___ so much on that phone. It broke in a week. (spend)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I really regret ___ so much on that phone. It broke in a week. (spend)"
+      },
+      "rules": {
+       "acceptedText": [
+        "spending",
+        "having spent"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hối tiếc việc đã làm: regret + V-ing. \"Having spent\" cũng đúng và nhấn mạnh việc đã xong.",
+      "example": "I really regret spending so much on that phone. It broke in a week.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I'm sorry, I didn't mean ___ your feelings. (hurt)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I'm sorry, I didn't mean ___ your feelings. (hurt)"
+      },
+      "rules": {
+       "acceptedText": [
+        "to hurt"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Mean to do\" là có ý định làm gì. Câu xin lỗi vì không cố ý.",
+      "example": "I'm sorry, I didn't mean to hurt your feelings.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Working abroad means ___ away from your family. (live)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Working abroad means ___ away from your family. (live)"
+      },
+      "rules": {
+       "acceptedText": [
+        "living"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Mean doing\" là kéo theo, đồng nghĩa với việc phải sống xa nhà. Chủ ngữ là một việc, không phải người có ý định.",
+      "example": "Working abroad means living away from your family.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "I forgot to bring my umbrella to work.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "forgot"
+        },
+        {
+         "id": "t2",
+         "text": "I"
+        },
+        {
+         "id": "t3",
+         "text": "my umbrella"
+        },
+        {
+         "id": "t4",
+         "text": "to work"
+        },
+        {
+         "id": "t5",
+         "text": "to bring"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "I forgot to bring my umbrella to work."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t1",
+         "t5",
+         "t3",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Quên việc cần làm nên dùng \"to bring\". \"To work\" chỉ nơi đến, đứng sau tân ngữ \"my umbrella\".",
+      "example": "I forgot to bring my umbrella to work.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "He tried to open the window, but it was stuck.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "He"
+        },
+        {
+         "id": "t2",
+         "text": "the window,"
+        },
+        {
+         "id": "t3",
+         "text": "but it was stuck"
+        },
+        {
+         "id": "t4",
+         "text": "tried"
+        },
+        {
+         "id": "t5",
+         "text": "to open"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "He tried to open the window, but it was stuck."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t4",
+         "t5",
+         "t2",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cố mở nhưng không được: try to do. Vế \"but it was stuck\" giải thích vì sao phải cố.",
+      "example": "He tried to open the window, but it was stuck.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "My uncle stopped to smoke five years ago, and he feels much healthier.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "My uncle stopped to smoke five years ago, and he feels much healthier.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "My uncle"
+        },
+        {
+         "id": "e2",
+         "text": "stopped"
+        },
+        {
+         "id": "e3",
+         "text": "to smoke"
+        },
+        {
+         "id": "e4",
+         "text": "five years ago,"
+        },
+        {
+         "id": "e5",
+         "text": "and he feels much healthier."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "smoking"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bỏ hẳn thuốc là \"stopped smoking\". \"Stopped to smoke\" nghĩa là dừng lại để hút.",
+      "example": "My uncle stopped smoking five years ago, and he feels much healthier.",
+      "transcript": null,
+      "hint": "Stop và remember, forget: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:verb-meaning-change",
+     "knowledgeTitle": "Stop, remember, try, regret: V-ing hay to?"
+    }
+   ]
+  },
+  {
+   "key": "grammar-wh-ever-words",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 101,
+   "title": "Whoever, whatever, wherever, however",
+   "objective": "Nói \"bất cứ ai\", \"dù gì đi nữa\".",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Nghĩa",
+      "body": "Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     {
+      "title": "However + tính từ/trạng từ",
+      "body": "However hard I try: dù tôi cố đến đâu. Tính từ đứng ngay sau \"however\"."
+     },
+     {
+      "title": "Whichever và whatever",
+      "body": "Whichever khi chọn trong số ít thứ đã biết; whatever khi không giới hạn."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Whoever gets home first cooks dinner.",
+      "vietnamese": "Ai về trước thì nấu cơm."
+     },
+     {
+      "english": "Whatever you decide, I'll support you.",
+      "vietnamese": "Dù bạn quyết định thế nào tôi cũng ủng hộ."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "However you are tired, you must finish.",
+      "right": "However tired you are, you must finish.",
+      "reason": "Tính từ đứng ngay sau \"however\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ broke this window will have to pay for it.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ broke this window will have to pay for it.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "However"
+        },
+        {
+         "id": "o2",
+         "text": "Whichever"
+        },
+        {
+         "id": "o3",
+         "text": "Whoever"
+        },
+        {
+         "id": "o4",
+         "text": "Whatever"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người làm vỡ kính, chưa biết là ai, nên dùng \"whoever\". Nó vừa làm chủ ngữ của \"broke\" vừa mở đầu chủ ngữ của \"will have to\".",
+      "example": "Whoever broke this window will have to pay for it.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ hard I push, the door won't open.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ hard I push, the door won't open.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Whenever"
+        },
+        {
+         "id": "o2",
+         "text": "However"
+        },
+        {
+         "id": "o3",
+         "text": "Whatever"
+        },
+        {
+         "id": "o4",
+         "text": "Wherever"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau chỗ trống là trạng từ \"hard\" nên chỉ \"however\" dùng được: dù đẩy mạnh đến đâu.",
+      "example": "However hard I push, the door won't open.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "You can sit ___ you like. All the seats are free.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "You can sit ___ you like. All the seats are free.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "whoever"
+        },
+        {
+         "id": "o2",
+         "text": "wherever"
+        },
+        {
+         "id": "o3",
+         "text": "whichever"
+        },
+        {
+         "id": "o4",
+         "text": "whatever"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nói về chỗ ngồi nên dùng \"wherever\". \"Whatever\" là bất cứ thứ gì, không đứng sau \"sit\".",
+      "example": "You can sit wherever you like. All the seats are free.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "We have a red one and a blue one. Take ___ you prefer.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "We have a red one and a blue one. Take ___ you prefer.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "whenever"
+        },
+        {
+         "id": "o2",
+         "text": "however"
+        },
+        {
+         "id": "o3",
+         "text": "whichever"
+        },
+        {
+         "id": "o4",
+         "text": "whoever"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chọn một trong hai thứ đã biết nên dùng \"whichever\". \"Whoever\" chỉ người.",
+      "example": "We have a red one and a blue one. Take whichever you prefer.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "You can call me ___ you need help, day or night. (one word: bất cứ khi nào)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "You can call me ___ you need help, day or night. (one word: bất cứ khi nào)"
+      },
+      "rules": {
+       "acceptedText": [
+        "whenever",
+        "anytime"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Day or night\" cho biết là bất cứ lúc nào: whenever. \"Anytime\" cũng dùng được trong văn nói.",
+      "example": "You can call me whenever you need help, day or night.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "___ happens, don't open that door. (one word: dù chuyện gì)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "___ happens, don't open that door. (one word: dù chuyện gì)"
+      },
+      "rules": {
+       "acceptedText": [
+        "whatever"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Whatever happens\" là dù chuyện gì xảy ra. \"Whatever\" làm chủ ngữ của \"happens\".",
+      "example": "Whatever happens, don't open that door.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "___ careful you are, accidents can happen. (one word: dù… đến đâu)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "___ careful you are, accidents can happen. (one word: dù… đến đâu)"
+      },
+      "rules": {
+       "acceptedText": [
+        "however"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trước tính từ \"careful\" chỉ dùng được \"however\". Đây là cách nói trang trọng hơn \"no matter how\".",
+      "example": "However careful you are, accidents can happen.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Give this ticket to whoever wants it.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "Give this ticket"
+        },
+        {
+         "id": "t2",
+         "text": "it"
+        },
+        {
+         "id": "t3",
+         "text": "to"
+        },
+        {
+         "id": "t4",
+         "text": "wants"
+        },
+        {
+         "id": "t5",
+         "text": "whoever"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Give this ticket to whoever wants it."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t5",
+         "t4",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Whoever wants it\" là cả một mệnh đề làm tân ngữ của \"to\". Động từ chia số ít: wants.",
+      "example": "Give this ticket to whoever wants it.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "However late it is, you can call me.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "call me"
+        },
+        {
+         "id": "t2",
+         "text": "you can"
+        },
+        {
+         "id": "t3",
+         "text": "it is,"
+        },
+        {
+         "id": "t4",
+         "text": "However"
+        },
+        {
+         "id": "t5",
+         "text": "late"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "However late it is, you can call me."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t5",
+         "t3",
+         "t2",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tính từ \"late\" đứng ngay sau \"however\", rồi mới tới chủ ngữ và động từ: dù muộn đến đâu.",
+      "example": "However late it is, you can call me.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "Wherever does she go , she makes new friends.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "Wherever does she go , she makes new friends.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "Wherever"
+        },
+        {
+         "id": "e2",
+         "text": "does she go"
+        },
+        {
+         "id": "e3",
+         "text": ","
+        },
+        {
+         "id": "e4",
+         "text": "she makes"
+        },
+        {
+         "id": "e5",
+         "text": "new friends."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "she goes"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau từ có \"-ever\" là trật tự câu kể, không đảo trợ động từ.",
+      "example": "Wherever she goes , she makes new friends.",
+      "transcript": null,
+      "hint": "Nghĩa: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:wh-ever-words",
+     "knowledgeTitle": "Whoever, whatever, wherever, however"
+    }
+   ]
+  },
+  {
+   "key": "grammar-subject-verb-agreement",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 102,
+   "title": "Chủ ngữ và động từ hòa hợp",
+   "objective": "Chia động từ đúng khi chủ ngữ dài hoặc khó.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Tìm danh từ chính",
+      "body": "Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     {
+      "title": "Luôn số ít",
+      "body": "Everyone, each, nobody, every + danh từ; V-ing làm chủ ngữ; số tiền, quãng đường, thời gian coi là một khối."
+     },
+     {
+      "title": "Either… or, neither… nor",
+      "body": "Động từ chia theo danh từ đứng gần nhất."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Everyone in my class has a phone.",
+      "vietnamese": "Ai trong lớp tôi cũng có điện thoại."
+     },
+     {
+      "english": "Ten dollars is enough.",
+      "vietnamese": "Mười đô là đủ."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "The list of names are on the desk.",
+      "right": "The list of names is on the desk.",
+      "reason": "Chủ ngữ chính là \"list\", số ít."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The quality of these photos ___ very poor.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The quality of these photos ___ very poor.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "were"
+        },
+        {
+         "id": "o2",
+         "text": "have been"
+        },
+        {
+         "id": "o3",
+         "text": "are"
+        },
+        {
+         "id": "o4",
+         "text": "is"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Danh từ chính là \"quality\", số ít. \"Photos\" chỉ là phần bổ sung sau \"of\" nên không quyết định động từ.",
+      "example": "The quality of these photos is very poor.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Neither the teacher nor the students ___ happy with the plan.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Neither the teacher nor the students ___ happy with the plan.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "were"
+        },
+        {
+         "id": "o2",
+         "text": "has been"
+        },
+        {
+         "id": "o3",
+         "text": "was"
+        },
+        {
+         "id": "o4",
+         "text": "is"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Với \"neither… nor\", động từ theo danh từ gần nhất: \"the students\", số nhiều.",
+      "example": "Neither the teacher nor the students were happy with the plan.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Each of the rooms ___ its own bathroom.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Each of the rooms ___ its own bathroom.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "are having"
+        },
+        {
+         "id": "o2",
+         "text": "having"
+        },
+        {
+         "id": "o3",
+         "text": "has"
+        },
+        {
+         "id": "o4",
+         "text": "have"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Each of\" + danh từ số nhiều vẫn đi với động từ số ít. \"Its\" cũng cho thấy chủ ngữ là số ít.",
+      "example": "Each of the rooms has its own bathroom.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "A number of people ___ about the noise already.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "A number of people ___ about the noise already.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "have complained"
+        },
+        {
+         "id": "o2",
+         "text": "complains"
+        },
+        {
+         "id": "o3",
+         "text": "is complaining"
+        },
+        {
+         "id": "o4",
+         "text": "has complained"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"A number of\" nghĩa là nhiều nên động từ số nhiều. Khác với \"the number of\" đi với số ít.",
+      "example": "A number of people have complained about the noise already.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The number of tourists ___ risen sharply since May. (one word: hiện tại)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The number of tourists ___ risen sharply since May. (one word: hiện tại)"
+      },
+      "rules": {
+       "acceptedText": [
+        "has"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The number of\" (số lượng) là số ít nên dùng \"has risen\".",
+      "example": "The number of tourists has risen sharply since May.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Learning two languages at once ___ not easy. (be: hiện tại)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Learning two languages at once ___ not easy. (be: hiện tại)"
+      },
+      "rules": {
+       "acceptedText": [
+        "is"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chủ ngữ là V-ing \"learning\" nên động từ số ít, dù gần đó có \"languages\".",
+      "example": "Learning two languages at once is not easy.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Five kilometres ___ a long way to walk in this heat. (be: hiện tại)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Five kilometres ___ a long way to walk in this heat. (be: hiện tại)"
+      },
+      "rules": {
+       "acceptedText": [
+        "is"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Quãng đường tính là một khối nên dùng số ít: Five kilometres is a long way.",
+      "example": "Five kilometres is a long way to walk in this heat.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Everybody in the two teams was exhausted.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "the two teams"
+        },
+        {
+         "id": "t2",
+         "text": "was"
+        },
+        {
+         "id": "t3",
+         "text": "exhausted"
+        },
+        {
+         "id": "t4",
+         "text": "Everybody"
+        },
+        {
+         "id": "t5",
+         "text": "in"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Everybody in the two teams was exhausted."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t5",
+         "t1",
+         "t2",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chủ ngữ là \"everybody\", số ít, nên dùng \"was\" dù \"teams\" đứng ngay trước động từ.",
+      "example": "Everybody in the two teams was exhausted.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "One of my teeth is loose.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "of"
+        },
+        {
+         "id": "t2",
+         "text": "loose"
+        },
+        {
+         "id": "t3",
+         "text": "my teeth"
+        },
+        {
+         "id": "t4",
+         "text": "is"
+        },
+        {
+         "id": "t5",
+         "text": "One"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "One of my teeth is loose."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t5",
+         "t1",
+         "t3",
+         "t4",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chủ ngữ chính là \"one\", số ít, nên dùng \"is\" dù \"teeth\" ở số nhiều đứng ngay trước động từ.",
+      "example": "One of my teeth is loose.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The news about the two accidents were shocking.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The news about the two accidents were shocking.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The news"
+        },
+        {
+         "id": "e2",
+         "text": "about"
+        },
+        {
+         "id": "e3",
+         "text": "the two accidents"
+        },
+        {
+         "id": "e4",
+         "text": "were"
+        },
+        {
+         "id": "e5",
+         "text": "shocking."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "was",
+        "is"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e4",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"News\" có -s nhưng không đếm được, luôn đi với động từ số ít: \"was\" hoặc \"is\" đều đúng.",
+      "example": "The news about the two accidents was shocking.",
+      "transcript": null,
+      "hint": "Tìm danh từ chính: Bỏ qua phần sau of, with, as well as: The box of apples is heavy."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:subject-verb-agreement",
+     "knowledgeTitle": "Chủ ngữ và động từ hòa hợp"
+    }
+   ]
+  }
+ ]
+}

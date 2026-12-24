@@ -1,0 +1,296 @@
+# food-cooking | B1 | food | Nấu ăn ở nhà | Hiểu và dùng tám từ hay gặp trong công thức nấu ăn.
+W ingredient | ɪnˈɡriːdiənt | nguyên liệu (n)
+W recipe | ˈresəpi | công thức nấu ăn (n)
+W boil | bɔɪl | luộc, đun sôi (v)
+W stir | stɜːr | khuấy, đảo (v)
+W slice | slaɪs | lát mỏng; thái lát (n, v)
+W raw | rɔː | sống, chưa nấu chín (adj)
+W sour | ˈsaʊər | chua (adj)
+W flavour | ˈfleɪvər | hương vị (n)
+R Recipe đọc ba âm tiết :: /ˈresəpi/, không đọc "ri-xai". Nói "follow a recipe" là làm theo công thức.
+R Slice dùng được hai cách :: Danh từ: a slice of bread. Động từ: slice the bread.
+V Follow the recipe and you can't go wrong. = Cứ làm theo công thức là không thể hỏng được.
+V This soup has a strong lemon flavour. = Món súp này có vị chanh rất rõ.
+X I need a receipt to make this cake. > I need a recipe to make this cake. :: "Receipt" là hóa đơn. Công thức nấu ăn là "recipe".
+M raw | Some people eat raw fish, but my mother always cooks it. | sống, chưa nấu chín | tươi, mới đánh bắt | mặn, nhiều muối | đông lạnh, để lâu | Vế sau nói "but my mother always cooks it", nên "raw" là chưa nấu. Cá tươi là "fresh fish"; cá tươi vẫn có thể đã nấu chín.
+M sour | The milk smelled sour, so I threw it away. | chua | ngọt | thơm | cay | Sữa bị đổ đi vì đã hỏng, mà sữa hỏng thì có mùi chua. Nếu sữa thơm hoặc ngọt thì không có lý do để bỏ.
+M stir | Stir the sauce slowly so that it doesn't stick to the pan. | khuấy, đảo đều | đổ hết ra | nếm thử | đậy nắp lại | Muốn nước sốt không dính chảo thì phải khuấy. Đậy nắp hay nếm thử đều không giúp chống dính.
+C ingredient | Flour is the main ___ in bread. | ingredient | recipe | flavour | dessert | Bột mì là thứ dùng để làm ra bánh mì, tức là nguyên liệu. "Recipe" là bản hướng dẫn cách làm, không phải thứ cho vào bánh.
+C flavour | This ice cream comes in three ___: vanilla, chocolate and mango. | flavours | ingredients | slices | recipes | Vani, sô-cô-la và xoài là ba vị kem để chọn. "Ingredients" là những thứ trộn chung trong một món, không phải các loại để chọn.
+C slice | Would you like another ___ of cake? | slice | recipe | flavour | ingredient | Bánh ngọt được cắt thành từng lát: a slice of cake. "A flavour of cake" là một loại vị bánh, không phải phần bánh mời thêm.
+A recipe | Tờ hướng dẫn cách nấu một món ăn | "Recipe" là công thức nấu ăn. Chú ý viết khác "receipt" (hóa đơn), hai từ này rất hay bị nhầm.
+A ingredient | Những thứ như trứng, bột, đường dùng để làm bánh | "Ingredient" là nguyên liệu. Từ này đếm được nên khi có nhiều thứ thì nói "ingredients".
+G boil | ___ the eggs for ten minutes and then put them in cold water. (b…: luộc) | boil | Luộc trứng là "boil the eggs". Câu hướng dẫn bắt đầu bằng động từ nguyên mẫu nên không thêm -s hay -ing.
+G raw | Wash your hands after you touch ___ meat. (r…: chưa nấu) | raw | Thịt chưa nấu là "raw meat". "Fresh meat" là thịt tươi, nhưng gợi ý ở đây yêu cầu từ bắt đầu bằng r.
+G stir | Add the sugar and ___ until it disappears. (s…: khuấy) | stir | Phải khuấy thì đường mới tan. Sau "and" là một lời hướng dẫn nữa nên động từ cũng ở nguyên mẫu như "add".
+G slice | She cut the lemon into thin ___. (s…: lát) | slices | Một quả chanh cắt ra được nhiều lát nên dùng số nhiều "slices". "Cut into" là cắt thành.
+
+# home-renting | B1 | home-city | Thuê nhà và sửa nhà | Nói được chuyện thuê nhà, tiền nhà và đồ hỏng.
+W rent | rent | tiền thuê nhà; thuê (n, v)
+W landlord | ˈlændlɔːrd | chủ nhà cho thuê (n)
+W neighbour | ˈneɪbər | hàng xóm (n)
+W furniture | ˈfɜːrnɪtʃər | đồ nội thất (n, không đếm được)
+W repair | rɪˈper | sửa chữa (v, n)
+W ceiling | ˈsiːlɪŋ | trần nhà (n)
+W comfortable | ˈkʌmftərbəl | thoải mái, dễ chịu (adj)
+W upstairs | ˌʌpˈsterz | ở tầng trên, lên tầng trên (adv)
+R Rent, hire và borrow :: Rent là trả tiền để ở hoặc dùng trong thời gian dài; hire (Anh) là thuê trong thời gian ngắn, như thuê xe đạp một ngày; borrow là mượn, không mất tiền.
+R Upstairs không đi với to hoặc in :: go upstairs, live upstairs.
+V The landlord came to check the lights. = Chủ nhà đến kiểm tra mấy cái đèn.
+V We need some new furniture for the living room. = Chúng tôi cần ít đồ nội thất mới cho phòng khách.
+X I bought two furnitures. > I bought two pieces of furniture. :: "Furniture" không đếm được, không có -s.
+M landlord | Our landlord lives in another city, so we send him the money every month. | chủ nhà cho thuê | người giúp việc | bạn cùng phòng | người môi giới nhà đất | Người thuê gửi tiền hằng tháng cho người này, nên đây là chủ nhà. Bạn cùng phòng thì ở cùng nhà, không ở thành phố khác.
+M ceiling | He is so tall that his head almost touches the ceiling. | trần nhà | sàn nhà | cửa sổ | cầu thang | Người rất cao thì đầu gần chạm tới phần trên cùng của căn phòng, tức là trần nhà. Sàn nhà là "floor".
+M comfortable | The sofa is old, but it is so comfortable that I often fall asleep on it. | êm và dễ chịu | rẻ nhưng rất bền | bẩn và cũ | nhỏ và chật | Hay ngủ quên trên ghế vì ngồi rất dễ chịu. "But" cho thấy từ này mang ý tốt, trái với "old".
+C rent | They can't afford the ___ in the city centre, so they are moving out. | rent | furniture | ceiling | neighbour | Khoản không trả nổi khiến họ phải chuyển đi là tiền thuê nhà. "Can't afford the furniture" thì chỉ cần không mua, không phải dọn đi.
+C upstairs | My bedroom is ___, so I climb twenty steps every night. | upstairs | downstairs | abroad | outside | Phải leo hai mươi bậc mới tới nên phòng ngủ ở tầng trên: "upstairs". "Downstairs" là tầng dưới, đi tới đó thì xuống chứ không leo lên.
+C repair | The shower is broken. Can you ask someone to ___ it? | repair | rent | paint | borrow | Vòi sen hỏng thì cần người sửa. "Paint" là sơn, không làm vòi sen chạy lại được.
+A neighbour | Người sống ở nhà bên cạnh | "Neighbour" là hàng xóm. Đây là cách viết Anh; cách viết Mỹ bỏ chữ u: "neighbor".
+A furniture | Bàn, ghế, tủ, giường nói chung | "Furniture" là đồ nội thất nói chung, không đếm được. Muốn đếm thì nói "a piece of furniture".
+G rent | We pay the ___ on the first day of every month. (r…: tiền nhà) | rent | Khoản trả hằng tháng cho chủ nhà là "rent". Cụm thường gặp: pay the rent.
+G furniture | The flat has no ___, so we have to buy a bed and a table. (f…: đồ nội thất) | furniture | Giường và bàn đều là "furniture". Từ này không đếm được nên không viết "furnitures".
+G neighbour | Our ___ upstairs plays loud music every night. (n…: người hàng xóm) | neighbour / neighbor | Người sống ở tầng trên là hàng xóm. "Plays" có -s nên chủ ngữ là số ít, không phải "neighbours".
+G ceiling | He stood on a chair to change the light on the ___. (c…: trần nhà) | ceiling | Phải đứng lên ghế mới với tới thì đèn ở trên trần nhà. Chú ý viết "ei" sau chữ c.
+
+# health-doctor | B1 | health | Đi khám bệnh | Mô tả triệu chứng và hiểu lời dặn của bác sĩ.
+W appointment | əˈpɔɪntmənt | lịch hẹn (với bác sĩ, luật sư…) (n)
+W prescription | prɪˈskrɪpʃn | đơn thuốc (n)
+W fever | ˈfiːvər | cơn sốt (n)
+W cough | kɔːf | ho; cơn ho (v, n)
+W recover | rɪˈkʌvər | hồi phục, khỏi bệnh (v)
+W patient | ˈpeɪʃnt | bệnh nhân (n)
+W painful | ˈpeɪnfl | đau, gây đau (adj)
+W medicine | ˈmedɪsn | thuốc (n)
+R Take medicine :: Uống thuốc là "take medicine", không nói "drink medicine".
+R Appointment và date :: Hẹn khám bệnh, hẹn công việc là "appointment"; "date" là hẹn hò.
+V I'd like to make an appointment with Dr Lan. = Tôi muốn đặt lịch khám với bác sĩ Lan.
+V It took her a week to recover from the flu. = Cô ấy mất một tuần mới khỏi cúm.
+X I drank medicine this morning. > I took some medicine this morning. :: Tiếng Anh dùng "take" với thuốc.
+M prescription | The doctor wrote a prescription, and I took it to the pharmacy. | đơn thuốc | hóa đơn | giấy nghỉ ốm | thẻ bảo hiểm | Bác sĩ viết ra và đem tới hiệu thuốc thì là đơn thuốc. Giấy nghỉ ốm thì nộp cho công ty hoặc trường học.
+M recover | He was very ill last month, but he has recovered and is back at work. | hồi phục | nghỉ hưu | nhập viện | đổi việc | "Back at work" cho biết ông ấy đã khỏe lại. Nếu còn nằm viện thì không thể đi làm.
+M painful | My back is so painful that I can't sit for long. | đau | cứng | mỏi mắt | ngứa | "Painful" từ gốc "pain" (cơn đau), nên lưng đau tới mức không ngồi lâu được. "Ngứa" là "itchy".
+C appointment | I have an ___ with the dentist at three o'clock. | appointment | accident | interview | invitation | Lịch hẹn khám răng là "appointment". "Interview" là buổi phỏng vấn, dùng khi xin việc chứ không dùng với nha sĩ.
+C fever | Her skin is hot and her temperature is 39 degrees. She has a ___. | fever | cough | toothache | broken leg | Nhiệt độ 39 là sốt: "have a fever". "Cough" là ho, không liên quan trực tiếp tới nhiệt độ.
+C patient | The nurse looks after ten ___ on this floor of the hospital. | patients | doctors | medicines | visitors | Y tá chăm sóc bệnh nhân. "Look after" là chăm sóc người, nên không đi với "medicines".
+A medicine | Thứ bạn uống khi bị bệnh để khỏi | "Medicine" là thuốc. Động từ đi kèm là "take": take medicine three times a day.
+A cough | Tiếng phát ra từ cổ họng khi bạn bị cảm | "Cough" đọc là /kɔːf/, chữ "gh" đọc thành /f/ giống trong "laugh" và "enough".
+G medicine | Take this ___ twice a day after meals. (m…: thuốc) | medicine / medication | Lời dặn "take… twice a day" đi với thuốc. "Medication" cùng nghĩa, trang trọng hơn nên cũng được chấp nhận.
+G recover | It takes about two weeks to ___ from this illness. (r…: khỏi bệnh) | recover | Sau "to" là động từ nguyên mẫu. "Recover" luôn đi với "from" khi nói tên bệnh.
+G appointment | You need to make an ___ before you see the doctor. (a…: lịch hẹn) | appointment | "Make an appointment" là đặt lịch hẹn. Mạo từ "an" cũng báo từ sau bắt đầu bằng nguyên âm.
+G fever | He stayed in bed because he had a high ___. (f…: sốt) | fever | Sốt cao là "a high fever". Người Anh cũng nói "a high temperature" nhưng gợi ý cần từ bắt đầu bằng f.
+
+# leisure-sport | B1 | leisure | Thi đấu thể thao | Kể lại một trận đấu bằng từ đúng.
+W match | mætʃ | trận đấu (n)
+W compete | kəmˈpiːt | thi đấu, cạnh tranh (v)
+W score | skɔːr | ghi bàn; tỉ số (v, n)
+W beat | biːt | đánh bại (v; beat – beat – beaten)
+W referee | ˌrefəˈriː | trọng tài (n)
+W draw | drɔː | trận hòa; hòa (n, v)
+W train | treɪn | tập luyện (v)
+W champion | ˈtʃæmpiən | nhà vô địch (n)
+R Win hay beat :: Win + trận đấu, giải thưởng: win the match. Beat + đối thủ: beat the other team.
+R Train ngoài nghĩa tàu hỏa :: Khi là động từ, "train" nghĩa là tập luyện: train for a race.
+V Our team beat theirs by two goals. = Đội tôi thắng đội họ hai bàn.
+V The match ended in a draw. = Trận đấu kết thúc với tỉ số hòa.
+X We won the other team. > We beat the other team. :: Sau "win" là trận đấu; sau "beat" mới là đối thủ.
+M draw | The game ended in a draw: two goals each. | tỉ số hòa | bức vẽ | hiệp phụ | trận thua | Mỗi đội hai bàn thì là hòa. "Draw" cũng có nghĩa là vẽ, nhưng "ended in a draw" nói về kết quả trận đấu.
+M train | The runners train for three hours every morning before breakfast. | tập luyện | đi tàu hỏa | ngủ nướng | thi chung kết | Vận động viên làm việc này ba tiếng mỗi sáng nên là tập luyện. "Train" ở đây là động từ, không phải tàu hỏa.
+M referee | The referee stopped the game and showed the player a red card. | trọng tài | thủ môn | huấn luyện viên | khán giả | Người có quyền dừng trận đấu và rút thẻ đỏ là trọng tài. Huấn luyện viên đứng ngoài sân và không rút thẻ.
+C beat | Vietnam ___ Thailand 2–1 last night. | beat | won | scored | competed | Sau chỗ trống là đối thủ (Thailand) nên dùng "beat". "Won" phải đi với trận đấu: won the match.
+C score | Who ___ the first goal? | scored | beat | drew | trained | Ghi bàn là "score a goal". Không nói "beat a goal" vì "beat" đi với đối thủ.
+C compete | Twenty schools will ___ against each other for the cup. | compete | beat | defeat | win | "Compete against" là thi đấu với ai. "Beat" và "defeat" đi thẳng với đối thủ, không có "against"; "win" là thắng, mà hai mươi trường không thể cùng thắng nhau.
+A champion | Người hoặc đội thắng cả giải | "Champion" là nhà vô địch. Giải vô địch là "championship", thêm đuôi -ship.
+A referee | Người cầm còi và quyết định luật trên sân bóng đá | "Referee" nhấn vào âm cuối /ˌrefəˈriː/. Trong quần vợt, trọng tài lại gọi là "umpire".
+G match | We watched a football ___ on TV last night. (m…: trận đấu) | match | Trận bóng đá là "a football match". Người Mỹ hay nói "game", nhưng gợi ý bắt đầu bằng m.
+G train | She has to ___ hard before the big race. (t…: tập luyện) | train | Sau "has to" là động từ nguyên mẫu. "Train hard" là tập luyện chăm chỉ.
+G beat | They have never been ___ on their home ground. (b…: bị đánh bại) | beaten | Bị động cần V3 của "beat" là "beaten". Dạng "beat" chỉ dùng cho hiện tại và quá khứ đơn.
+G champion | She is the world ___ in table tennis. (c…: nhà vô địch) | champion | Nhà vô địch thế giới là "world champion". "Championship" là giải đấu nên không dùng cho người.
+
+# work-applying | B1 | work-money | Xin việc | Đọc hiểu tin tuyển dụng và nói về công việc.
+W apply | əˈplaɪ | nộp đơn, ứng tuyển (v)
+W employer | ɪmˈplɔɪər | người sử dụng lao động, chủ (n)
+W employee | ɪmˈplɔɪiː | nhân viên, người làm thuê (n)
+W experience | ɪkˈspɪriəns | kinh nghiệm (n, không đếm được)
+W salary | ˈsæləri | lương tháng (n)
+W colleague | ˈkɑːliːɡ | đồng nghiệp (n)
+W contract | ˈkɑːntrækt | hợp đồng (n)
+W part-time | ˌpɑːrt ˈtaɪm | bán thời gian (adj, adv)
+R Đuôi -er và -ee :: Employer là người thuê; employee là người được thuê. Tương tự: trainer và trainee.
+R Apply for và apply to :: Apply for + công việc; apply to + công ty, trường học.
+V I applied for the job but I didn't get it. = Tôi đã nộp đơn xin việc đó nhưng không được nhận.
+V She works part-time in a bookshop. = Cô ấy làm bán thời gian ở một hiệu sách.
+X I have many experiences in sales. > I have a lot of experience in sales. :: Kinh nghiệm làm việc không đếm được, không thêm -s.
+M colleague | I usually have lunch with two colleagues from my office. | đồng nghiệp | khách hàng | hàng xóm | cấp trên | "From my office" cho biết đây là người làm cùng chỗ. Cấp trên là "boss" hoặc "manager".
+M contract | Read the contract carefully before you sign it. | hợp đồng | hóa đơn | thư mời | sơ yếu lý lịch | Thứ cần đọc kỹ rồi ký là hợp đồng. Sơ yếu lý lịch là "CV", do mình viết ra chứ không phải để ký.
+M employer | My employer gave everyone a day off. | chủ, bên thuê người | nhân viên | đồng nghiệp | người đang xin việc làm | Người có quyền cho cả công ty nghỉ là chủ. Đuôi -er chỉ bên thuê, còn nhân viên là "employee".
+C experience | You don't need any ___ for this job. We will teach you everything. | experience | salary | contract | colleague | "We will teach you everything" nghĩa là chưa từng làm cũng được, tức là không cần kinh nghiệm. Công việc nào cũng cần có lương.
+C employee | The company has 200 ___ and two offices. | employees | employers | salaries | contracts | Công ty có 200 nhân viên. "Employers" là chủ, một công ty không thể có 200 chủ thuê mình.
+C apply | If you want this job, you must ___ before Friday. | apply | hire | retire | employ | Người muốn có việc thì nộp đơn: "apply". "Hire" và "employ" là việc của công ty chứ không phải của người xin việc.
+A salary | Số tiền công ty trả cho bạn mỗi tháng | "Salary" là lương cố định theo tháng. Tiền công tính theo giờ hoặc theo ngày thường gọi là "wage".
+A colleague | Người làm cùng công ty với bạn | "Colleague" là đồng nghiệp. Chữ "ue" ở cuối không đọc: /ˈkɑːliːɡ/.
+G apply | She has ___ for three jobs this month. (a…: nộp đơn) | applied | Sau "has" cần V3. "Apply" đổi y thành i rồi thêm -ed: applied.
+G part-time | He is a student, so he only works ___: four hours a day. (p…: bán thời gian) | part-time / part time | Làm bốn tiếng một ngày là làm bán thời gian. Trái nghĩa là "full-time".
+G salary | The job is interesting, but the ___ is low. (s…: lương) | salary | Lương thấp là "a low salary", không nói "a cheap salary".
+G contract | I signed a two-year ___ with the company. (c…: hợp đồng) | contract | "Sign a contract" là ký hợp đồng. Trong "two-year", "year" không có -s vì đứng làm tính từ.
+
+# shopping-returns | B1 | shopping-clothes | Mua, trả giá và đổi hàng | Nói chuyện được với người bán khi mua hoặc trả hàng.
+W receipt | rɪˈsiːt | hóa đơn, biên lai (n)
+W refund | ˈriːfʌnd | tiền hoàn lại (n)
+W exchange | ɪksˈtʃeɪndʒ | đổi lấy cái khác (v, n)
+W bargain | ˈbɑːrɡən | món hời, đồ mua được giá rẻ (n)
+W try on | ˌtraɪ ˈɑːn | mặc thử (v)
+W fit | fɪt | vừa (về cỡ) (v)
+W second-hand | ˌsekənd ˈhænd | đã qua sử dụng (adj)
+W customer | ˈkʌstəmər | khách hàng (n)
+R Fit và suit :: Fit là vừa cỡ; suit là hợp với người mặc. Áo có thể vừa mà vẫn không hợp.
+R Refund và exchange :: Refund là lấy lại tiền; exchange là đổi lấy món khác.
+V Can I try on these shoes? = Tôi thử đôi giày này được không?
+V That jacket was a real bargain. = Cái áo khoác đó đúng là một món hời.
+X This shirt doesn't fit me; the colour is wrong. > This shirt doesn't suit me; the colour is wrong. :: Nói về màu sắc, kiểu dáng thì dùng "suit"; "fit" chỉ nói về cỡ.
+M bargain | These boots were only ten dollars. What a bargain! | món hời | hàng giả | đồ cũ | món quà | Chỉ mười đô mà người nói reo lên vui mừng, nên đây là món mua được giá rất tốt. Câu không cho biết giày cũ hay mới.
+M second-hand | He bought a second-hand car because a new one was too expensive. | đã qua sử dụng | chạy bằng điện | mới ra mắt | nhập khẩu | Câu đối chiếu với "a new one", nên đây là xe cũ. "Second-hand" nghĩa là đã có người dùng trước đó.
+M refund | The radio didn't work, so the shop gave me a refund. | tiền hoàn lại | lời xin lỗi | cái mới | phiếu giảm giá | "Refund" là trả lại tiền. Nếu cửa hàng đưa cái mới thì gọi là "exchange" hoặc "replacement".
+C receipt | Keep the ___ in case you want to bring the shoes back. | receipt | recipe | customer | bargain | Muốn trả hàng thì cần hóa đơn. "Recipe" viết gần giống nhưng nghĩa là công thức nấu ăn.
+C fit | These jeans don't ___ me. I need a bigger size. | fit | suit | wear | try on | "I need a bigger size" cho biết vấn đề là cỡ, nên dùng "fit". "Suit" dùng khi kiểu hoặc màu không hợp.
+C exchange | This sweater is too small. Can I ___ it for a larger one? | exchange | refund | try on | sell | "Exchange A for B" là đổi A lấy B. "Refund" là hoàn tiền nên không đi với "for a larger one".
+A customer | Người mua hàng ở cửa hàng | "Customer" là người mua hàng. Khách trọ ở khách sạn lại gọi là "guest".
+A refund | Số tiền cửa hàng trả lại khi bạn trả hàng | "Refund" là tiền hoàn lại. Cụm hay dùng: get a refund, ask for a refund.
+G try on | You should ___ the dress before you buy it. (two words, t…: mặc thử) | try on | Mặc thử là "try on". "Try" một mình nghĩa là thử làm, còn thử quần áo phải có "on".
+G receipt | Here is your change and your ___. (r…: hóa đơn) | receipt | Người bán đưa tiền thừa cùng hóa đơn. Chữ p trong "receipt" không đọc: /rɪˈsiːt/.
+G customer | The shop was full of ___ on the first day of the sale. (c…: khách hàng) | customers | Cửa hàng đông thì có nhiều khách, nên dùng số nhiều "customers" sau "full of".
+G bargain | I got this bag for half price. It was a real ___. (b…: món hời) | bargain | Mua được nửa giá là một món hời. "A real bargain" nhấn mạnh rằng rất đáng tiền.
+
+# education-exams | B1 | education-language | Học và thi | Nói về việc học, ôn thi và kết quả.
+W revise | rɪˈvaɪz | ôn bài (v)
+W fail | feɪl | thi trượt, thất bại (v)
+W subject | ˈsʌbdʒekt | môn học (n)
+W mark | mɑːrk | điểm số (n)
+W attend | əˈtend | đi học, tham dự (v)
+W absent | ˈæbsənt | vắng mặt (adj)
+W knowledge | ˈnɑːlɪdʒ | kiến thức (n, không đếm được)
+W degree | dɪˈɡriː | bằng đại học (n)
+R Take an exam và pass an exam :: Take là dự thi, chưa biết kết quả; pass là đỗ.
+R Attend không đi với to :: attend a class, attend university. Không nói "attend to a class".
+V I have to revise for my history exam tonight. = Tối nay tôi phải ôn thi môn lịch sử.
+V Two students were absent yesterday. = Hôm qua có hai học sinh vắng mặt.
+X I passed the exam yesterday, but I don't know the result. > I took the exam yesterday, but I don't know the result. :: "Pass" là đã đỗ. Dự thi là "take an exam".
+M revise | My exam is on Monday, so I'll spend the whole weekend revising for it. | ôn bài | ra đề | nghỉ ngơi | chấm bài | Sắp thi thì cuối tuần phải ôn bài. "Revise for" luôn đi với kỳ thi; người Mỹ nói "review" hoặc "study for".
+M absent | Nam was absent from school because he had the flu. | vắng mặt | đi muộn | bị phạt | tan sớm | Bị cúm nên không đến trường. "Absent from" là vắng mặt; đi muộn là "late for".
+M degree | She has a degree in biology from Hue University. | bằng đại học | học bổng | lớp học thêm | điểm cao | Thứ nhận được từ một trường đại học theo ngành là bằng. "Degree" còn có nghĩa là độ (nhiệt độ), nhưng không hợp ở đây.
+C fail | He didn't study at all, so he ___ the exam. | failed | passed | attended | revised | Không học gì thì thi trượt. "Passed" là đỗ, trái với từ nối "so".
+C subject | My favourite ___ at school is geography. | subject | mark | degree | knowledge | Địa lý là một môn học. "Knowledge" là kiến thức nói chung, không dùng để gọi tên môn.
+C attend | Children in this country must ___ school until they are sixteen. | attend | revise | absent | go | "Attend school" là đi học. "Go" thiếu giới từ: phải nói "go to school".
+A knowledge | Những điều bạn biết nhờ học và trải nghiệm | "Knowledge" không đếm được. Chữ k đầu không đọc: /ˈnɑːlɪdʒ/.
+A subject | Toán, văn, lịch sử… gọi chung là gì? | "Subject" là môn học. Khi là danh từ, trọng âm rơi vào âm đầu: /ˈsʌbdʒekt/.
+G mark | I got a very good ___ in my English test. (m…: điểm) | mark | Điểm của một bài kiểm tra là "a mark". Người Mỹ dùng "grade" nhưng gợi ý bắt đầu bằng m.
+G absent | Three students are ___ today because of the storm. (a…: vắng mặt) | absent / away | "Be absent" là vắng mặt. "Absent" là tính từ nên cần động từ "be" đứng trước. "Away" cũng đúng, nghe đời thường hơn.
+G knowledge | This book will improve your ___ of Vietnamese history. (k…: kiến thức) | knowledge | "Knowledge of" là kiến thức về cái gì đó. Từ này không đếm được nên không có -s.
+G fail | If you ___ the test, you can take it again in June. (f…: trượt) | fail | Sau "if" dùng hiện tại đơn, chủ ngữ "you" nên động từ không thêm -s. Được thi lại nghĩa là đã trượt.
+
+# tech-devices | B1 | technology-media | Dùng máy tính và mạng | Làm theo hướng dẫn trên máy tính và ứng dụng.
+W download | ˌdaʊnˈloʊd | tải về (v)
+W password | ˈpæswɜːrd | mật khẩu (n)
+W delete | dɪˈliːt | xóa (v)
+W attach | əˈtætʃ | đính kèm (v)
+W battery | ˈbætəri | pin (n)
+W charge | tʃɑːrdʒ | sạc (v)
+W screen | skriːn | màn hình (n)
+W connect | kəˈnekt | kết nối (v)
+R Turn on và open :: Bật máy là "turn on the computer"; mở ứng dụng, mở tệp là "open the app, open the file".
+R Attach và attachment :: Attach là đính kèm; tệp đính kèm là "attachment".
+V My battery is low. Can I charge my phone here? = Máy tôi sắp hết pin. Tôi sạc nhờ ở đây được không?
+V Don't tell anyone your password. = Đừng cho ai biết mật khẩu của bạn.
+X Open the TV, please. > Turn on the TV, please. :: Với thiết bị điện dùng "turn on", không dùng "open".
+M delete | I deleted the photo by mistake, and now I can't find it. | xóa | in ra | chỉnh sửa | gửi đi | Vì lỡ tay làm việc này nên giờ không tìm thấy ảnh nữa, tức là đã xóa. Nếu chỉ chỉnh sửa hoặc in thì ảnh vẫn còn.
+M attach | Please attach your CV to the email. | đính kèm | viết lại | dịch sang | đặt tên | CV gửi cùng email thì là đính kèm. Cấu trúc: attach something to an email.
+M connect | I can't connect to the internet in this room. | kết nối | trả tiền | tìm kiếm | đăng bài | "Connect to the internet" là kết nối mạng. Tìm kiếm trên mạng là "search the internet".
+C battery | My phone died because the ___ was empty. | battery | screen | password | charger | Điện thoại tắt vì hết pin. "Charger" là cục sạc, không nói là "empty".
+C password | Your ___ must have at least eight letters and one number. | password | battery | screen | email | Yêu cầu tám chữ cái và một số là quy định đặt mật khẩu. Email không có quy định như vậy.
+C download | You must ___ the map before the trip, because there is no internet in the forest. | download | delete | attach | charge | Trong rừng không có mạng nên phải tải bản đồ về trước. "Charge" là sạc, dùng cho máy chứ không dùng cho bản đồ.
+A screen | Phần của điện thoại hoặc máy tính mà bạn nhìn vào | "Screen" là màn hình. Màn hình cảm ứng là "touch screen".
+A battery | Bộ phận chứa điện để điện thoại chạy được | "Battery" viết hai chữ t. Số nhiều là "batteries", đổi y thành i.
+G charge | I need to ___ my laptop. It only has 5% left. (c…: sạc) | charge | Còn 5% thì phải sạc: "charge a laptop". Sau "need to" là nguyên mẫu.
+G password | I forgot my ___, so I couldn't open my account. (p…: mật khẩu) | password | Quên mật khẩu thì không vào được tài khoản. "Forgot my password" cũng là dòng chữ hay thấy ở trang đăng nhập.
+G screen | He dropped his phone and broke the ___. (s…: màn hình) | screen | Làm rơi điện thoại thường vỡ màn hình. "A broken screen" hoặc "a cracked screen" là màn hình vỡ.
+G download | It took ten minutes to ___ the film because the internet was slow. (d…: tải về) | download | Mạng chậm khiến việc tải phim về lâu. Sau "took ten minutes to" là động từ nguyên mẫu.
+
+# nature-weather | B1 | nature-environment | Thời tiết và phong cảnh | Miêu tả thời tiết và cảnh vật trong chuyến đi.
+W forecast | ˈfɔːrkæst | dự báo (thời tiết) (n)
+W temperature | ˈtemprətʃər | nhiệt độ (n)
+W storm | stɔːrm | cơn bão, giông (n)
+W freezing | ˈfriːzɪŋ | rất lạnh, lạnh cóng (adj)
+W scenery | ˈsiːnəri | phong cảnh (n, không đếm được)
+W valley | ˈvæli | thung lũng (n)
+W coast | koʊst | bờ biển, vùng ven biển (n)
+W species | ˈspiːʃiːz | loài (n; số ít và số nhiều giống nhau)
+R Scenery và view :: Scenery là phong cảnh nói chung, không đếm được; view là cảnh nhìn từ một chỗ, đếm được.
+R Freezing đã là rất lạnh :: Nói "absolutely freezing", không nói "very freezing".
+V The forecast says it will rain all weekend. = Dự báo nói trời sẽ mưa cả cuối tuần.
+V We drove along the coast. = Chúng tôi lái xe dọc bờ biển.
+X The mountains have beautiful sceneries. > The mountains have beautiful scenery. :: "Scenery" không đếm được nên không có -s.
+M freezing | Put on your gloves and your thickest coat. It's freezing outside! | rất lạnh | mưa to | nhiều gió | có sương mù | Phải đeo găng và mặc áo dày nhất vì trời lạnh cóng. Mưa to thì sẽ nhắc mang ô hoặc áo mưa.
+M valley | The village lies in a green valley between two mountains. | thung lũng | đỉnh núi | cánh rừng | hòn đảo | Vùng đất nằm giữa hai ngọn núi là thung lũng. Đỉnh núi là "peak" hoặc "top".
+M coast | They live on the coast and go swimming every day. | vùng ven biển | vùng núi hẻo lánh | ngoại ô | nông trại | Ngày nào cũng đi bơi vì sống ngay cạnh biển. "On the coast" là ở vùng ven biển.
+C forecast | According to the weather ___, tomorrow will be sunny. | forecast | temperature | storm | season | Biết trước thời tiết ngày mai là nhờ dự báo: "weather forecast". "Temperature" chỉ là nhiệt độ.
+C scenery | We stopped the car many times to take photos of the beautiful ___. | scenery | temperature | forecast | climate | Người ta dừng xe chụp ảnh phong cảnh. "Climate" là khí hậu, "temperature" là nhiệt độ: hai thứ này không chụp ảnh được.
+C species | Scientists found a new ___ of frog in the forest. | species | animal | storm | valley | Một loài ếch mới là "a new species of frog". Không nói "a new animal of frog" vì "animal" không đi với "of" theo cách này.
+A storm | Mưa rất to kèm gió mạnh và sấm sét | "Storm" là cơn giông bão. Bão lớn có tên riêng ở vùng châu Á thường gọi là "typhoon".
+A valley | Vùng đất thấp nằm giữa các ngọn núi | "Valley" là thung lũng. Số nhiều là "valleys", chỉ thêm -s vì trước y là nguyên âm e.
+G temperature | The ___ fell to five degrees last night. (t…: nhiệt độ) | temperature | "Five degrees" là năm độ, nên thứ giảm xuống là nhiệt độ. Nói "the temperature fell/rose", không nói "the weather fell".
+G storm | The ___ was so strong that it broke trees and windows. (s…: cơn bão) | storm | Thứ mạnh tới mức làm gãy cây và vỡ cửa sổ là cơn bão. "Strong" cũng thường dùng cho gió: strong wind.
+G forecast | Have you checked the weather ___ for Saturday? (f…: dự báo) | forecast | Trước ngày thứ Bảy thì chỉ có thể xem dự báo. Cụm cố định: weather forecast.
+G coast | Nha Trang is a city on the south-central ___ of Vietnam. (c…: vùng ven biển) | coast | Nha Trang nằm bên biển, nên nói "on the coast". Bãi cát để tắm thì gọi là "beach".
+
+# people-feelings | B1 | people-relationships | Cảm xúc | Gọi đúng tên cảm xúc và lý do.
+W embarrassed | ɪmˈberəst | xấu hổ, ngượng (adj)
+W proud | praʊd | tự hào (adj)
+W jealous | ˈdʒeləs | ghen tị (adj)
+W anxious | ˈæŋkʃəs | lo lắng (adj)
+W disappointed | ˌdɪsəˈpɔɪntɪd | thất vọng (adj)
+W curious | ˈkjʊriəs | tò mò (adj)
+W lonely | ˈloʊnli | cô đơn (adj)
+W grateful | ˈɡreɪtfl | biết ơn (adj)
+R Giới từ đi kèm :: proud of, jealous of, anxious about, grateful for, curious about.
+R Alone và lonely :: Alone là ở một mình; lonely là buồn vì thiếu người bên cạnh.
+V I'm really proud of my little sister. = Tôi rất tự hào về em gái mình.
+V We are grateful for your help. = Chúng tôi biết ơn sự giúp đỡ của bạn.
+X I like living lonely. > I like living alone. :: Sống một mình mà vẫn vui thì dùng "alone"; "lonely" mang nghĩa buồn.
+M anxious | She was anxious about the exam and couldn't sleep. | lo lắng | hào hứng | tự tin | chán nản | Không ngủ được vì kỳ thi thì là lo lắng. Hào hứng cũng có thể mất ngủ, nhưng nghĩa đó là "excited".
+M grateful | I'm so grateful to the man who found my wallet. | biết ơn | tức giận | tò mò | nghi ngờ | Người ta tìm thấy ví giúp mình thì mình biết ơn. "Grateful to" + người, "grateful for" + việc.
+M jealous | He is jealous because his brother got a new bike and he didn't. | ghen tị | hài lòng | xấu hổ | tự hào | Anh trai có xe mới còn mình thì không, nên cảm giác là ghen tị. Tự hào thì phải vui cho anh trai.
+C embarrassed | I called my teacher "Mum" in front of the class. I was so ___! | embarrassed | proud | jealous | grateful | Lỡ miệng trước cả lớp thì thấy ngượng. "Embarrassed" tả cảm giác của người; tình huống thì gọi là "embarrassing".
+C disappointed | We were ___ when they cancelled the concert. | disappointed | curious | proud | grateful | Buổi diễn bị hủy thì người chờ đợi thất vọng. Các từ còn lại không hợp với tin xấu này.
+C lonely | After all his friends moved away, he felt very ___. | lonely | grateful | embarrassed | curious | Bạn bè đi hết nên buồn và cô đơn. "Grateful" là biết ơn, "curious" là tò mò: hai cảm giác này không hợp với việc mất bạn.
+A curious | Rất muốn biết thêm về điều gì đó | "Curious" là tò mò theo nghĩa tốt: muốn tìm hiểu. Danh từ là "curiosity".
+A proud | Cảm giác khi con bạn nhận được giải thưởng | "Proud" là tự hào, đi với "of": proud of my son. Danh từ là "pride".
+G proud | His parents are very ___ of him because he won the prize. (p…: tự hào) | proud | Con thắng giải thì bố mẹ tự hào. Dấu hiệu: "of" đứng ngay sau, "proud of someone".
+G curious | Children are naturally ___ and ask a lot of questions. (c…: tò mò) | curious | Hỏi nhiều vì tò mò. "Curious" là tính từ đứng sau "are", khác với danh từ "curiosity".
+G disappointed | She was ___ with her low test result. (d…: thất vọng) | disappointed | Điểm thấp nên thất vọng. Dùng đuôi -ed cho người; "disappointing" dùng cho kết quả.
+G grateful | We are very ___ for all your help. (g…: biết ơn) | grateful | "Grateful for" + sự giúp đỡ. Chú ý viết "grate-", không phải "great-".
+
+# travel-airport | B1 | travel-time | Ở sân bay và khách sạn | Đi qua sân bay và nhận phòng mà không lúng túng.
+W luggage | ˈlʌɡɪdʒ | hành lý (n, không đếm được)
+W delay | dɪˈleɪ | sự chậm trễ; làm chậm (n, v)
+W departure | dɪˈpɑːrtʃər | sự khởi hành (n)
+W passenger | ˈpæsɪndʒər | hành khách (n)
+W abroad | əˈbrɔːd | ở nước ngoài, ra nước ngoài (adv)
+W journey | ˈdʒɜːrni | chuyến đi, chặng đường (n)
+W board | bɔːrd | lên (máy bay, tàu) (v)
+W reservation | ˌrezərˈveɪʃn | việc đặt chỗ trước (n)
+R Abroad không có giới từ to :: go abroad, live abroad. Không nói "go to abroad".
+R Journey và trip :: Journey nhấn vào quãng đường đi; trip là cả chuyến, gồm đi, ở lại và về.
+V Passengers can now board the plane. = Hành khách có thể lên máy bay.
+V I have a reservation under the name Tran. = Tôi đã đặt chỗ trước, tên Trần.
+X I have two luggages. > I have two pieces of luggage. :: "Luggage" không đếm được, giống "furniture".
+M delay | There was a two-hour delay because of the fog. | sự chậm trễ | chuyến bay | thời gian nghỉ | sự hủy bỏ | Sương mù khiến chuyến đi muộn hai tiếng. Nếu bị hủy thì không nói "two-hour", mà là "cancellation".
+M abroad | My uncle worked abroad for ten years, first in Japan and then in Korea. | ở nước ngoài | trên tàu | ở quê nhà | ban đêm | Nhật và Hàn Quốc đều là nước khác. Đừng nhầm "abroad" với "aboard" nghĩa là trên tàu, trên máy bay.
+M board | Please have your passport ready before you board the plane. | lên | rời | chờ | đặt vé | "Board the plane" là lên máy bay. Rời máy bay là "get off" hoặc "leave the plane".
+C luggage | How many pieces of ___ are you taking on the plane? | luggage | suitcase | passenger | journey | "Pieces of" đi với danh từ không đếm được: luggage. "Suitcase" đếm được nên hỏi "How many suitcases".
+C journey | It was a long ___ from Hanoi to Ca Mau: over thirty hours by bus. | journey | departure | delay | reservation | Quãng đường hơn ba mươi tiếng là một chặng đi dài: "journey". "Departure" chỉ là lúc khởi hành.
+C reservation | We made a ___ for two nights at a small hotel. | reservation | departure | passenger | holiday | Đặt phòng trước là "make a reservation". Không nói "make a holiday"; đi nghỉ là "go on holiday".
+A passenger | Người đi trên xe buýt, tàu hoặc máy bay nhưng không lái | "Passenger" là hành khách. Trong ô tô, người ngồi cạnh hoặc sau tài xế cũng gọi là "passenger".
+A departure | Lúc máy bay hoặc tàu rời đi | "Departure" là sự khởi hành, trái nghĩa với "arrival". Ở sân bay, khu đi có biển "Departures".
+G delay | Our flight was ___ for three hours by bad weather. (d…: bị hoãn, chậm) | delayed | Bị động cần V3: was + delayed. "Cancelled" là hủy hẳn, không đi với "for three hours".
+G abroad | She has never been ___, so she needs to get a passport. (a…: ra nước ngoài) | abroad | Chưa có hộ chiếu vì chưa ra nước ngoài. "Abroad" là trạng từ nên không cần "to" đứng trước.
+G passenger | The bus can carry forty ___. (p…: hành khách) | passengers | Sau số "forty" danh từ phải ở số nhiều: passengers.
+G luggage | Don't leave your ___ alone at the airport. (l…: hành lý) | luggage | Ở sân bay luôn nhắc không để hành lý một mình. Người Mỹ hay dùng "baggage" với cùng nghĩa.

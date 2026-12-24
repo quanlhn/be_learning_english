@@ -1,0 +1,2606 @@
+{
+ "lessons": [
+  {
+   "key": "grammar-question-tags",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 101,
+   "title": "Câu hỏi đuôi",
+   "objective": "Thêm \"phải không?\" vào cuối câu cho đúng.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     {
+      "title": "Trợ động từ",
+      "body": "Đuôi dùng lại trợ động từ hoặc \"be\" của câu chính. Động từ thường thì mượn do, does, did."
+     },
+     {
+      "title": "Trường hợp đặc biệt",
+      "body": "I am…, aren't I? Let's…, shall we? Câu có never, nobody, hardly tính là phủ định."
+     }
+    ],
+    "examples": [
+     {
+      "english": "You live near here, don't you?",
+      "vietnamese": "Bạn sống gần đây, phải không?"
+     },
+     {
+      "english": "She hasn't called, has she?",
+      "vietnamese": "Cô ấy chưa gọi, đúng không?"
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "You like coffee, isn't it?",
+      "right": "You like coffee, don't you?",
+      "reason": "Đuôi thay đổi theo câu chính, không dùng \"isn't it\" cho mọi câu."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It's a lovely day, ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It's a lovely day, ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "doesn't it"
+        },
+        {
+         "id": "o2",
+         "text": "wasn't it"
+        },
+        {
+         "id": "o3",
+         "text": "is it"
+        },
+        {
+         "id": "o4",
+         "text": "isn't it"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu chính là \"it is\" khẳng định nên đuôi là \"isn't it\". \"Doesn't it\" chỉ dùng khi câu chính có động từ thường.",
+      "example": "It's a lovely day, isn't it?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Your parents don't eat meat, ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Your parents don't eat meat, ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "are they"
+        },
+        {
+         "id": "o2",
+         "text": "did they"
+        },
+        {
+         "id": "o3",
+         "text": "do they"
+        },
+        {
+         "id": "o4",
+         "text": "don't they"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu chính phủ định với \"don't\" nên đuôi khẳng định: \"do they\". \"Did they\" sai thì.",
+      "example": "Your parents don't eat meat, do they?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Nam can drive, ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Nam can drive, ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "isn't he"
+        },
+        {
+         "id": "o2",
+         "text": "doesn't he"
+        },
+        {
+         "id": "o3",
+         "text": "can't he"
+        },
+        {
+         "id": "o4",
+         "text": "can he"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu chính dùng \"can\" nên đuôi dùng lại \"can\" ở dạng phủ định. Không mượn \"does\" khi đã có động từ khuyết thiếu.",
+      "example": "Nam can drive, can't he?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "He never says thank you, ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "He never says thank you, ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "says he"
+        },
+        {
+         "id": "o2",
+         "text": "is he"
+        },
+        {
+         "id": "o3",
+         "text": "doesn't he"
+        },
+        {
+         "id": "o4",
+         "text": "does he"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Never\" làm câu mang nghĩa phủ định, nên đuôi phải khẳng định: \"does he\".",
+      "example": "He never says thank you, does he?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "You went to Hue last week, ___ you? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "You went to Hue last week, ___ you? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "didn't"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Went\" là quá khứ đơn khẳng định nên đuôi mượn \"didn't\".",
+      "example": "You went to Hue last week, didn't you?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Let's take a break, ___ we? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Let's take a break, ___ we? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "shall"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"Let's\" đuôi luôn là \"shall we\". Đây là trường hợp phải nhớ riêng.",
+      "example": "Let's take a break, shall we?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "She won't tell anyone, ___ she? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "She won't tell anyone, ___ she? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "will"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Won't\" là phủ định của \"will\" nên đuôi khẳng định là \"will she\".",
+      "example": "She won't tell anyone, will she?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "They haven't met before, have they?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "met before,"
+        },
+        {
+         "id": "t2",
+         "text": "have"
+        },
+        {
+         "id": "t3",
+         "text": "They"
+        },
+        {
+         "id": "t4",
+         "text": "haven't"
+        },
+        {
+         "id": "t5",
+         "text": "they?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "They haven't met before, have they?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t4",
+         "t1",
+         "t2",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu chính phủ định \"haven't met\" nên đuôi là \"have they\". Chủ ngữ đứng sau trợ động từ trong phần đuôi.",
+      "example": "They haven't met before, have they?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "I'm late, aren't I?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "late,"
+        },
+        {
+         "id": "t2",
+         "text": "I?"
+        },
+        {
+         "id": "t3",
+         "text": "aren't"
+        },
+        {
+         "id": "t4",
+         "text": "I'm"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "I'm late, aren't I?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t1",
+         "t3",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đuôi của \"I am\" là \"aren't I\", dù không nói \"I aren't\". Đây là ngoại lệ hay gặp.",
+      "example": "I'm late, aren't I?",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "Your sister works in a bank, isn't she?",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "Your sister works in a bank, isn't she?",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "Your sister"
+        },
+        {
+         "id": "e2",
+         "text": "works"
+        },
+        {
+         "id": "e3",
+         "text": "in a bank,"
+        },
+        {
+         "id": "e4",
+         "text": "isn't she?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "doesn't she"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e4",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Động từ chính là \"works\", không phải \"is\", nên đuôi mượn \"doesn't\".",
+      "example": "Your sister works in a bank, doesn't she",
+      "transcript": null,
+      "hint": "Quy tắc: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:question-tags",
+     "knowledgeTitle": "Câu hỏi đuôi"
+    }
+   ]
+  },
+  {
+   "key": "grammar-indirect-questions",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 102,
+   "title": "Câu hỏi gián tiếp lịch sự",
+   "objective": "Hỏi lịch sự với Could you tell me, Do you know.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Trật tự từ",
+      "body": "Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     {
+      "title": "Bỏ do, does, did",
+      "body": "Where does he live? → Do you know where he lives?"
+     },
+     {
+      "title": "Câu hỏi có/không",
+      "body": "Dùng \"if\" hoặc \"whether\": Do you know if the shop is open?"
+     }
+    ],
+    "examples": [
+     {
+      "english": "Could you tell me where the station is?",
+      "vietnamese": "Bạn làm ơn chỉ giúp ga ở đâu ạ?"
+     },
+     {
+      "english": "I wonder what time it starts.",
+      "vietnamese": "Không biết mấy giờ thì bắt đầu."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Can you tell me where is the bank?",
+      "right": "Can you tell me where the bank is?",
+      "reason": "Phần sau là câu kể nên \"is\" đứng sau chủ ngữ."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Could you tell me where ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Could you tell me where ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "the toilets are"
+        },
+        {
+         "id": "o2",
+         "text": "the toilets is"
+        },
+        {
+         "id": "o3",
+         "text": "do the toilets"
+        },
+        {
+         "id": "o4",
+         "text": "are the toilets"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trong câu hỏi gián tiếp, chủ ngữ đứng trước động từ: the toilets are. \"Are the toilets\" là trật tự của câu hỏi trực tiếp.",
+      "example": "Could you tell me where the toilets are?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Do you know what time ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Do you know what time ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "does the film start"
+        },
+        {
+         "id": "o2",
+         "text": "starts the film"
+        },
+        {
+         "id": "o3",
+         "text": "the film starts"
+        },
+        {
+         "id": "o4",
+         "text": "the film start"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bỏ \"does\" và chia động từ: the film starts. Giữ \"does the film start\" là lỗi rất hay gặp.",
+      "example": "Do you know what time the film starts?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I'd like to know ___ this seat is free.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I'd like to know ___ this seat is free.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "do"
+        },
+        {
+         "id": "o2",
+         "text": "what"
+        },
+        {
+         "id": "o3",
+         "text": "that"
+        },
+        {
+         "id": "o4",
+         "text": "if"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đây là câu hỏi có/không nên cần \"if\" hoặc \"whether\". \"That\" dùng để kể một điều đã biết.",
+      "example": "I'd like to know if this seat is free.",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I wonder why ___ so angry yesterday.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I wonder why ___ so angry yesterday.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "he is"
+        },
+        {
+         "id": "o2",
+         "text": "did he be"
+        },
+        {
+         "id": "o3",
+         "text": "he was"
+        },
+        {
+         "id": "o4",
+         "text": "was he"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"I wonder\" theo sau bằng trật tự câu kể: he was. \"Yesterday\" nên không dùng \"is\".",
+      "example": "I wonder why he was so angry yesterday.",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Do you know where she ___ now? (work)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Do you know where she ___ now? (work)"
+      },
+      "rules": {
+       "acceptedText": [
+        "works",
+        "is working",
+        "'s working"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu trực tiếp là \"Where does she work?\". Bỏ \"does\" thì động từ lấy lại đuôi -s: works.",
+      "example": "Do you know where she works now?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Can you tell me how much this shirt ___? (cost)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Can you tell me how much this shirt ___? (cost)"
+      },
+      "rules": {
+       "acceptedText": [
+        "costs"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bỏ trợ động từ \"does\" nên chia \"costs\" theo chủ ngữ số ít \"this shirt\".",
+      "example": "Can you tell me how much this shirt costs?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Could you tell me ___ the museum is open on Sundays? (one word: có… không)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Could you tell me ___ the museum is open on Sundays? (one word: có… không)"
+      },
+      "rules": {
+       "acceptedText": [
+        "if",
+        "whether"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu hỏi có/không (\"Is the museum open?\") khi nói gián tiếp cần \"if\" hoặc \"whether\".",
+      "example": "Could you tell me if the museum is open on Sundays?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Do you know who that man is?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "Do you"
+        },
+        {
+         "id": "t2",
+         "text": "that man"
+        },
+        {
+         "id": "t3",
+         "text": "know"
+        },
+        {
+         "id": "t4",
+         "text": "who"
+        },
+        {
+         "id": "t5",
+         "text": "is?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Do you know who that man is?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t4",
+         "t2",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trật tự câu kể: \"who that man is\", động từ \"is\" đứng cuối. Câu trực tiếp mới là \"Who is that man?\".",
+      "example": "Do you know who that man is?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Could you tell me how I can get to the airport?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "can get"
+        },
+        {
+         "id": "t2",
+         "text": "how"
+        },
+        {
+         "id": "t3",
+         "text": "I"
+        },
+        {
+         "id": "t4",
+         "text": "Could you"
+        },
+        {
+         "id": "t5",
+         "text": "to the airport?"
+        },
+        {
+         "id": "t6",
+         "text": "tell me"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Could you tell me how I can get to the airport?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t6",
+         "t2",
+         "t3",
+         "t1",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"how\" là chủ ngữ \"I\" rồi mới tới \"can get\". Không đảo thành \"how can I get\".",
+      "example": "Could you tell me how I can get to the airport?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "Do you know when does the bus leave ?",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "Do you know when does the bus leave ?",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "Do you know"
+        },
+        {
+         "id": "e2",
+         "text": "when does the bus leave"
+        },
+        {
+         "id": "e3",
+         "text": "?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "when the bus leaves",
+        "when the bus will leave",
+        "when the bus is leaving"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bỏ \"does\", đưa chủ ngữ lên trước và chia động từ: when the bus leaves.",
+      "example": "Do you know when the bus leaves ?",
+      "transcript": null,
+      "hint": "Trật tự từ: Sau \"Could you tell me\", \"Do you know\", \"I wonder\" dùng trật tự câu kể: chủ ngữ + động từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:indirect-questions",
+     "knowledgeTitle": "Câu hỏi gián tiếp lịch sự"
+    }
+   ]
+  },
+  {
+   "key": "grammar-too-enough",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 101,
+   "title": "Too và enough",
+   "objective": "Nói quá mức hoặc đủ mức.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Too",
+      "body": "Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     {
+      "title": "Enough",
+      "body": "Đứng sau tính từ, trạng từ: old enough. Đứng trước danh từ: enough time."
+     },
+     {
+      "title": "Too và very",
+      "body": "Very chỉ là rất; too là quá mức nên gây ra vấn đề."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The tea is too hot to drink.",
+      "vietnamese": "Trà nóng quá, chưa uống được."
+     },
+     {
+      "english": "He isn't old enough to vote.",
+      "vietnamese": "Cậu ấy chưa đủ tuổi đi bầu."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "She isn't enough tall.",
+      "right": "She isn't tall enough.",
+      "reason": "\"Enough\" đứng sau tính từ."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "This bag is ___ heavy for me to carry. Can you help?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "This bag is ___ heavy for me to carry. Can you help?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "much"
+        },
+        {
+         "id": "o2",
+         "text": "enough"
+        },
+        {
+         "id": "o3",
+         "text": "such"
+        },
+        {
+         "id": "o4",
+         "text": "too"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nặng quá nên không mang được: \"too + tính từ + to\". \"Enough\" phải đứng sau tính từ, còn \"such\" phải đi với danh từ.",
+      "example": "This bag is too heavy for me to carry. Can you help?",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "He didn't run ___ to win the race.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "He didn't run ___ to win the race.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "fast enough"
+        },
+        {
+         "id": "o2",
+         "text": "fast too"
+        },
+        {
+         "id": "o3",
+         "text": "enough fast"
+        },
+        {
+         "id": "o4",
+         "text": "too fast"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Enough\" đứng sau trạng từ \"fast\". \"Too fast to win\" lại vô lý vì chạy nhanh thì phải thắng.",
+      "example": "He didn't run fast enough to win the race.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "We don't have ___ to paint the whole house.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "We don't have ___ to paint the whole house.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "paint enough of"
+        },
+        {
+         "id": "o2",
+         "text": "enough paint"
+        },
+        {
+         "id": "o3",
+         "text": "enough painted"
+        },
+        {
+         "id": "o4",
+         "text": "too paint"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Enough\" đứng trước danh từ: enough paint. Với danh từ, trật tự ngược lại so với tính từ.",
+      "example": "We don't have enough paint to paint the whole house.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The soup was too salty ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The soup was too salty ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "that eat"
+        },
+        {
+         "id": "o2",
+         "text": "for eat"
+        },
+        {
+         "id": "o3",
+         "text": "eating"
+        },
+        {
+         "id": "o4",
+         "text": "to eat"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"too + tính từ\" dùng to + động từ nguyên mẫu. \"For\" chỉ đi với người: too salty for me to eat.",
+      "example": "The soup was too salty to eat.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Are you warm ___, or shall I close the window? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Are you warm ___, or shall I close the window? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "enough"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hỏi có đủ ấm không. \"Enough\" đứng sau tính từ \"warm\", không đứng trước.",
+      "example": "Are you warm enough, or shall I close the window?",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "It's ___ late to call her now. She'll be asleep. (one word: quá mức)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "It's ___ late to call her now. She'll be asleep. (one word: quá mức)"
+      },
+      "rules": {
+       "acceptedText": [
+        "too"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Muộn quá nên không gọi được. \"Very late\" không đi với \"to call\" để diễn tả không thể.",
+      "example": "It's too late to call her now. She'll be asleep.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The water isn't deep enough ___ in. (dive)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The water isn't deep enough ___ in. (dive)"
+      },
+      "rules": {
+       "acceptedText": [
+        "to dive",
+        "for diving"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cấu trúc: tính từ + enough + to + động từ nguyên mẫu. \"Enough for\" + V-ing cũng dùng được.",
+      "example": "The water isn't deep enough to dive in.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "She is too young to drive a car.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "She"
+        },
+        {
+         "id": "t2",
+         "text": "too young"
+        },
+        {
+         "id": "t3",
+         "text": "to drive"
+        },
+        {
+         "id": "t4",
+         "text": "a car"
+        },
+        {
+         "id": "t5",
+         "text": "is"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "She is too young to drive a car."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t5",
+         "t2",
+         "t3",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Too + tính từ + to + động từ\": quá trẻ nên chưa được lái xe.",
+      "example": "She is too young to drive a car.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Is this box big enough for all your books?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "for all"
+        },
+        {
+         "id": "t2",
+         "text": "big enough"
+        },
+        {
+         "id": "t3",
+         "text": "Is"
+        },
+        {
+         "id": "t4",
+         "text": "your books?"
+        },
+        {
+         "id": "t5",
+         "text": "this box"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Is this box big enough for all your books?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t5",
+         "t2",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Big enough for\" + danh từ: đủ lớn cho. \"Enough\" đứng ngay sau \"big\".",
+      "example": "Is this box big enough for all your books?",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "I am not enough strong to lift this table.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "I am not enough strong to lift this table.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "I"
+        },
+        {
+         "id": "e2",
+         "text": "am not"
+        },
+        {
+         "id": "e3",
+         "text": "enough strong"
+        },
+        {
+         "id": "e4",
+         "text": "to lift"
+        },
+        {
+         "id": "e5",
+         "text": "this table."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "strong enough"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Enough\" phải đứng sau tính từ \"strong\". Trong tiếng Việt \"đủ\" đứng trước nên người học hay viết ngược.",
+      "example": "I am not strong enough to lift this table.",
+      "transcript": null,
+      "hint": "Too: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:too-enough",
+     "knowledgeTitle": "Too và enough"
+    }
+   ]
+  },
+  {
+   "key": "grammar-ed-ing-adjectives",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 101,
+   "title": "Tính từ đuôi -ed và -ing",
+   "objective": "Phân biệt bored và boring.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Đuôi -ed",
+      "body": "Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     {
+      "title": "Đuôi -ing",
+      "body": "Tả người, vật, sự việc gây ra cảm giác đó: The film is boring."
+     },
+     {
+      "title": "Giới từ",
+      "body": "interested in, excited about, tired of, surprised at/by, frightened of."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I was surprised by the news.",
+      "vietnamese": "Tôi ngạc nhiên vì tin đó."
+     },
+     {
+      "english": "It was a tiring journey.",
+      "vietnamese": "Đó là một chuyến đi mệt mỏi."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I am boring with this game.",
+      "right": "I am bored with this game.",
+      "reason": "\"I am boring\" nghĩa là tôi là người nhạt nhẽo."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The lesson was so ___ that two students fell asleep.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The lesson was so ___ that two students fell asleep.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "bores"
+        },
+        {
+         "id": "o2",
+         "text": "boring"
+        },
+        {
+         "id": "o3",
+         "text": "bore"
+        },
+        {
+         "id": "o4",
+         "text": "bored"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Buổi học gây ra sự chán nên dùng -ing. \"Bored\" tả cảm giác của học sinh.",
+      "example": "The lesson was so boring that two students fell asleep.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "We were ___ when we heard the good news.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "We were ___ when we heard the good news.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "exciting"
+        },
+        {
+         "id": "o2",
+         "text": "excite"
+        },
+        {
+         "id": "o3",
+         "text": "excited"
+        },
+        {
+         "id": "o4",
+         "text": "excitement"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tả cảm giác của người nên dùng -ed. Tin vui mới là \"exciting\".",
+      "example": "We were excited when we heard the good news.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Are you ___ in joining our club?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Are you ___ in joining our club?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "interests"
+        },
+        {
+         "id": "o2",
+         "text": "interesting"
+        },
+        {
+         "id": "o3",
+         "text": "interest"
+        },
+        {
+         "id": "o4",
+         "text": "interested"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Interested in\" nói về sự quan tâm của người nghe. \"Interesting\" sẽ thành hỏi người đó có thú vị không.",
+      "example": "Are you interested in joining our club?",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Her explanation was ___. Nobody understood it.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Her explanation was ___. Nobody understood it.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "confuse"
+        },
+        {
+         "id": "o2",
+         "text": "confusion"
+        },
+        {
+         "id": "o3",
+         "text": "confused"
+        },
+        {
+         "id": "o4",
+         "text": "confusing"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Lời giải thích làm người khác rối nên dùng \"confusing\". Người nghe mới là \"confused\".",
+      "example": "Her explanation was confusing. Nobody understood it.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "It was a very ___ day. I need to lie down. (tire)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "It was a very ___ day. I need to lie down. (tire)"
+      },
+      "rules": {
+       "acceptedText": [
+        "tiring"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngày hôm đó gây ra mệt mỏi nên dùng -ing: a tiring day.",
+      "example": "It was a very tiring day. I need to lie down.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I'm ___ of spiders. (frighten)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I'm ___ of spiders. (frighten)"
+      },
+      "rules": {
+       "acceptedText": [
+        "frightened"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tả nỗi sợ của người nói nên dùng -ed: frightened of. \"Frightening\" sẽ tả con nhện.",
+      "example": "I'm frightened of spiders.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The end of the film was ___: nobody expected it. (surprise)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The end of the film was ___: nobody expected it. (surprise)"
+      },
+      "rules": {
+       "acceptedText": [
+        "surprising"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đoạn kết gây bất ngờ nên dùng \"surprising\". Bỏ e của \"surprise\" rồi thêm -ing.",
+      "example": "The end of the film was surprising: nobody expected it.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "My father was disappointed with his new phone.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "his"
+        },
+        {
+         "id": "t2",
+         "text": "My father"
+        },
+        {
+         "id": "t3",
+         "text": "new phone"
+        },
+        {
+         "id": "t4",
+         "text": "was"
+        },
+        {
+         "id": "t5",
+         "text": "disappointed with"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "My father was disappointed with his new phone."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t4",
+         "t5",
+         "t1",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bố là người có cảm giác nên dùng \"disappointed\", đi với giới từ \"with\".",
+      "example": "My father was disappointed with his new phone.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "It is an amazing story about friendship.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "It"
+        },
+        {
+         "id": "t2",
+         "text": "story"
+        },
+        {
+         "id": "t3",
+         "text": "is"
+        },
+        {
+         "id": "t4",
+         "text": "an amazing"
+        },
+        {
+         "id": "t5",
+         "text": "about friendship"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "It is an amazing story about friendship."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t4",
+         "t2",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu chuyện gây kinh ngạc nên dùng \"amazing\"; tính từ đứng trước danh từ \"story\".",
+      "example": "It is an amazing story about friendship.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The children were boring because there was nothing to do.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The children were boring because there was nothing to do.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The children"
+        },
+        {
+         "id": "e2",
+         "text": "were"
+        },
+        {
+         "id": "e3",
+         "text": "boring"
+        },
+        {
+         "id": "e4",
+         "text": "because"
+        },
+        {
+         "id": "e5",
+         "text": "there was nothing to do."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "bored"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bọn trẻ cảm thấy chán vì không có gì làm nên dùng \"bored\".",
+      "example": "The children were bored because there was nothing to do.",
+      "transcript": null,
+      "hint": "Đuôi -ed: Tả cảm giác của người (hoặc con vật): I'm bored."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:ed-ing-adjectives",
+     "knowledgeTitle": "Tính từ đuôi -ed và -ing"
+    }
+   ]
+  },
+  {
+   "key": "grammar-prepositions-time-place",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 102,
+   "title": "In, on, at chỉ thời gian và nơi chốn",
+   "objective": "Chọn đúng ba giới từ hay dùng nhất.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Thời gian",
+      "body": "At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     {
+      "title": "Nơi chốn",
+      "body": "In + không gian bao quanh, thành phố; on + bề mặt; at + một điểm, địa chỉ, sự kiện."
+     },
+     {
+      "title": "Không dùng giới từ",
+      "body": "Trước last, next, this, every: next Monday, every morning."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The class starts at nine on Monday.",
+      "vietnamese": "Lớp bắt đầu lúc chín giờ thứ Hai."
+     },
+     {
+      "english": "We met at a party.",
+      "vietnamese": "Chúng tôi gặp nhau ở một bữa tiệc."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "See you on next Friday.",
+      "right": "See you next Friday.",
+      "reason": "Trước \"next\" không dùng giới từ."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My birthday is ___ 14 March.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My birthday is ___ 14 March.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "at"
+        },
+        {
+         "id": "o2",
+         "text": "on"
+        },
+        {
+         "id": "o3",
+         "text": "by"
+        },
+        {
+         "id": "o4",
+         "text": "in"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Có ngày cụ thể thì dùng \"on\". Chỉ có tháng không thôi mới dùng \"in\": in March.",
+      "example": "My birthday is on 14 March.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "There is a beautiful picture ___ the wall.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "There is a beautiful picture ___ the wall.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "on"
+        },
+        {
+         "id": "o2",
+         "text": "in"
+        },
+        {
+         "id": "o3",
+         "text": "at"
+        },
+        {
+         "id": "o4",
+         "text": "to"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tranh treo trên bề mặt tường nên dùng \"on\". \"In the wall\" là nằm bên trong bức tường.",
+      "example": "There is a beautiful picture on the wall.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She was born ___ 1998.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She was born ___ 1998.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "in"
+        },
+        {
+         "id": "o2",
+         "text": "on"
+        },
+        {
+         "id": "o3",
+         "text": "at"
+        },
+        {
+         "id": "o4",
+         "text": "since"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trước năm dùng \"in\". \"Since 1998\" phải đi với hiện tại hoàn thành, không đi với \"was born\".",
+      "example": "She was born in 1998.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I'm waiting for you ___ the entrance to the cinema.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I'm waiting for you ___ the entrance to the cinema.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "into"
+        },
+        {
+         "id": "o2",
+         "text": "in"
+        },
+        {
+         "id": "o3",
+         "text": "on"
+        },
+        {
+         "id": "o4",
+         "text": "at"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Lối vào là một điểm hẹn nên dùng \"at\". \"In the entrance\" chỉ dùng khi nói đứng lọt trong khung cửa.",
+      "example": "I'm waiting for you at the entrance to the cinema.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The shop opens ___ half past eight. (in, on hoặc at)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The shop opens ___ half past eight. (in, on hoặc at)"
+      },
+      "rules": {
+       "acceptedText": [
+        "at"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trước giờ cụ thể dùng \"at\": at half past eight.",
+      "example": "The shop opens at half past eight.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "We usually go to the beach ___ the summer. (in, on hoặc at)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "We usually go to the beach ___ the summer. (in, on hoặc at)"
+      },
+      "rules": {
+       "acceptedText": [
+        "in"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Mùa đi với \"in\": in the summer hoặc in summer.",
+      "example": "We usually go to the beach in the summer.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "She lives ___ a small flat in Hanoi. (in, on hoặc at)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "She lives ___ a small flat in Hanoi. (in, on hoặc at)"
+      },
+      "rules": {
+       "acceptedText": [
+        "in"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Căn hộ là không gian bao quanh nên dùng \"in\". \"At\" chỉ dùng với địa chỉ cụ thể: at 12 Hang Bac Street.",
+      "example": "She lives in a small flat in Hanoi.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "I'll see you at the bus stop.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "at"
+        },
+        {
+         "id": "t2",
+         "text": "I'll"
+        },
+        {
+         "id": "t3",
+         "text": "see"
+        },
+        {
+         "id": "t4",
+         "text": "the bus stop"
+        },
+        {
+         "id": "t5",
+         "text": "you"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "I'll see you at the bus stop."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t3",
+         "t5",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trạm xe buýt là một điểm hẹn nên dùng \"at\". Trật tự: chủ ngữ + động từ + tân ngữ + nơi chốn.",
+      "example": "I'll see you at the bus stop.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "My keys are on the kitchen table.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "My keys"
+        },
+        {
+         "id": "t2",
+         "text": "the kitchen table"
+        },
+        {
+         "id": "t3",
+         "text": "are"
+        },
+        {
+         "id": "t4",
+         "text": "on"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "My keys are on the kitchen table."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t4",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chìa khóa nằm trên mặt bàn nên dùng \"on\". Trật tự: chủ ngữ + are + cụm giới từ.",
+      "example": "My keys are on the kitchen table.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "We are going to Da Lat on December.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "We are going to Da Lat on December.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "We are going to"
+        },
+        {
+         "id": "e2",
+         "text": "Da Lat"
+        },
+        {
+         "id": "e3",
+         "text": "on"
+        },
+        {
+         "id": "e4",
+         "text": "December."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "in",
+        "next",
+        "this"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trước tên tháng đứng một mình dùng \"in\". \"On\" chỉ dùng khi có ngày: on 5 December.",
+      "example": "We are going to Da Lat in December.",
+      "transcript": null,
+      "hint": "Thời gian: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:prepositions-time-place",
+     "knowledgeTitle": "In, on, at chỉ thời gian và nơi chốn"
+    }
+   ]
+  }
+ ]
+}

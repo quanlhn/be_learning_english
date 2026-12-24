@@ -1,0 +1,89 @@
+# question-tags | B1 | clauses | Câu hỏi đuôi | Thêm "phải không?" vào cuối câu cho đúng.
+R Quy tắc :: Câu chính khẳng định thì đuôi phủ định, câu chính phủ định thì đuôi khẳng định.
+R Trợ động từ :: Đuôi dùng lại trợ động từ hoặc "be" của câu chính. Động từ thường thì mượn do, does, did.
+R Trường hợp đặc biệt :: I am…, aren't I? Let's…, shall we? Câu có never, nobody, hardly tính là phủ định.
+V You live near here, don't you? = Bạn sống gần đây, phải không?
+V She hasn't called, has she? = Cô ấy chưa gọi, đúng không?
+X You like coffee, isn't it? > You like coffee, don't you? :: Đuôi thay đổi theo câu chính, không dùng "isn't it" cho mọi câu.
+C It's a lovely day, ___? | isn't it | is it | doesn't it | wasn't it | Câu chính là "it is" khẳng định nên đuôi là "isn't it". "Doesn't it" chỉ dùng khi câu chính có động từ thường.
+C Your parents don't eat meat, ___? | do they | don't they | are they | did they | Câu chính phủ định với "don't" nên đuôi khẳng định: "do they". "Did they" sai thì.
+C Nam can drive, ___? | can't he | doesn't he | can he | isn't he | Câu chính dùng "can" nên đuôi dùng lại "can" ở dạng phủ định. Không mượn "does" khi đã có động từ khuyết thiếu.
+C He never says thank you, ___? | does he | doesn't he | is he | says he | "Never" làm câu mang nghĩa phủ định, nên đuôi phải khẳng định: "does he".
+G You went to Hue last week, ___ you? (one word) | didn't | "Went" là quá khứ đơn khẳng định nên đuôi mượn "didn't".
+G Let's take a break, ___ we? (one word) | shall | Sau "Let's" đuôi luôn là "shall we". Đây là trường hợp phải nhớ riêng.
+G She won't tell anyone, ___ she? (one word) | will | "Won't" là phủ định của "will" nên đuôi khẳng định là "will she".
+O They / haven't / met before, / have / they? | Câu chính phủ định "haven't met" nên đuôi là "have they". Chủ ngữ đứng sau trợ động từ trong phần đuôi.
+O I'm / late, / aren't / I? | Đuôi của "I am" là "aren't I", dù không nói "I aren't". Đây là ngoại lệ hay gặp.
+F Your sister / works / in a bank, / *isn't she?* | doesn't she | Động từ chính là "works", không phải "is", nên đuôi mượn "doesn't".
+
+# indirect-questions | B1 | clauses | Câu hỏi gián tiếp lịch sự | Hỏi lịch sự với Could you tell me, Do you know.
+R Trật tự từ :: Sau "Could you tell me", "Do you know", "I wonder" dùng trật tự câu kể: chủ ngữ + động từ.
+R Bỏ do, does, did :: Where does he live? → Do you know where he lives?
+R Câu hỏi có/không :: Dùng "if" hoặc "whether": Do you know if the shop is open?
+V Could you tell me where the station is? = Bạn làm ơn chỉ giúp ga ở đâu ạ?
+V I wonder what time it starts. = Không biết mấy giờ thì bắt đầu.
+X Can you tell me where is the bank? > Can you tell me where the bank is? :: Phần sau là câu kể nên "is" đứng sau chủ ngữ.
+C Could you tell me where ___? | the toilets are | are the toilets | the toilets is | do the toilets | Trong câu hỏi gián tiếp, chủ ngữ đứng trước động từ: the toilets are. "Are the toilets" là trật tự của câu hỏi trực tiếp.
+C Do you know what time ___? | the film starts | does the film start | starts the film | the film start | Bỏ "does" và chia động từ: the film starts. Giữ "does the film start" là lỗi rất hay gặp.
+C I'd like to know ___ this seat is free. | if | that | what | do | Đây là câu hỏi có/không nên cần "if" hoặc "whether". "That" dùng để kể một điều đã biết.
+C I wonder why ___ so angry yesterday. | he was | was he | did he be | he is | "I wonder" theo sau bằng trật tự câu kể: he was. "Yesterday" nên không dùng "is".
+G Do you know where she ___ now? (work) | works / is working / 's working | Câu trực tiếp là "Where does she work?". Bỏ "does" thì động từ lấy lại đuôi -s: works.
+G Can you tell me how much this shirt ___? (cost) | costs | Bỏ trợ động từ "does" nên chia "costs" theo chủ ngữ số ít "this shirt".
+G Could you tell me ___ the museum is open on Sundays? (one word: có… không) | if / whether | Câu hỏi có/không ("Is the museum open?") khi nói gián tiếp cần "if" hoặc "whether".
+O Do you / know / who / that man / is? | Trật tự câu kể: "who that man is", động từ "is" đứng cuối. Câu trực tiếp mới là "Who is that man?".
+O Could you / tell me / how / I / can get / to the airport? | Sau "how" là chủ ngữ "I" rồi mới tới "can get". Không đảo thành "how can I get".
+F Do you know / *when does the bus leave*? | when the bus leaves / when the bus will leave / when the bus is leaving | Bỏ "does", đưa chủ ngữ lên trước và chia động từ: when the bus leaves.
+
+# too-enough | B1 | comparison | Too và enough | Nói quá mức hoặc đủ mức.
+R Too :: Too + tính từ + (for ai) + to + động từ: quá… đến mức không thể.
+R Enough :: Đứng sau tính từ, trạng từ: old enough. Đứng trước danh từ: enough time.
+R Too và very :: Very chỉ là rất; too là quá mức nên gây ra vấn đề.
+V The tea is too hot to drink. = Trà nóng quá, chưa uống được.
+V He isn't old enough to vote. = Cậu ấy chưa đủ tuổi đi bầu.
+X She isn't enough tall. > She isn't tall enough. :: "Enough" đứng sau tính từ.
+C This bag is ___ heavy for me to carry. Can you help? | too | enough | such | much | Nặng quá nên không mang được: "too + tính từ + to". "Enough" phải đứng sau tính từ, còn "such" phải đi với danh từ.
+C He didn't run ___ to win the race. | fast enough | enough fast | too fast | fast too | "Enough" đứng sau trạng từ "fast". "Too fast to win" lại vô lý vì chạy nhanh thì phải thắng.
+C We don't have ___ to paint the whole house. | enough paint | paint enough of | too paint | enough painted | "Enough" đứng trước danh từ: enough paint. Với danh từ, trật tự ngược lại so với tính từ.
+C The soup was too salty ___. | to eat | eating | for eat | that eat | Sau "too + tính từ" dùng to + động từ nguyên mẫu. "For" chỉ đi với người: too salty for me to eat.
+G Are you warm ___, or shall I close the window? (one word) | enough | Hỏi có đủ ấm không. "Enough" đứng sau tính từ "warm", không đứng trước.
+G It's ___ late to call her now. She'll be asleep. (one word: quá mức) | too | Muộn quá nên không gọi được. "Very late" không đi với "to call" để diễn tả không thể.
+G The water isn't deep enough ___ in. (dive) | to dive / for diving | Cấu trúc: tính từ + enough + to + động từ nguyên mẫu. "Enough for" + V-ing cũng dùng được.
+O She / is / too young / to drive / a car | "Too + tính từ + to + động từ": quá trẻ nên chưa được lái xe.
+O Is / this box / big enough / for all / your books? | "Big enough for" + danh từ: đủ lớn cho. "Enough" đứng ngay sau "big".
+F I / am not / *enough strong* / to lift / this table. | strong enough | "Enough" phải đứng sau tính từ "strong". Trong tiếng Việt "đủ" đứng trước nên người học hay viết ngược.
+
+# ed-ing-adjectives | B1 | verb-patterns | Tính từ đuôi -ed và -ing | Phân biệt bored và boring.
+R Đuôi -ed :: Tả cảm giác của người (hoặc con vật): I'm bored.
+R Đuôi -ing :: Tả người, vật, sự việc gây ra cảm giác đó: The film is boring.
+R Giới từ :: interested in, excited about, tired of, surprised at/by, frightened of.
+V I was surprised by the news. = Tôi ngạc nhiên vì tin đó.
+V It was a tiring journey. = Đó là một chuyến đi mệt mỏi.
+X I am boring with this game. > I am bored with this game. :: "I am boring" nghĩa là tôi là người nhạt nhẽo.
+C The lesson was so ___ that two students fell asleep. | boring | bored | bore | bores | Buổi học gây ra sự chán nên dùng -ing. "Bored" tả cảm giác của học sinh.
+C We were ___ when we heard the good news. | excited | exciting | excite | excitement | Tả cảm giác của người nên dùng -ed. Tin vui mới là "exciting".
+C Are you ___ in joining our club? | interested | interesting | interest | interests | "Interested in" nói về sự quan tâm của người nghe. "Interesting" sẽ thành hỏi người đó có thú vị không.
+C Her explanation was ___. Nobody understood it. | confusing | confused | confuse | confusion | Lời giải thích làm người khác rối nên dùng "confusing". Người nghe mới là "confused".
+G It was a very ___ day. I need to lie down. (tire) | tiring | Ngày hôm đó gây ra mệt mỏi nên dùng -ing: a tiring day.
+G I'm ___ of spiders. (frighten) | frightened | Tả nỗi sợ của người nói nên dùng -ed: frightened of. "Frightening" sẽ tả con nhện.
+G The end of the film was ___: nobody expected it. (surprise) | surprising | Đoạn kết gây bất ngờ nên dùng "surprising". Bỏ e của "surprise" rồi thêm -ing.
+O My father / was / disappointed with / his / new phone | Bố là người có cảm giác nên dùng "disappointed", đi với giới từ "with".
+O It / is / an amazing / story / about friendship | Câu chuyện gây kinh ngạc nên dùng "amazing"; tính từ đứng trước danh từ "story".
+F The children / were / *boring* / because / there was nothing to do. | bored | Bọn trẻ cảm thấy chán vì không có gì làm nên dùng "bored".
+
+# prepositions-time-place | B1 | nouns | In, on, at chỉ thời gian và nơi chốn | Chọn đúng ba giới từ hay dùng nhất.
+R Thời gian :: At + giờ; on + ngày, thứ; in + tháng, năm, mùa, buổi. Ngoại lệ: at night, at the weekend (Anh).
+R Nơi chốn :: In + không gian bao quanh, thành phố; on + bề mặt; at + một điểm, địa chỉ, sự kiện.
+R Không dùng giới từ :: Trước last, next, this, every: next Monday, every morning.
+V The class starts at nine on Monday. = Lớp bắt đầu lúc chín giờ thứ Hai.
+V We met at a party. = Chúng tôi gặp nhau ở một bữa tiệc.
+X See you on next Friday. > See you next Friday. :: Trước "next" không dùng giới từ.
+C My birthday is ___ 14 March. | on | in | at | by | Có ngày cụ thể thì dùng "on". Chỉ có tháng không thôi mới dùng "in": in March.
+C There is a beautiful picture ___ the wall. | on | in | at | to | Tranh treo trên bề mặt tường nên dùng "on". "In the wall" là nằm bên trong bức tường.
+C She was born ___ 1998. | in | on | at | since | Trước năm dùng "in". "Since 1998" phải đi với hiện tại hoàn thành, không đi với "was born".
+C I'm waiting for you ___ the entrance to the cinema. | at | on | in | into | Lối vào là một điểm hẹn nên dùng "at". "In the entrance" chỉ dùng khi nói đứng lọt trong khung cửa.
+G The shop opens ___ half past eight. (in, on hoặc at) | at | Trước giờ cụ thể dùng "at": at half past eight.
+G We usually go to the beach ___ the summer. (in, on hoặc at) | in | Mùa đi với "in": in the summer hoặc in summer.
+G She lives ___ a small flat in Hanoi. (in, on hoặc at) | in | Căn hộ là không gian bao quanh nên dùng "in". "At" chỉ dùng với địa chỉ cụ thể: at 12 Hang Bac Street.
+O I'll / see / you / at / the bus stop | Trạm xe buýt là một điểm hẹn nên dùng "at". Trật tự: chủ ngữ + động từ + tân ngữ + nơi chốn.
+O My keys / are / on / the kitchen table | Chìa khóa nằm trên mặt bàn nên dùng "on". Trật tự: chủ ngữ + are + cụm giới từ.
+F We are going to / Da Lat / *on* / December. | in / next / this | Trước tên tháng đứng một mình dùng "in". "On" chỉ dùng khi có ngày: on 5 December.

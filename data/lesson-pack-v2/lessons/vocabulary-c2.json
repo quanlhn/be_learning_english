@@ -1,0 +1,1182 @@
+{
+ "lessons": [
+  {
+   "key": "vocabulary-idiom-power",
+   "area": "VOCABULARY",
+   "level": "C2",
+   "topicKey": "idioms",
+   "topicTitle": "Thành ngữ",
+   "topicPosition": 15,
+   "lessonPosition": 101,
+   "title": "Thành ngữ về quyền lực và tranh luận",
+   "objective": "Hiểu các ẩn dụ hay gặp trong báo chí và công sở.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Biến thể Anh và Mỹ",
+      "body": "Người Anh nói \"a storm in a teacup\"; người Mỹ nói \"a tempest in a teapot\"."
+     },
+     {
+      "title": "Pull strings và pull the strings",
+      "body": "Pull strings là dùng quan hệ; pull the strings là giật dây, điều khiển ngầm."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Every time we meet the target, they move the goalposts.",
+      "vietnamese": "Cứ hễ chúng tôi đạt chỉ tiêu là họ lại đổi yêu cầu."
+     },
+     {
+      "english": "Officially he's retired, but he still calls the shots.",
+      "vietnamese": "Trên giấy tờ thì ông ấy đã nghỉ, nhưng vẫn là người quyết định."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "He draws the shots in this company.",
+      "right": "He calls the shots in this company.",
+      "reason": "Động từ cố định là \"call\"."
+     }
+    ],
+    "words": [
+     {
+      "term": "move the goalposts",
+      "ipa": null,
+      "meaning": "thay đổi luật giữa chừng"
+     },
+     {
+      "term": "call the shots",
+      "ipa": null,
+      "meaning": "nắm quyền quyết định"
+     },
+     {
+      "term": "pull strings",
+      "ipa": null,
+      "meaning": "dùng quan hệ để giúp ai"
+     },
+     {
+      "term": "throw your weight around",
+      "ipa": null,
+      "meaning": "cậy quyền để ra lệnh"
+     },
+     {
+      "term": "steal someone's thunder",
+      "ipa": null,
+      "meaning": "cướp công, làm ai mất hào quang"
+     },
+     {
+      "term": "a storm in a teacup",
+      "ipa": null,
+      "meaning": "chuyện bé xé ra to"
+     },
+     {
+      "term": "open a can of worms",
+      "ipa": null,
+      "meaning": "gây ra hàng loạt rắc rối"
+     },
+     {
+      "term": "the elephant in the room",
+      "ipa": null,
+      "meaning": "điều ai cũng biết mà không ai dám nhắc"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "move the goalposts",
+     "title": "move the goalposts",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "call the shots",
+     "title": "call the shots",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "pull strings",
+     "title": "pull strings",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "throw your weight around",
+     "title": "throw your weight around",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "steal someone's thunder",
+     "title": "steal someone's thunder",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "a storm in a teacup",
+     "title": "a storm in a teacup",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "open a can of worms",
+     "title": "open a can of worms",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "the elephant in the room",
+     "title": "the elephant in the room",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"move the goalposts\" trong câu sau nghĩa là gì? I did everything she asked, and then she moved the goalposts and demanded two more reports.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"move the goalposts\" trong câu sau nghĩa là gì? I did everything she asked, and then she moved the goalposts and demanded two more reports.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ghi bàn quyết định phút cuối"
+        },
+        {
+         "id": "o2",
+         "text": "dời ngày họp"
+        },
+        {
+         "id": "o3",
+         "text": "đổi yêu cầu giữa chừng"
+        },
+        {
+         "id": "o4",
+         "text": "bỏ cuộc"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đã làm đủ mà lại bị đòi thêm, tức là tiêu chí bị thay đổi. Cụm này luôn mang ý trách là không công bằng.",
+      "example": "I did everything she asked, and then she moved the goalposts and demanded two more reports.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:move-the-goalposts",
+     "knowledgeTitle": "move the goalposts"
+    },
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"the elephant in the room\" trong câu sau nghĩa là gì? We chatted politely all evening, but his divorce was the elephant in the room.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"the elephant in the room\" trong câu sau nghĩa là gì? We chatted politely all evening, but his divorce was the elephant in the room.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "chủ đề vui nhất"
+        },
+        {
+         "id": "o2",
+         "text": "món quà quá lớn"
+        },
+        {
+         "id": "o3",
+         "text": "bí mật mà chưa ai trong nhà biết"
+        },
+        {
+         "id": "o4",
+         "text": "điều ai cũng biết mà tránh nói"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nói chuyện lịch sự nhưng ai cũng tránh nhắc chuyện ly hôn. Nếu chưa ai biết thì không có gì phải tránh.",
+      "example": "We chatted politely all evening, but his divorce was the elephant in the room.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:the-elephant-in-the-room",
+     "knowledgeTitle": "the elephant in the room"
+    },
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"steal someone's thunder\" trong câu sau nghĩa là gì? She announced her pregnancy at my wedding and completely stole my thunder.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"steal someone's thunder\" trong câu sau nghĩa là gì? She announced her pregnancy at my wedding and completely stole my thunder.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "chiếm hết sự chú ý"
+        },
+        {
+         "id": "o2",
+         "text": "làm hỏng thời tiết"
+        },
+        {
+         "id": "o3",
+         "text": "khiến ai sợ hãi"
+        },
+        {
+         "id": "o4",
+         "text": "lấy trộm quà"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đám cưới của mình mà mọi người lại chú ý tới tin của người khác. \"Thunder\" ở đây là sự chú ý, lời khen.",
+      "example": "She announced her pregnancy at my wedding and completely stole my thunder.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:steal-someone-s-thunder",
+     "knowledgeTitle": "steal someone's thunder"
+    },
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"open a can of worms\" trong câu sau nghĩa là gì? If we change one salary, we'll open a can of worms: everyone will want a rise.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"open a can of worms\" trong câu sau nghĩa là gì? If we change one salary, we'll open a can of worms: everyone will want a rise.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "gây ra một chuỗi rắc rối"
+        },
+        {
+         "id": "o2",
+         "text": "tạo ra cơ hội"
+        },
+        {
+         "id": "o3",
+         "text": "giải quyết dứt điểm"
+        },
+        {
+         "id": "o4",
+         "text": "tiết kiệm được nhiều chi phí"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đổi lương một người thì ai cũng đòi, tức là rắc rối kéo theo. Hình ảnh là hộp giun mở ra không gom lại được.",
+      "example": "If we change one salary, we'll open a can of worms: everyone will want a rise.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:open-a-can-of-worms",
+     "knowledgeTitle": "open a can of worms"
+    },
+    {
+     "templateKey": "VOCAB_VI_EN",
+     "title": "He only got the job because his uncle ___ for him.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn từ hoặc cụm từ hợp với câu.",
+       "text": "He only got the job because his uncle ___ for him.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "moved the goalposts"
+        },
+        {
+         "id": "o2",
+         "text": "called the shots"
+        },
+        {
+         "id": "o3",
+         "text": "cut corners"
+        },
+        {
+         "id": "o4",
+         "text": "pulled strings"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chú dùng quan hệ để xin việc cho cháu: \"pull strings\". \"Call the shots\" là nắm quyền quyết định và không đi với \"for him\".",
+      "example": "He only got the job because his uncle pulled strings for him.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: dùng quan hệ để giúp ai."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:pull-strings",
+     "knowledgeTitle": "pull strings"
+    },
+    {
+     "templateKey": "VOCAB_VI_EN",
+     "title": "The row over the office fridge was a storm in a ___ and was forgotten by lunch.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn từ hoặc cụm từ hợp với câu.",
+       "text": "The row over the office fridge was a storm in a ___ and was forgotten by lunch.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "bottle"
+        },
+        {
+         "id": "o2",
+         "text": "bowl"
+        },
+        {
+         "id": "o3",
+         "text": "bathtub"
+        },
+        {
+         "id": "o4",
+         "text": "teacup"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"A storm in a teacup\" là chuyện nhỏ bị làm to. Tới trưa đã quên hết nên đúng là chuyện vặt.",
+      "example": "The row over the office fridge was a storm in a teacup and was forgotten by lunch.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: chuyện bé xé ra to."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:a-storm-in-a-teacup",
+     "knowledgeTitle": "a storm in a teacup"
+    },
+    {
+     "templateKey": "VOCAB_VI_EN",
+     "title": "The new inspector likes to throw his ___ around and shout at junior staff.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn từ hoặc cụm từ hợp với câu.",
+       "text": "The new inspector likes to throw his ___ around and shout at junior staff.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "money"
+        },
+        {
+         "id": "o2",
+         "text": "arms"
+        },
+        {
+         "id": "o3",
+         "text": "weight"
+        },
+        {
+         "id": "o4",
+         "text": "power"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Throw your weight around\" là cậy quyền. \"Throw your money around\" lại là tiêu tiền phô trương, không khớp với việc quát nhân viên.",
+      "example": "The new inspector likes to throw his weight around and shout at junior staff.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: cậy quyền để ra lệnh."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:throw-your-weight-around",
+     "knowledgeTitle": "throw your weight around"
+    },
+    {
+     "templateKey": "VOCAB_CLOZE",
+     "title": "It's her money, so she ___ the shots. (c…: quyết định)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Phần trong ngoặc là gợi ý.",
+       "text": "It's her money, so she ___ the shots. (c…: quyết định)"
+      },
+      "rules": {
+       "acceptedText": [
+        "calls"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chủ ngữ \"she\" ở hiện tại nên thêm -s. Người bỏ tiền là người quyết định.",
+      "example": "It's her money, so she calls the shots.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: nắm quyền quyết định."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:call-the-shots",
+     "knowledgeTitle": "call the shots"
+    },
+    {
+     "templateKey": "VOCAB_CLOZE",
+     "title": "Asking about the missing funds opened a real can of ___. (w…: hoàn chỉnh thành ngữ)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Phần trong ngoặc là gợi ý.",
+       "text": "Asking about the missing funds opened a real can of ___. (w…: hoàn chỉnh thành ngữ)"
+      },
+      "rules": {
+       "acceptedText": [
+        "worms"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hỏi về khoản tiền mất tích kéo theo nhiều rắc rối. Thành ngữ luôn dùng số nhiều \"worms\".",
+      "example": "Asking about the missing funds opened a real can of worms.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: gây ra hàng loạt rắc rối."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:open-a-can-of-worms",
+     "knowledgeTitle": "open a can of worms"
+    },
+    {
+     "templateKey": "VOCAB_CLOZE",
+     "title": "I didn't mean to steal your ___; I had no idea you were about to announce it. (t…: hoàn chỉnh thành ngữ)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Phần trong ngoặc là gợi ý.",
+       "text": "I didn't mean to steal your ___; I had no idea you were about to announce it. (t…: hoàn chỉnh thành ngữ)"
+      },
+      "rules": {
+       "acceptedText": [
+        "thunder"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người nói xin lỗi vì công bố trước người kia. \"Steal someone's thunder\" là làm mất phần nổi bật của người khác.",
+      "example": "I didn't mean to steal your thunder; I had no idea you were about to announce it.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: cướp công, làm ai mất hào quang."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-power:steal-someone-s-thunder",
+     "knowledgeTitle": "steal someone's thunder"
+    }
+   ]
+  },
+  {
+   "key": "vocabulary-idiom-attitude",
+   "area": "VOCABULARY",
+   "level": "C2",
+   "topicKey": "idioms",
+   "topicTitle": "Thành ngữ",
+   "topicPosition": 15,
+   "lessonPosition": 102,
+   "title": "Thành ngữ về thái độ và lừa dối",
+   "objective": "Phân biệt các thành ngữ có sắc thái phê phán.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Closet hay cupboard",
+      "body": "Người Mỹ nói \"a skeleton in the closet\"; người Anh nói \"a skeleton in the cupboard\"."
+     },
+     {
+      "title": "Rug hay carpet",
+      "body": "\"Sweep something under the carpet\" là cách nói của người Anh, cùng nghĩa."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Don't reinvent the wheel: use the template.",
+      "vietnamese": "Đừng làm lại từ đầu, dùng mẫu có sẵn đi."
+     },
+     {
+      "english": "After forty years in one office, the old accountant was very set in his ways.",
+      "vietnamese": "Sau bốn mươi năm ở một văn phòng, ông kế toán già rất khó đổi nếp làm việc."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "He has a chip in his shoulder about his education.",
+      "right": "He has a chip on his shoulder about his education.",
+      "reason": "Giới từ cố định là \"on\"."
+     }
+    ],
+    "words": [
+     {
+      "term": "pull the wool over someone's eyes",
+      "ipa": null,
+      "meaning": "che mắt, lừa ai"
+     },
+     {
+      "term": "have a chip on your shoulder",
+      "ipa": null,
+      "meaning": "mang mặc cảm, dễ tự ái"
+     },
+     {
+      "term": "jump on the bandwagon",
+      "ipa": null,
+      "meaning": "a dua, chạy theo phong trào"
+     },
+     {
+      "term": "a skeleton in the closet",
+      "ipa": null,
+      "meaning": "bí mật xấu xa giấu kín"
+     },
+     {
+      "term": "set in your ways",
+      "ipa": null,
+      "meaning": "cố chấp với thói quen cũ"
+     },
+     {
+      "term": "a wild goose chase",
+      "ipa": null,
+      "meaning": "cuộc tìm kiếm vô ích"
+     },
+     {
+      "term": "reinvent the wheel",
+      "ipa": null,
+      "meaning": "mất công làm lại thứ đã có sẵn"
+     },
+     {
+      "term": "sweep something under the rug",
+      "ipa": null,
+      "meaning": "giấu nhẹm vấn đề"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "pull the wool over someone's eyes",
+     "title": "pull the wool over someone's eyes",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "have a chip on your shoulder",
+     "title": "have a chip on your shoulder",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "jump on the bandwagon",
+     "title": "jump on the bandwagon",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "a skeleton in the closet",
+     "title": "a skeleton in the closet",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "set in your ways",
+     "title": "set in your ways",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "a wild goose chase",
+     "title": "a wild goose chase",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "reinvent the wheel",
+     "title": "reinvent the wheel",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "sweep something under the rug",
+     "title": "sweep something under the rug",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"have a chip on your shoulder\" trong câu sau nghĩa là gì? He has a chip on his shoulder about not going to university and takes every joke as an insul",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"have a chip on your shoulder\" trong câu sau nghĩa là gì? He has a chip on his shoulder about not going to university and takes every joke as an insult.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "mặc cảm và dễ tự ái"
+        },
+        {
+         "id": "o2",
+         "text": "luôn đùa cợt"
+        },
+        {
+         "id": "o3",
+         "text": "rất tự tin vào bản thân"
+        },
+        {
+         "id": "o4",
+         "text": "bị chấn thương vai"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu đùa nào cũng coi là xúc phạm vì mặc cảm chuyện học. Người tự tin không phản ứng như vậy.",
+      "example": "He has a chip on his shoulder about not going to university and takes every joke as an insult.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:have-a-chip-on-your-shoulder",
+     "knowledgeTitle": "have a chip on your shoulder"
+    },
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"jump on the bandwagon\" trong câu sau nghĩa là gì? Once electric scooters became popular, every company jumped on the bandwagon.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"jump on the bandwagon\" trong câu sau nghĩa là gì? Once electric scooters became popular, every company jumped on the bandwagon.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "tẩy chay sản phẩm"
+        },
+        {
+         "id": "o2",
+         "text": "bị phá sản"
+        },
+        {
+         "id": "o3",
+         "text": "phát minh ra xe mới"
+        },
+        {
+         "id": "o4",
+         "text": "chạy theo trào lưu"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Thấy thịnh hành mới làm theo là chạy theo trào lưu. Phát minh thì phải đi trước chứ không đợi thứ đó phổ biến.",
+      "example": "Once electric scooters became popular, every company jumped on the bandwagon.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:jump-on-the-bandwagon",
+     "knowledgeTitle": "jump on the bandwagon"
+    },
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"a wild goose chase\" trong câu sau nghĩa là gì? The map was fake and sent us on a wild goose chase around the island.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"a wild goose chase\" trong câu sau nghĩa là gì? The map was fake and sent us on a wild goose chase around the island.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "chuyến săn ngỗng"
+        },
+        {
+         "id": "o2",
+         "text": "chuyến du lịch thú vị"
+        },
+        {
+         "id": "o3",
+         "text": "trò chơi trẻ con"
+        },
+        {
+         "id": "o4",
+         "text": "cuộc tìm kiếm vô ích"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bản đồ giả thì tìm mãi cũng không thấy gì. Không có con ngỗng nào trong nghĩa của thành ngữ này.",
+      "example": "The map was fake and sent us on a wild goose chase around the island.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:a-wild-goose-chase",
+     "knowledgeTitle": "a wild goose chase"
+    },
+    {
+     "templateKey": "VOCAB_EN_VI",
+     "title": "\"set in your ways\" trong câu sau nghĩa là gì? At eighty she is too set in her ways to start using a smartphone.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đoán nghĩa theo ngữ cảnh.",
+       "text": "\"set in your ways\" trong câu sau nghĩa là gì? At eighty she is too set in her ways to start using a smartphone.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "quá bận"
+        },
+        {
+         "id": "o2",
+         "text": "quá yếu"
+        },
+        {
+         "id": "o3",
+         "text": "khó đổi thói quen"
+        },
+        {
+         "id": "o4",
+         "text": "sẵn sàng thử cái mới"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Quen nếp cũ nên không muốn dùng điện thoại mới. Cấu trúc \"too… to\" cho nghĩa phủ định.",
+      "example": "At eighty she is too set in her ways to start using a smartphone.",
+      "transcript": null,
+      "hint": null
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:set-in-your-ways",
+     "knowledgeTitle": "set in your ways"
+    },
+    {
+     "templateKey": "VOCAB_VI_EN",
+     "title": "The company tried to ___ the complaints under the rug instead of dealing with them.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn từ hoặc cụm từ hợp với câu.",
+       "text": "The company tried to ___ the complaints under the rug instead of dealing with them.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "wash"
+        },
+        {
+         "id": "o2",
+         "text": "wipe"
+        },
+        {
+         "id": "o3",
+         "text": "sweep"
+        },
+        {
+         "id": "o4",
+         "text": "throw"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Sweep something under the rug\" là giấu vấn đề đi thay vì giải quyết. Động từ cố định là \"sweep\" (quét).",
+      "example": "The company tried to sweep the complaints under the rug instead of dealing with them.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: giấu nhẹm vấn đề."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:sweep-something-under-the-rug",
+     "knowledgeTitle": "sweep something under the rug"
+    },
+    {
+     "templateKey": "VOCAB_VI_EN",
+     "title": "Journalists searched his past for any ___ in the closet.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn từ hoặc cụm từ hợp với câu.",
+       "text": "Journalists searched his past for any ___ in the closet.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "monsters"
+        },
+        {
+         "id": "o2",
+         "text": "ghosts"
+        },
+        {
+         "id": "o3",
+         "text": "coats"
+        },
+        {
+         "id": "o4",
+         "text": "skeletons"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"A skeleton in the closet\" là chuyện xấu bị giấu. Người Việt dễ nghĩ tới \"ghosts\" (ma), nhưng thành ngữ cố định dùng \"skeleton\" (bộ xương).",
+      "example": "Journalists searched his past for any skeletons in the closet.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: bí mật xấu xa giấu kín."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:a-skeleton-in-the-closet",
+     "knowledgeTitle": "a skeleton in the closet"
+    },
+    {
+     "templateKey": "VOCAB_VI_EN",
+     "title": "There's free software that already does this. Why reinvent the ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn từ hoặc cụm từ hợp với câu.",
+       "text": "There's free software that already does this. Why reinvent the ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "wheel"
+        },
+        {
+         "id": "o2",
+         "text": "fire"
+        },
+        {
+         "id": "o3",
+         "text": "machine"
+        },
+        {
+         "id": "o4",
+         "text": "tool"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Reinvent the wheel\" là làm lại thứ người khác đã làm tốt. Bánh xe là phát minh có từ rất lâu.",
+      "example": "There's free software that already does this. Why reinvent the wheel?",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: mất công làm lại thứ đã có sẵn."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:reinvent-the-wheel",
+     "knowledgeTitle": "reinvent the wheel"
+    },
+    {
+     "templateKey": "VOCAB_CLOZE",
+     "title": "You can't pull the ___ over my eyes: I know you weren't at work. (w…: hoàn chỉnh thành ngữ)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Phần trong ngoặc là gợi ý.",
+       "text": "You can't pull the ___ over my eyes: I know you weren't at work. (w…: hoàn chỉnh thành ngữ)"
+      },
+      "rules": {
+       "acceptedText": [
+        "wool"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người nói đã biết sự thật nên không bị lừa. \"Wool\" là len, kéo che mắt thì không thấy gì.",
+      "example": "You can't pull the wool over my eyes: I know you weren't at work.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: che mắt, lừa ai."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:pull-the-wool-over-someone-s-eyes",
+     "knowledgeTitle": "pull the wool over someone's eyes"
+    },
+    {
+     "templateKey": "VOCAB_CLOZE",
+     "title": "Politicians were quick to ___ on the bandwagon once the campaign became popular. (j…: hoàn chỉnh thành ngữ)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Phần trong ngoặc là gợi ý.",
+       "text": "Politicians were quick to ___ on the bandwagon once the campaign became popular. (j…: hoàn chỉnh thành ngữ)"
+      },
+      "rules": {
+       "acceptedText": [
+        "jump"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"quick to\" dùng nguyên mẫu. Cũng có thể nói \"climb on the bandwagon\" nhưng gợi ý bắt đầu bằng j.",
+      "example": "Politicians were quick to jump on the bandwagon once the campaign became popular.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: a dua, chạy theo phong trào."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:jump-on-the-bandwagon",
+     "knowledgeTitle": "jump on the bandwagon"
+    },
+    {
+     "templateKey": "VOCAB_CLOZE",
+     "title": "For years the scandal was ___ under the rug. (s…: bị giấu đi)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Phần trong ngoặc là gợi ý.",
+       "text": "For years the scandal was ___ under the rug. (s…: bị giấu đi)"
+      },
+      "rules": {
+       "acceptedText": [
+        "swept"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bị động cần V3 của \"sweep\" là \"swept\". \"Was sweeping\" sẽ thành vụ bê bối tự đi quét nhà.",
+      "example": "For years the scandal was swept under the rug.",
+      "transcript": null,
+      "hint": "Nghĩa cần tìm: giấu nhẹm vấn đề."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "vocabulary:idiom-attitude:sweep-something-under-the-rug",
+     "knowledgeTitle": "sweep something under the rug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+# stress-c2-loanwords | C2 | word-stress | Từ gốc Pháp và Hy Lạp hay đọc sai | Đọc đúng những từ mà cách viết dễ đánh lừa.
+R Gốc Hy Lạp có -e cuối được đọc :: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết.
+R Gốc Pháp :: Trọng âm thường nằm ở âm cuối: fa-ÇADE, en-tre-pre-NEUR, con-nois-SEUR.
+R Cách nghe :: Đếm số âm tiết trước, rồi tìm âm dài và cao nhất.
+V The hotel is the epitome of luxury. = Khách sạn đó là hình mẫu của sự sang trọng.
+V She is a connoisseur of tea. = Cô ấy là người sành trà.
+X epitome /ˈepɪtoʊm/ > epitome /ɪˈpɪtəmi/ :: Từ này có bốn âm tiết, nhấn âm hai, và chữ e cuối đọc là /i/.
+S hyperbole | hy-*per-bo-le | haɪˈpɜːrbəli | Bốn âm tiết, nhấn âm hai. Từ này không đọc vần với "bowl"; chữ e cuối đọc là /i/.
+S epitome | e-*pit-o-me | ɪˈpɪtəmi | Bốn âm tiết, nhấn âm hai. Người học hay đọc thành ba âm tiết với đuôi "tome".
+S catastrophe | ca-*tas-tro-phe | kəˈtæstrəfi | Bốn âm tiết, nhấn âm hai. Tính từ "catastrophic" lại nhấn âm ba.
+S facade | fa-*cade | fəˈsɑːd | Từ gốc Pháp, nhấn âm cuối; chữ c đọc là /s/ như khi viết có dấu "façade".
+S entrepreneur | en-tre-pre-*neur | ˌɑːntrəprəˈnɜːr | Từ gốc Pháp, trọng âm chính ở âm cuối. Âm đầu chỉ mang trọng âm phụ.
+S connoisseur | con-nois-*seur | ˌkɑːnəˈsɜːr | Từ gốc Pháp, nhấn âm cuối. Vần "oi" ở giữa chỉ đọc nhẹ là /ə/.
+S anemone | a-*nem-o-ne | əˈneməni | Bốn âm tiết, nhấn âm hai. Chữ e cuối đọc là /i/ như trong "epitome".
+S apostrophe | a-*pos-tro-phe | əˈpɑːstrəfi | Bốn âm tiết, nhấn âm hai, cùng khuôn với "catastrophe". Chữ e cuối đọc là /i/.
+
+# stress-c2-families | C2 | word-stress | Trọng âm di chuyển trong họ từ | Đổi trọng âm khi từ đổi đuôi.
+R Cùng gốc, khác trọng âm :: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác.
+R Đuôi -y và -is :: Từ dài có đuôi -y, -is thường nhấn âm thứ ba từ cuối: di-PLO-ma-cy, a-NAL-y-sis.
+R Đuôi -ic và -ical :: Nhấn ngay trước đuôi: stra-TE-gic, an-a-LYT-i-cal.
+V She has an analytical mind. = Cô ấy có đầu óc phân tích.
+V A diplomat needs diplomacy. = Nhà ngoại giao cần sự khéo léo.
+X aCAdemic > acaDEmic :: "Academy" nhấn âm hai, nhưng thêm đuôi -ic thì trọng âm chuyển tới ngay trước đuôi.
+S diplomat | *dip-lo-mat | ˈdɪpləmæt | Danh từ chỉ người nhấn âm đầu. Các từ cùng họ thì nhấn chỗ khác.
+S diplomacy | di-*plo-ma-cy | dɪˈploʊməsi | Đuôi -cy kéo trọng âm về âm thứ ba từ cuối, tức là âm hai.
+S analysis | a-*nal-y-sis | əˈnæləsɪs | Danh từ nhấn âm hai. Động từ "analyse" lại nhấn âm đầu.
+S analytical | an-a-*lyt-i-cal | ˌænəˈlɪtɪkl | Đuôi -ical nên nhấn ngay trước đuôi, tức là âm ba.
+S strategy | *strat-e-gy | ˈstrætədʒi | Danh từ ba âm tiết đuôi -y, nhấn âm thứ ba từ cuối, tức là âm đầu.
+S strategic | stra-*te-gic | strəˈtiːdʒɪk | Đuôi -ic nên nhấn ngay trước đuôi. Nguyên âm được nhấn đọc là /iː/.
+S hypocrisy | hy-*poc-ri-sy | hɪˈpɑːkrəsi | Đuôi -sy, nhấn âm thứ ba từ cuối, tức là âm hai. "Hypocrite" lại nhấn âm đầu.
+S hypocritical | hyp-o-*crit-i-cal | ˌhɪpəˈkrɪtɪkl | Đuôi -ical nên nhấn âm ba, ngay trước đuôi.

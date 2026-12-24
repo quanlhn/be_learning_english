@@ -1,0 +1,269 @@
+# food-eating | B2 | food | Khẩu vị và cách ăn | Tả khẩu vị, cách ăn và phong cách ẩm thực.
+W fussy | ˈfʌsi | kén chọn, khó chiều (adj)
+W cuisine | kwɪˈziːn | ẩm thực, cách nấu của một vùng (n)
+W portion | ˈpɔːrʃn | khẩu phần, suất ăn (n)
+W swallow | ˈswɑːloʊ | nuốt (v)
+W chop | tʃɑːp | chặt, thái thành miếng (v)
+W bland | blænd | nhạt nhẽo, ít mùi vị (adj)
+W consume | kənˈsuːm | tiêu thụ, ăn uống (v, trang trọng)
+W craving | ˈkreɪvɪŋ | cơn thèm (n)
+R Kitchen và cuisine :: Kitchen là căn bếp; cuisine là nền ẩm thực: Vietnamese cuisine.
+R Craving đi với for :: have a craving for chocolate.
+V The portions here are huge. = Suất ăn ở đây rất to.
+V Without fish sauce, the dish tastes bland. = Không có nước mắm, món này ăn nhạt nhẽo.
+X Vietnamese kitchen is famous for its fresh herbs. > Vietnamese cuisine is famous for its fresh herbs. :: Nói về nền ẩm thực thì dùng "cuisine".
+M fussy | My son is such a fussy eater that he refuses anything green. | kén ăn | ăn khỏe | ăn chậm | ăn chay | Cứ món màu xanh là từ chối thì là kén ăn. Người ăn chay lại ăn nhiều rau, trái với câu này.
+M bland | The soup was so bland that everyone reached for the salt. | nhạt, thiếu vị | quá mặn | nguội ngắt | quá cay | Ai cũng với lấy muối vì súp thiếu vị. Nếu súp đã mặn hoặc cay thì không ai thêm muối.
+M craving | At midnight I had a sudden craving for ice cream. | cơn thèm | cơn đau | nỗi sợ | kế hoạch | "A craving for" + món ăn là cơn thèm. Từ "sudden" cho thấy nó đến bất ngờ, không phải kế hoạch.
+C swallow | He had such a sore throat that he couldn't even ___ water. | swallow | chop | chew | cook | Đau họng thì khó nuốt. "Chew" là nhai, dùng răng, mà nước thì không cần nhai.
+C cuisine | The restaurant serves traditional Hue ___. | cuisine | kitchen | recipe | portion | Phục vụ món theo kiểu Huế là "Hue cuisine". "Kitchen" là căn bếp, một lỗi dịch rất hay gặp.
+C portion | I couldn't finish my meal because the ___ was too big. | portion | craving | cuisine | recipe | Không ăn hết vì suất ăn quá to. "Craving" to nghĩa là đang rất thèm, khi đó phải ăn hết mới đúng.
+A cuisine | Phong cách nấu ăn đặc trưng của một nước hoặc một vùng | "Cuisine" gốc tiếng Pháp nên đọc /kwɪˈziːn/, trọng âm ở âm sau.
+A swallow | Đưa thức ăn từ miệng xuống dạ dày | "Swallow" là nuốt. Khi là danh từ, từ này còn có nghĩa là chim én.
+G chop | ___ the onions into small pieces and fry them in oil. (c…: thái, băm) | chop / cut | "Chop" là thái hoặc chặt thành miếng. "Cut" cũng đúng nghĩa và cũng bắt đầu bằng c nên được chấp nhận.
+G consume | On average, people in this country ___ too much sugar. (c…: tiêu thụ, từ trang trọng) | consume | "Consume" là cách nói trang trọng của ăn uống, hay gặp trong bài viết về sức khỏe. Chủ ngữ "people" số nhiều nên không thêm -s.
+G craving | Pregnant women often have a ___ for unusual food. (c…: cơn thèm) | craving | "Have a craving for" là thèm món gì đó. Có mạo từ "a" nên cần danh từ số ít.
+G fussy | Don't be so ___! Just eat what's on your plate. (f…: kén chọn) | fussy / finicky | Người nói khó chịu vì người kia kén ăn. "Finicky" cùng nghĩa nên cũng đúng; người Mỹ hay nói "picky".
+
+# health-injuries | B2 | health | Chấn thương và kiệt sức | Tả vết thương, triệu chứng và nguy cơ sức khỏe.
+W contagious | kənˈteɪdʒəs | dễ lây (adj)
+W bruise | bruːz | vết bầm; làm bầm (n, v)
+W faint | feɪnt | ngất xỉu (v)
+W exhaustion | ɪɡˈzɔːstʃən | sự kiệt sức (n)
+W swelling | ˈswelɪŋ | chỗ sưng (n)
+W prone | proʊn | dễ bị (adj, prone to)
+W exposure | ɪkˈspoʊʒər | sự tiếp xúc, phơi nhiễm (n, exposure to)
+W dislocate | ˈdɪsləkeɪt | làm trật khớp (v)
+R Prone to và exposure to :: "To" là giới từ nên theo sau là danh từ hoặc V-ing: prone to colds.
+R Faint và pass out :: Cùng nghĩa ngất xỉu; "pass out" thân mật hơn.
+V Put some ice on it to reduce the swelling. = Chườm đá để bớt sưng.
+V Children are more prone to ear infections. = Trẻ em dễ bị viêm tai hơn.
+X He is prone to get colds. > He is prone to getting colds. :: Sau "prone to" dùng V-ing hoặc danh từ.
+M contagious | Stay at home until the rash is gone, because it's highly contagious. | dễ lây sang người khác | khó chữa khỏi | gây đau dữ dội nhiều ngày | do di truyền | Phải ở nhà để không lây cho người khác. Bệnh khó chữa hoặc đau thì không phải lý do để tránh gặp mọi người.
+M faint | It was so hot in the hall that two people fainted. | ngất xỉu | cãi nhau | bỏ về | đổ mồ hôi | Nóng tới mức hai người mất ý thức. Nếu chỉ đổ mồ hôi thì ai cũng bị, không riêng hai người.
+M prone | Runners are prone to knee injuries. | dễ bị | miễn nhiễm với | sợ hãi | tránh được | Chạy nhiều ảnh hưởng tới đầu gối nên người chạy dễ bị chấn thương ở đó. "Prone to" luôn đi với điều không mong muốn.
+C exposure | Long ___ to the sun can damage your skin. | exposure | exhaustion | swelling | position | "Exposure to the sun" là việc phơi nắng. "Exhaustion" không đi với "to the sun".
+C bruise | She fell off her bike and had a big purple ___ on her leg. | bruise | fever | exposure | bandage | Màu tím trên chân sau khi ngã là vết bầm. Băng quấn có thể ở trên chân nhưng không phải màu tím do ngã.
+C exhaustion | After working three nights without sleep, he collapsed from ___. | exhaustion | swelling | contagion | exposure | Ba đêm không ngủ thì gục xuống vì kiệt sức. "Exposure" (nhiễm lạnh) xảy ra khi ở ngoài trời quá lâu.
+A bruise | Vết tím trên da sau khi bị va đập | "Bruise" đọc là /bruːz/, một âm tiết. Chữ "ui" ở đây đọc là /uː/ như trong "fruit".
+A exhaustion | Tình trạng mệt tới mức không còn sức | "Exhaustion" là danh từ của "exhausted". Mức độ nặng hơn nhiều so với "tiredness".
+G swelling | The nurse put ice on my ankle to reduce the ___. (s…: chỗ sưng) | swelling | Chườm đá làm giảm sưng. Danh từ là "swelling", còn "swell" là động từ sưng lên.
+G dislocate | He ___ his shoulder while playing rugby. (d…: làm trật khớp) | dislocated | Câu kể việc đã xảy ra nên dùng quá khứ đơn: dislocated. Gãy xương thì lại dùng "broke".
+G contagious | Is this disease ___, or can I visit her? (c…: dễ lây) | contagious | Hỏi có được tới thăm không vì sợ lây. Từ gần nghĩa là "infectious".
+G prone | Without enough iron, you are more ___ to tiredness. (p…: dễ bị) | prone | "Prone to" + điều không tốt. Cùng nghĩa với "likely to suffer from".
+
+# work-career | B2 | work-money | Đường sự nghiệp | Nói về vào làm, thăng tiến và rời công ty.
+W promotion | prəˈmoʊʃn | sự thăng chức (n)
+W resign | rɪˈzaɪn | từ chức, xin nghỉ việc (v)
+W redundant | rɪˈdʌndənt | bị cho thôi việc do cắt giảm (adj, Anh)
+W overtime | ˈoʊvərtaɪm | giờ làm thêm (n, adv)
+W recruit | rɪˈkruːt | tuyển dụng (v)
+W workload | ˈwɜːrkloʊd | khối lượng công việc (n)
+W pension | ˈpenʃn | lương hưu (n)
+W deadline | ˈdedlaɪn | hạn chót (n)
+R Rời công việc :: Resign là tự xin nghỉ; be fired là bị đuổi vì lỗi; be made redundant là mất việc do công ty cắt giảm.
+R Động từ đi với deadline :: meet a deadline là kịp hạn; miss a deadline là trễ hạn.
+V She was made redundant when the factory closed. = Cô ấy mất việc khi nhà máy đóng cửa.
+V We worked overtime to meet the deadline. = Chúng tôi làm thêm giờ để kịp hạn.
+X I resigned because I stole money. > I was fired because I stole money. :: Bị đuổi vì lỗi là "be fired"; "resign" là tự xin nghỉ.
+M redundant | Two hundred workers were made redundant when the company moved its factory abroad. | mất việc do cắt giảm | được thăng chức | bị phạt tiền | được tăng lương, thưởng | Nhà máy chuyển ra nước ngoài nên công ty không cần họ nữa. "Made redundant" không có nghĩa là làm sai như "fired".
+M recruit | The hospital is recruiting fifty new nurses this year. | tuyển dụng | sa thải | đào tạo lại | khen thưởng | Đi với "new nurses" nên là tuyển người mới. Đào tạo lại thì áp dụng cho người đã làm ở đó.
+M pension | My grandfather stopped working at sixty and now lives on his pension. | lương hưu | tiền thưởng | tiền vay | học bổng | Đã nghỉ làm mà vẫn có tiền sống đều đặn thì là lương hưu. Tiền thưởng chỉ dành cho người đang làm.
+C promotion | After three successful years she got a ___ and became head of the department. | promotion | pension | workload | deadline | Lên làm trưởng phòng là được thăng chức: "get a promotion". "Pension" chỉ có khi nghỉ hưu.
+C deadline | If we don't finish by Friday, we will miss the ___. | deadline | overtime | workload | promotion | Phải xong trước thứ Sáu, tức là có hạn chót. "Miss the promotion" không đi cùng một ngày cụ thể như vậy.
+C workload | Two people have left, so my ___ has doubled. | workload | pension | resignation | colleague | Hai người nghỉ nên phần việc phải làm tăng gấp đôi. "Pension" không liên quan tới việc đồng nghiệp nghỉ.
+A overtime | Giờ làm thêm ngoài giờ quy định | "Overtime" là giờ làm thêm. Nói "work overtime" hoặc "do overtime", không cần giới từ.
+A resign | Tự nộp đơn xin nghỉ việc | "Resign" có chữ g câm: /rɪˈzaɪn/. Danh từ "resignation" thì chữ g lại được đọc.
+G resign | The minister ___ yesterday after the scandal. (r…: từ chức) | resigned | "Yesterday" nên dùng quá khứ đơn. Người giữ chức vụ tự rời đi là "resign".
+G deadline | Without extra staff, the builders will never meet the ___. (d…: hạn chót) | deadline | "Meet the deadline" là kịp hạn. Đây là cụm cố định, không nói "arrive the deadline".
+G overtime | He often works ___ to earn extra money. (o…: làm thêm giờ) | overtime | "Work overtime" để có thêm tiền. "Overtime" ở đây là trạng từ nên không cần giới từ.
+G promotion | I'm hoping for a ___ next year. (p…: sự thăng chức) | promotion | "Hope for" cần danh từ. Sau "a" dùng danh từ số ít "promotion", không dùng "promoted".
+
+# money-personal | B2 | work-money | Tiền bạc cá nhân | Nói về vay, nợ, tiết kiệm và chi tiêu.
+W debt | det | khoản nợ (n)
+W owe | oʊ | nợ (ai cái gì) (v)
+W loan | loʊn | khoản vay (n)
+W mortgage | ˈmɔːrɡɪdʒ | khoản vay mua nhà trả góp (n)
+W savings | ˈseɪvɪŋz | tiền tiết kiệm (n số nhiều)
+W afford | əˈfɔːrd | có đủ tiền để (v)
+W luxury | ˈlʌkʃəri | thứ xa xỉ; sự sang trọng (n)
+W budget | ˈbʌdʒɪt | ngân sách, khoản tiền dự định chi (n)
+R Loan, mortgage và debt :: Loan là khoản vay nói chung; mortgage là khoản vay để mua nhà; debt là số tiền còn nợ. Vay là "take out a loan", trả hết là "pay off a loan".
+R Afford :: Thường đi với can/can't: can't afford a car, can't afford to buy a car.
+V I still owe my brother fifty dollars. = Tôi vẫn còn nợ anh trai năm mươi đô.
+V We are on a tight budget this month. = Tháng này chúng tôi phải chi tiêu dè sẻn.
+X We made a loan to buy the van. > We took out a loan to buy the van. :: Đi vay là "take out a loan". "Make a loan" là việc của bên cho vay.
+M debt | It took them ten years to pay off their debts. | các khoản nợ | tiền phạt | tiền thuê nhà | tiền tiết kiệm | "Pay off" là trả cho hết, đi với khoản nợ. Tiền tiết kiệm thì không phải trả cho ai.
+M luxury | For a family with so little money, eating out is a luxury. | thứ xa xỉ | thói quen | nghĩa vụ | sự lãng phí thời gian | Ít tiền thì đi ăn hàng là thứ xa xỉ, hiếm khi có. Nếu là thói quen thì nhà đó phải đủ tiền.
+M owe | How much do I owe you for the tickets? | nợ | cho | tặng | tiết kiệm | Người kia đã mua vé hộ nên người nói hỏi mình còn nợ bao nhiêu. Đây là câu rất hay dùng khi trả lại tiền.
+C loan | The bank gave us a ___ of five thousand dollars to open the café. | loan | debt | luxury | savings | Tiền ngân hàng đưa để mở quán rồi phải trả lại là khoản vay. "Debt" là số tiền mình đang nợ, không phải thứ ngân hàng "gave us".
+C afford | We'd love to live by the sea, but we can't ___ a house there. | afford | owe | cost | repay | Muốn mà không đủ tiền thì là "can't afford". "Cost" có chủ ngữ là món hàng, không phải người mua.
+C budget | If you plan a ___ each month, you'll know how much you can spend. | budget | debt | luxury | mortgage | Lập kế hoạch chi tiêu là "plan a budget". Không ai lên kế hoạch mắc nợ hằng tháng để biết tiêu được bao nhiêu.
+A savings | Số tiền bạn để dành trong ngân hàng | "Savings" theo nghĩa này luôn có -s. Tài khoản tiết kiệm là "savings account".
+A debt | Số tiền bạn vay mà chưa trả | "Debt" có chữ b câm: /det/, vần với "get". Mắc nợ là "be in debt".
+G mortgage | They will finish paying the ___ on their house in 2040. (m…: khoản vay mua nhà) | mortgage | Khoản vay để mua nhà, trả dần nhiều năm, là "mortgage". Chữ t không đọc: /ˈmɔːrɡɪdʒ/.
+G afford | I can't ___ to go on holiday this year. (a…: đủ tiền) | afford | "Can't afford to" + động từ là không đủ tiền để làm gì.
+G savings | She spent all her ___ on the wedding. (s…: tiền tiết kiệm) | savings | Tiền để dành là "savings", luôn ở số nhiều. "Saving" không có -s là hành động tiết kiệm.
+G owe | He still ___ me twenty dollars from last week. (o…: nợ) | owes | Chủ ngữ "he" ở hiện tại nên thêm -s. Động từ này không dùng thì tiếp diễn.
+
+# education-university | B2 | education-language | Đời sống đại học | Nói về việc học, áp lực và kết quả ở đại học.
+W lecture | ˈlektʃər | bài giảng (n)
+W scholarship | ˈskɑːlərʃɪp | học bổng (n)
+W assignment | əˈsaɪnmənt | bài tập được giao (n)
+W cram | kræm | học nhồi nhét (v)
+W qualification | ˌkwɑːlɪfɪˈkeɪʃn | bằng cấp, chứng chỉ (n)
+W concentrate | ˈkɑːnsntreɪt | tập trung (v)
+W drop out | ˌdrɑːp ˈaʊt | bỏ học giữa chừng (v)
+W tuition | tuˈɪʃn | việc dạy học; học phí (n)
+R Concentrate on :: Luôn đi với "on": concentrate on your work.
+R Drop out of :: drop out of university là bỏ đại học. Nghỉ một buổi thì nói "miss a class" hoặc "skip a class".
+V The foundation gives ten scholarships a year to students from mountain villages. = Quỹ này mỗi năm trao mười suất học bổng cho học sinh vùng núi.
+V I handed in my assignment a day late. = Tôi nộp bài tập muộn một ngày.
+X I can't concentrate in my work. > I can't concentrate on my work. :: "Concentrate" đi với "on", không đi với "in".
+M cram | He never studies during the term; he just crams the night before the exam. | học nhồi nhét | ngủ bù | học nhóm | gian lận | Cả kỳ không học, đến đêm trước mới học dồn. "Just… the night before" là dấu hiệu rõ.
+M drop out | She dropped out of university after one year to start a business. | bỏ học giữa chừng | tốt nghiệp sớm | chuyển trường | nghỉ một buổi | Mới một năm đã rời trường để kinh doanh thì là bỏ học. Tốt nghiệp là "graduate from university".
+M tuition | Tuition at private universities is often very expensive. | học phí | ký túc xá | sách giáo khoa | thư viện | Thứ đắt đỏ ở trường tư là học phí, nhất là theo cách dùng của người Mỹ. Ở Anh thường nói đủ là "tuition fees".
+C lecture | Over 300 students came to the professor's ___ on climate change. | lecture | assignment | scholarship | tuition | Ba trăm sinh viên tới nghe giáo sư nói về một đề tài là buổi giảng: "lecture on". Không ai tới dự một "assignment".
+C scholarship | Without a ___, her family couldn't have paid for her studies. | scholarship | lecture | degree | subject | Gia đình không đủ tiền nên cần học bổng. "Degree" là bằng, có sau khi học xong chứ không giúp trả học phí.
+C qualification | You need a teaching ___ to work in this school. | qualification | concentration | lecture | tuition | Muốn dạy thì phải có bằng hoặc chứng chỉ sư phạm: "a teaching qualification". "Tuition" là việc dạy kèm hoặc học phí.
+A assignment | Bài tập giảng viên giao để nộp tính điểm | "Assignment" là bài được giao. Động từ là "assign". Chữ g không đọc: /əˈsaɪnmənt/.
+A lecture | Buổi giảng bài cho nhiều sinh viên ở đại học | "Lecture" là bài giảng, người giảng là "lecturer". Lớp nhỏ có thảo luận gọi là "seminar".
+G concentrate | Please turn the music down. I can't ___ on my homework. (c…: tập trung) | concentrate | "Concentrate on" là tập trung vào. Sau "can't" dùng nguyên mẫu.
+G assignment | The ___ is due next Monday, so I must start writing. (a…: bài được giao) | assignment | "Is due" là đến hạn nộp. Thứ phải viết và nộp là "assignment".
+G scholarship | He won a full ___ that covers all his fees. (s…: học bổng) | scholarship | Khoản tiền chi trả toàn bộ học phí là học bổng toàn phần: "a full scholarship".
+G cram | Don't ___ the night before; study a little every day. (c…: học nhồi) | cram | Câu khuyên học đều thay vì học nhồi. Sau "don't" dùng nguyên mẫu.
+
+# media-news | B2 | technology-media | Tin tức và mạng xã hội | Đọc tin tỉnh táo và nói về nguồn tin.
+W headline | ˈhedlaɪn | tiêu đề bài báo (n)
+W broadcast | ˈbrɔːdkæst | phát sóng; chương trình phát sóng (v, n)
+W misleading | ˌmɪsˈliːdɪŋ | gây hiểu lầm (adj)
+W anonymous | əˈnɑːnɪməs | ẩn danh, giấu tên (adj)
+W subscribe | səbˈskraɪb | đăng ký theo dõi, đặt mua dài hạn (v)
+W coverage | ˈkʌvərɪdʒ | việc đưa tin (n)
+W reliable | rɪˈlaɪəbl | đáng tin cậy (adj)
+W rumour | ˈruːmər | tin đồn (n)
+R Subscribe to :: subscribe to a channel, subscribe to a newspaper.
+R Broadcast không đổi dạng :: broadcast – broadcast – broadcast.
+V Is this website reliable? = Trang này có đáng tin không?
+V The match will be broadcast live. = Trận đấu sẽ được phát sóng trực tiếp.
+X I subscribed the channel. > I subscribed to the channel. :: "Subscribe" cần giới từ "to".
+M anonymous | The writer of the letter wished to stay anonymous, so the paper didn't print a name. | giấu tên | nổi tiếng | im lặng | trung lập | Báo không in tên vì người viết muốn giấu tên. "Im lặng" thì đã không viết thư.
+M misleading | The photo was misleading: it made the tiny room look enormous. | gây hiểu lầm | rõ nét | xúc phạm | tốn kém | Phòng bé xíu mà trông rộng mênh mông thì ảnh gây hiểu lầm. Ảnh có thể rất rõ nét mà vẫn gây hiểu lầm.
+M coverage | The newspaper won a prize for its coverage of the floods. | việc đưa tin | việc quyên góp | việc cứu hộ | việc bảo hiểm | Tờ báo được giải nhờ đưa tin về trận lũ. "Coverage" trong ngành bảo hiểm có nghĩa khác, nhưng ở đây chủ ngữ là tờ báo.
+C rumour | There is a ___ that the school will close, but nobody has confirmed it. | rumour | headline | broadcast | source | Chưa ai xác nhận thì mới là tin đồn: "There is a rumour that…". "Headline" là tiêu đề, phải nằm trên báo.
+C reliable | Check the story with a ___ source before you share it. | reliable | misleading | anonymous | curious | Muốn kiểm tra tin thì cần nguồn đáng tin. Nguồn ẩn danh hoặc gây hiểu lầm thì không kiểm tra được gì.
+C broadcast | The president's speech was ___ live on every channel. | broadcast | subscribed | downloaded | covered up | Phát sóng trực tiếp là "broadcast live". "Covered up" là che giấu, trái với việc phát trên mọi kênh.
+A headline | Dòng chữ to ở đầu một bài báo | "Headline" là tiêu đề báo. Tên của một cuốn sách hay bộ phim thì gọi là "title".
+A anonymous | Không cho biết tên thật | "Anonymous" nhấn âm thứ hai: /əˈnɑːnɪməs/. Danh từ là "anonymity".
+G subscribe | If you like our videos, please ___ to our channel. (s…: đăng ký theo dõi) | subscribe | Câu quen thuộc ở cuối video. Dấu hiệu là "to" đứng sau: subscribe to.
+G reliable | You can trust her reports. She is a very ___ journalist. (r…: đáng tin) | reliable | "You can trust" gợi ý từ này. "Reliable" từ động từ "rely" (tin cậy, dựa vào).
+G headline | I only read the ___, not the whole article. (h…: tiêu đề) | headline / headlines | Không đọc cả bài mà chỉ đọc tiêu đề. Dùng số ít hay số nhiều đều đúng trong câu này.
+G rumour | Don't spread ___ if you don't know the facts. (r…: tin đồn) | rumours / rumors | "Spread rumours" là lan truyền tin đồn. Không có mạo từ "a" nên dùng số nhiều. Người Mỹ viết "rumors".
+
+# nature-disasters | B2 | nature-environment | Thiên tai và động vật nguy cấp | Đọc hiểu tin về thiên tai, ô nhiễm và loài vật.
+W drought | draʊt | hạn hán (n)
+W landslide | ˈlændslaɪd | lở đất (n)
+W endangered | ɪnˈdeɪndʒərd | có nguy cơ tuyệt chủng (adj)
+W extinct | ɪkˈstɪŋkt | đã tuyệt chủng (adj)
+W habitat | ˈhæbɪtæt | môi trường sống (của loài) (n)
+W contaminate | kənˈtæmɪneɪt | làm nhiễm bẩn (v)
+W shortage | ˈʃɔːrtɪdʒ | sự thiếu hụt (n)
+W evacuate | ɪˈvækjueɪt | sơ tán (v)
+R Endangered và extinct :: Endangered là còn rất ít; extinct là không còn con nào.
+R Shortage of :: a shortage of water, a food shortage.
+V Tigers are endangered, but they are not extinct. = Hổ đang nguy cấp nhưng chưa tuyệt chủng.
+V The whole village was evacuated. = Cả làng được sơ tán.
+X Dinosaurs are endangered. > Dinosaurs are extinct. :: Khủng long không còn nữa nên là "extinct".
+M drought | After two years of drought, the river had completely dried up. | hạn hán | lũ lụt | động đất | bão tuyết | Sông cạn khô sau hai năm thì là hạn hán. "Drought" đọc là /draʊt/, "gh" không đọc.
+M evacuate | Families were evacuated before the storm reached the coast. | đưa đi nơi an toàn | được báo tin qua loa phường | đếm số lượng | phát lương thực | Trước khi bão vào, người dân được đưa ra khỏi vùng nguy hiểm. Đó là sơ tán.
+M habitat | When forests are cut down, many animals lose their habitat. | nơi sinh sống | nguồn thức ăn | con non | tập tính | Rừng là nơi thú ở, nên phá rừng làm chúng mất nơi sống. Tập tính là "habit" hoặc "behaviour", dễ nhầm vì viết gần giống.
+C landslide | Heavy rain caused a ___ that buried part of the mountain road. | landslide | drought | shortage | earthquake | Mưa to làm đất đá đổ xuống vùi đường là lở đất. Động đất không do mưa gây ra.
+C contaminate | Chemicals from the factory have ___ the river, so the water is unsafe. | contaminated | evacuated | protected | flooded | Nước không an toàn vì bị nhiễm hóa chất. "Flooded" là làm ngập; hóa chất làm bẩn sông chứ không làm ngập sông.
+C extinct | The last bird of this kind died in 1914, so the species is now ___. | extinct | endangered | contaminated | wild | Con cuối cùng đã chết thì loài đã tuyệt chủng. "Endangered" nghĩa là vẫn còn một số con.
+A habitat | Nơi một loài động vật sống trong tự nhiên | "Habitat" nhấn âm đầu: /ˈhæbɪtæt/. Đừng nhầm với "habit" là thói quen.
+A drought | Thời gian dài không có mưa | "Drought" là hạn hán. Trái nghĩa có thể hiểu là "flood" (lũ lụt).
+G shortage | The dry summer has led to a water ___. (s…: sự thiếu hụt) | shortage / shortfall | Mùa hè khô dẫn tới thiếu nước. Có thể nói "a water shortage" hoặc "a shortage of water". "Shortfall" ít gặp hơn nhưng cũng đúng.
+G endangered | Pandas are no longer officially ___, but there are still very few of them. (e…: có nguy cơ tuyệt chủng) | endangered | "Still very few" cho thấy chúng còn sống. Nếu điền "extinct" thì nghĩa là đã từng tuyệt chủng, vô lý.
+G evacuate | Firefighters had to ___ the building because of a gas leak. (e…: sơ tán) | evacuate | Rò rỉ khí thì phải đưa mọi người ra khỏi tòa nhà. Tân ngữ của "evacuate" có thể là người hoặc nơi chốn.
+G extinct | If we do nothing, these turtles could become ___. (e…: tuyệt chủng) | extinct | "Become extinct" là bị tuyệt chủng, một cụm cố định. Cả câu cảnh báo về kết cục mất hẳn; "endangered" chỉ mới là đang gặp nguy cơ.
+
+# people-character | B2 | people-relationships | Tính cách và quan hệ | Tả tính cách người quen một cách công bằng.
+W acquaintance | əˈkweɪntəns | người quen (không thân) (n)
+W sibling | ˈsɪblɪŋ | anh chị em ruột (n)
+W outgoing | ˈaʊtɡoʊɪŋ | hướng ngoại, cởi mở (adj)
+W moody | ˈmuːdi | tính khí thất thường (adj)
+W stubborn | ˈstʌbərn | bướng bỉnh (adj)
+W tolerate | ˈtɑːləreɪt | chịu đựng, chấp nhận (v)
+W trustworthy | ˈtrʌstwɜːrði | đáng tin (adj)
+W envious | ˈenviəs | ghen tị, thèm muốn (adj)
+R Envious of :: envious of someone's success.
+R Sibling :: Gọi chung anh, chị, em ruột; thường dùng số nhiều: Do you have any siblings?
+V He's an acquaintance, not a close friend. = Anh ấy là người quen, không phải bạn thân.
+V My boss doesn't tolerate lateness. = Sếp tôi không chấp nhận việc đi muộn.
+X She is very mood today. > She is very moody today. :: "Mood" là danh từ (tâm trạng). Tính từ là "moody".
+M moody | He's so moody: cheerful at breakfast and angry by lunchtime. | thất thường | vui tính | nóng nực | lười biếng | Sáng vui, trưa đã giận thì là thất thường. "Moody" không có nghĩa là luôn vui, dù gốc là "mood".
+M stubborn | Everyone told him the road was flooded, but he was too stubborn to turn back. | bướng bỉnh | nhút nhát | khiêm tốn | vội vàng | Ai cũng can mà vẫn không chịu quay lại là bướng. Người vội vàng thì muốn đi nhanh, còn câu này nói về việc không chịu nghe ai.
+M acquaintance | We're not really friends, just acquaintances from the gym. | người quen | đối thủ | họ hàng | huấn luyện viên | "Not really friends, just…" cho biết mức độ thấp hơn bạn bè, tức là người quen.
+C tolerate | The teacher won't ___ cheating: anyone who does it must leave the room at once. | tolerate | forbid | accuse | punish | "Won't tolerate" là không chấp nhận. "Won't forbid" hay "won't punish" lại có nghĩa là bỏ qua việc gian lận, trái với vế sau.
+C trustworthy | You can tell him your secrets. He's completely ___. | trustworthy | envious | outgoing | moody | Kể bí mật được vì người đó đáng tin. "Outgoing" là cởi mở, người cởi mở chưa chắc giữ kín chuyện.
+C outgoing | Lan is very ___ and makes new friends everywhere she goes. | outgoing | stubborn | shy | envious | Đi đâu cũng có bạn mới thì là người cởi mở. "Shy" là nhút nhát, trái nghĩa.
+A sibling | Anh, chị hoặc em ruột (một từ chung) | "Sibling" là từ chung cho anh chị em ruột, tiện dùng khi không cần nói rõ trai hay gái.
+A stubborn | Không chịu đổi ý dù mình sai | "Stubborn" viết hai chữ b. Khi khen sự kiên định, người ta dùng "determined".
+G sibling | I have three ___: two brothers and a sister. (s…: anh chị em ruột) | siblings | Hai anh trai và một chị gái gọi chung là "siblings". Sau "three" phải là số nhiều.
+G envious | I'm so ___ of your new job! (e…: ghen tị) | envious | "Envious of" là thèm muốn thứ người khác có. "Jealous of" gần nghĩa nhưng không bắt đầu bằng e.
+G tolerate | I can't ___ people who are rude to waiters. (t…: chịu được) | tolerate | "Can't tolerate" là không chịu nổi. Cách nói thân mật hơn là "can't stand".
+G outgoing | My sister is shy, but my brother is very ___. (o…: cởi mở) | outgoing / open | "But" báo hiệu trái nghĩa với "shy". "Outgoing" là cởi mở, thích giao tiếp; "open" cũng dùng được.
+
+# society-crime | B2 | society-culture | Tội phạm và pháp luật | Đọc hiểu tin về một vụ án.
+W accuse | əˈkjuːz | buộc tội (v, accuse sb of)
+W guilty | ˈɡɪlti | có tội (adj)
+W innocent | ˈɪnəsnt | vô tội (adj)
+W witness | ˈwɪtnəs | nhân chứng; chứng kiến (n, v)
+W burglary | ˈbɜːrɡləri | vụ đột nhập trộm (n)
+W victim | ˈvɪktɪm | nạn nhân (n)
+W suspect | ˈsʌspekt | nghi phạm (n)
+W sentence | ˈsentəns | bản án; tuyên án (n, v)
+R Steal và rob :: Steal + đồ vật; rob + người hoặc nơi chốn: rob a bank.
+R Giới từ :: accuse someone of; arrest someone for; charge someone with.
+V He was found not guilty. = Anh ta được tuyên vô tội.
+V The victim could describe the man clearly. = Nạn nhân tả được người đàn ông rất rõ.
+X They accused him for stealing. > They accused him of stealing. :: "Accuse" đi với "of"; "arrest" mới đi với "for".
+M innocent | New evidence proved that he was innocent, so he was released. | vô tội | có tội | bị thương | giàu có | Được thả vì bằng chứng cho thấy anh ta không phạm tội. Trái nghĩa là "guilty".
+M sentence | The judge gave him a sentence of five years in prison. | bản án | câu văn | lời khuyên | khoản nợ | Thẩm phán tuyên năm năm tù thì là bản án. "Sentence" cũng nghĩa là câu văn, nhưng ngữ cảnh ở tòa cho nghĩa khác.
+M burglary | There was a burglary next door: someone broke a window and took the TV. | vụ đột nhập trộm đồ | vụ cháy nhà | vụ cãi nhau | vụ lừa đảo qua điện thoại | Phá cửa sổ vào nhà lấy TV là đột nhập trộm. Lừa đảo thì không cần phá cửa.
+C accuse | She ___ her neighbour of stealing her bike. | accused | arrested | charged | blamed | Chỉ "accuse" đi với "of": accuse someone of doing something. "Blame" đi với "for", "charge" đi với "with".
+C witness | Police are looking for ___ who saw the accident. | witnesses | victims | suspects | judges | Người nhìn thấy tai nạn là nhân chứng. "Suspects" là người bị nghi gây ra vụ việc.
+C suspect | The police have arrested a ___, but they still need to prove he did it. | suspect | victim | witness | detective | Bị bắt nhưng chưa chứng minh được thì là nghi phạm. Cảnh sát không bắt nạn nhân hay nhân chứng.
+A victim | Người bị hại trong một vụ án hoặc tai nạn | "Victim" là nạn nhân. "Fall victim to" là trở thành nạn nhân của.
+A guilty | Đã phạm tội; cũng có nghĩa là cảm thấy có lỗi | "Guilty" đọc /ˈɡɪlti/, chữ u không đọc. "Feel guilty about" là thấy có lỗi về.
+G guilty | The court found her ___ of murder. (g…: có tội) | guilty | "Find someone guilty of" là tuyên ai có tội gì. Đây là cụm cố định trong tin tòa án.
+G witness | A ten-year-old boy was the only ___ to the robbery. (w…: nhân chứng) | witness | "A witness to" là người chứng kiến việc gì. "The only" nên dùng số ít.
+G innocent | Everyone is ___ until proven guilty. (i…: vô tội) | innocent | Nguyên tắc suy đoán vô tội: ai cũng vô tội cho tới khi bị chứng minh là có tội.
+G accuse | Are you ___ me of lying? (a…: buộc tội) | accusing | "Are you" + V-ing. "Accuse" bỏ e rồi thêm -ing: accusing. Dấu hiệu là "of" theo sau.
+
+# time-schedule | B2 | travel-time | Lịch trình và chuyến đi | Sắp xếp thời gian và kế hoạch đi lại.
+W punctual | ˈpʌŋktʃuəl | đúng giờ (adj)
+W fortnight | ˈfɔːrtnaɪt | hai tuần (n, Anh)
+W postpone | poʊˈspoʊn | hoãn lại (v)
+W accommodation | əˌkɑːməˈdeɪʃn | chỗ ở (n)
+W destination | ˌdestɪˈneɪʃn | điểm đến (n)
+W itinerary | aɪˈtɪnəreri | lịch trình chuyến đi (n)
+W cancel | ˈkænsl | hủy (v)
+W in advance | ɪn ədˈvæns | trước, từ trước (adv)
+R Postpone và cancel :: Postpone là dời sang lúc khác; cancel là hủy hẳn. Sau "postpone" dùng V-ing.
+R Accommodation :: Trong tiếng Anh Anh không đếm được, không thêm -s. Viết hai chữ c, hai chữ m.
+V We've postponed the meeting until Friday. = Chúng tôi dời cuộc họp tới thứ Sáu.
+V Book your tickets well in advance. = Hãy đặt vé sớm từ trước.
+X They postponed to open the new shop. > They postponed opening the new shop. :: Sau "postpone" dùng V-ing.
+M fortnight | We're staying in Da Nang for a fortnight, from the 1st to the 14th. | hai tuần | bốn đêm | một tháng | cuối tuần | Từ ngày 1 tới ngày 14 là hai tuần. Từ này gốc là "fourteen nights", không phải "four nights".
+M punctual | Japanese trains are famously punctual: they leave exactly on time. | đúng giờ | đông đúc | nhanh | sạch sẽ | Dấu hai chấm giải thích luôn: "leave exactly on time" là đúng giờ. Tàu nhanh thì là "fast".
+M itinerary | According to our itinerary, we visit the museum on Monday and the caves on Tuesday. | lịch trình | hộ chiếu | bản đồ | hướng dẫn viên | Ghi rõ ngày nào đi đâu là lịch trình. Bản đồ chỉ cho biết vị trí, không cho biết ngày.
+C postpone | The match was ___ until next Sunday because of heavy rain. | postponed | cancelled | arrived | finished | "Until next Sunday" cho biết trận đấu vẫn diễn ra vào lúc khác, nên là hoãn. "Cancelled" là hủy hẳn, không đi với "until".
+C accommodation | The price includes flights, meals and hotel ___. | accommodation | destination | itinerary | reception | Trọn gói gồm vé máy bay, ăn và chỗ ở. Khách sạn là nơi để ở nên đi với "accommodation"; "destination" là cả thành phố hay đất nước mình đến.
+C destination | Paris is one of the most popular tourist ___ in the world. | destinations | accommodations | fortnights | itineraries | Paris là điểm đến du lịch. Dạng "one of the most… " + danh từ số nhiều.
+A cancel | Quyết định không làm một việc đã lên kế hoạch nữa | "Cancel" là hủy hẳn. Cùng nghĩa, thân mật hơn là "call off".
+A destination | Nơi bạn sẽ đến | "Destination" là điểm đến. Cùng gốc với "destiny" (số phận).
+G in advance | You get a discount if you book two months ___. (two words, i…: trước) | in advance | "Two months in advance" là trước hai tháng. Không nói "two months before" khi không có mốc theo sau.
+G cancel | The airline ___ all flights yesterday because of the snow. (c…: hủy) | cancelled / canceled | "Yesterday" nên dùng quá khứ đơn. Anh viết "cancelled", Mỹ viết "canceled".
+G punctual | She is always ___; she has never been late in her life. (p…: đúng giờ) | punctual | Chưa bao giờ muộn thì là người đúng giờ. "On time" cùng ý nhưng không bắt đầu bằng p.
+G accommodation | It's hard to find cheap ___ near the beach in summer. (a…: chỗ ở) | accommodation / accommodations | Tìm chỗ ở rẻ gần biển. Tiếng Anh Anh không dùng -s, tiếng Anh Mỹ thường dùng "accommodations".

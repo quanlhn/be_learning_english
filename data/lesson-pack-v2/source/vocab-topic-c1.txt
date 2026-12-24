@@ -1,0 +1,242 @@
+# city-urban | C1 | home-city | Cuộc sống thành thị | Bàn về đô thị hóa, giao thông và khoảng cách trong thành phố.
+W congestion | kənˈdʒestʃən | sự tắc nghẽn (n)
+W commuter | kəˈmjuːtər | người đi làm xa hằng ngày (n)
+W outskirts | ˈaʊtskɜːrts | vùng rìa thành phố (n số nhiều)
+W sprawling | ˈsprɔːlɪŋ | trải rộng, lan tràn (adj)
+W amenities | əˈmenətiz | tiện ích công cộng (n số nhiều)
+W run-down | ˌrʌn ˈdaʊn | xuống cấp, tồi tàn (adj)
+W cosmopolitan | ˌkɑːzməˈpɑːlɪtən | đa văn hóa, có người từ nhiều nước (adj)
+W influx | ˈɪnflʌks | dòng người, vật đổ vào ồ ạt (n)
+R Outskirts :: Luôn ở số nhiều và đi với "on": on the outskirts of Hanoi.
+R Influx of :: an influx of tourists, an influx of cash.
+V Traffic congestion costs the city millions every year. = Tắc đường khiến thành phố thiệt hại hàng triệu mỗi năm.
+V The area has good amenities: parks, clinics and a library. = Khu này có tiện ích tốt: công viên, phòng khám và thư viện.
+X We found a cheaper flat in the outskirt of Da Nang. > We found a cheaper flat on the outskirts of Da Nang. :: Dùng "on" và luôn có -s.
+M run-down | The council plans to renovate the run-down housing blocks near the port. | xuống cấp | cao tầng | mới xây | bỏ trống | Cần cải tạo vì nhà đã xuống cấp. Nhà bỏ trống là "vacant", chưa chắc đã hư hỏng.
+M influx | The influx of workers from rural areas has pushed up rents. | dòng người đổ vào | cuộc đình công | mức lương | sự rời đi | Thêm nhiều người tới thuê thì giá thuê mới tăng. Nếu họ rời đi thì giá phải giảm.
+M cosmopolitan | In this cosmopolitan neighbourhood you can hear a dozen languages on one street. | có người từ nhiều nền văn hóa | giàu có và khép kín | cổ kính, ít thay đổi | ồn ào vì xe cộ suốt ngày đêm | Mười mấy thứ tiếng trên một con phố cho thấy cư dân tới từ nhiều nước. "Cosmopolitan" không nói về mức giàu nghèo.
+C congestion | A charge on cars entering the centre has eased traffic ___ at rush hour. | congestion | commuters | outskirts | amenities | "Traffic congestion" là tắc đường, "ease" là làm giảm bớt. "Commuters" là người đi làm, không ghép với "traffic" theo cách này.
+C sprawling | From the plane we could see the ___ suburbs stretching to the horizon. | sprawling | compact | underground | indoor | "Stretching to the horizon" là trải tới tận chân trời, đúng nghĩa của "sprawling". "Compact" là gọn, trái nghĩa.
+C amenities | The new estate has few ___: no shops, no school and no bus stop. | amenities | outskirts | commuters | necessities | Cửa hàng, trường học, trạm xe buýt là tiện ích của khu dân cư. "Necessities" là nhu yếu phẩm như thức ăn, quần áo.
+A commuter | Người hằng ngày đi quãng đường dài giữa nhà và chỗ làm | "Commuter" từ động từ "commute". Viết hai chữ m, một chữ t.
+A congestion | Tình trạng quá đông xe khiến đường không đi được | "Congestion" không đếm được. Trong y khoa, "nasal congestion" là nghẹt mũi.
+G outskirts | Rents are lower on the ___ of the city. (o…: vùng rìa) | outskirts | "On the outskirts of" là cụm cố định. Từ này luôn có -s.
+G commuter | Thousands of ___ travel into London by train each morning. (c…: người đi làm xa) | commuters | "Thousands of" đi với danh từ số nhiều. Đi tàu vào thành phố mỗi sáng là người đi làm xa.
+G influx | The town cannot cope with the sudden ___ of tourists every summer. (i…: dòng người đổ vào) | influx / inflow | "An influx of" + người hoặc tiền; "inflow" cũng đúng. "Sudden" thường đi kèm vì từ này chỉ sự gia tăng nhanh.
+G run-down | The once elegant hotel now looks shabby and ___. (r…: xuống cấp) | run-down / run down | "Once elegant… now" cho thấy sự xuống cấp. "Shabby and run-down" là cặp tính từ hay đi cùng nhau.
+
+# economy-basics | C1 | work-money | Kinh tế vĩ mô | Đọc hiểu tin kinh tế và chính sách.
+W recession | rɪˈseʃn | suy thoái kinh tế (n)
+W subsidise | ˈsʌbsɪdaɪz | trợ cấp, bù giá (v)
+W tariff | ˈtærɪf | thuế nhập khẩu (n)
+W deficit | ˈdefɪsɪt | thâm hụt (n)
+W austerity | ɔːˈsterəti | chính sách thắt lưng buộc bụng (n)
+W embargo | ɪmˈbɑːrɡoʊ | lệnh cấm vận (n)
+W allocate | ˈæləkeɪt | phân bổ (v)
+W inflation | ɪnˈfleɪʃn | lạm phát (n)
+R Deficit và debt :: Deficit là phần chi vượt thu trong một năm; debt là tổng số nợ tích lại.
+R Allocate :: allocate money to something, allocate resources.
+V Inflation has eroded people's savings. = Lạm phát đã ăn mòn tiền tiết kiệm của người dân.
+V The government subsidises rural buses. = Chính phủ trợ giá xe buýt ở nông thôn.
+X The government put an embargo to arms sales. > The government put an embargo on arms sales. :: "Embargo" đi với "on".
+M austerity | Under the austerity programme, libraries were closed and public wages were frozen. | cắt giảm chi tiêu công | kích thích tiêu dùng | cải cách giáo dục | mở rộng thương mại | Đóng thư viện và giữ nguyên lương là cách cắt giảm chi tiêu. Kích thích tiêu dùng thì phải chi thêm.
+M embargo | The oil embargo was lifted after the two countries signed a peace deal. | lệnh cấm vận | đường ống dẫn | thỏa thuận giá | thuế xăng dầu | "Lifted" sau khi ký hòa bình là dỡ bỏ lệnh cấm. Thuế thì "cut" hoặc "abolished" và ít gắn với hòa ước.
+M subsidise | The city subsidises childcare, so parents pay only a third of the real cost. | hỗ trợ một phần chi phí | đánh thuế | giám sát chất lượng dịch vụ | tư nhân hóa | Phụ huynh chỉ trả một phần ba vì thành phố trả phần còn lại. Đánh thuế thì chi phí phải tăng.
+C recession | The economy shrank for two quarters in a row, which means the country is in ___. | recession | inflation | embargo | tariff | Kinh tế co lại hai quý liên tiếp là định nghĩa thường dùng của suy thoái: "in recession". Lạm phát là giá tăng.
+C tariff | The government imposed a 20% ___ on imported steel to protect local producers. | tariff | subsidy | deficit | recession | Đánh vào thép nhập khẩu để bảo vệ trong nước là thuế nhập khẩu. "Subsidy" là tiền hỗ trợ, không ai "impose" để cản hàng ngoại.
+C allocate | More money must be ___ to mental health services. | allocated | subsidised | inflated | imported | "Allocate money to" là phân bổ tiền cho. "Subsidise" có tân ngữ là dịch vụ, không phải số tiền.
+A deficit | Khoản chi nhiều hơn thu trong ngân sách | "Deficit" là thâm hụt, trái nghĩa là "surplus" (thặng dư). Nhấn âm đầu.
+A inflation | Tình trạng giá cả nói chung tăng lên theo thời gian | "Inflation" là lạm phát. Giá giảm kéo dài gọi là "deflation".
+G inflation | With ___ at 9%, a basket of food costs far more than it did last year. (i…: lạm phát) | inflation | Giá thức ăn tăng cùng con số phần trăm là lạm phát. Từ này không đếm được nên không có "an".
+G deficit | The country ran a budget ___ of ten billion dollars last year. (d…: thâm hụt) | deficit | "Run a deficit" là bị thâm hụt. Đây là cách kết hợp cố định trong tin kinh tế.
+G recession | Many small firms went bankrupt during the ___. (r…: suy thoái) | recession | Doanh nghiệp nhỏ phá sản nhiều trong suy thoái. Mức nặng và kéo dài hơn gọi là "depression".
+G allocate | The manager has to ___ tasks to each member of the team. (a…: phân bổ, giao) | allocate / assign | "Allocate tasks to" là chia việc cho. "Assign" cũng đúng nghĩa và cùng chữ cái đầu nên được chấp nhận.
+
+# global-issues | C1 | society-culture | Vấn đề toàn cầu | Thảo luận về bất bình đẳng, di cư và nghèo đói.
+W refugee | ˌrefjuˈdʒiː | người tị nạn (n)
+W famine | ˈfæmɪn | nạn đói (n)
+W illiteracy | ɪˈlɪtərəsi | nạn mù chữ (n)
+W inequality | ˌɪnɪˈkwɑːləti | sự bất bình đẳng (n)
+W exploitation | ˌeksplɔɪˈteɪʃn | sự bóc lột (n)
+W pervasive | pərˈveɪsɪv | lan tràn khắp nơi (adj)
+W tackle | ˈtækl | giải quyết, xử lý (v)
+W unrest | ʌnˈrest | tình trạng bất ổn, bạo loạn (n)
+R Tackle không cần giới từ :: tackle a problem, tackle poverty.
+R Refugee và migrant :: Refugee phải bỏ nước đi vì chiến tranh hoặc bị đàn áp; migrant là người di cư nói chung.
+V We need to tackle inequality at its roots. = Chúng ta cần giải quyết bất bình đẳng từ gốc.
+V Social unrest spread to other cities. = Bất ổn xã hội lan sang các thành phố khác.
+X We must tackle with this problem. > We must tackle this problem. :: "Tackle" có tân ngữ trực tiếp. "Deal with" mới cần "with".
+M pervasive | Corruption was so pervasive that people expected to pay bribes for everything. | có ở khắp nơi | hiếm gặp | bị che giấu kỹ | mới xuất hiện | Việc gì cũng phải hối lộ thì tham nhũng đã lan khắp nơi. Nếu che giấu kỹ thì người dân đã không coi là bình thường.
+M unrest | The sharp rise in bread prices led to unrest, and police were sent into the streets. | bất ổn, biểu tình | mất ngủ | nạn đói | sự thờ ơ | Phải cử cảnh sát ra đường vì người dân phản đối. "Unrest" không phải là thiếu nghỉ ngơi, dù có chữ "rest".
+M exploitation | The report exposed the exploitation of farm workers, who earned less than a dollar an hour. | sự bóc lột | sự đào tạo | sự di cư | sự thăng tiến | Trả chưa tới một đô mỗi giờ là bóc lột. Với tài nguyên, "exploitation" có thể chỉ là khai thác.
+C famine | After the harvest failed three years running, the region faced ___. | famine | obesity | illiteracy | exploitation | Mất mùa ba năm liền dẫn tới nạn đói. "Illiteracy" là mù chữ, không do mất mùa trực tiếp gây ra.
+C refugee | Thousands of ___ crossed the border to escape the war. | refugees | tourists | commuters | explorers | Người vượt biên giới để chạy chiến tranh là người tị nạn. "Tourists" và "explorers" đi vì ý thích, "commuters" là người đi làm xa.
+C tackle | The government has promised to ___ homelessness by building cheap flats. | tackle | ignore | cope | exploit | Xây nhà giá rẻ là để giải quyết tình trạng vô gia cư. "Cope" phải có "with" đi sau.
+A illiteracy | Tình trạng không biết đọc, biết viết | "Illiteracy" gồm "il-" (không) và "literacy" (biết chữ). Tính từ là "illiterate".
+A famine | Tình trạng thiếu lương thực trầm trọng trên diện rộng | "Famine" đọc /ˈfæmɪn/, đuôi "-ine" không đọc thành /aɪn/. Cảm giác đói của một người là "hunger".
+G inequality | The gap between rich and poor is growing, and this ___ harms everyone. (i…: sự bất bình đẳng) | inequality | "Gap between rich and poor" chính là bất bình đẳng. "Injustice" là bất công, rộng hơn và không khớp gợi ý nghĩa.
+G refugee | She arrived as a ___ after fleeing the war in her country. (r…: người tị nạn) | refugee | "Fleeing the war" là chạy trốn chiến tranh. Trọng âm rơi vào âm cuối vì có đuôi -ee.
+G illiteracy | Building more village schools has reduced ___ among adults and children. (i…: nạn mù chữ) | illiteracy | Có thêm trường thì bớt mù chữ. Chú ý viết hai chữ l ở đầu từ.
+G tackle | Which problem should we ___ first? (t…: xử lý) | tackle | "Tackle a problem" là bắt tay giải quyết vấn đề. Không thêm giới từ sau động từ này.
+
+# culture-tradition | C1 | society-culture | Văn hóa và truyền thống | Nói về di sản, bản sắc và khuôn mẫu văn hóa.
+W heritage | ˈherɪtɪdʒ | di sản (n)
+W stereotype | ˈsteriətaɪp | định kiến khuôn mẫu (n)
+W assimilate | əˈsɪməleɪt | hòa nhập, đồng hóa (v)
+W indigenous | ɪnˈdɪdʒənəs | bản địa (adj)
+W norm | nɔːrm | chuẩn mực (n)
+W nostalgic | nəˈstældʒɪk | hoài niệm (adj)
+W ritual | ˈrɪtʃuəl | nghi lễ (n)
+W homogeneous | ˌhoʊməˈdʒiːniəs | đồng nhất, thuần nhất (adj)
+R Assimilate into :: assimilate into a new society.
+R Norm và normal :: Norm là danh từ (chuẩn mực); normal là tính từ. "Be the norm" là chuyện bình thường.
+V Working from home has become the norm. = Làm việc ở nhà đã trở thành chuyện bình thường.
+V The film plays on national stereotypes. = Bộ phim khai thác các định kiến về dân tộc.
+X He is nostalgic to his childhood. > He is nostalgic for his childhood. :: "Nostalgic" đi với "for" hoặc "about", không đi với "to".
+M stereotype | The advert was criticised for the stereotype that women can't drive. | định kiến khuôn mẫu | số liệu thống kê | lời khen | câu khẩu hiệu | Cho rằng cả một nhóm người đều giống nhau là định kiến khuôn mẫu. Câu này không đưa ra số liệu nào.
+M nostalgic | The smell of the old kitchen made him nostalgic for his childhood. | hoài niệm | khó chịu | đói bụng | hối hận | Mùi cũ gợi nhớ tuổi thơ nên thấy hoài niệm. "Hối hận" là "regretful", phải có lỗi lầm trong quá khứ.
+M homogeneous | The village was fairly homogeneous: nearly everyone shared the same faith and language. | đồng nhất | chia rẽ | nghèo khó | biệt lập | Cùng tín ngưỡng, cùng ngôn ngữ là đồng nhất. "Biệt lập" là "isolated", nói về vị trí hay quan hệ với bên ngoài.
+C heritage | The old quarter is protected as part of the nation's cultural ___. | heritage | norm | stereotype | inheritor | Khu phố cổ được bảo vệ là di sản văn hóa: "cultural heritage". "Norm" là chuẩn mực ứng xử, không phải công trình.
+C indigenous | The ___ people had lived on the island for centuries before the settlers came. | indigenous | immigrant | nostalgic | foreign | Sống ở đó hàng thế kỷ trước khi người định cư tới thì là dân bản địa. "Immigrant" là người từ nơi khác tới.
+C assimilate | Some families worry that if their children fully ___, they will forget their mother tongue. | assimilate | separate | celebrate | return | Hòa nhập hoàn toàn thì có thể quên tiếng mẹ đẻ. "Separate" là tách ra, khi đó tiếng mẹ đẻ dễ được giữ hơn.
+A ritual | Nghi lễ được thực hiện theo một trình tự cố định | "Ritual" là nghi lễ, cũng dùng cho thói quen lặp lại như "morning ritual".
+A heritage | Những gì đời trước để lại cho đời sau, như công trình, phong tục | "Heritage" dùng cho di sản chung. Tài sản riêng do người thân để lại là "inheritance".
+G stereotype | The novel avoids the ___ of the cold, strict father. (s…: khuôn mẫu) | stereotype | Người cha lạnh lùng nghiêm khắc là một hình mẫu bị khái quát. Có "the… of" nên cần danh từ số ít.
+G norm | Social ___ differ: in some countries it is rude to refuse food. (n…: chuẩn mực) | norms | "Social norms" là chuẩn mực xã hội. Động từ "differ" không có -s nên chủ ngữ phải là số nhiều.
+G indigenous | Maori is the ___ language of New Zealand. (i…: bản địa) | indigenous | Tiếng Maori có trước khi người châu Âu tới nên là ngôn ngữ bản địa. "Native" cùng nghĩa nhưng không bắt đầu bằng i.
+G ritual | The wedding ___ begins with an offering to the ancestors. (r…: nghi lễ) | ritual / rite | Dâng lễ lên tổ tiên là một phần của nghi lễ. "Rite" cùng nghĩa. "Begins" có -s nên chủ ngữ là số ít.
+
+# science-research | C1 | science-space | Nghiên cứu khoa học | Đọc và mô tả một nghiên cứu.
+W hypothesis | haɪˈpɑːθəsɪs | giả thuyết (n; số nhiều: hypotheses)
+W empirical | ɪmˈpɪrɪkl | dựa trên quan sát, thực nghiệm (adj)
+W variable | ˈveriəbl | biến số (n)
+W inference | ˈɪnfərəns | suy luận (n)
+W bias | ˈbaɪəs | sự thiên lệch (n)
+W replicate | ˈreplɪkeɪt | lặp lại (thí nghiệm) (v)
+W quantitative | ˈkwɑːntɪteɪtɪv | định lượng (adj)
+W anomaly | əˈnɑːməli | điểm bất thường (n)
+R Quantitative và qualitative :: Quantitative là số đo, đếm được; qualitative là mô tả, ý kiến.
+R Infer và imply :: Người nghe, người đọc "infer" (suy ra); người nói, dữ liệu "imply" (ngụ ý).
+V The results support our hypothesis. = Kết quả ủng hộ giả thuyết của chúng tôi.
+V Other teams failed to replicate the experiment. = Các nhóm khác không lặp lại được thí nghiệm.
+X We tested two hypothesis. > We tested two hypotheses. :: Số nhiều của "hypothesis" là "hypotheses", đuôi đọc /siːz/.
+M empirical | The theory is elegant, but there is no empirical evidence for it. | từ quan sát và thí nghiệm | từ sách cổ | từ trực giác | từ dư luận trên báo và mạng | "But" đối lập lý thuyết với bằng chứng thực tế. "Empirical evidence" là bằng chứng thu được từ quan sát, thí nghiệm.
+M anomaly | One reading was an anomaly, far higher than all the others, so they checked the equipment. | điểm bất thường | mức trung bình | lỗi chính tả | kết quả mong đợi | Cao hơn hẳn các số còn lại nên là bất thường. Nhóm phải kiểm tra máy vì không mong đợi kết quả này.
+M replicate | A finding is only trusted once other scientists have replicated it. | làm lại và ra kết quả giống | đọc và trích dẫn | bác bỏ | đăng lên một tạp chí uy tín | Kết quả đáng tin khi người khác làm lại cũng ra như vậy. Trích dẫn không chứng minh được kết quả đúng.
+C bias | To avoid ___, neither the doctors nor the patients knew who had received the real drug. | bias | inference | variables | anomaly | Giấu thông tin với cả hai bên để tránh thiên lệch. Biến số thì thí nghiệm nào cũng phải có, không tránh được.
+C variable | They kept the temperature constant and changed only one ___: the amount of light. | variable | hypothesis | bias | inference | Yếu tố được thay đổi trong thí nghiệm là biến số. Giả thuyết là điều đem ra kiểm tra, không phải lượng ánh sáng.
+C quantitative | The survey produced ___ data, such as the number of hours people sleep. | quantitative | qualitative | anecdotal | descriptive | Số giờ ngủ là con số nên là dữ liệu định lượng. "Qualitative" là dữ liệu dạng lời kể, ý kiến.
+A hypothesis | Điều giả định được đưa ra để kiểm tra bằng thí nghiệm | "Hypothesis" nhấn âm thứ hai. "Theory" thì đã được nhiều bằng chứng ủng hộ, còn "hypothesis" chưa.
+A variable | Yếu tố có thể thay đổi trong một thí nghiệm | "Variable" còn là tính từ nghĩa là hay thay đổi. Gốc từ "vary".
+G hypothesis | The experiment was designed to test the ___ that sleep improves memory. (h…: giả thuyết) | hypothesis | "Test the hypothesis that…" là kiểm tra giả thuyết rằng. "The" cùng một mệnh đề nên dùng số ít.
+G inference | From the footprints, we can draw the ___ that two people were here. (i…: suy luận) | inference | "Draw an inference" là rút ra suy luận. Dấu chân là dữ kiện, còn "hai người" là điều suy ra.
+G bias | The sample contained only rich families, which introduced ___ into the study. (b…: sự thiên lệch) | bias | Mẫu chỉ có nhà giàu thì kết quả bị lệch. "Introduce bias" là cụm hay gặp trong phần hạn chế của nghiên cứu.
+G empirical | Her conclusions rest on ___ data collected over ten years of fieldwork. (e…: thực nghiệm) | empirical | Dữ liệu thu từ mười năm đi thực địa là "empirical data". "Experimental" cần có thí nghiệm, không khớp với quan sát thực địa.
+
+# space-universe | C1 | science-space | Vũ trụ và không gian | Hiểu tin về thiên văn và du hành vũ trụ.
+W asteroid | ˈæstərɔɪd | tiểu hành tinh (n)
+W orbit | ˈɔːrbɪt | quỹ đạo; quay quanh (n, v)
+W satellite | ˈsætəlaɪt | vệ tinh (n)
+W eclipse | ɪˈklɪps | nhật thực, nguyệt thực (n)
+W celestial | səˈlestʃəl | thuộc về bầu trời, thiên thể (adj)
+W gravity | ˈɡrævəti | trọng lực (n)
+W probe | proʊb | tàu thăm dò không người lái (n)
+W galaxy | ˈɡæləksi | thiên hà (n)
+R Orbit làm động từ :: Không cần "around": The Moon orbits the Earth.
+R Asteroid, comet, meteor :: Asteroid là khối đá; comet là sao chổi, có đuôi; meteor là sao băng, cháy khi vào khí quyển.
+V The probe sent back its first images of the planet. = Tàu thăm dò đã gửi về những hình ảnh đầu tiên của hành tinh.
+V There are billions of stars in our galaxy. = Có hàng tỉ ngôi sao trong thiên hà của chúng ta.
+X The Moon orbits around to the Earth. > The Moon orbits the Earth. :: Động từ "orbit" có tân ngữ trực tiếp.
+M probe | The probe landed on the comet and tested samples of its dust. No humans were on board. | tàu thăm dò | phi hành gia | kính viễn vọng | trạm vũ trụ | Đáp xuống sao chổi và không có người bên trong là tàu thăm dò. Trạm vũ trụ có người ở.
+M celestial | Sailors once found their way by watching the stars and other celestial bodies. | trên bầu trời | dưới đáy biển | trên đất liền | trong truyền thuyết | "Celestial bodies" là các thiên thể như sao, mặt trăng. Cụm "the stars and other" cho biết chúng cùng loại với ngôi sao.
+M eclipse | During the eclipse, the Moon blocked the Sun and the sky went dark at noon. | nhật thực | hoàng hôn | bão từ | trăng tròn | Mặt Trăng che Mặt Trời là nhật thực: "solar eclipse". Trời tối lúc giữa trưa nên không thể là hoàng hôn.
+C gravity | The Moon's ___ is much weaker than the Earth's, so astronauts can jump higher there. | gravity | orbit | oxygen | sunlight | Lực hút yếu hơn nên nhảy được cao hơn: "gravity". "Orbit" là quỹ đạo, là đường bay chứ không có mạnh hay yếu.
+C asteroid | Scientists believe a huge ___ hit the Earth 66 million years ago and wiped out the dinosaurs. | asteroid | galaxy | satellite | eclipse | Vật thể đâm vào Trái Đất là một tiểu hành tinh. "Galaxy" gồm hàng tỉ ngôi sao, không thể đâm vào một hành tinh.
+C satellite | Weather ___ circle the Earth and send back pictures of storms. | satellites | asteroids | galaxies | telescopes | Bay quanh Trái Đất và gửi ảnh bão là vệ tinh thời tiết. Kính viễn vọng thường hướng ra vũ trụ chứ không chụp bão.
+A galaxy | Hệ gồm hàng tỉ ngôi sao, ví dụ dải Ngân Hà | "Galaxy" là thiên hà. Số nhiều là "galaxies". Dải Ngân Hà là "the Milky Way".
+A gravity | Lực hút khiến mọi vật rơi xuống đất | "Gravity" là trọng lực. Từ này còn có nghĩa là tính nghiêm trọng: the gravity of the situation.
+G orbit | The space station is in ___ around the Earth. (o…: quỹ đạo) | orbit | "In orbit around" là đang bay trên quỹ đạo quanh. Ở cụm này danh từ không có mạo từ.
+G eclipse | You should never look directly at a solar ___ without special glasses. (e…: nhật thực) | eclipse | "A solar eclipse" là nhật thực, "a lunar eclipse" là nguyệt thực. Kính đặc biệt bảo vệ mắt khỏi ánh nắng.
+G satellite | The Moon is the Earth's only natural ___. (s…: vệ tinh) | satellite | Mặt Trăng là vệ tinh tự nhiên duy nhất của Trái Đất. "Only" nên dùng số ít.
+G asteroid | NASA crashed a spacecraft into an ___ to change its path. (a…: tiểu hành tinh) | asteroid | Mạo từ "an" báo từ bắt đầu bằng nguyên âm. Tàu lao vào để đổi hướng bay của khối đá này.
+
+# people-personality | C1 | people-relationships | Tính cách tinh tế | Phân biệt các tính từ tả người ở mức cao cấp.
+W aloof | əˈluːf | xa cách, lạnh lùng (adj)
+W gregarious | ɡrɪˈɡeriəs | thích giao du (adj)
+W impetuous | ɪmˈpetʃuəs | bốc đồng (adj)
+W level-headed | ˌlevl ˈhedɪd | điềm tĩnh, sáng suốt (adj)
+W cynical | ˈsɪnɪkl | hoài nghi, không tin vào lòng tốt (adj)
+W apathetic | ˌæpəˈθetɪk | thờ ơ, không quan tâm (adj)
+W meticulous | məˈtɪkjələs | tỉ mỉ (adj)
+W diplomatic | ˌdɪpləˈmætɪk | khéo léo, biết giữ hòa khí (adj)
+R Sắc thái khen và chê :: Level-headed, meticulous, diplomatic thường là khen; aloof, impetuous, cynical, apathetic thường là chê.
+R Cynical và sceptical :: Sceptical là chưa tin vì thiếu bằng chứng; cynical là tin rằng ai cũng vì lợi riêng.
+V She gave a diplomatic answer and nobody was offended. = Cô ấy trả lời khéo và không ai mếch lòng.
+V He keeps meticulous records of every expense. = Anh ấy ghi chép tỉ mỉ mọi khoản chi.
+X He is sympathetic about politics and never votes. > He is apathetic about politics and never votes. :: "Sympathetic" là thông cảm. Thờ ơ là "apathetic".
+M aloof | New colleagues find her aloof, but once you know her she is warm and funny. | xa cách | nhiệt tình | hay nói đùa | vụng về | "But… warm and funny" cho biết ấn tượng đầu trái với ấm áp, tức là xa cách.
+M cynical | He's cynical about charities and assumes they keep the money for themselves. | không tin vào lòng tốt | luôn rộng lượng với mọi người | biết ơn sâu sắc | thiếu hiểu biết | Mặc định rằng quỹ từ thiện giữ tiền cho riêng mình là thái độ "cynical": nghĩ ai cũng vụ lợi.
+M impetuous | It was an impetuous decision: he sold his flat the day after their first date. | bốc đồng | khôn ngoan | bắt buộc | được tính kỹ | Bán nhà ngay sau buổi hẹn đầu là quyết định vội, không suy nghĩ. Trái nghĩa là "carefully considered".
+C gregarious | A ___ host, he was happiest with twenty guests around his table. | gregarious | aloof | solitary | apathetic | Vui nhất khi có hai mươi khách thì là người thích giao du. "Solitary" là thích ở một mình, trái nghĩa.
+C level-headed | We need someone ___ who won't panic in an emergency. | level-headed | impetuous | gregarious | cynical | Không hoảng loạn khi khẩn cấp là người điềm tĩnh. Người "impetuous" hành động vội nên không hợp.
+C meticulous | Restoring old paintings demands ___ attention to detail. | meticulous | diplomatic | apathetic | impetuous | "Meticulous attention to detail" là sự tỉ mỉ tới từng chi tiết, một cụm hay đi cùng nhau. "Diplomatic" nói về cách cư xử với người, không nói về tranh.
+A apathetic | Không quan tâm, không muốn làm gì để thay đổi | "Apathetic" có tiền tố "a-" (không) và gốc "path" (cảm xúc). Danh từ là "apathy".
+A diplomatic | Khéo ăn nói để không làm ai mất lòng | "Diplomatic" gốc từ ngoại giao. Trái nghĩa thường gặp là "tactless" (vô ý, thiếu tế nhị).
+G apathetic | Voters have become so ___ that only a third of them bothered to vote. (a…: thờ ơ) | apathetic | Chỉ một phần ba đi bầu vì người dân thờ ơ. "Bothered to" cũng gợi ý thái độ không buồn làm.
+G diplomatic | Try to be more ___ when you criticise people's work. (d…: khéo léo) | diplomatic | Khi góp ý thì cần khéo. "Direct" cũng bắt đầu bằng d nhưng nghĩa là thẳng thắn, trái với gợi ý.
+G aloof | He remained ___, standing alone and speaking to no one. (a…: xa cách) | aloof | Đứng một mình, không nói với ai là xa cách. "Remain aloof" và "stand aloof" là cách nói quen thuộc.
+G cynical | Years in politics made her ___ about politicians' promises. (c…: hoài nghi) | cynical | Làm chính trị lâu năm nên không còn tin lời hứa. "Curious about" hợp ngữ pháp nhưng không hợp gợi ý nghĩa.
+
+# climate-change | C1 | nature-environment | Biến đổi khí hậu | Thảo luận nguyên nhân, hậu quả và giải pháp khí hậu.
+W emission | ɪˈmɪʃn | khí thải, sự phát thải (n)
+W renewable | rɪˈnuːəbl | tái tạo được (adj)
+W mitigate | ˈmɪtɪɡeɪt | giảm nhẹ (tác hại) (v)
+W irreversible | ˌɪrɪˈvɜːrsəbl | không thể đảo ngược (adj)
+W deforestation | ˌdiːˌfɔːrɪˈsteɪʃn | nạn phá rừng (n)
+W phase out | ˌfeɪz ˈaʊt | loại bỏ dần (v)
+W footprint | ˈfʊtprɪnt | dấu chân; lượng khí thải gây ra (carbon footprint) (n)
+W hazardous | ˈhæzərdəs | nguy hại (adj)
+R Mitigate và prevent :: Mitigate là làm nhẹ đi; prevent là ngăn không cho xảy ra.
+R Phase out và phase in :: Phase out là bỏ dần; phase in là áp dụng dần.
+V Wind is a renewable source of energy. = Gió là nguồn năng lượng tái tạo.
+V Flying less will shrink your carbon footprint. = Bay ít đi sẽ giảm dấu chân các-bon của bạn.
+X We must reduce emission of carbon. > We must reduce carbon emissions. :: Nói về lượng khí thải thường dùng số nhiều "emissions".
+M mitigate | Planting trees along the coast will mitigate the damage caused by storms. | làm giảm nhẹ | làm tăng thêm | đo lường | che giấu | Trồng cây chắn gió giúp bớt thiệt hại. "Mitigate" chỉ làm nhẹ đi, không có nghĩa là hết hẳn.
+M phase out | The city will phase out diesel buses, replacing a few each year until none are left. | loại bỏ dần | cấm ngay lập tức | sửa chữa | thử nghiệm | "A few each year until none are left" là bỏ dần từng đợt. Nếu cấm ngay thì không cần nhiều năm.
+M irreversible | Once the ice sheet collapses, the change will be irreversible. | không thể quay lại như cũ | có thể dự đoán được từ trước | diễn ra rất chậm | có lợi cho con người | Gồm "ir-" (không), "reverse" (đảo ngược). Khi băng đã sụp thì không khôi phục lại được.
+C renewable | Unlike coal, solar power is a ___ source of energy. | renewable | hazardous | finite | mineral | Than sẽ cạn, còn năng lượng mặt trời thì không: "renewable". "Finite" là có hạn, đúng với than chứ không đúng với mặt trời.
+C deforestation | ___ in the Amazon has destroyed the homes of thousands of species. | Deforestation | Emission | Renewal | Irrigation | Phá rừng làm muôn loài mất chỗ ở. "Irrigation" là tưới tiêu, không phá nơi ở của động vật như vậy.
+C hazardous | Old batteries are ___ waste and must not go in the normal bin. | hazardous | renewable | domestic | harmless | Pin cũ chứa chất độc nên là rác nguy hại: "hazardous waste". Rác sinh hoạt thường, "domestic waste", thì được bỏ thùng bình thường.
+A emission | Việc thải khí ra không khí, ví dụ từ xe cộ | "Emission" từ động từ "emit", viết một chữ m và hai chữ s.
+A footprint | Dấu bàn chân để lại; cũng chỉ tác động của ta lên môi trường | "Footprint" ghép từ "foot" và "print". "Carbon footprint" là tổng lượng khí nhà kính một người hay tổ chức gây ra.
+G emission | The new law aims to cut carbon ___ by half. (e…: khí thải) | emissions | "Carbon emissions" thường ở số nhiều. "Cut emissions" là giảm khí thải.
+G phase out | Many countries plan to ___ petrol cars by 2040. (two words, p…: loại bỏ dần) | phase out | "Phase out" là bỏ dần theo lộ trình. Sau "plan to" dùng nguyên mẫu.
+G irreversible | Doctors fear that the damage to his lungs is ___. (i…: không thể đảo ngược) | irreversible | Tổn thương không hồi phục được là "irreversible". Viết hai chữ r.
+G mitigate | Better drainage would ___ the effects of flooding. (m…: giảm nhẹ) | mitigate / minimise / minimize | "Mitigate the effects of" là giảm nhẹ tác động. "Minimise" cũng hợp nghĩa và cùng chữ cái đầu nên được chấp nhận.
+
+# books-stories | C1 | leisure | Sách và cách kể chuyện | Bàn về cốt truyện, nhân vật và giọng văn.
+W plot | plɑːt | cốt truyện (n)
+W sequel | ˈsiːkwəl | phần tiếp theo (n)
+W gripping | ˈɡrɪpɪŋ | lôi cuốn, không dứt ra được (adj)
+W cliché | kliːˈʃeɪ | điều sáo mòn (n)
+W protagonist | prəˈtæɡənɪst | nhân vật chính (n)
+W synopsis | sɪˈnɑːpsɪs | bản tóm tắt nội dung (n)
+W twist | twɪst | tình tiết bất ngờ (n)
+W prose | proʊz | văn xuôi (n)
+R Sequel và prequel :: Sequel kể chuyện xảy ra sau; prequel kể chuyện xảy ra trước.
+R Plot và setting :: Plot là chuyện gì xảy ra; setting là bối cảnh, ở đâu và khi nào.
+V The novel has a twist that nobody sees coming. = Cuốn tiểu thuyết có một cú lật mà không ai đoán ra.
+V Her prose is simple and precise. = Văn của bà giản dị và chính xác.
+X I read the synopsis, all 400 pages of it. > I read the novel, all 400 pages of it. :: "Synopsis" chỉ là bản tóm tắt ngắn.
+M cliché | "And they lived happily ever after" has become a cliché. | câu nói sáo mòn | câu nói bí ẩn | lời nói dối | câu tục ngữ cổ | Câu được dùng quá nhiều nên không còn mới mẻ. Nó không phải là tục ngữ vì không nêu bài học nào.
+M gripping | The thriller was so gripping that I finished it in one night. | lôi cuốn | dài dòng | dễ đoán | rùng rợn | Đọc xong trong một đêm vì bị cuốn hút. Truyện trinh thám có thể rùng rợn, nhưng từ này nói về sức hút.
+M protagonist | The protagonist, a young nurse, appears in every chapter. | nhân vật chính | người kể chuyện | tác giả | nhân vật phản diện | Có mặt trong mọi chương thì là nhân vật chính. Phản diện là "villain" hoặc "antagonist".
+C twist | In the final chapter there is a ___: the detective himself is the killer. | twist | sequel | synopsis | cliché | Thám tử lại là hung thủ là tình tiết bất ngờ. "Sequel" là cả một cuốn sau, không nằm trong chương cuối.
+C sequel | The film was such a success that the studio is already planning a ___. | sequel | plot | twist | protagonist | Phim thành công thì hãng làm tiếp phần sau. "Plot" là cốt truyện, phim nào cũng có sẵn.
+C synopsis | Send the publisher a one-page ___ of your novel first. | synopsis | sequel | protagonist | trilogy | Một trang giới thiệu nội dung tiểu thuyết là bản tóm tắt. "Trilogy" là bộ ba tác phẩm, không thể dài một trang.
+A prose | Kiểu viết thông thường, không phải thơ | "Prose" là văn xuôi, không đếm được. Thơ là "poetry" hoặc "verse".
+A plot | Chuỗi sự kiện chính trong một câu chuyện | "Plot" là cốt truyện. Từ này còn có nghĩa là âm mưu và mảnh đất nhỏ.
+G plot | The acting was good, but the ___ was too complicated to follow. (p…: cốt truyện) | plot | Quá rắc rối, khó theo dõi là nhận xét về cốt truyện. "Follow the plot" là theo kịp mạch truyện.
+G protagonist | The ___ of the story is a girl who can talk to birds. (p…: nhân vật chính) | protagonist | Cô bé là trung tâm câu chuyện nên là nhân vật chính. Từ thông dụng hơn là "main character".
+G sequel | The second book is a ___ to the first and begins ten years later. (s…: phần tiếp theo) | sequel | "A sequel to" + tác phẩm trước. Kể chuyện mười năm sau nên không phải "prequel".
+G gripping | It was a ___ match that kept everyone on the edge of their seats. (g…: lôi cuốn) | gripping | "On the edge of their seats" là hồi hộp tới mức không ngồi yên. "Gripping" dùng được cho cả sách, phim và trận đấu. "Great" quá chung, không đúng gợi ý.

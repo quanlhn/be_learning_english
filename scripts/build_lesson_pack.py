@@ -1,4 +1,4 @@
-"""Builds data/lesson-pack-v1/lessons/*.json and audio/ from the reviewed text files in source/.
+"""Builds data/lesson-pack-v*/lessons/*.json and audio/ from the reviewed text files in source/.
 
 Usage: python -I scripts/build_lesson_pack.py --assets <dic-asset directory> [--pack data/lesson-pack-v1]
 Every quoted piece of evidence must occur verbatim in its passage or transcript, otherwise the build stops.
@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = Path(__file__).resolve().parent.parent
-AREAS = {'grammar': 'GRAMMAR', 'pron': 'PRONUNCIATION', 'reading': 'READING', 'listening': 'LISTENING'}
+AREAS = {'grammar': 'GRAMMAR', 'pron': 'PRONUNCIATION', 'reading': 'READING', 'listening': 'LISTENING', 'vocab': 'VOCABULARY'}
 TOPICS = {
     'GRAMMAR': ['tenses:Thì của động từ', 'verb-forms:Khuyết thiếu, bị động và dạng V-ing', 'nouns-comparison:Danh từ, mạo từ và so sánh',
                 'conditionals:Câu điều kiện và điều ước', 'clauses-linkers:Mệnh đề, tường thuật và từ nối', 'emphasis:Đảo ngữ và nhấn mạnh',
@@ -19,6 +19,10 @@ TOPICS = {
                 'earth-space:Trái Đất và vũ trụ', 'classics:Văn bản kinh điển'],
     'LISTENING': ['life-culture:Đời sống và văn hóa', 'word-use:Cách dùng từ và ngữ pháp', 'idioms:Thành ngữ', 'history:Lịch sử',
                   'nature-science:Thiên nhiên và khoa học'],
+    'VOCABULARY': ['food:Ăn uống', 'home-city:Nhà cửa và đô thị', 'health:Sức khỏe', 'leisure:Sở thích và giải trí', 'work-money:Công việc và tiền bạc',
+                   'shopping-clothes:Mua sắm và trang phục', 'education-language:Giáo dục và ngôn ngữ', 'technology-media:Công nghệ và truyền thông',
+                   'nature-environment:Thiên nhiên và môi trường', 'people-relationships:Con người và quan hệ', 'society-culture:Xã hội và văn hóa',
+                   'science-space:Khoa học và vũ trụ', 'travel-time:Du lịch và thời gian', 'collocations:Kết hợp từ', 'idioms:Thành ngữ'],
 }
 # source/ uses finer labels; learners see topics with enough lessons to practise.
 GROUPS = {
@@ -28,9 +32,12 @@ GROUPS = {
     'READING': {'language': 'culture-science', 'history': 'culture-science', 'science': 'culture-science', 'health': 'life-health', 'nature': 'life-health'},
     'LISTENING': {'daily-life': 'life-culture', 'travel': 'life-culture', 'communication': 'life-culture', 'culture': 'life-culture', 'vocabulary-use': 'word-use',
                   'grammar-talk': 'word-use', 'nature': 'nature-science', 'earth-space': 'nature-science', 'technology': 'nature-science'},
+    'VOCABULARY': {},
 }
 ABBREVIATIONS = re.compile(r'(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|vs|etc|No|e\.g|i\.e|p\.m|a\.m|c\.p)|\b[A-Z])\.$')
 errors = []
+# Later packs shuffle the options in the file itself and list their lessons after those of earlier packs.
+shuffled, first_position = False, 0
 
 
 def fields(text): return [part.strip() for part in text.split(' | ')]
@@ -113,7 +120,9 @@ def theory(rows):
 
 def choice(template, instruction, text, values, explanation, where, **extra):
     if len({value.lower() for value in values}) != len(values): errors.append(f'{where}: repeated option')
-    return question(template, 'SINGLE_CHOICE', instruction, text, rules(option='o1'), explanation, options=parts(values, 'o'), **extra)
+    right = values[0]
+    if shuffled: values = list(values); seeded(text + '|' + right).shuffle(values)
+    return question(template, 'SINGLE_CHOICE', instruction, text, rules(option=f'o{values.index(right) + 1}'), explanation, options=parts(values, 'o'), **extra)
 
 
 def grammar(lesson):
@@ -160,6 +169,45 @@ def grammar(lesson):
             items.append(question('GRAMMAR_CORRECTION', 'ERROR_CORRECTION', 'Chọn phần sai rồi viết lại phần đó cho đúng.', ' '.join(clean),
                                   rules(accepted, segment=f'e{index + 1}'), f[2], errorSegments=parts(clean, 'e'), example=fixed[0].upper() + fixed[1:], hint=hint))
     return finish('GRAMMAR', key, level, topic, title, objective, 10, card, [], items, shared=title)
+
+
+def vocabulary(lesson):
+    """Words, collocations and idioms: every question names the entry it practises, so review can swap questions of one entry."""
+    key, level, topic, title, objective = lesson['head']
+    card, items, entries = theory(lesson['rows']), [], {}
+    for kind, body, where in lesson['rows']:
+        if kind == 'W':
+            term, ipa, meaning = fields(body); entries[term] = meaning
+            card['words'].append({'term': term, 'ipa': None if ipa == '-' else f'/{ipa}/', 'meaning': meaning})
+    for kind, body, where in lesson['rows']:
+        if kind in 'RVXW': continue
+        f = fields(body)
+        if len(f) != {'M': 7, 'C': 7, 'A': 3, 'G': 4}.get(kind): errors.append(f'{where}: {len(f)} fields'); continue
+        term = f[0]
+        if term not in entries: errors.append(f'{where}: {term} is not on the theory card'); continue
+        if kind in 'CG' and f[1].count('___') != 1: errors.append(f'{where}: one gap expected')
+        meaning = f'Nghĩa cần tìm: {entries[term]}.'
+        if kind == 'M':
+            items.append(choice('VOCAB_EN_VI', 'Đoán nghĩa theo ngữ cảnh.', f'"{term}" trong câu sau nghĩa là gì? {f[1]}', f[2:6], f[6], where, example=f[1]))
+        elif kind == 'C':
+            items.append(choice('VOCAB_VI_EN', 'Chọn từ hoặc cụm từ hợp với câu.', f[1], f[2:6], f[6], where, example=f[1].replace('___', f[2]), hint=meaning))
+        elif kind == 'A':
+            letters = list(term.lower())
+            if not term.isalpha(): errors.append(f'{where}: word assembly needs a single word'); continue
+            seeded(body).shuffle(letters)
+            if ''.join(letters) == term.lower(): letters.reverse()
+            items.append(question('VOCAB_ASSEMBLY', 'WORD_ASSEMBLY', 'Ghép các chữ cái thành từ đúng.', f'{f[1]} ({len(letters)} chữ cái)', rules([term.lower()]), f[2],
+                                  tiles=parts(letters, 't'), hint=f'Từ bắt đầu bằng chữ "{term[0].lower()}".'))
+        else:
+            accepted = answers(f[2], where, f[1])
+            full = re.sub(r'\s*\([^)]*\)', '', f[1]).replace('___', accepted[0], 1)
+            items.append(question('VOCAB_CLOZE', 'TEXT_INPUT', 'Điền vào chỗ trống. Phần trong ngoặc là gợi ý.', f[1], rules(accepted), f[3],
+                                  example=full[0].upper() + full[1:], hint=meaning))
+        items[-1]['entry'] = term
+    unused = set(entries) - {item['entry'] for item in items}
+    if unused: errors.append(f"{lesson['where']}: no question for {', '.join(sorted(unused))}")
+    sources = [{'kind': 'WORD', 'key': term.lower(), 'title': term, 'credit': None, 'url': None} for term in entries]
+    return finish('VOCABULARY', key, level, topic, title, objective, 8, card, sources, items)
 
 
 def pronunciation(lesson, speech):
@@ -276,12 +324,16 @@ def finish(area, key, level, topic, title, objective, minutes, card, sources, it
     for number, item in enumerate(items, 1):
         item['knowledgeKey'] = f'{prefix}:{key}' if shared else f'{prefix}:{key}:{number}'
         item['knowledgeTitle'] = (shared or title)[:200]
+        if 'entry' in item:
+            entry = item.pop('entry'); item['knowledgeTitle'] = entry[:200]
+            item['knowledgeKey'] = f"{prefix}:{key}:{re.sub('[^a-z0-9]+', '-', entry.lower()).strip('-')}"
+            if len(item['knowledgeKey']) > 120: errors.append(f'{key} #{number}: knowledge key is too long')
         text = item['definition']['explanation']
         shown = [item['definition']['prompt']['text'], text] + [part['text'] for name in ('options', 'tiles', 'errorSegments') for part in item['definition']['prompt'].get(name, [])]
         if any('|' in value or '*' in value for value in shown): errors.append(f'{key} #{number}: markup left in the text')
         if len(text) < 45: errors.append(f'{key} #{number}: explanation is too short')
     return {'key': key if key.startswith(prefix) else f'{prefix}-{key}', 'area': area, 'level': level, 'topicKey': topic, 'topicTitle': names[order][1],
-            'topicPosition': order + 1, 'lessonPosition': positions[area, level, topic], 'title': title, 'objective': objective,
+            'topicPosition': order + 1, 'lessonPosition': first_position + positions[area, level, topic], 'title': title, 'objective': objective,
             'estimatedMinutes': minutes, 'theory': card, 'sources': sources, 'questions': items}
 
 
@@ -334,8 +386,10 @@ def load(directory, kind):
 
 
 def main():
+    global shuffled, first_position
     parser = argparse.ArgumentParser(); parser.add_argument('--assets', required=True, type=Path); parser.add_argument('--pack', type=Path, default=ROOT / 'data/lesson-pack-v1')
     options = parser.parse_args(); pack = options.pack.resolve()
+    version = int(re.search(r'-v(\d+)$', pack.name).group(1)); shuffled = version > 1; first_position = 100 * (version - 1)
     texts = load(sorted(options.assets.glob('out/reading-pack__*'))[-1], 'text'); sounds = load(sorted(options.assets.glob('out/listening-pack__*'))[-1], 'audio')
     register = options.assets / 'used_sources.csv'
     taken = {}
@@ -349,6 +403,7 @@ def main():
         for lesson in read_source(path):
             if skill == 'grammar': built = grammar(lesson)
             elif skill == 'pron': built = pronunciation(lesson, speech)
+            elif skill == 'vocab': built = vocabulary(lesson)
             else: built = comprehension(lesson, AREAS[skill], {**sounds, **texts} if skill == 'reading' else sounds, counters)
             lessons[AREAS[skill]].append(built)
     speech.write()

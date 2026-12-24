@@ -1,0 +1,99 @@
+# idiom-time | B2 | idioms | Thành ngữ về thời gian | Hiểu và dùng tám thành ngữ về thời gian.
+W kill time | - | giết thời gian
+W once in a blue moon | - | hiếm khi, năm thì mười họa
+W on the spur of the moment | - | bất chợt, ngẫu hứng
+W only a matter of time | - | chỉ là vấn đề thời gian
+W make up for lost time | - | bù lại thời gian đã mất
+W call it a day | - | nghỉ tay, dừng làm cho hôm nay
+W around the clock | - | suốt ngày đêm
+W behind the times | - | lạc hậu, không theo kịp thời đại
+R Thành ngữ không dịch từng chữ :: "Call it a day" không phải "gọi nó là một ngày". Hãy đoán nghĩa từ cả câu.
+R Giữ nguyên hình thức :: Thường chỉ chia động từ: killed time, called it a day. Không đổi các từ còn lại.
+V We played cards to kill time at the airport. = Chúng tôi chơi bài để giết thời gian ở sân bay.
+V It's too dark to see the nails now, so let's call it a day. = Tối quá không thấy đinh nữa, hôm nay nghỉ ở đây thôi.
+X They worked around the clocks. > They worked around the clock. :: Thành ngữ này luôn dùng số ít "clock".
+M once in a blue moon | My brother lives abroad, so we see him once in a blue moon. | rất hiếm khi | mỗi tháng một lần | vào ban đêm | rất thường xuyên | Anh trai ở nước ngoài nên hiếm khi gặp. Thành ngữ này không chỉ một lịch cố định như mỗi tháng.
+M on the spur of the moment | We hadn't planned anything; we bought the tickets on the spur of the moment. | ngay lúc đó, không tính trước | sau khi đã cân nhắc rất kỹ | vào phút chót | với giá rất rẻ | "Hadn't planned anything" cho thấy quyết định bất chợt. "Vào phút chót" là "at the last minute", nói về sát giờ chứ không nói về ngẫu hứng.
+M call it a day | It's nearly eight and we're all tired. Let's call it a day. | dừng làm việc | gọi điện báo cáo | làm thêm một lúc | đặt lịch hẹn | Muộn rồi, ai cũng mệt nên người nói đề nghị nghỉ. Làm thêm thì trái với "we're all tired".
+M behind the times | My school is behind the times: we still have to send letters by fax. | lạc hậu | đi muộn | hết thời hạn | đang vội | Còn dùng máy fax thì là lạc hậu. "Đi muộn" là "late" hoặc "behind schedule".
+C around the clock | Doctors worked around the ___ to save the victims of the crash. | clock | watch | hour | day | "Around the clock" là suốt ngày đêm: kim đồng hồ đi hết một vòng. Không thay bằng "watch" hay "day".
+C make up for lost time | They hadn't met for years, so they talked all night to ___ lost time. | make up for | get rid of | look forward to | put up with | Lâu không gặp nên nói chuyện cả đêm để bù lại. "Make up for" là bù cho.
+C only a matter of time | He drives so fast that it's only a matter of ___ before he has an accident. | time | moment | luck | minutes | "It's only a matter of time before…" nghĩa là sớm muộn gì cũng xảy ra. Cụm này không thay bằng "moment".
+G kill time | I looked around the shops to ___ time before my train. (k…: giết) | kill | Đi xem cửa hàng để giết thời gian chờ tàu. Tiếng Anh và tiếng Việt dùng cùng một hình ảnh.
+G call it a day | We'd painted three rooms by six, so we ___ it a day. (c…: dừng tay) | called | Kể chuyện quá khứ nên chia "called". Phần "it a day" giữ nguyên.
+G once in a blue moon | She hardly ever cooks: maybe once in a blue ___. (m…: hoàn chỉnh thành ngữ) | moon | "Once in a blue moon" là hiếm lắm mới có một lần, khớp với "hardly ever".
+
+# idiom-feelings | B2 | idioms | Thành ngữ về cảm xúc | Tả tâm trạng tự nhiên như người bản ngữ.
+W over the moon | - | vui sướng tột độ
+W under the weather | - | thấy trong người không khỏe
+W get cold feet | - | chùn bước, hoảng vào phút chót
+W lose your cool | - | mất bình tĩnh
+W down in the dumps | - | buồn chán, ủ rũ
+W drive someone up the wall | - | làm ai phát điên, rất bực
+W sick and tired of | - | chán ngấy
+W on edge | - | bồn chồn, căng thẳng
+R Under the weather không nói về thời tiết :: Nghĩa là hơi mệt, hơi ốm, không dùng cho bệnh nặng.
+R Get cold feet :: Thường nói trước việc lớn như cưới, nhảy dù, ký hợp đồng.
+V My grandmother sounded a bit under the weather on the phone, so I took her some soup. = Nghe giọng bà qua điện thoại có vẻ không khỏe nên tôi mang cho bà ít súp.
+V The dog next door barks all night and it drives my wife up the wall. = Con chó nhà bên sủa suốt đêm làm vợ tôi phát điên.
+X The nurses are sick and tired with double shifts. > The nurses are sick and tired of double shifts. :: Thành ngữ này đi với "of".
+M under the weather | I'm feeling a bit under the weather, so I'll stay in bed today. | không được khỏe | bị ướt mưa | cảm thấy rất phấn khởi | sợ trời lạnh | Nằm nghỉ trên giường vì hơi ốm. Dù có chữ "weather", thành ngữ này không nói về mưa hay lạnh.
+M get cold feet | He got cold feet and cancelled the wedding two days before. | hoảng và chùn bước | bị cảm lạnh nặng | đi nhầm đường | mất hết tiền | Hủy cưới sát ngày vì sợ không dám làm nữa. Không liên quan tới việc lạnh chân thật.
+M down in the dumps | Cheer up! You've been down in the dumps all week. | buồn bã | bận rộn | bẩn thỉu | đói bụng | "Cheer up!" (vui lên) cho biết người kia đang buồn. "Dump" là bãi rác, nhưng câu này không nói về sự bẩn.
+M on edge | Everyone was on edge while we waited for the test results. | bồn chồn | thư giãn | đứng sát mép | buồn ngủ | Chờ kết quả thì căng thẳng, bồn chồn. "Edge" là mép, nhưng thành ngữ này nói về tâm trạng.
+C over the moon | She was over the ___ when she heard that she had won the scholarship. | moon | sun | hill | rainbow | "Over the moon" là vui sướng tột độ. "Over the hill" lại có nghĩa là hết thời, già rồi.
+C drive someone up the wall | Six hours of the same cartoon song would ___ any parent up the wall. | drive | ride | take | make | "Drive someone up the wall" là làm ai phát bực. Các động từ khác không tạo thành ngữ này.
+C lose your cool | Whatever the customer says, never lose your ___. | cool | cold | heat | ice | "Lose your cool" là mất bình tĩnh. "Cool" ở đây là danh từ chỉ sự bình tĩnh.
+G sick and tired of | I'm ___ and tired of doing all the housework alone. (s…: hoàn chỉnh thành ngữ) | sick | "Sick and tired of" + V-ing là chán ngấy việc gì. Không nói "tired and sick of".
+G get cold feet | At the top of the diving board, she got cold ___ and climbed back down. (f…: hoàn chỉnh thành ngữ) | feet | Sợ quá nên leo xuống lại. Thành ngữ luôn dùng số nhiều "feet".
+G lose your cool | He ___ his cool and shouted at the referee. (l…: mất) | lost | "Shouted" ở quá khứ nên "lose" cũng chia quá khứ: lost. Trái nghĩa là "keep your cool".
+
+# idiom-talking | B2 | idioms | Thành ngữ về nói chuyện | Hiểu các cách nói về giao tiếp và ghi nhớ.
+W beat around the bush | - | nói vòng vo
+W get to the point | - | đi thẳng vào vấn đề
+W on the tip of your tongue | - | sắp nhớ ra, ngay đầu lưỡi
+W a slip of the tongue | - | lỡ miệng, nói nhịu
+W spill the beans | - | làm lộ bí mật
+W get something off your chest | - | nói ra cho nhẹ lòng
+W keep someone in the loop | - | cập nhật tin cho ai
+W ring a bell | - | nghe quen quen
+R Hai thành ngữ có tongue :: On the tip of your tongue: biết mà chưa nhớ ra. A slip of the tongue: nói nhầm.
+R Beat around the bush :: Người Anh thường nói "beat about the bush", cùng nghĩa.
+V Wait, don't tell me the capital of Peru: it's on the tip of my tongue! = Khoan, đừng nói thủ đô của Peru cho tôi: sắp nhớ ra rồi!
+V Nobody kept the night nurses in the loop, so they missed the new rule. = Không ai báo cho các y tá trực đêm nên họ không biết quy định mới.
+X The name rings the bell. > The name rings a bell. :: Thành ngữ dùng "a bell", không dùng "the".
+M beat around the bush | Don't beat around the bush: are you selling the shop or not? | nói vòng vo | làm vườn | nói dối | la hét | Người nói đòi câu trả lời có hoặc không, tức là người kia đang nói vòng vo. Nói vòng vo chưa chắc là nói dối.
+M spill the beans | It was meant to be a surprise party, but Tom spilled the beans. | làm lộ bí mật | làm đổ thức ăn | đến muộn | quên mua quà | "But" cho biết bất ngờ đã hỏng vì Tom lỡ nói ra. Không có hạt đậu nào bị đổ cả.
+M ring a bell | "Do you know a Peter Gray?" "The name rings a bell, but I can't picture his face." | nghe quen quen | nghe rất buồn cười | hoàn toàn xa lạ | gọi điện tới | Thấy quen nhưng không nhớ rõ mặt. Nếu hoàn toàn xa lạ thì không cần nói "but".
+M a slip of the tongue | I called my new boss "Mum". It was just a slip of the tongue. | lỡ miệng | câu nói đùa | lời khen | bệnh ở lưỡi | "Just" cho thấy người nói chỉ nhầm chứ không cố ý. Đùa thì phải là cố ý.
+C get to the point | We only have five minutes, so please ___. | get to the point | beat around the bush | spill the beans | ring a bell | Chỉ còn năm phút thì nên đi thẳng vào vấn đề. "Beat around the bush" là nói vòng vo, trái hẳn ý này.
+C keep someone in the loop | I'll be on a plane all day, but my assistant will keep you in the ___ by email. | loop | circle | ring | group | "Keep someone in the loop" là báo tin đều cho ai. Không thay "loop" bằng "circle" dù nghĩa đen gần giống.
+C on the tip of your tongue | Oh, what's that actor called? It's on the tip of my ___! | tongue | mouth | teeth | finger | "On the tip of my tongue" là sắp nhớ ra. Tiếng Việt cũng nói "ngay đầu lưỡi".
+G get something off your chest | You look upset. Talk to me and get it off your ___. (c…: hoàn chỉnh thành ngữ) | chest | Nói ra để nhẹ lòng: "get it off your chest". Hình ảnh là bỏ một vật nặng ra khỏi ngực.
+G spill the beans | Come on, ___ the beans! Who are you going out with? (s…: tiết lộ) | spill | Câu giục bạn kể bí mật nên dùng nguyên mẫu. Quá khứ có thể là "spilled" hoặc "spilt".
+G ring a bell | Does the word "Atlantis" ___ a bell? (r…: hoàn chỉnh thành ngữ) | ring | Câu hỏi có "does" nên động từ ở nguyên mẫu: ring. Cả câu hỏi là nghe có quen không.
+
+# idiom-work-money | B2 | idioms | Thành ngữ về tiền và công việc | Nói về chi phí, tiết kiệm và làm việc nhóm.
+W cost an arm and a leg | - | đắt cắt cổ
+W make ends meet | - | đủ sống, xoay xở đủ chi tiêu
+W cut corners | - | làm ẩu để tiết kiệm
+W learn the ropes | - | học việc, nắm cách làm
+W pull your weight | - | làm đủ phần việc của mình
+W a ballpark figure | - | con số ước chừng
+W in the red | - | bị lỗ, bị âm tiền
+W go the extra mile | - | cố gắng hơn mức được yêu cầu
+R In the red và in the black :: In the red là âm tiền, lỗ; in the black là có lãi. Màu mực ngày xưa dùng trong sổ kế toán.
+R Pull your weight :: Tính từ sở hữu đổi theo chủ ngữ: He doesn't pull his weight.
+V Fifty thousand is only a ballpark figure until the engineer has seen the roof. = Năm mươi nghìn chỉ là con số ước chừng, chờ kỹ sư xem mái nhà đã.
+V They have two jobs each to make ends meet. = Mỗi người họ làm hai việc để đủ sống.
+X We can't make the ends meet. > We can't make ends meet. :: Thành ngữ này không có "the".
+M cut corners | The builders cut corners, and the roof started leaking within a month. | làm ẩu cho nhanh, cho rẻ | xây rất cẩn thận, kỹ lưỡng | cắt góc tường | đi đường tắt | Mái dột sau một tháng vì thợ làm ẩu. "Đi đường tắt" là "take a short cut", nói về đường đi.
+M make ends meet | On one small salary, the family can hardly make ends meet. | đủ chi tiêu | gặp mặt nhau | tiết kiệm nhiều | trả lương | Lương thấp nên khó đủ sống. "Meet" ở đây không phải là gặp gỡ mà là hai đầu thu và chi chạm nhau.
+M learn the ropes | On her first day, a senior waiter stayed beside her to help her learn the ropes. | nắm được cách làm việc | leo dây | được tăng lương đều đặn | làm quen bạn bè | Ngày đầu đi làm có người đi kèm để quen việc. Thành ngữ có gốc từ nghề đi biển, khi thủy thủ học cách dùng dây.
+M a ballpark figure | I don't need the exact price, just a ballpark figure. | con số ước chừng | giá vé vào sân bóng chày | giá sau thuế | con số bí mật | "Don't need the exact price" cho biết chỉ cần số gần đúng. "Ballpark" là sân bóng chày nhưng câu không nói về thể thao.
+C cost an arm and a leg | The repairs cost an arm and a ___, so we can't go on holiday now. | leg | foot | hand | head | "Cost an arm and a leg" là rất đắt. Không thay "leg" bằng "foot" dù đều là phần chân.
+C go the extra mile | The staff always go the extra ___: they even drove us to the station. | mile | kilometre | way | hour | "Go the extra mile" là làm nhiều hơn mức cần thiết. Thành ngữ cố định dùng "mile".
+C in the red | After three bad years, the company is deeply in the ___. | red | black | blue | green | Làm ăn kém ba năm thì lỗ: "in the red". "In the black" là có lãi, trái nghĩa.
+G pull your weight | Everyone is angry with Dan because he doesn't ___ his weight. (p…: làm đủ phần) | pull | "Pull your weight" là làm đủ phần mình. Sau "doesn't" dùng nguyên mẫu.
+G cut corners | Don't ___ corners on safety, even if we are short of time. (c…: làm ẩu) | cut | "Cut corners on" là bớt xén ở khâu nào đó. Sau "don't" dùng nguyên mẫu.
+G in the red | My account is in the ___ again, so I have to pay the bank a fee. (r…: âm tiền) | red | Phải trả phí cho ngân hàng vì tài khoản bị âm. Sang lãi thì nói "in the black".

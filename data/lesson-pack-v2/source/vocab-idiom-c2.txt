@@ -1,0 +1,49 @@
+# idiom-power | C2 | idioms | Thành ngữ về quyền lực và tranh luận | Hiểu các ẩn dụ hay gặp trong báo chí và công sở.
+W move the goalposts | - | thay đổi luật giữa chừng
+W call the shots | - | nắm quyền quyết định
+W pull strings | - | dùng quan hệ để giúp ai
+W throw your weight around | - | cậy quyền để ra lệnh
+W steal someone's thunder | - | cướp công, làm ai mất hào quang
+W a storm in a teacup | - | chuyện bé xé ra to
+W open a can of worms | - | gây ra hàng loạt rắc rối
+W the elephant in the room | - | điều ai cũng biết mà không ai dám nhắc
+R Biến thể Anh và Mỹ :: Người Anh nói "a storm in a teacup"; người Mỹ nói "a tempest in a teapot".
+R Pull strings và pull the strings :: Pull strings là dùng quan hệ; pull the strings là giật dây, điều khiển ngầm.
+V Every time we meet the target, they move the goalposts. = Cứ hễ chúng tôi đạt chỉ tiêu là họ lại đổi yêu cầu.
+V Officially he's retired, but he still calls the shots. = Trên giấy tờ thì ông ấy đã nghỉ, nhưng vẫn là người quyết định.
+X He draws the shots in this company. > He calls the shots in this company. :: Động từ cố định là "call".
+M move the goalposts | I did everything she asked, and then she moved the goalposts and demanded two more reports. | đổi yêu cầu giữa chừng | ghi bàn quyết định phút cuối | dời ngày họp | bỏ cuộc | Đã làm đủ mà lại bị đòi thêm, tức là tiêu chí bị thay đổi. Cụm này luôn mang ý trách là không công bằng.
+M the elephant in the room | We chatted politely all evening, but his divorce was the elephant in the room. | điều ai cũng biết mà tránh nói | chủ đề vui nhất | bí mật mà chưa ai trong nhà biết | món quà quá lớn | Nói chuyện lịch sự nhưng ai cũng tránh nhắc chuyện ly hôn. Nếu chưa ai biết thì không có gì phải tránh.
+M steal someone's thunder | She announced her pregnancy at my wedding and completely stole my thunder. | chiếm hết sự chú ý | lấy trộm quà | làm hỏng thời tiết | khiến ai sợ hãi | Đám cưới của mình mà mọi người lại chú ý tới tin của người khác. "Thunder" ở đây là sự chú ý, lời khen.
+M open a can of worms | If we change one salary, we'll open a can of worms: everyone will want a rise. | gây ra một chuỗi rắc rối | tạo ra cơ hội | tiết kiệm được nhiều chi phí | giải quyết dứt điểm | Đổi lương một người thì ai cũng đòi, tức là rắc rối kéo theo. Hình ảnh là hộp giun mở ra không gom lại được.
+C pull strings | He only got the job because his uncle ___ for him. | pulled strings | called the shots | moved the goalposts | cut corners | Chú dùng quan hệ để xin việc cho cháu: "pull strings". "Call the shots" là nắm quyền quyết định và không đi với "for him".
+C a storm in a teacup | The row over the office fridge was a storm in a ___ and was forgotten by lunch. | teacup | bottle | bowl | bathtub | "A storm in a teacup" là chuyện nhỏ bị làm to. Tới trưa đã quên hết nên đúng là chuyện vặt.
+C throw your weight around | The new inspector likes to throw his ___ around and shout at junior staff. | weight | power | arms | money | "Throw your weight around" là cậy quyền. "Throw your money around" lại là tiêu tiền phô trương, không khớp với việc quát nhân viên.
+G call the shots | It's her money, so she ___ the shots. (c…: quyết định) | calls | Chủ ngữ "she" ở hiện tại nên thêm -s. Người bỏ tiền là người quyết định.
+G open a can of worms | Asking about the missing funds opened a real can of ___. (w…: hoàn chỉnh thành ngữ) | worms | Hỏi về khoản tiền mất tích kéo theo nhiều rắc rối. Thành ngữ luôn dùng số nhiều "worms".
+G steal someone's thunder | I didn't mean to steal your ___; I had no idea you were about to announce it. (t…: hoàn chỉnh thành ngữ) | thunder | Người nói xin lỗi vì công bố trước người kia. "Steal someone's thunder" là làm mất phần nổi bật của người khác.
+
+# idiom-attitude | C2 | idioms | Thành ngữ về thái độ và lừa dối | Phân biệt các thành ngữ có sắc thái phê phán.
+W pull the wool over someone's eyes | - | che mắt, lừa ai
+W have a chip on your shoulder | - | mang mặc cảm, dễ tự ái
+W jump on the bandwagon | - | a dua, chạy theo phong trào
+W a skeleton in the closet | - | bí mật xấu xa giấu kín
+W set in your ways | - | cố chấp với thói quen cũ
+W a wild goose chase | - | cuộc tìm kiếm vô ích
+W reinvent the wheel | - | mất công làm lại thứ đã có sẵn
+W sweep something under the rug | - | giấu nhẹm vấn đề
+R Closet hay cupboard :: Người Mỹ nói "a skeleton in the closet"; người Anh nói "a skeleton in the cupboard".
+R Rug hay carpet :: "Sweep something under the carpet" là cách nói của người Anh, cùng nghĩa.
+V Don't reinvent the wheel: use the template. = Đừng làm lại từ đầu, dùng mẫu có sẵn đi.
+V After forty years in one office, the old accountant was very set in his ways. = Sau bốn mươi năm ở một văn phòng, ông kế toán già rất khó đổi nếp làm việc.
+X He has a chip in his shoulder about his education. > He has a chip on his shoulder about his education. :: Giới từ cố định là "on".
+M have a chip on your shoulder | He has a chip on his shoulder about not going to university and takes every joke as an insult. | mặc cảm và dễ tự ái | rất tự tin vào bản thân | bị chấn thương vai | luôn đùa cợt | Câu đùa nào cũng coi là xúc phạm vì mặc cảm chuyện học. Người tự tin không phản ứng như vậy.
+M jump on the bandwagon | Once electric scooters became popular, every company jumped on the bandwagon. | chạy theo trào lưu | bị phá sản | tẩy chay sản phẩm | phát minh ra xe mới | Thấy thịnh hành mới làm theo là chạy theo trào lưu. Phát minh thì phải đi trước chứ không đợi thứ đó phổ biến.
+M a wild goose chase | The map was fake and sent us on a wild goose chase around the island. | cuộc tìm kiếm vô ích | chuyến săn ngỗng | trò chơi trẻ con | chuyến du lịch thú vị | Bản đồ giả thì tìm mãi cũng không thấy gì. Không có con ngỗng nào trong nghĩa của thành ngữ này.
+M set in your ways | At eighty she is too set in her ways to start using a smartphone. | khó đổi thói quen | sẵn sàng thử cái mới | quá yếu | quá bận | Quen nếp cũ nên không muốn dùng điện thoại mới. Cấu trúc "too… to" cho nghĩa phủ định.
+C sweep something under the rug | The company tried to ___ the complaints under the rug instead of dealing with them. | sweep | wash | throw | wipe | "Sweep something under the rug" là giấu vấn đề đi thay vì giải quyết. Động từ cố định là "sweep" (quét).
+C a skeleton in the closet | Journalists searched his past for any ___ in the closet. | skeletons | ghosts | monsters | coats | "A skeleton in the closet" là chuyện xấu bị giấu. Người Việt dễ nghĩ tới "ghosts" (ma), nhưng thành ngữ cố định dùng "skeleton" (bộ xương).
+C reinvent the wheel | There's free software that already does this. Why reinvent the ___? | wheel | tool | machine | fire | "Reinvent the wheel" là làm lại thứ người khác đã làm tốt. Bánh xe là phát minh có từ rất lâu.
+G pull the wool over someone's eyes | You can't pull the ___ over my eyes: I know you weren't at work. (w…: hoàn chỉnh thành ngữ) | wool | Người nói đã biết sự thật nên không bị lừa. "Wool" là len, kéo che mắt thì không thấy gì.
+G jump on the bandwagon | Politicians were quick to ___ on the bandwagon once the campaign became popular. (j…: hoàn chỉnh thành ngữ) | jump | Sau "quick to" dùng nguyên mẫu. Cũng có thể nói "climb on the bandwagon" nhưng gợi ý bắt đầu bằng j.
+G sweep something under the rug | For years the scandal was ___ under the rug. (s…: bị giấu đi) | swept | Bị động cần V3 của "sweep" là "swept". "Was sweeping" sẽ thành vụ bê bối tự đi quét nhà.

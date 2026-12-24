@@ -1,0 +1,1000 @@
+{
+ "lessons": [
+  {
+   "key": "pronunciation-stress-c2-loanwords",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 101,
+   "title": "Từ gốc Pháp và Hy Lạp hay đọc sai",
+   "objective": "Đọc đúng những từ mà cách viết dễ đánh lừa.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Gốc Hy Lạp có -e cuối được đọc",
+      "body": "hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     {
+      "title": "Gốc Pháp",
+      "body": "Trọng âm thường nằm ở âm cuối: fa-ÇADE, en-tre-pre-NEUR, con-nois-SEUR."
+     },
+     {
+      "title": "Cách nghe",
+      "body": "Đếm số âm tiết trước, rồi tìm âm dài và cao nhất."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The hotel is the epitome of luxury.",
+      "vietnamese": "Khách sạn đó là hình mẫu của sự sang trọng."
+     },
+     {
+      "english": "She is a connoisseur of tea.",
+      "vietnamese": "Cô ấy là người sành trà."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "epitome /ˈepɪtoʊm/",
+      "right": "epitome /ɪˈpɪtəmi/",
+      "reason": "Từ này có bốn âm tiết, nhấn âm hai, và chữ e cuối đọc là /i/."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "hyperbole",
+     "title": "hyperbole",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "epitome",
+     "title": "epitome",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "catastrophe",
+     "title": "catastrophe",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "facade",
+     "title": "facade",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "entrepreneur",
+     "title": "entrepreneur",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "connoisseur",
+     "title": "connoisseur",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "anemone",
+     "title": "anemone",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "apostrophe",
+     "title": "apostrophe",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"hyperbole\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"hyperbole\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "hy-per-bo-ˈLE"
+        },
+        {
+         "id": "o2",
+         "text": "hy-ˈPER-bo-le"
+        },
+        {
+         "id": "o3",
+         "text": "hy-per-ˈBO-le"
+        },
+        {
+         "id": "o4",
+         "text": "ˈHY-per-bo-le"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"hyperbole\" đọc là /haɪˈpɜːrbəli/. Bốn âm tiết, nhấn âm hai. Từ này không đọc vần với \"bowl\"; chữ e cuối đọc là /i/.",
+      "example": "hyperbole",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-bbed2b2b87aa324198a2.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"epitome\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"epitome\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "e-pit-ˈO-me"
+        },
+        {
+         "id": "o2",
+         "text": "e-pit-o-ˈME"
+        },
+        {
+         "id": "o3",
+         "text": "e-ˈPIT-o-me"
+        },
+        {
+         "id": "o4",
+         "text": "ˈE-pit-o-me"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"epitome\" đọc là /ɪˈpɪtəmi/. Bốn âm tiết, nhấn âm hai. Người học hay đọc thành ba âm tiết với đuôi \"tome\".",
+      "example": "epitome",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-7d001e077c60c52c69a5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"catastrophe\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"catastrophe\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈCA-tas-tro-phe"
+        },
+        {
+         "id": "o2",
+         "text": "ca-tas-tro-ˈPHE"
+        },
+        {
+         "id": "o3",
+         "text": "ca-ˈTAS-tro-phe"
+        },
+        {
+         "id": "o4",
+         "text": "ca-tas-ˈTRO-phe"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"catastrophe\" đọc là /kəˈtæstrəfi/. Bốn âm tiết, nhấn âm hai. Tính từ \"catastrophic\" lại nhấn âm ba.",
+      "example": "catastrophe",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-0fc6f17c10d34637fc84.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"facade\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"facade\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈFA-cade"
+        },
+        {
+         "id": "o2",
+         "text": "fa-ˈCADE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"facade\" đọc là /fəˈsɑːd/. Từ gốc Pháp, nhấn âm cuối; chữ c đọc là /s/ như khi viết có dấu \"façade\".",
+      "example": "facade",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-ecd277cb4446df693032.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"entrepreneur\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"entrepreneur\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "en-tre-ˈPRE-neur"
+        },
+        {
+         "id": "o2",
+         "text": "ˈEN-tre-pre-neur"
+        },
+        {
+         "id": "o3",
+         "text": "en-tre-pre-ˈNEUR"
+        },
+        {
+         "id": "o4",
+         "text": "en-ˈTRE-pre-neur"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"entrepreneur\" đọc là /ˌɑːntrəprəˈnɜːr/. Từ gốc Pháp, trọng âm chính ở âm cuối. Âm đầu chỉ mang trọng âm phụ.",
+      "example": "entrepreneur",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-7f3170b63c64e4747eea.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"connoisseur\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"connoisseur\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "con-nois-ˈSEUR"
+        },
+        {
+         "id": "o2",
+         "text": "ˈCON-nois-seur"
+        },
+        {
+         "id": "o3",
+         "text": "con-ˈNOIS-seur"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"connoisseur\" đọc là /ˌkɑːnəˈsɜːr/. Từ gốc Pháp, nhấn âm cuối. Vần \"oi\" ở giữa chỉ đọc nhẹ là /ə/.",
+      "example": "connoisseur",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-ea59b7af7a0cdcdb1e8e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"anemone\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"anemone\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a-nem-ˈO-ne"
+        },
+        {
+         "id": "o2",
+         "text": "a-nem-o-ˈNE"
+        },
+        {
+         "id": "o3",
+         "text": "a-ˈNEM-o-ne"
+        },
+        {
+         "id": "o4",
+         "text": "ˈA-nem-o-ne"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"anemone\" đọc là /əˈneməni/. Bốn âm tiết, nhấn âm hai. Chữ e cuối đọc là /i/ như trong \"epitome\".",
+      "example": "anemone",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-24d781bd1893054f09e1.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"apostrophe\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"apostrophe\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈA-pos-tro-phe"
+        },
+        {
+         "id": "o2",
+         "text": "a-pos-ˈTRO-phe"
+        },
+        {
+         "id": "o3",
+         "text": "a-pos-tro-ˈPHE"
+        },
+        {
+         "id": "o4",
+         "text": "a-ˈPOS-tro-phe"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"apostrophe\" đọc là /əˈpɑːstrəfi/. Bốn âm tiết, nhấn âm hai, cùng khuôn với \"catastrophe\". Chữ e cuối đọc là /i/.",
+      "example": "apostrophe",
+      "transcript": null,
+      "hint": "Gốc Hy Lạp có -e cuối được đọc: hy-PER-bo-le, e-PI-to-me, ca-TAS-tro-phe: chữ e cuối đọc là /i/, nên từ có thêm một âm tiết."
+     },
+     "segments": [],
+     "audio": "tts-59125313f53506f1df2c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-loanwords",
+     "knowledgeTitle": "Từ gốc Pháp và Hy Lạp hay đọc sai"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-stress-c2-families",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 102,
+   "title": "Trọng âm di chuyển trong họ từ",
+   "objective": "Đổi trọng âm khi từ đổi đuôi.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Cùng gốc, khác trọng âm",
+      "body": "DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     {
+      "title": "Đuôi -y và -is",
+      "body": "Từ dài có đuôi -y, -is thường nhấn âm thứ ba từ cuối: di-PLO-ma-cy, a-NAL-y-sis."
+     },
+     {
+      "title": "Đuôi -ic và -ical",
+      "body": "Nhấn ngay trước đuôi: stra-TE-gic, an-a-LYT-i-cal."
+     }
+    ],
+    "examples": [
+     {
+      "english": "She has an analytical mind.",
+      "vietnamese": "Cô ấy có đầu óc phân tích."
+     },
+     {
+      "english": "A diplomat needs diplomacy.",
+      "vietnamese": "Nhà ngoại giao cần sự khéo léo."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "aCAdemic",
+      "right": "acaDEmic",
+      "reason": "\"Academy\" nhấn âm hai, nhưng thêm đuôi -ic thì trọng âm chuyển tới ngay trước đuôi."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "diplomat",
+     "title": "diplomat",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "diplomacy",
+     "title": "diplomacy",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "analysis",
+     "title": "analysis",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "analytical",
+     "title": "analytical",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "strategy",
+     "title": "strategy",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "strategic",
+     "title": "strategic",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "hypocrisy",
+     "title": "hypocrisy",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "hypocritical",
+     "title": "hypocritical",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"diplomat\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"diplomat\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈDIP-lo-mat"
+        },
+        {
+         "id": "o2",
+         "text": "dip-ˈLO-mat"
+        },
+        {
+         "id": "o3",
+         "text": "dip-lo-ˈMAT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"diplomat\" đọc là /ˈdɪpləmæt/. Danh từ chỉ người nhấn âm đầu. Các từ cùng họ thì nhấn chỗ khác.",
+      "example": "diplomat",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-d29bc6de53b7d33894ee.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"diplomacy\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"diplomacy\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "di-plo-ˈMA-cy"
+        },
+        {
+         "id": "o2",
+         "text": "di-ˈPLO-ma-cy"
+        },
+        {
+         "id": "o3",
+         "text": "di-plo-ma-ˈCY"
+        },
+        {
+         "id": "o4",
+         "text": "ˈDI-plo-ma-cy"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"diplomacy\" đọc là /dɪˈploʊməsi/. Đuôi -cy kéo trọng âm về âm thứ ba từ cuối, tức là âm hai.",
+      "example": "diplomacy",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-f9dae353bbaf68212040.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"analysis\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"analysis\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a-nal-ˈY-sis"
+        },
+        {
+         "id": "o2",
+         "text": "a-nal-y-ˈSIS"
+        },
+        {
+         "id": "o3",
+         "text": "ˈA-nal-y-sis"
+        },
+        {
+         "id": "o4",
+         "text": "a-ˈNAL-y-sis"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"analysis\" đọc là /əˈnæləsɪs/. Danh từ nhấn âm hai. Động từ \"analyse\" lại nhấn âm đầu.",
+      "example": "analysis",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-eacd16606dc782add826.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"analytical\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"analytical\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "an-ˈA-lyt-i-cal"
+        },
+        {
+         "id": "o2",
+         "text": "ˈAN-a-lyt-i-cal"
+        },
+        {
+         "id": "o3",
+         "text": "an-a-lyt-ˈI-cal"
+        },
+        {
+         "id": "o4",
+         "text": "an-a-lyt-i-ˈCAL"
+        },
+        {
+         "id": "o5",
+         "text": "an-a-ˈLYT-i-cal"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o5"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"analytical\" đọc là /ˌænəˈlɪtɪkl/. Đuôi -ical nên nhấn ngay trước đuôi, tức là âm ba.",
+      "example": "analytical",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-8488a67507f472526ef4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"strategy\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"strategy\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "strat-e-ˈGY"
+        },
+        {
+         "id": "o2",
+         "text": "ˈSTRAT-e-gy"
+        },
+        {
+         "id": "o3",
+         "text": "strat-ˈE-gy"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"strategy\" đọc là /ˈstrætədʒi/. Danh từ ba âm tiết đuôi -y, nhấn âm thứ ba từ cuối, tức là âm đầu.",
+      "example": "strategy",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-5f75df1de65ea1de4046.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"strategic\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"strategic\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "stra-te-ˈGIC"
+        },
+        {
+         "id": "o2",
+         "text": "stra-ˈTE-gic"
+        },
+        {
+         "id": "o3",
+         "text": "ˈSTRA-te-gic"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"strategic\" đọc là /strəˈtiːdʒɪk/. Đuôi -ic nên nhấn ngay trước đuôi. Nguyên âm được nhấn đọc là /iː/.",
+      "example": "strategic",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-b7f29ea9e65a874a92d8.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"hypocrisy\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"hypocrisy\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "hy-poc-ri-ˈSY"
+        },
+        {
+         "id": "o2",
+         "text": "hy-poc-ˈRI-sy"
+        },
+        {
+         "id": "o3",
+         "text": "hy-ˈPOC-ri-sy"
+        },
+        {
+         "id": "o4",
+         "text": "ˈHY-poc-ri-sy"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"hypocrisy\" đọc là /hɪˈpɑːkrəsi/. Đuôi -sy, nhấn âm thứ ba từ cuối, tức là âm hai. \"Hypocrite\" lại nhấn âm đầu.",
+      "example": "hypocrisy",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-491755160028a129c8ca.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"hypocritical\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"hypocritical\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈHYP-o-crit-i-cal"
+        },
+        {
+         "id": "o2",
+         "text": "hyp-o-crit-i-ˈCAL"
+        },
+        {
+         "id": "o3",
+         "text": "hyp-o-ˈCRIT-i-cal"
+        },
+        {
+         "id": "o4",
+         "text": "hyp-o-crit-ˈI-cal"
+        },
+        {
+         "id": "o5",
+         "text": "hyp-ˈO-crit-i-cal"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"hypocritical\" đọc là /ˌhɪpəˈkrɪtɪkl/. Đuôi -ical nên nhấn âm ba, ngay trước đuôi.",
+      "example": "hypocritical",
+      "transcript": null,
+      "hint": "Cùng gốc, khác trọng âm: DIP-lo-mat, di-PLO-ma-cy, dip-lo-MAT-ic: mỗi đuôi kéo trọng âm tới một chỗ khác."
+     },
+     "segments": [],
+     "audio": "tts-04eafa3adfadff5819ce.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:stress-c2-families",
+     "knowledgeTitle": "Trọng âm di chuyển trong họ từ"
+    }
+   ]
+  }
+ ]
+}

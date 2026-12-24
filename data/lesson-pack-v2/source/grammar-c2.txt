@@ -1,0 +1,143 @@
+# inversion-place-comparison | C2 | emphasis | Đảo ngữ sau cụm chỉ nơi chốn, as và than | Dùng đảo ngữ trong văn kể chuyện và văn viết trang trọng.
+R Nơi chốn đứng đầu :: Cụm nơi chốn + động từ + chủ ngữ (danh từ): On the hill stood a castle. Không thêm do, does, did.
+R Đại từ thì không đảo :: Here comes the bus nhưng Here it comes.
+R As và than :: Trang trọng, có thể đảo trợ động từ: She was angry, as were her friends.
+V Behind the house lay a small orchard. = Phía sau nhà là một vườn cây ăn quả nhỏ.
+V City dwellers walk more than do people in the suburbs. = Người thành phố đi bộ nhiều hơn người ngoại ô.
+X On the wall did hang a portrait. > On the wall hung a portrait. :: Đảo ngữ với nơi chốn đưa cả động từ chính lên trước, không mượn "did".
+C At the end of the corridor ___ a heavy iron door. | stood | did stand | it stood | was standing it | Cụm nơi chốn đứng đầu thì động từ chính đứng ngay trước chủ ngữ. "Did stand" là kiểu đảo dành cho trạng từ phủ định.
+C Look! Here ___. | he comes | comes he | does he come | he is come | Chủ ngữ là đại từ "he" nên không đảo. Với danh từ mới nói "Here comes the bride".
+C Spanish is a Romance language, ___ Portuguese and Italian. | as are | as is | so do | as they are | "As" + động từ + chủ ngữ. Chủ ngữ là hai ngôn ngữ nên dùng "are", dù vế trước là "is".
+C Nurses in private clinics earn more ___ their colleagues in public hospitals. | than do | than are | as do | than have | Vế trước có động từ thường "earn" nên vế sau dùng "do". "Are" không thay được cho "earn".
+G From the cave ___ a strange, low sound. (come: quá khứ đơn) | came | Cụm nơi chốn đứng đầu nên động từ chính "came" đứng trước chủ ngữ, không dùng "did come".
+G The mayor opposed the plan, as ___ most of the council. (one word) | did | "Did" thay cho "opposed the plan". Đảo trợ động từ lên trước chủ ngữ dài "most of the council".
+G Among the guests ___ two former presidents. (be: quá khứ) | were | Chủ ngữ thật đứng sau: "two former presidents", số nhiều, nên dùng "were".
+O There / goes / our last / chance | "There" đứng đầu và chủ ngữ là danh từ nên động từ "goes" đứng trước "our last chance". Câu này nghĩa là thế là mất cơ hội cuối cùng.
+O Inside / the envelope / was / an old / photograph | "Inside the envelope" đứng đầu câu nên "was" đứng trước chủ ngữ thật "an old photograph".
+F In front of the temple / *did grow* / an ancient fig tree. | grew / grows / there grew | Đảo ngữ sau cụm nơi chốn dùng thẳng động từ chính ở quá khứ, không mượn "did".
+
+# concession-advanced | C2 | clauses | Nhượng bộ nâng cao: try as he might, much as, be it | Diễn đạt "mặc dù" bằng nhiều cấu trúc trang trọng.
+R Tính từ/động từ + as + chủ ngữ :: Tired as she was… (dù cô ấy mệt); Try as he might… (dù cố mấy).
+R Much as :: Much as I like him, … = Although I like him very much.
+R Be it… or… :: Be it rain or shine = whether it is rain or shine. Be that as it may = dù vậy đi nữa.
+V Try as I might, I couldn't open the jar. = Cố mấy tôi cũng không mở được cái lọ.
+V Much as I admire her, I can't agree. = Dù rất ngưỡng mộ cô ấy, tôi không thể đồng ý.
+X Although hard he tried, he failed. > Hard as he tried, he failed. :: Đưa trạng từ lên đầu thì dùng "as", không dùng "although".
+C Try as she ___, she could not remember his name. | might | must | should | ought | "Try as + chủ ngữ + might/may/would" là cấu trúc cố định: dù cố đến đâu. "Must" và "should" không dùng ở đây.
+C ___ I sympathise with your position, I cannot change the rules. | Much as | As much | So much | Much though as | "Much as" đứng đầu mệnh đề nghĩa là mặc dù rất. "As much" chỉ mức độ ngang bằng, không nối được hai vế này.
+C Every complaint, ___ large or small, will be investigated. | be it | it be | being it | is it | "Be it… or…" là dạng giả định rút gọn của "whether it be". Động từ "be" phải đứng trước "it".
+C "He has apologised." "___, he still broke the law." | Be that as it may | Come what may | As it were | So be it | "Be that as it may" thừa nhận điều vừa nói rồi nêu ý ngược lại. "Come what may" là dù có chuyện gì xảy ra.
+G Strange ___ it may seem, I enjoy doing my taxes. (one word) | as / though | "Strange as it may seem" là nghe thì lạ. "Though" cũng dùng được trong cấu trúc đưa tính từ lên đầu này.
+G Rich ___ he was, he never gave a penny to charity. (one word) | as / though | Tính từ + as/though + chủ ngữ + be: dù giàu. Không dùng "although" khi tính từ đứng đầu.
+G No ___ how carefully you plan, something will go wrong. (one word) | matter | "No matter how" + trạng từ, cùng nghĩa với "however carefully".
+O Exhausted / as they were, / the climbers / refused / to turn back | Tính từ "exhausted" đứng đầu, rồi "as + chủ ngữ + be". Vế chính theo trật tự thường.
+O Much as / I enjoy / his company, / I / need / some time alone | "Much as I enjoy" nghĩa là dù rất thích. Vế chính nêu điều ngược lại với mong đợi.
+F *Although clever* / as she is, / she makes / careless mistakes. | clever | Đã có "as" sau tính từ thì không dùng thêm "although". Câu đúng: Clever as she is.
+
+# absolute-clauses | C2 | clauses | Mệnh đề độc lập (absolute clauses) | Thêm chi tiết nền bằng cụm danh từ + phân từ.
+R Cấu trúc :: Danh từ + V-ing hoặc V3, có chủ ngữ riêng, không có động từ chia: The work done, we left.
+R With + danh từ + phân từ/tính từ/giới từ :: with his eyes closed, with the engine running, with the window open.
+R Cụm cố định :: weather permitting, all things considered, that said, God willing.
+V Weather permitting, we'll eat outside. = Nếu thời tiết cho phép, chúng ta sẽ ăn ngoài trời.
+V He lay there with his eyes closed. = Anh ấy nằm đó, mắt nhắm.
+X Being a hot day, we went swimming. > It being a hot day, we went swimming. :: "We" không phải là "a hot day" nên phải thêm chủ ngữ riêng "it".
+C ___, the two leaders shook hands and smiled for the cameras. | The treaty signed | The treaty was signed | Signed the treaty | The treaty signing | Danh từ + V3 đứng độc lập: sau khi hiệp ước được ký. "The treaty was signed" là câu đủ nên không nối bằng dấu phẩy được.
+C She drove off with the back door still ___. | open | opened it | opens | to open | "With + danh từ + tính từ" tả trạng thái đi kèm: cửa sau vẫn mở. "Opens" là động từ đã chia nên không dùng được.
+C There ___ no further questions, the meeting was closed. | being | was | is | been | "There being no…" là dạng độc lập của "as there were no…". Dùng "was" thì thành hai câu nối sai bằng dấu phẩy.
+C All things ___, the event was a success. | considered | considering | consider | to consider | Mọi thứ được cân nhắc nên dùng V3: "all things considered" (xét mọi mặt).
+G He sat in the corner with his arms ___. (fold) | folded | Tay được khoanh lại nên dùng V3 "folded". "Folding" sẽ thành tay đang tự gấp thứ gì đó.
+G With the deadline ___, nobody dared to take a day off. (approach) | approaching | Hạn chót đang tới gần, nghĩa chủ động, nên dùng V-ing.
+G The last bus ___ left, we had to walk home. (one word: V-ing) | having | Việc xe rời đi xảy ra trước nên dùng phân từ hoàn thành: The last bus having left.
+O Her homework / finished, / she / went out / to play | "Her homework finished" = khi bài đã làm xong. Đây là danh từ + V3 có chủ ngữ riêng.
+O He / fell asleep / with / the television / on | "With + danh từ + trạng từ": với TV vẫn bật. "On" đứng cuối vì mô tả trạng thái của TV.
+F *Being Sunday*, / all the banks / were closed. | it being Sunday / as it was Sunday / since it was Sunday / because it was Sunday / it being a Sunday / on Sunday | "All the banks" không phải là "Sunday", nên mệnh đề phân từ cần chủ ngữ riêng "it".
+
+# formulaic-subjunctive | C2 | clauses | Giả định trong cụm cố định và lest | Hiểu các cụm trang trọng như come what may, suffice it to say.
+R Cụm cố định :: come what may, suffice it to say, far be it from me to, heaven forbid, as it were. Phải học nguyên cụm.
+R Lest :: Lest + chủ ngữ + (should) + nguyên mẫu = kẻo, để khỏi. Bản thân "lest" đã mang nghĩa phủ định.
+R If need be :: = nếu cần. Động từ "be" không chia.
+V I'll stand by you, come what may. = Dù có chuyện gì tôi vẫn ở bên bạn.
+V She wrote it down lest she forget. = Cô ấy ghi lại kẻo quên.
+X He whispered lest he shouldn't wake the baby. > He whispered lest he should wake the baby. :: "Lest" đã có nghĩa "để khỏi" nên không thêm "not".
+C He locked the drawer lest anyone ___ the letters. | read | didn't read | will read | had read | Sau "lest" dùng nguyên mẫu hoặc should + nguyên mẫu: lest anyone (should) read. Không thêm phủ định.
+C I won't tell you the whole story. ___ to say, we never went back there. | Suffice it | It suffice | Suffices it | Sufficing it | Cụm cố định là "suffice it to say" (chỉ cần nói rằng): "suffice" không chia và đứng trước "it". Ngày nay cũng gặp dạng rút gọn "suffice to say".
+C Far ___ from me to criticise, but isn't that tie a little loud? | be it | it is | is it | it be | "Far be it from me to…" là cách rào đón trước khi góp ý. "Be" ở dạng giả định và đứng trước "it".
+C We can sleep in the car, if need ___. | be | is | are | been | "If need be" là nếu cần. Đây là giả định cố định nên không chia "is".
+G ___ what may, the show will open on Friday. (one word) | come | "Come what may" là dù có chuyện gì. "Come" ở nguyên mẫu vì là thức giả định.
+G The museum is, as it ___, the memory of the city. (one word) | were | "As it were" nghĩa là có thể nói như vậy, dùng khi ví von. Không dùng "was" ở cụm này.
+G They spoke in low voices lest they ___ overheard. (be) | be / should be / were / might be | Sau "lest" dùng nguyên mẫu "be" hoặc "should be". "Were" và "might be" cũng gặp trong văn viết hiện đại.
+O She / kept / the receipt / lest there / be / any dispute | "Lest there be" + danh từ: kẻo có tranh cãi. Động từ "be" giữ nguyên mẫu.
+O Heaven / forbid / that / anything / should happen / to him | "Heaven forbid that…" là cầu trời đừng. "Forbid" không có -s vì là giả định.
+F The guards / stayed awake / *lest the prisoners not escape*. | lest the prisoners escape / lest the prisoners should escape / lest the prisoners might escape / so that the prisoners would not escape / so that the prisoners could not escape / so that the prisoners did not escape | "Lest" đã nghĩa là để khỏi. Thêm "not" thì nghĩa bị ngược.
+
+# subtle-comparison | C2 | comparison | So sánh tinh tế: no more… than, not so much… as | Hiểu đúng các so sánh dễ hiểu nhầm.
+R A is no more X than B :: Cả A và B đều không X: He is no more a doctor than I am.
+R Not so much X as Y :: Là Y đúng hơn là X: He's not so much lazy as tired.
+R All the more / none the + so sánh hơn :: all the more reason (càng có lý do); none the wiser (vẫn không hiểu gì hơn).
+V She's not so much shy as cautious. = Cô ấy thận trọng thì đúng hơn là nhút nhát.
+V I read it twice and was none the wiser. = Tôi đọc hai lần mà vẫn chẳng hiểu gì hơn.
+X He is not so much rude than shy. > He is not so much rude as shy. :: "Not so much" đi với "as", không đi với "than".
+C "A whale is no more a fish than a horse is." This means | neither a whale nor a horse is a fish | a whale is less like a fish than a horse is | a whale is a fish but a horse isn't | whales and horses are both fish | "No more… than" phủ định cả hai: ngựa hiển nhiên không phải cá, và cá voi cũng vậy.
+C The result was not so much a defeat ___ a disaster. | as | than | but | like | "Not so much A as B": gọi là B thì đúng hơn A. "Than" không ghép với "not so much".
+C The fact that you failed once is ___ reason to try again. | all the more | the all more | all more | much the more | "All the more reason to" là càng có lý do để. Trật tự cố định: all + the + more.
+C His behaviour was nothing ___ of a scandal. | short | less | but | far | "Nothing short of" nghĩa là chẳng khác gì, đúng là. "Nothing less" phải đi với "than".
+G He explained the rules again, but I was none the ___. (wise) | wiser | "None the wiser" là vẫn không hiểu gì hơn. Sau "none the" dùng so sánh hơn.
+G She is ___ more interested in fame than her sister was: neither ever wanted it. (one word) | no | "Neither ever wanted it" cho biết cả hai đều không quan tâm, nên dùng "no more… than".
+G The song is all the ___ moving because it was written by a child. (one word) | more | "All the more + tính từ + because": càng cảm động hơn vì. Thường đi cùng một lý do.
+O He / is / not so much / a singer / as an actor | "Not so much A as B": gọi anh ấy là diễn viên thì đúng hơn là ca sĩ. Phần được nhấn đứng sau "as".
+O The journey / was / nothing / short of / a miracle | "Nothing short of" + danh từ: đúng là một phép màu. Cụm này đứng sau "was".
+F I am / *not more able* / to fly / than you are: / it is impossible for both of us. | no more able | Cả hai đều không thể nên dùng "no more… than". "Not more" chỉ so sánh mức độ, chưa phủ định cả hai.
+
+# extraposition-noun-clauses | C2 | clauses | Chủ ngữ giả it và mệnh đề danh từ | Đưa ý dài ra cuối câu cho dễ đọc.
+R It + động từ/tính từ + that/to :: It strikes me that…; It beggars belief that…; It remains to be seen whether…
+R It làm tân ngữ giả :: find it hard to, make it clear that, take it for granted that, see to it that.
+R The fact that :: Dùng sau giới từ hoặc khi cần danh từ: despite the fact that, due to the fact that.
+V I take it for granted that you'll come. = Tôi mặc nhiên cho là bạn sẽ tới.
+V It remains to be seen whether the plan will work. = Còn phải chờ xem kế hoạch có hiệu quả không.
+X I find difficult to trust him. > I find it difficult to trust him. :: Sau "find" cần "it" giữ chỗ cho phần "to trust him" ở phía sau.
+C The new law makes ___ illegal to use a phone while cycling. | it | that | this | what | "Make + it + tính từ + to": "it" là tân ngữ giả thay cho "to use a phone". "That" và "this" không làm được việc này.
+C It ___ belief that nobody checked the brakes. | beggars | begs | begins | bears | "It beggars belief that" là không thể tin nổi rằng. "Begs" có trong "beg the question", một cụm khác.
+C Please see ___ that the doors are locked by ten. | to it | it to | to | it | "See to it that" là bảo đảm rằng. Phải có đủ "to" và "it" trước mệnh đề "that".
+C He was rejected owing to ___ he had no visa. | the fact that | that | which | the fact of | Sau giới từ "owing to" không dùng thẳng mệnh đề "that", phải thêm "the fact".
+G It ___ to be seen whether voters will forgive him. (remain) | remains | "It remains to be seen" là còn phải chờ xem. "It" số ít nên thêm -s.
+G I find ___ odd that nobody has complained. (one word) | it | "Find it + tính từ + that": "it" giữ chỗ cho mệnh đề "that nobody has complained".
+G We took it for ___ that the hotel would have parking. (grant) | granted | "Take it for granted that" là mặc nhiên cho rằng. "Granted" là V3, giữ nguyên trong cụm.
+O It / never / occurred to me / that / he / was lying | "It never occurred to me that" là tôi chưa từng nghĩ tới rằng. Mệnh đề thật đứng cuối câu.
+O Rumour / has it / that / the factory / will close | "Rumour has it that" là nghe đồn rằng. Trong cụm này "it" là tân ngữ giả của "has".
+F The strike / made / *impossible to* / leave the city. | it impossible to | "Make" cần tân ngữ giả "it" trước tính từ: made it impossible to leave.
+
+# future-in-past-be-to | C2 | tenses | Be to, was to và tương lai trong quá khứ | Nói về định mệnh, mệnh lệnh và kế hoạch không thành.
+R Be to + nguyên mẫu :: Kế hoạch chính thức hoặc mệnh lệnh: The president is to visit Laos. You are not to leave.
+R Was/were to + nguyên mẫu :: Việc sau này đã xảy ra: He was to become king. Was to have + V3: đã dự định nhưng không xảy ra.
+R Cận kề và chắc chắn :: be about to, be on the verge of + V-ing, be on the point of + V-ing; be bound to.
+V Little did they know they were never to meet again. = Họ đâu biết rằng sẽ không bao giờ gặp lại nhau.
+V She was to have sung tonight, but she's ill. = Lẽ ra tối nay cô ấy hát, nhưng cô ấy ốm.
+X She is on the verge to give up. > She is on the verge of giving up. :: "On the verge" đi với "of" + V-ing, không đi với "to".
+C The two leaders ___ in Geneva next month, according to the official statement. | are to meet | are to meeting | were met | have met | "Be to + nguyên mẫu" nói về lịch chính thức sắp tới. "Next month" nên không dùng thì hoàn thành.
+C He joined the firm in 1980, little knowing that he ___ its director ten years later. | was to become | is to become | has become | will become | Nhìn từ năm 1980 về sau, việc đã thực sự xảy ra: "was to become". "Will" không dùng khi mốc nhìn ở quá khứ.
+C The bridge ___ last year, but the money ran out. | was to have opened | was to opening | is to have opened | has opened | Dự định mở mà không mở được: "was to have + V3". "But the money ran out" xác nhận kế hoạch không thành.
+C With that much ice on the road, there is ___ to be an accident. | bound | verge | point | tended | "Be bound to" là chắc chắn sẽ. "Verge" và "point" phải nằm trong cụm "on the verge of", "on the point of" + V-ing.
+G The company is on the verge of ___ bankrupt. (go) | going | Sau giới từ "of" dùng V-ing. "On the verge of" là bên bờ vực.
+G You are ___ to touch anything until the police arrive. (one word: phủ định) | not / never | "You are not to + nguyên mẫu" là mệnh lệnh cấm, mạnh và trang trọng hơn "mustn't".
+G I was just ___ to call you when you walked in. (one word: sắp) | about / going | "Was about to… when" là vừa định thì có việc khác xen vào. "Was going to" cũng đúng nhưng không gấp bằng.
+O She / was never / to return / to the village / where she was born | "Was never to" + nguyên mẫu nói về điều số phận đã định, nhìn từ quá khứ.
+O If we / are to / succeed, / we / must act now | "If + chủ ngữ + are to" nghĩa là nếu muốn. Vế sau nêu điều kiện bắt buộc phải làm.
+F They were / on the point of / *to sign* / the contract / when the phone rang. | signing | Sau giới từ "of" phải dùng V-ing. "On the point of signing" nghĩa là ngay lúc sắp ký; dạng "to sign" chỉ đi với "about".
+
+# modal-nuances | C2 | modals | Sắc thái tinh tế của động từ khuyết thiếu | Dùng might as well, would, should và may ở nghĩa ít gặp.
+R Might as well và may well :: Might as well: chi bằng, làm vậy cũng được. May well: rất có thể.
+R Would chỉ thói quen và tính cách :: He would sit for hours (thói quen cũ). He would say that! (đúng kiểu của anh ta).
+R Should sau từ chỉ cảm xúc :: I'm surprised that he should feel that way. Needn't have + V3: đã làm nhưng không cần thiết.
+V We might as well walk; the bus isn't coming. = Chi bằng đi bộ, xe buýt không tới đâu.
+V You needn't have cooked: I've already eaten. = Bạn không cần nấu đâu, tôi ăn rồi.
+X You needn't have wait for me. > You needn't have waited for me. :: Sau "needn't have" là V3: việc đã làm rồi nhưng không cần thiết.
+C There are no tickets left and nothing else to do here, so we ___ go home. | might as well | may well | would rather to | must as well | "Might as well" là chi bằng làm vậy vì không còn gì để mất. "May well" là rất có thể, nói về suy đoán.
+C Take an umbrella. It ___ rain later. | may well | might as well | may as good | would well | "May well" là rất có thể. "Might as well" nói về lựa chọn của người, không dùng cho trời mưa.
+C "He says it wasn't his fault." "Well, he ___ say that, wouldn't he?" | would | should | might | must | "He would say that, wouldn't he?" là đúng kiểu của anh ta. Đuôi "wouldn't he" cho biết câu chính dùng "would".
+C Thank you, but you ___ have washed the car. I was going to take it to a garage. | needn't | mustn't | can't | don't need | Xe đã rửa rồi nhưng việc đó không cần thiết: "needn't have + V3". "Can't have washed" là suy đoán rằng chưa rửa, trái với lời cảm ơn.
+G As children we ___ spend whole days by the river, fishing and swimming. (one word, w…: thói quen) | would | "Would" + nguyên mẫu kể thói quen lặp lại trong quá khứ. Chỉ một từ nên không điền "used to".
+G It's odd that she ___ say so little about it. (one word, s…) | should | Sau "it's odd that" dùng "should" để bày tỏ ngạc nhiên. "Should" ở đây không có nghĩa là nên.
+G I bought extra chairs, but I needn't have ___. Only five people came. (bother) | bothered | "Needn't have + V3": đã làm nhưng thành ra không cần, vì chỉ có năm người tới.
+O We / may / as well / wait / until tomorrow | "May as well" cùng nghĩa với "might as well": thôi thì cứ đợi. Theo sau là nguyên mẫu.
+O Why / should / anyone / want / to hurt him? | "Why should…?" bày tỏ sự khó hiểu: tại sao lại có người muốn. Câu này không hỏi về lời khuyên.
+F You / *might well as* / tell me; / I'll find out anyway. | might as well / may as well | Trật tự cố định là "might as well": chi bằng nói cho tôi biết.

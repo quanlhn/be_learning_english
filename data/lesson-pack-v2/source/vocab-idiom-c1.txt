@@ -1,0 +1,74 @@
+# idiom-decisions | C1 | idioms | Thành ngữ về quyết định và rủi ro | Nói về do dự, liều lĩnh và hậu quả.
+W sit on the fence | - | lưỡng lự, không chọn bên nào
+W play it by ear | - | tùy cơ ứng biến
+W bite the bullet | - | cắn răng chịu đựng mà làm
+W a double-edged sword | - | con dao hai lưỡi
+W up in the air | - | chưa ngã ngũ, chưa chắc chắn
+W take the plunge | - | quyết định liều làm việc lớn
+W on thin ice | - | ở thế rất nguy hiểm, dễ gặp rắc rối
+W burn your bridges | - | tự cắt đường lui
+R Burn your bridges và burn your boats :: Cùng nghĩa: làm điều khiến mình không quay lại được.
+R Double-edged sword :: Dùng cho thứ vừa có lợi vừa có hại, giống "con dao hai lưỡi" trong tiếng Việt.
+V Whether we move to Hue is up in the air until my husband hears about the job. = Có chuyển vào Huế hay không vẫn chưa chắc, phải chờ chồng tôi biết tin về công việc.
+V Let's play it by ear. = Cứ tùy tình hình mà làm.
+X For a young singer, early fame can be a two-face sword. > For a young singer, early fame can be a double-edged sword. :: Thành ngữ cố định là "double-edged sword".
+M sit on the fence | You can't sit on the fence any longer; you have to say which side you support. | giữ thế trung lập | ngồi nghỉ | gây hấn | thay đổi ý kiến liên tục | Phải nói ủng hộ bên nào, tức là lâu nay chưa chọn. Thay đổi ý liên tục là "keep changing your mind".
+M bite the bullet | I hate dentists, but I finally bit the bullet and booked an appointment. | cắn răng mà làm | nổi giận | tìm cách trốn | nhờ người khác làm | Ghét mà cuối cùng vẫn đặt lịch, tức là chấp nhận làm việc khó chịu. "Finally" cho thấy đã trì hoãn lâu.
+M up in the air | The date of the concert is still up in the air because the hall may not be free. | chưa được quyết định | đã được công bố | bị giữ bí mật | được tổ chức ngoài trời | Hội trường chưa chắc trống nên ngày chưa chốt. Cụm này không có nghĩa là diễn ra ngoài trời.
+M burn your bridges | Don't insult your old boss when you leave. You may regret burning your bridges. | tự cắt đường lui | phá tài sản | làm việc quá sức | giữ quan hệ tốt | Xúc phạm sếp cũ thì sau này không quay lại nhờ được. Đây là lời khuyên nên giữ quan hệ.
+C a double-edged sword | Social media is a double-edged ___: it connects us, but it also isolates us. | sword | knife | blade | coin | Tiếng Việt nói "con dao hai lưỡi" nhưng tiếng Anh cố định là "sword" (thanh kiếm), không phải "knife".
+C on thin ice | You've been late three times this week. You're skating on thin ___. | ice | snow | glass | water | "Skate on thin ice" là làm điều dễ gặp rắc rối. Hình ảnh là trượt trên lớp băng mỏng sắp vỡ.
+C take the plunge | After years of renting, they decided to ___ and buy a house. | take the plunge | sit on the fence | burn their bridges | play it by ear | Quyết định mua nhà sau nhiều năm là dám làm việc lớn. "Sit on the fence" là còn lưỡng lự, trái với "decided".
+G play it by ear | We haven't booked anything. We'll just play it by ___. (e…: hoàn chỉnh thành ngữ) | ear | "Play it by ear" là tùy tình hình mà tính. Gốc là chơi nhạc theo tai nghe, không cần bản nhạc.
+G bite the bullet | Sooner or later you'll have to ___ the bullet and tell her the truth. (b…: cắn răng làm) | bite | Sau "have to" dùng nguyên mẫu. Quá khứ là "bit".
+G take the plunge | My cousin ___ the plunge last spring and opened a small hotel. (t…: dám làm) | took | "Last spring" là quá khứ nên "take" chia là "took". "Plunge" gốc là cú lao xuống nước.
+
+# idiom-honesty | C1 | idioms | Thành ngữ về lòng tin và quan hệ | Nói về tin tưởng, giữ khoảng cách và làm hòa.
+W see eye to eye | - | đồng quan điểm
+W give someone the benefit of the doubt | - | tạm tin ai khi chưa có bằng chứng
+W keep someone at arm's length | - | giữ khoảng cách với ai
+W take something at face value | - | tin ngay vào vẻ ngoài, tin như nghe thấy
+W bury the hatchet | - | làm hòa, bỏ qua hiềm khích
+W turn a blind eye to | - | nhắm mắt làm ngơ
+W come clean | - | thú nhận sự thật
+W read between the lines | - | hiểu ý ngầm
+R See eye to eye :: Thường dùng ở phủ định và đi với "with… on": We don't see eye to eye with him on money.
+R Come clean about :: come clean about the mistake.
+V I'll give you the benefit of the doubt this time. = Lần này tôi tạm tin bạn.
+V After years of silence, they buried the hatchet. = Sau nhiều năm không nói chuyện, họ đã làm hòa.
+X The guards turned a blind eye of smoking behind the gate. > The guards turned a blind eye to smoking behind the gate. :: "Turn a blind eye" đi với "to".
+M see eye to eye | My father and I rarely see eye to eye on politics, so we avoid the subject. | có cùng quan điểm | nhìn thẳng vào nhau | gặp mặt trực tiếp | nói chuyện | Tránh nhắc tới chính trị vì ý kiến khác nhau. Nhìn vào mắt nhau là "look each other in the eye".
+M take something at face value | Don't take his promises at face value; he rarely keeps them. | tin ngay như lời nói | nhớ rất kỹ | đem ra so sánh | coi đó là một lời đe dọa | Anh ta ít giữ lời nên đừng vội tin. "Face value" gốc là giá trị in trên mặt đồng tiền.
+M come clean | He came clean and admitted that he had broken the window. | thú nhận | dọn dẹp | chối cãi | được minh oan | "And admitted" giải thích luôn: anh ta nhận lỗi. Chữ "clean" ở đây không nói về dọn dẹp.
+M keep someone at arm's length | Since the betrayal, she has kept everyone at arm's length, even her sisters. | giữ khoảng cách | ôm thật chặt mỗi khi gặp | nhờ giúp đỡ | trả thù | Bị phản bội nên không muốn gần ai. Hình ảnh là đưa tay ra để người khác không lại gần.
+C bury the hatchet | It's time to ___ and be friends again. | bury the hatchet | turn a blind eye | take the plunge | come clean | "Be friends again" là làm lành: "bury the hatchet". "Come clean" là thú nhận, không nói về làm bạn lại.
+C read between the lines | She said she was fine, but reading between the ___, I could tell she was hurt. | lines | words | pages | letters | "Read between the lines" là nhận ra điều không nói thẳng. Không thay bằng "words" dù nghĩa gần.
+C turn a blind eye to | For years the inspectors turned a blind ___ to the cracks in the dam. | eye | ear | hand | face | "Turn a blind eye" là làm như không thấy. "Ear" đi với "deaf": turn a deaf ear, tức là làm ngơ lời nói.
+G give someone the benefit of the doubt | There's no proof he lied, so let's give him the benefit of the ___. (d…: hoàn chỉnh thành ngữ) | doubt | Chưa có bằng chứng thì tạm tin. "Doubt" có chữ b câm: /daʊt/.
+G see eye to eye | The two leaders don't see ___ to eye on tax. (e…: hoàn chỉnh thành ngữ) | eye | "See eye to eye" là cùng quan điểm; cả hai chỗ đều là số ít "eye".
+G bury the hatchet | The brothers finally ___ the hatchet at their mother's birthday party. (b…: làm hòa) | buried | Quá khứ của "bury" là "buried", đọc /ˈberid/. "Hatchet" là cái rìu nhỏ, chôn đi tức là thôi đánh nhau.
+
+# idiom-success | C1 | idioms | Thành ngữ về thành bại | Nói về bước ngoặt, thất bại và khởi đầu lại.
+W back to square one | - | quay lại vạch xuất phát
+W a blessing in disguise | - | trong cái rủi có cái may
+W hit the nail on the head | - | nói trúng phóc
+W the last straw | - | giọt nước tràn ly
+W nip something in the bud | - | dập tắt từ trong trứng nước
+W pave the way for | - | mở đường cho
+W have the upper hand | - | chiếm thế thượng phong
+W the tip of the iceberg | - | phần nổi của tảng băng
+R Pave the way for :: Sau "for" là danh từ hoặc V-ing.
+R The last straw :: Nói về việc nhỏ cuối cùng khiến ta không chịu nổi nữa.
+V The rain that ruined our picnic was a blessing in disguise: the park caught fire that afternoon. = Cơn mưa làm hỏng buổi dã ngoại hóa ra lại là may: chiều đó công viên bị cháy.
+V The broken window is only the tip of the iceberg: the whole roof is rotten. = Cửa sổ vỡ chỉ là phần nổi của tảng băng: cả mái nhà đã mục.
+X The buyer changed her mind, which puts us back to the square one. > The buyer changed her mind, which puts us back to square one. :: Không có "the" trước "square one".
+M a blessing in disguise | Missing the flight was a blessing in disguise, because on the next one I met my future wife. | điều may ẩn trong điều rủi | tai họa lớn | món quà bất ngờ từ người lạ | lời chúc phúc | Lỡ chuyến bay tưởng là rủi, sau hóa ra may. "Disguise" là cải trang: cái may được che dưới vẻ rủi.
+M nip something in the bud | If a child starts bullying others, nip it in the bud before it becomes a habit. | ngăn ngay từ đầu | khuyến khích thêm | bỏ qua | trừng phạt nặng | "Before it becomes a habit" cho biết phải chặn sớm. Hình ảnh là ngắt nụ khi hoa chưa nở.
+M hit the nail on the head | "You're not lazy, you're just bored." "You've hit the nail on the head." | nói đúng hoàn toàn | nói quá lời | làm người khác đau | đổi chủ đề | Người nghe thừa nhận nhận xét đúng. Hình ảnh là gõ búa trúng đầu đinh.
+M the last straw | He was always rude, but shouting at my mother was the last straw. I left him that day. | điều cuối cùng khiến ta hết chịu nổi | cơ hội cuối cùng để anh ta sửa sai | lời xin lỗi cuối | một chuyện vặt | Chịu đựng đã lâu, tới việc này thì bỏ đi. "Cơ hội cuối" là "the last chance".
+C the tip of the iceberg | Two inspectors were fired for taking bribes, but that was just the tip of the ___. | iceberg | mountain | island | glacier | "The tip of the iceberg" là phần nhỏ thấy được của một vấn đề lớn. Phần lớn tảng băng chìm dưới nước.
+C pave the way for | Her discovery ___ the way for a new generation of drugs. | paved | built | laid | walked | "Pave the way for" là mở đường cho. "Pave" nghĩa gốc là lát đường, không thay bằng "built".
+C back to square one | The deal collapsed at the last minute, so we're back to square ___. | one | zero | first | A | "Back to square one" là phải làm lại từ đầu. Dễ nhầm với "start from zero", nhưng ở đây luôn là "one".
+G have the upper hand | With two more players, our team had the upper ___. (h…: hoàn chỉnh thành ngữ) | hand | Hơn hai người thì chiếm ưu thế: "have the upper hand". Cũng có thể nói "gain the upper hand".
+G pave the way for | These talks could ___ the way for a lasting peace. (p…: mở đường) | pave / prepare | Đàm phán mở đường cho hòa bình. "Prepare the way for" cùng nghĩa nên cũng được chấp nhận.
+G nip something in the bud | The teacher ___ the argument in the bud by separating the two boys. (n…: dập ngay, quá khứ đơn) | nipped | Quá khứ của "nip" gấp đôi chữ p: nipped. Tách hai cậu bé ra khi cãi nhau vừa bắt đầu.

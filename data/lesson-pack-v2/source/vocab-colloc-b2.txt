@@ -1,0 +1,124 @@
+# colloc-information | B2 | collocations | Đi với information | Dùng đúng động từ và tính từ với "information".
+W gather information | - | thu thập thông tin
+W provide information | - | cung cấp thông tin
+W access information | - | truy cập thông tin
+W exchange information | - | trao đổi thông tin
+W accurate information | - | thông tin chính xác
+W relevant information | - | thông tin liên quan
+W further information | - | thông tin thêm
+W disclose information | - | tiết lộ thông tin (trang trọng)
+R Information không đếm được :: Không có "an information" hay "informations". Muốn đếm: a piece of information.
+R Provide đi với hai mẫu câu :: provide someone with information; provide information to someone.
+V For further information, please visit our website. = Để biết thêm thông tin, vui lòng xem trang web của chúng tôi.
+V The app helps doctors exchange information. = Ứng dụng giúp các bác sĩ trao đổi thông tin.
+X She gave me two useful informations. > She gave me two useful pieces of information. :: "Information" không đếm được.
+M disclose information | Bank staff must never disclose information about a customer's account. | tiết lộ thông tin | cập nhật thông tin | lưu trữ thông tin | kiểm tra thông tin | Nhân viên ngân hàng phải giữ kín, nên điều cấm là tiết lộ. Cập nhật, lưu trữ hay kiểm tra là việc họ vẫn làm hằng ngày.
+M relevant information | Leave out your hobbies and include only relevant information about your work. | thông tin có liên quan | thông tin bí mật | thông tin thú vị, mới lạ | thông tin cũ | Bỏ sở thích, chỉ giữ phần về công việc, tức là phần có liên quan. "Relevant" không có nghĩa là thú vị.
+C gather information | The team spent a month ___ information from local people before writing the report. | gathering | doing | making | telling | "Gather information" là thu thập thông tin. Không nói "make information" hay "do information".
+C exchange information | The two police forces meet every week to ___ information: each side shares what it knows. | exchange | change | replace | translate | Mỗi bên chia sẻ điều mình biết là trao đổi. "Change information" là sửa thông tin, thiếu ý hai chiều.
+C accurate information | Maps need ___ information, or drivers will get lost. | accurate | correctly | punctual | careful | Bản đồ cần thông tin chính xác. "Careful" chỉ dùng cho người hoặc hành động cẩn thận; "correctly" là trạng từ.
+C access information | With this card, patients can ___ information about their treatment online. | access | arrive | approach | attend | "Access information" là truy cập, xem được thông tin. "Approach" là tới gần một người hoặc nơi chốn, không dùng với thông tin.
+G provide information | This leaflet ___ information about local buses. (p…: cung cấp, hiện tại đơn) | provides | "Provide information" là cung cấp thông tin. Chủ ngữ "this leaflet" số ít nên thêm -s.
+G further information | For ___ information, please call our office. (f…: thêm) | further | "For further information" là câu mẫu trong thông báo. "Further" ở đây nghĩa là thêm, không phải xa hơn.
+G gather information | Journalists ___ information from many sources before they write. (g…: thu thập) | gather / get | "Gather" là gom lại từ nhiều nơi. "Get" cũng đúng nhưng đơn giản hơn và không nhấn vào việc gom góp.
+G accurate information | Is this information ___? The date looks wrong to me. (a…: chính xác) | accurate | Ngày trông có vẻ sai nên người nói nghi ngờ độ chính xác. Tính từ này đứng được cả trước danh từ và sau "be".
+
+# colloc-problem | B2 | collocations | Đi với problem | Nói về việc gặp, gây ra và giải quyết vấn đề.
+W face a problem | - | đối mặt với một vấn đề
+W solve a problem | - | giải quyết xong một vấn đề
+W pose a problem | - | gây ra khó khăn
+W identify a problem | - | xác định vấn đề
+W underlying problem | - | vấn đề sâu xa bên dưới
+W potential problem | - | vấn đề có thể xảy ra
+W minor problem | - | vấn đề nhỏ
+W avoid a problem | - | tránh một vấn đề
+R Solve và solution :: solve a problem nhưng a solution to a problem, không dùng "of".
+R Pose và cause :: Pose a problem là bản thân sự việc trở thành khó khăn; cause a problem là gây ra vấn đề khác.
+V We faced several problems at the start. = Lúc đầu chúng tôi gặp vài vấn đề.
+V Lack of parking poses a problem for visitors. = Thiếu chỗ đậu xe gây khó khăn cho khách.
+X We need a solution of this problem. > We need a solution to this problem. :: "Solution" đi với "to".
+M underlying problem | Painkillers stop the headache, but they don't treat the underlying problem. | vấn đề gốc rễ | vấn đề trước mắt | vấn đề nhỏ nhặt | vấn đề tiền bạc | Thuốc chỉ làm hết đau, còn nguyên nhân bên dưới vẫn còn. "Underlying" nghĩa đen là nằm bên dưới.
+M potential problem | We checked the stage for potential problems before the audience came in. | vấn đề có thể xảy ra | vấn đề đã xảy ra | vấn đề đã giải quyết | vấn đề không đáng kể | Kiểm tra trước khi khán giả vào là để tìm điều có thể xảy ra. "Potential" nói về khả năng, chưa phải sự thật.
+C face a problem | Many small shops now ___ the same problem: customers prefer to buy online. | face | catch | do | crash | "Face a problem" là đối mặt với vấn đề. Tiếng Việt nói "gặp vấn đề", nhưng nói "face a problem" tự nhiên hơn nhiều so với "meet a problem".
+C pose a problem | The narrow streets ___ a serious problem for fire engines. | pose | solve | put | face | Đường hẹp gây khó cho xe cứu hỏa: "pose a problem for". "Face" thì chủ ngữ phải là xe cứu hỏa, bên chịu khó khăn.
+C identify a problem | Before you can fix the machine, you have to ___ the problem. | identify | ignore | invent | pose | Phải tìm ra vấn đề rồi mới sửa. "Pose the problem" là gây ra vấn đề, trái với mục đích sửa máy.
+C minor problem | It's only a ___ problem. We can fix it in five minutes. | minor | major | serious | main | Sửa năm phút là xong nên là vấn đề nhỏ. "Major" và "serious" đều là nghiêm trọng, trái với "only".
+G solve a problem | We ___ the problem yesterday by changing the password. (s…: giải quyết) | solved / sorted | Có "yesterday" nên dùng quá khứ đơn "solved"; "by changing…" nói cách giải quyết. Danh từ là "solution".
+G avoid a problem | To ___ problems at the airport, check your passport before you leave home. (a…: tránh) | avoid | Kiểm tra trước để tránh rắc rối. Câu mở đầu bằng "To" + nguyên mẫu chỉ mục đích.
+G face a problem | The biggest problem ___ the city today is air pollution. (f…: mà thành phố phải đối mặt) | facing | "The problem facing the city" là vấn đề thành phố đang phải đối mặt. "Facing" ở đây là mệnh đề quan hệ rút gọn.
+G underlying problem | They repainted the wall but ignored the ___ problem: a broken pipe. (u…: sâu xa bên dưới) | underlying | Sơn lại chỉ che bề mặt, còn ống vỡ mới là nguyên nhân thật. "Underlying" luôn đứng trước danh từ.
+
+# colloc-research | B2 | collocations | Đi với research | Nói về việc làm nghiên cứu đúng cách bản ngữ.
+W conduct research | - | tiến hành nghiên cứu
+W extensive research | - | nghiên cứu sâu rộng
+W recent research | - | nghiên cứu gần đây
+W further research | - | nghiên cứu thêm
+W field research | - | nghiên cứu thực địa
+W research suggests | - | nghiên cứu cho thấy
+W fund research | - | tài trợ nghiên cứu
+W a piece of research | - | một nghiên cứu
+R Không nói make a research :: Dùng conduct, carry out hoặc do. "Research" không đếm được.
+R Research into / on :: research into cancer, research on sleep.
+V She is conducting research into memory loss. = Cô ấy đang nghiên cứu về chứng mất trí nhớ.
+V Further research is needed. = Cần nghiên cứu thêm.
+X He made a research about bees. > He did some research on bees. :: Không dùng "make" và không dùng "a" với "research".
+M field research | She did her field research in the Mekong Delta, living with fishing families for a year. | nghiên cứu tại thực địa | nghiên cứu về ruộng đồng | nghiên cứu trong thư viện | nghiên cứu trên mạng | Sống một năm với ngư dân để thu dữ liệu là nghiên cứu thực địa. "Field" ở đây không phải là cánh đồng.
+M extensive research | After ten years of extensive research, the team finally produced a vaccine. | nghiên cứu sâu rộng | nghiên cứu tốn kém | nghiên cứu bí mật | nghiên cứu sơ bộ | "Extensive" là trên phạm vi rộng, khối lượng lớn. Dễ nhầm với "expensive" là đắt vì hai từ viết gần giống.
+C conduct research | The university is ___ research into how babies learn to talk. | conducting | making | giving | playing | "Conduct research" là tiến hành nghiên cứu. "Make research" là lỗi rất hay gặp do dịch từ "làm nghiên cứu".
+C further research | These results are promising, but ___ research is needed before we can be sure. | further | farther | previous | finished | "Further research is needed" nghĩa là cần nghiên cứu thêm. "Farther" chỉ nói về khoảng cách.
+C research suggests | Research ___ that people who walk daily sleep better. | suggests | advises | tells | offers | "Research suggests that…" là nghiên cứu cho thấy, một cách nói thận trọng. "Tells" cần có người nghe: tells us that.
+C fund research | The charity raises money to ___ research into rare diseases. | fund | pay | spend | cost | "Fund research" là cấp tiền cho nghiên cứu. "Pay" phải có "for": pay for research.
+G recent research | ___ research has shown that the old theory was wrong. (r…: gần đây) | recent | Nghiên cứu mới đây bác bỏ lý thuyết cũ. "Recent" đi rất hay với hiện tại hoàn thành "has shown".
+G a piece of research | It was an important ___ of research that changed the way we teach. (p…: từ dùng để đếm) | piece | "Research" không đếm được nên muốn nói một nghiên cứu thì dùng "a piece of research".
+G conduct research | They ___ out research on noise last year. (c…: đã tiến hành) | carried | "Carry out research" cùng nghĩa với "conduct research". "Last year" nên dùng quá khứ: carried.
+G extensive research | The author did ___ research for the book and visited twelve countries. (e…: sâu rộng) | extensive | Đi mười hai nước để tìm tư liệu là nghiên cứu rộng. "Expensive research" không khớp với gợi ý nghĩa.
+
+# colloc-role | B2 | collocations | Đi với role | Nói ai đóng vai trò gì và quan trọng ra sao.
+W play a role | - | đóng một vai trò
+W key role | - | vai trò then chốt
+W active role | - | vai trò chủ động
+W leading role | - | vai trò dẫn đầu; vai chính
+W minor role | - | vai trò nhỏ, vai phụ
+W take on a role | - | đảm nhận một vai trò
+W role model | - | tấm gương để noi theo
+W traditional role | - | vai trò truyền thống
+R Play a role in :: Theo sau là danh từ hoặc V-ing: play a role in reducing crime.
+R Role và rule :: Role /roʊl/ là vai trò; rule /ruːl/ là quy tắc.
+V Sleep plays a key role in learning. = Giấc ngủ đóng vai trò then chốt trong việc học.
+V He took on the role of editor. = Anh ấy đảm nhận vai trò biên tập viên.
+X Teachers play an important role to help children. > Teachers play an important role in helping children. :: Sau "play a role" là "in" + V-ing.
+M minor role | He had only a minor role in the film: he appeared for thirty seconds. | vai phụ rất nhỏ | vai trẻ em | vai phản diện | vai chính | Xuất hiện ba mươi giây là vai nhỏ. "Minor" cũng có nghĩa là trẻ vị thành niên, nhưng không phải trong cụm này.
+M role model | Young players see her as a role model and copy the way she trains. | tấm gương để noi theo | người mẫu ảnh nổi tiếng | huấn luyện viên | đối thủ | Học theo cách chị ấy tập luyện vì coi chị là tấm gương. "Model" ở đây không phải người mẫu.
+C play a role | Diet ___ an important role in preventing heart disease. | plays | makes | does | gives | "Play a role in" là đóng vai trò trong. Tiếng Anh dùng "play", không dùng "do" hay "make".
+C active role | Parents should take an ___ role in their children's education, not just wait for school reports. | active | absent | angry | actual | "Not just wait" cho thấy cần chủ động: "take an active role in". "Actual" là thực sự, không hợp nghĩa.
+C take on a role | When the manager left, Minh ___ the role of team leader. | took on | put on | turned on | tried on | "Take on a role" là đảm nhận vai trò. "Put on" và "try on" dùng cho quần áo.
+C leading role | The country plays a ___ role in green technology: others follow its example. | leading | minor | following | late | Các nước khác học theo thì nước này dẫn đầu. "Minor role" là vai trò nhỏ, trái với vế sau.
+G key role | Bees play a ___ role in producing our food. (k…: then chốt) | key | "Play a key role" là đóng vai trò then chốt. Ở đây "key" là tính từ, không phải chìa khóa.
+G traditional role | In the past, a woman's ___ role was to stay at home. (t…: truyền thống) | traditional | "In the past" gợi ý vai trò theo truyền thống. "Traditional role" hay gặp trong bài về giới và gia đình.
+G play a role | Luck also ___ a role in her success. She knew the right people. (p…: đóng) | played / plays | Cả quá khứ lẫn hiện tại đều hợp. "Play a role in" + danh từ "her success".
+G role model | A good teacher can be a role ___ for students. (m…: tấm gương) | model | "Role model" là người được người khác noi theo. Hai từ này viết rời.
+
+# colloc-change | B2 | collocations | Đi với change | Tả mức độ và tốc độ của sự thay đổi.
+W dramatic change | - | thay đổi mạnh, rõ rệt
+W gradual change | - | thay đổi từ từ
+W bring about change | - | tạo ra thay đổi
+W undergo a change | - | trải qua thay đổi
+W resist change | - | chống lại thay đổi
+W change rapidly | - | thay đổi nhanh
+W significant change | - | thay đổi đáng kể
+W adapt to change | - | thích nghi với thay đổi
+R A change in và a change of :: a change in the law (luật thay đổi); a change of clothes (bộ đồ khác để thay).
+R Undergo :: Chủ ngữ là thứ bị thay đổi: The city has undergone great changes.
+V The town has undergone a complete change. = Thị trấn đã thay đổi hoàn toàn.
+V Older workers sometimes resist change. = Người làm lâu năm đôi khi không muốn thay đổi.
+X There was a dramatic change of temperature. > There was a dramatic change in temperature. :: Nói thứ gì tăng giảm thì dùng "change in".
+M gradual change | The change was so gradual that nobody noticed it for years. | từ từ | đột ngột | bí mật | không cần thiết | Nhiều năm không ai nhận ra vì nó diễn ra từng chút một. Thay đổi đột ngột thì ai cũng thấy ngay.
+M resist change | Some doctors resisted the change and went on using paper records. | phản đối, không làm theo | đề xuất thêm ý tưởng mới | hưởng ứng | không biết tới | Vẫn dùng giấy tờ nghĩa là không chịu đổi. "Resist" là chống lại chứ không phải là không biết.
+C bring about change | Peaceful protests helped to ___ about change in the law. | bring | take | make | come | "Bring about" là làm cho xảy ra. "Come about" là tự xảy ra và không có tân ngữ theo sau.
+C undergo a change | The area has ___ a complete change since the factory closed: it is now full of cafés. | undergone | done | brought | overcome | "Undergo a change" là trải qua thay đổi. "Overcome" là vượt qua khó khăn, viết gần giống nhưng khác nghĩa.
+C change rapidly | Technology changes so ___ that my phone was out of date within a year. | rapidly | gradually | hardly | slowly | Một năm đã lỗi thời thì thay đổi rất nhanh. "Hardly" nghĩa là hầu như không, không phải là mạnh.
+C adapt to change | Companies that cannot ___ to change will disappear. | adapt | adopt | resist | attend | "Adapt to" là thích nghi với. "Adopt" là áp dụng hoặc nhận nuôi, có tân ngữ trực tiếp, không đi với "to".
+G dramatic change | There was a ___ change in his mood: one minute he was crying, the next he was laughing. (d…: rõ rệt, đột ngột) | dramatic / drastic | Vừa khóc đã cười là thay đổi rõ rệt. "Drastic change" cũng là thay đổi rất mạnh nên được chấp nhận.
+G significant change | The new rule has made a ___ difference: accidents have fallen by half. (s…: đáng kể) | significant / substantial | Tai nạn giảm một nửa là đáng kể. "Significant" đi được với cả "change" và "difference".
+G gradual change | Language change is usually ___: it takes place over centuries. (g…: từ từ) | gradual | Diễn ra qua hàng thế kỷ thì là từ từ. Trạng từ là "gradually".
+G undergo a change | The old theatre is ___ major changes and will reopen in May. (u…: đang trải qua) | undergoing | "Is" + V-ing: đang được thay đổi. "Undergo" mang nghĩa bị động nhưng ở dạng chủ động.

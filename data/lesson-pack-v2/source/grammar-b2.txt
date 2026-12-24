@@ -1,0 +1,89 @@
+# double-comparatives | B2 | comparison | The more… the more… | Nói hai việc cùng tăng, cùng giảm.
+R Cấu trúc :: The + so sánh hơn + chủ ngữ + động từ, the + so sánh hơn + chủ ngữ + động từ.
+R Với danh từ :: Danh từ đứng ngay sau more/less/fewer: The more books you read, the more you learn.
+R Càng ngày càng :: So sánh hơn + and + so sánh hơn: colder and colder, more and more expensive.
+V The older I get, the less I worry. = Càng lớn tuổi tôi càng ít lo.
+V The sooner, the better. = Càng sớm càng tốt.
+X The more you practise, you get better. > The more you practise, the better you get. :: Cả hai vế đều cần "the + so sánh hơn".
+C The harder you work, ___ your results will be. | the better | better | the best | the more good | Vế sau cũng cần "the + so sánh hơn". So sánh hơn của "good" là "better", không phải "more good".
+C ___ you leave, the less traffic you will meet. | The earlier | Earlier | The earliest | The more early | "Early" là tính từ/trạng từ hai âm tiết đuôi -y nên thành "earlier", kèm "the" ở đầu.
+C It's getting ___ to find a cheap flat here. | harder and harder | hard and hard | the harder and harder | more hard and hard | Diễn tả càng ngày càng thì lặp so sánh hơn bằng "and". Cấu trúc này không có "the".
+C The more expensive the hotel, ___. | the better the service | better the service | the service is better | the best service | Động từ "be" có thể lược ở cả hai vế: the more expensive the hotel (is), the better the service (is).
+G The ___ you drive, the more petrol you use. (fast) | faster | Vế đầu cần "the + so sánh hơn": the faster. Lái nhanh hơn thì tốn xăng hơn.
+G The less he slept, the ___ he felt. (bad) | worse | "Bad" bất quy tắc: bad – worse – worst. Dạng đứng sau "the" ở cấu trúc này là so sánh hơn.
+G Since the new road opened, the village has become more and ___ crowded. (one word) | more | Tính từ dài lặp "more and more" + tính từ, không lặp cả tính từ.
+O The more / you / practise, / the easier / it / becomes | Mỗi vế có "the + so sánh hơn" đứng đầu, sau đó mới tới chủ ngữ và động từ.
+O The fewer / mistakes / you make, / the higher / your score / will be | "Mistakes" đếm được nên dùng "fewer" và đứng ngay sau từ này. Vế sau: the higher + chủ ngữ + will be.
+F The longer / we waited, / *we became angrier*. | the angrier we became / the more angry we became / the angrier we got | Vế thứ hai cũng phải mở đầu bằng "the + so sánh hơn", rồi mới tới chủ ngữ và động từ.
+
+# rather-better-time | B2 | conditionals | Would rather, had better, it's time | Nêu ý thích, lời khuyên và điều đáng lẽ phải làm.
+R Would rather :: Would rather + nguyên mẫu (chính mình làm). Would rather + người khác + quá khứ đơn (muốn người khác làm).
+R Had better :: Had better (not) + nguyên mẫu: lời khuyên mạnh, có ý nếu không thì có hậu quả xấu.
+R It's (high) time :: It's time + chủ ngữ + quá khứ đơn: đáng lẽ phải làm rồi. Hoặc It's time to + động từ.
+V I'd rather you didn't smoke here. = Tôi mong bạn đừng hút thuốc ở đây.
+V It's time we went home. = Đến lúc chúng ta phải về rồi.
+X You had better to go now. > You had better go now. :: Sau "had better" là nguyên mẫu không "to".
+C I'd rather ___ at home tonight than go out. | stay | to stay | staying | stayed | Cùng chủ ngữ thì "would rather" + nguyên mẫu không "to". "Than go out" cũng ở nguyên mẫu.
+C I'd rather you ___ anyone about this. | didn't tell | don't tell | won't tell | haven't told | Muốn người khác làm hay không làm gì thì dùng quá khứ đơn, dù nghĩa là hiện tại hoặc tương lai.
+C It's high time you ___ looking for a job. You're thirty! | started | start | will start | are starting | "It's high time" + chủ ngữ + quá khứ đơn, hàm ý lẽ ra phải làm từ lâu.
+C We'd better ___ too much noise. The baby is asleep. | not make | don't make | not to make | didn't make | Phủ định của "had better" là "had better not" + nguyên mẫu, không dùng "don't".
+G You look ill. You ___ better see a doctor. (one word) | had / 'd | Lời khuyên mạnh dùng "had better". Dạng này không đổi theo chủ ngữ và không chỉ quá khứ.
+G It's time ___ the cake out of the oven, or it will burn. (take) | to take / we took / you took / I took | Không có chủ ngữ sau "time" thì dùng to + động từ. Nếu thêm chủ ngữ thì dùng quá khứ, cũng đúng: It's time we took it out.
+G Would you rather I ___ you a lift home, or do you want to walk? (give) | gave | "Would rather" + chủ ngữ khác + quá khứ đơn. "I" khác với "you" nên động từ là "gave".
+O I'd / rather / drink / tea / than coffee | Cấu trúc: would rather + nguyên mẫu + than. "I'd" ở đây là "I would".
+O You'd / better / not / be / late again | "Had better not" + nguyên mẫu. "Not" đứng sau "better", không đứng sau "had".
+F It's about time / *they repair* / this road. | they repaired / they were repairing / to repair | "It's about time" + chủ ngữ + quá khứ đơn, dù nói về việc nên làm ngay bây giờ.
+
+# verb-meaning-change | B2 | verb-patterns | Stop, remember, try, regret: V-ing hay to? | Chọn dạng động từ theo nghĩa.
+R Stop và remember, forget :: Stop doing: thôi không làm nữa; stop to do: dừng lại để làm. Remember/forget doing: nhớ/quên việc đã làm; to do: nhớ/quên việc cần làm.
+R Try :: Try to do: cố gắng làm; try doing: thử một cách xem có hiệu quả không.
+R Regret và mean :: Regret doing: hối tiếc việc đã làm; regret to say: lấy làm tiếc phải báo. Mean to do: có ý định; mean doing: đồng nghĩa với việc phải.
+V I remember locking the door. = Tôi nhớ là mình đã khóa cửa.
+V Remember to lock the door. = Nhớ khóa cửa nhé.
+X I forgot posting the letter, so it's still in my bag. > I forgot to post the letter, so it's still in my bag. :: Việc cần làm mà quên thì dùng "to".
+C We were lost, so we stopped ___ at the map. | to look | looking | look | looked | Họ dừng lại để xem bản đồ vì lạc đường: stop to do. "Stopped looking" nghĩa là không xem nữa.
+C Please remember ___ the lights when you leave. | to turn off | turning off | turn off | turned off | Việc cần làm trong tương lai: remember to do. "Remember turning off" là nhớ rằng đã tắt.
+C "I can't sleep." "Have you tried ___ warm milk?" | drinking | to drink | drink | drank | Gợi ý thử một cách: try doing. "Try to drink" là cố uống, như thể uống sữa rất khó.
+C I'll never forget ___ the sea for the first time. I was six. | seeing | to see | see | saw | Kỷ niệm đã xảy ra nên dùng V-ing. "Forget to see" là quên không đi xem.
+G I really regret ___ so much on that phone. It broke in a week. (spend) | spending / having spent | Hối tiếc việc đã làm: regret + V-ing. "Having spent" cũng đúng và nhấn mạnh việc đã xong.
+G I'm sorry, I didn't mean ___ your feelings. (hurt) | to hurt | "Mean to do" là có ý định làm gì. Câu xin lỗi vì không cố ý.
+G Working abroad means ___ away from your family. (live) | living | "Mean doing" là kéo theo, đồng nghĩa với việc phải sống xa nhà. Chủ ngữ là một việc, không phải người có ý định.
+O I / forgot / to bring / my umbrella / to work | Quên việc cần làm nên dùng "to bring". "To work" chỉ nơi đến, đứng sau tân ngữ "my umbrella".
+O He / tried / to open / the window, / but it was stuck | Cố mở nhưng không được: try to do. Vế "but it was stuck" giải thích vì sao phải cố.
+F My uncle / stopped / *to smoke* / five years ago, / and he feels much healthier. | smoking | Bỏ hẳn thuốc là "stopped smoking". "Stopped to smoke" nghĩa là dừng lại để hút.
+
+# wh-ever-words | B2 | clauses | Whoever, whatever, wherever, however | Nói "bất cứ ai", "dù gì đi nữa".
+R Nghĩa :: Whoever: bất cứ ai; whatever: bất cứ cái gì; wherever: bất cứ đâu; whenever: bất cứ khi nào.
+R However + tính từ/trạng từ :: However hard I try: dù tôi cố đến đâu. Tính từ đứng ngay sau "however".
+R Whichever và whatever :: Whichever khi chọn trong số ít thứ đã biết; whatever khi không giới hạn.
+V Whoever gets home first cooks dinner. = Ai về trước thì nấu cơm.
+V Whatever you decide, I'll support you. = Dù bạn quyết định thế nào tôi cũng ủng hộ.
+X However you are tired, you must finish. > However tired you are, you must finish. :: Tính từ đứng ngay sau "however".
+C ___ broke this window will have to pay for it. | Whoever | Whatever | Whichever | However | Người làm vỡ kính, chưa biết là ai, nên dùng "whoever". Nó vừa làm chủ ngữ của "broke" vừa mở đầu chủ ngữ của "will have to".
+C ___ hard I push, the door won't open. | However | Whatever | Whenever | Wherever | Sau chỗ trống là trạng từ "hard" nên chỉ "however" dùng được: dù đẩy mạnh đến đâu.
+C You can sit ___ you like. All the seats are free. | wherever | whoever | whichever | whatever | Nói về chỗ ngồi nên dùng "wherever". "Whatever" là bất cứ thứ gì, không đứng sau "sit".
+C We have a red one and a blue one. Take ___ you prefer. | whichever | whoever | whenever | however | Chọn một trong hai thứ đã biết nên dùng "whichever". "Whoever" chỉ người.
+G You can call me ___ you need help, day or night. (one word: bất cứ khi nào) | whenever / anytime | "Day or night" cho biết là bất cứ lúc nào: whenever. "Anytime" cũng dùng được trong văn nói.
+G ___ happens, don't open that door. (one word: dù chuyện gì) | whatever | "Whatever happens" là dù chuyện gì xảy ra. "Whatever" làm chủ ngữ của "happens".
+G ___ careful you are, accidents can happen. (one word: dù… đến đâu) | however | Trước tính từ "careful" chỉ dùng được "however". Đây là cách nói trang trọng hơn "no matter how".
+O Give this ticket / to / whoever / wants / it | "Whoever wants it" là cả một mệnh đề làm tân ngữ của "to". Động từ chia số ít: wants.
+O However / late / it is, / you can / call me | Tính từ "late" đứng ngay sau "however", rồi mới tới chủ ngữ và động từ: dù muộn đến đâu.
+F Wherever / *does she go*, / she makes / new friends. | she goes | Sau từ có "-ever" là trật tự câu kể, không đảo trợ động từ.
+
+# subject-verb-agreement | B2 | nouns | Chủ ngữ và động từ hòa hợp | Chia động từ đúng khi chủ ngữ dài hoặc khó.
+R Tìm danh từ chính :: Bỏ qua phần sau of, with, as well as: The box of apples is heavy.
+R Luôn số ít :: Everyone, each, nobody, every + danh từ; V-ing làm chủ ngữ; số tiền, quãng đường, thời gian coi là một khối.
+R Either… or, neither… nor :: Động từ chia theo danh từ đứng gần nhất.
+V Everyone in my class has a phone. = Ai trong lớp tôi cũng có điện thoại.
+V Ten dollars is enough. = Mười đô là đủ.
+X The list of names are on the desk. > The list of names is on the desk. :: Chủ ngữ chính là "list", số ít.
+C The quality of these photos ___ very poor. | is | are | were | have been | Danh từ chính là "quality", số ít. "Photos" chỉ là phần bổ sung sau "of" nên không quyết định động từ.
+C Neither the teacher nor the students ___ happy with the plan. | were | was | is | has been | Với "neither… nor", động từ theo danh từ gần nhất: "the students", số nhiều.
+C Each of the rooms ___ its own bathroom. | has | have | are having | having | "Each of" + danh từ số nhiều vẫn đi với động từ số ít. "Its" cũng cho thấy chủ ngữ là số ít.
+C A number of people ___ about the noise already. | have complained | has complained | is complaining | complains | "A number of" nghĩa là nhiều nên động từ số nhiều. Khác với "the number of" đi với số ít.
+G The number of tourists ___ risen sharply since May. (one word: hiện tại) | has | "The number of" (số lượng) là số ít nên dùng "has risen".
+G Learning two languages at once ___ not easy. (be: hiện tại) | is | Chủ ngữ là V-ing "learning" nên động từ số ít, dù gần đó có "languages".
+G Five kilometres ___ a long way to walk in this heat. (be: hiện tại) | is | Quãng đường tính là một khối nên dùng số ít: Five kilometres is a long way.
+O Everybody / in / the two teams / was / exhausted | Chủ ngữ là "everybody", số ít, nên dùng "was" dù "teams" đứng ngay trước động từ.
+O One / of / my teeth / is / loose | Chủ ngữ chính là "one", số ít, nên dùng "is" dù "teeth" ở số nhiều đứng ngay trước động từ.
+F The news / about / the two accidents / *were* / shocking. | was / is | "News" có -s nhưng không đếm được, luôn đi với động từ số ít: "was" hoặc "is" đều đúng.

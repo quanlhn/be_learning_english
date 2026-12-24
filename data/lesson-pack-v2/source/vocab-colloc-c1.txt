@@ -1,0 +1,124 @@
+# colloc-evidence | C1 | collocations | Đi với evidence | Tả độ mạnh, yếu của bằng chứng trong bài viết học thuật.
+W compelling evidence | - | bằng chứng rất thuyết phục
+W anecdotal evidence | - | bằng chứng từ lời kể cá nhân
+W ample evidence | - | rất nhiều bằng chứng
+W conflicting evidence | - | bằng chứng trái ngược nhau
+W evidence emerges | - | bằng chứng xuất hiện
+W a shred of evidence | - | một mảy bằng chứng
+W in light of the evidence | - | xét theo bằng chứng
+W weigh the evidence | - | cân nhắc bằng chứng
+R Evidence không đếm được :: Không nói "an evidence" hay "evidences". Dùng "a piece of evidence".
+R Evidence of / for / that :: evidence of damage; evidence for a theory; evidence that it works.
+V There is compelling evidence that smoking causes cancer. = Có bằng chứng rất thuyết phục rằng hút thuốc gây ung thư.
+V There isn't a shred of evidence against him. = Không có một mảy bằng chứng nào chống lại anh ấy.
+X We found many evidences. > We found a great deal of evidence. :: "Evidence" không đếm được nên không đi với "many".
+M anecdotal evidence | The evidence is only anecdotal: a few patients said the tea made them feel better. | dựa trên lời kể của vài người | dựa trên số liệu của cả nước | dựa trên thí nghiệm | dựa trên tài liệu cổ | Vài bệnh nhân kể lại thì là lời kể cá nhân. "Only" cho thấy loại bằng chứng này yếu hơn số liệu.
+M ample evidence | There is ample evidence that the bridge is unsafe, so there is no need for more tests. | quá đủ | rất ít | còn mơ hồ | trái ngược nhau | Không cần kiểm tra thêm vì đã có đủ. "Ample" nghĩa là dư dả, không phải là một mẫu ("sample").
+C compelling evidence | The photos were such ___ evidence that he confessed at once. | compelling | compulsory | anecdotal | scarce | Thuyết phục tới mức hắn nhận tội. "Compulsory" là bắt buộc, cùng gốc "compel" nhưng khác nghĩa.
+C evidence emerges | New evidence has ___ which suggests that the wrong man was arrested. | emerged | occurred | risen | invented | "Evidence emerges" là bằng chứng lộ ra. "Occur" dùng cho sự kiện, không dùng cho bằng chứng.
+C weigh the evidence | The jury spent three days ___ the evidence before reaching a verdict. | weighing | lifting | measuring up | scaling | "Weigh the evidence" là cân nhắc bằng chứng. Hình ảnh cái cân giống tiếng Việt, nhưng "scale" không dùng được ở đây.
+C conflicting evidence | Because of the ___ evidence, experts still disagree about whether coffee is harmful. | conflicting | convincing | overwhelming | conclusive | Còn tranh cãi vì bằng chứng trái ngược. Ba từ còn lại đều là bằng chứng mạnh, khi đó chuyên gia đã đồng ý.
+G a shred of evidence | He has never produced a ___ of evidence for his wild claims. (s…: một mảy) | shred / scrap | "Not a shred of evidence" là không có chút bằng chứng nào. "Scrap" cũng dùng được với nghĩa này.
+G in light of the evidence | In ___ of the new evidence, the case was reopened. (l…: xét theo) | light | "In light of" nghĩa là xét theo điều mới biết. Người Anh cũng nói "in the light of".
+G compelling evidence | The lawyers presented ___ evidence, and nobody doubted the verdict. (c…: thuyết phục) | compelling / convincing / conclusive | Không ai nghi ngờ vì bằng chứng quá thuyết phục. "Convincing" và "conclusive" cũng hợp cả nghĩa lẫn chữ cái đầu.
+G anecdotal evidence | One friend's story is ___ evidence, not scientific proof. (a…: từ lời kể) | anecdotal | Chuyện của một người bạn chỉ là lời kể. Danh từ gốc là "anecdote" (giai thoại, mẩu chuyện).
+
+# colloc-issue | C1 | collocations | Đi với issue | Nêu, né tránh và bàn về vấn đề gây tranh cãi.
+W address an issue | - | giải quyết, bàn tới một vấn đề
+W raise an issue | - | nêu ra một vấn đề
+W contentious issue | - | vấn đề gây tranh cãi
+W sidestep the issue | - | né tránh vấn đề
+W pressing issue | - | vấn đề cấp bách
+W take issue with | - | không đồng tình với
+W the issue at stake | - | vấn đề cốt lõi đang được bàn
+W confuse the issue | - | làm rối vấn đề
+R Rise và raise :: Raise có tân ngữ: raise an issue. Vấn đề tự nảy sinh thì dùng arise: an issue arises.
+R Issue và problem :: Issue là chủ đề cần bàn, có thể có nhiều ý kiến; problem là điều xấu cần giải quyết.
+V She raised the issue of pay at the meeting. = Cô ấy nêu vấn đề lương trong cuộc họp.
+V I take issue with your last point. = Tôi không đồng tình với ý cuối của bạn.
+X He rose an important issue. > He raised an important issue. :: Có tân ngữ nên dùng "raise – raised". "Rise – rose" không có tân ngữ.
+M contentious issue | Gun control is a contentious issue that divides families as well as parties. | gây tranh cãi | được nhất trí | ít ai biết | đã lỗi thời | Làm gia đình và đảng phái chia rẽ thì là gây tranh cãi. "Contentious" không liên quan tới "content" (hài lòng).
+M take issue with | Several readers took issue with the article and wrote to the editor to complain. | phản đối | tán thành | trích dẫn | mua lại | Viết thư phàn nàn vì không đồng tình. "Take issue with" không có nghĩa là lấy một số báo, dù "issue" cũng là số báo.
+C sidestep the issue | Asked about the scandal, the minister ___ the issue and talked about jobs instead. | sidestepped | addressed | raised | resolved | Nói sang chuyện việc làm là né tránh. "Address" là đi thẳng vào vấn đề, trái nghĩa.
+C raise an issue | I'd like to ___ an issue that nobody has mentioned yet. | raise | rise | arise | arouse | Nêu ra vấn đề là "raise an issue". "Rise" và "arise" không có tân ngữ, "arouse" đi với cảm xúc.
+C pressing issue | Clean water is the most ___ issue in the camp: people will fall ill within days. | pressing | pressed | lasting | trivial | Vài ngày nữa là có người bệnh nên việc này cấp bách. "Trivial" là vặt vãnh, trái với mức nghiêm trọng.
+C address an issue | The report fails to ___ the issue of cost, which is what we most need to know about. | address | speak | talk | discuss about | "Address an issue" có tân ngữ trực tiếp. "Discuss" không đi với "about", còn "talk" thì phải là "talk about".
+G the issue at stake | The real issue at ___ is not money but trust. (s…: đang được đặt ra) | stake | "At stake" là đang được bàn tới hoặc có nguy cơ mất. Viết "stake", không phải "steak".
+G confuse the issue | Don't ___ the issue by bringing in unrelated facts. (c…: làm rối) | confuse / cloud / complicate | Đưa chuyện không liên quan vào sẽ làm rối vấn đề. "Cloud the issue" cũng là cụm quen thuộc cùng nghĩa.
+G take issue with | I must ___ issue with your claim that the plan has failed. (t…: không đồng tình) | take | "Take issue with" + điều mình phản đối. Đây là cách phản bác lịch sự, trang trọng.
+G raise an issue | The question of safety was ___ by several parents. (r…: được nêu ra) | raised | Bị động nên cần V3 của "raise": raised. "Risen" là V3 của "rise", không dùng ở bị động.
+
+# colloc-impact | C1 | collocations | Đi với impact và effect | Tả tác động mạnh, yếu, tốt, xấu.
+W profound impact | - | tác động sâu sắc
+W adverse effect | - | tác động bất lợi
+W negligible effect | - | tác động không đáng kể
+W assess the impact | - | đánh giá tác động
+W cushion the impact | - | làm giảm bớt tác động
+W lasting impact | - | tác động lâu dài
+W feel the effects | - | chịu, cảm nhận ảnh hưởng
+W knock-on effect | - | hiệu ứng dây chuyền
+R Have an impact on :: Động từ là "have" hoặc "make", giới từ là "on".
+R Effect và affect :: Effect thường là danh từ; affect là động từ: It affects us. It has an effect on us.
+V The invention had a profound impact on daily life. = Phát minh này có tác động sâu sắc tới đời sống hằng ngày.
+V Prices rose, with a knock-on effect on wages. = Giá tăng, kéo theo ảnh hưởng tới tiền lương.
+X The new law will effect everyone. > The new law will affect everyone. :: Cần động từ nên dùng "affect".
+M negligible effect | The change had a negligible effect: sales rose by just 0.1%. | không đáng kể | rất lớn | tiêu cực | bất ngờ | Tăng 0,1% thì gần như không có tác động. "Negligible" gốc từ "neglect": có thể bỏ qua.
+M knock-on effect | One late train has a knock-on effect on every other train that day. | ảnh hưởng dây chuyền | tiếng ồn lớn | va chạm mạnh giữa các toa | thời gian chờ | Một tàu muộn kéo theo các tàu khác muộn. Hình ảnh là quân domino đổ, không phải va chạm thật.
+C adverse effect | The drug was withdrawn because of its ___ effects on the heart. | adverse | averse | beneficial | reverse | Thuốc bị thu hồi vì có hại. "Averse" là không thích (averse to risk), rất dễ nhầm với "adverse".
+C assess the impact | It is too early to ___ the full impact of the reform. | assess | access | assist | possess | "Assess" là đánh giá. "Access" là truy cập, viết gần giống nên cần để ý.
+C cushion the impact | Tax cuts were introduced to ___ the impact of rising fuel prices on poor families. | cushion | deepen | pillow | strengthen | Giảm thuế để người nghèo đỡ bị ảnh hưởng. "Cushion" (cái đệm) làm động từ nghĩa là làm nhẹ đi; "pillow" không dùng như vậy.
+C lasting impact | The teacher had a ___ impact on me; I still follow her advice thirty years later. | lasting | last | late | momentary | Ba mươi năm sau vẫn còn là tác động lâu dài. "Last" là cuối cùng; "momentary" chỉ thoáng qua.
+G profound impact | The war had a ___ impact on his writing: every later novel deals with it. (p…: sâu sắc) | profound / powerful | Tiểu thuyết nào về sau cũng nói tới chiến tranh nên tác động rất sâu. "Powerful impact" cũng tự nhiên.
+G feel the effects | Farmers were the first to ___ the effects of the drought. (f…: chịu, cảm nhận) | feel / face | "Feel the effects of" là bắt đầu chịu ảnh hưởng của; "face" cũng dùng được. Sau "the first to" là động từ nguyên mẫu.
+G adverse effect | The new road is likely to have an ___ effect on the birds that nest there. (a…: bất lợi) | adverse | "An adverse effect on" là ảnh hưởng xấu tới. Trong bài viết học thuật, từ này trang trọng hơn "bad".
+G assess the impact | Experts are still ___ the impact of the oil spill on wildlife. (a…: đang đánh giá) | assessing / analysing / analyzing | "Are still" + V-ing. "Assess" có hai cặp ss: assessing. "Analyse the impact" cũng dùng được.
+
+# colloc-argument | C1 | collocations | Đi với argument và claim | Trình bày, ủng hộ và bác bỏ lập luận.
+W put forward an argument | - | đưa ra một lập luận
+W refute an argument | - | bác bỏ một lập luận (bằng chứng cứ)
+W valid argument | - | lập luận có cơ sở
+W flawed argument | - | lập luận có lỗ hổng
+W back up a claim | - | chứng minh cho một khẳng định
+W counter-argument | - | lập luận phản bác
+W line of argument | - | mạch lập luận
+W for the sake of argument | - | cứ giả sử như vậy để bàn
+R Refute và deny :: Refute là chứng minh điều đó sai; deny chỉ là nói rằng điều đó không đúng.
+R Hai nghĩa của argument :: Cuộc cãi nhau (have an argument) và lập luận (put forward an argument).
+V She put forward a strong argument for reform. = Cô ấy đưa ra lập luận chặt chẽ ủng hộ cải cách.
+V You need data to back up that claim. = Bạn cần số liệu để chứng minh cho khẳng định đó.
+X He refuted the claim but gave no evidence. > He denied the claim but gave no evidence. :: Không đưa bằng chứng thì chỉ là "deny".
+M flawed argument | The argument is flawed because it assumes that all young people have cars. | có lỗ hổng | rất chặt chẽ | quá dài | gây xúc động | Dựa trên một giả định sai nên lập luận có lỗi. "Flaw" là khiếm khuyết, đừng nhầm với "floor".
+M for the sake of argument | Let's say, for the sake of argument, that the budget is unlimited. What would you build? | cứ giả sử như vậy | để tránh cãi nhau | vì đã được chứng minh | để kết thúc tranh luận | Người nói đặt ra một giả định để bàn tiếp, dù biết ngân sách không phải vô hạn. Cụm này không liên quan tới cãi nhau.
+C refute an argument | She ___ his argument point by point, using his own data. | refuted | refused | disagreed | resigned | Chứng minh từng điểm là sai bằng số liệu là "refute". "Refuse" là từ chối làm gì, không đi với lập luận; "disagree" thì phải có "with".
+C back up a claim | Can you ___ up that claim with any figures? | back | hold | stand | look | "Back up a claim" là đưa chứng cứ ủng hộ. "Stand up" không có tân ngữ theo nghĩa này; phải nói "stand up for".
+C valid argument | You make a ___ argument, and I admit I hadn't thought of that. | valid | flawed | weak | void | Người nói thừa nhận ý hay nên lập luận có cơ sở. "Flawed" và "weak" là chê, trái với vế sau.
+C put forward an argument | Several arguments have been put ___ in favour of a four-day week. | forward | off | down | up with | "Put forward" là đưa ra ý kiến. "Put off" là hoãn, "put down" là đặt xuống hoặc hạ thấp ai.
+G counter-argument | A good essay also deals with the main ___-argument. (c…: phản bác) | counter | "Counter-argument" là lập luận phía ngược lại. Bài luận tốt cần nêu và trả lời nó.
+G line of argument | The lawyer's ___ of argument was simple: nobody had actually seen the accused that night. (l…: mạch lập luận) | line | "Line of argument" là mạch lập luận dẫn tới kết luận. Phần sau dấu hai chấm tóm tắt mạch đó.
+G put forward an argument | The theory was first ___ forward by a Danish scientist in 1912. (p…: được đưa ra) | put | V3 của "put" vẫn là "put". "Be put forward" là được đề xuất.
+G valid argument | That's a ___ point. I'll change the plan. (v…: có cơ sở, hợp lý) | valid | Người nói đổi kế hoạch vì thấy ý kiến hợp lý. "Valid" đi được với point, argument, reason.
+
+# colloc-relationship | C1 | collocations | Đi với relationship và contact | Mô tả mối liên hệ giữa người và giữa các yếu tố.
+W establish a relationship | - | thiết lập mối quan hệ
+W maintain contact | - | giữ liên lạc
+W symbiotic relationship | - | quan hệ cộng sinh, hai bên cùng có lợi
+W causal relationship | - | quan hệ nhân quả
+W strained relationship | - | quan hệ căng thẳng
+W sever ties | - | cắt đứt quan hệ (trang trọng)
+W mutual respect | - | sự tôn trọng lẫn nhau
+W build rapport | - | tạo sự gần gũi, hiểu nhau
+R Correlation chưa phải causation :: Hai việc đi cùng nhau chưa chắc có quan hệ nhân quả (causal relationship).
+R Rapport :: Đọc /ræˈpɔːr/, chữ t câm. Đi với "with": build rapport with clients.
+V We have maintained contact since school. = Chúng tôi giữ liên lạc từ hồi đi học.
+V Their relationship has been strained since the argument. = Quan hệ của họ căng thẳng từ sau vụ cãi nhau.
+X I built a rapport to my first client. > I built a rapport with my first client. :: "Rapport" đi với "with", không đi với "to".
+M strained relationship | Relations between the two neighbours have been strained since the border incident. | căng thẳng | nồng ấm | bình thường | bí mật | Sau sự cố biên giới thì quan hệ xấu đi. "Strain" là căng ra, giống sợi dây bị kéo.
+M causal relationship | The two figures rise together, but no causal relationship has been proved. | quan hệ nhân quả | quan hệ tình cờ | quan hệ thân mật | quan hệ làm ăn | "But" cho thấy cùng tăng chưa chắc cái này gây ra cái kia. Đừng nhầm "causal" với "casual" (tình cờ, xuề xòa).
+C establish a relationship | The study tried to ___ a relationship between diet and mood. | establish | install | invent | settle | "Establish a relationship between" là xác lập mối liên hệ giữa hai yếu tố. "Install" dùng cho máy móc, phần mềm.
+C build rapport | A good interviewer can ___ rapport with a nervous candidate in minutes. | build | construct | do | set | "Build rapport" là tạo sự thoải mái, tin cậy. "Construct" cũng là xây nhưng dùng cho công trình hoặc câu văn.
+C mutual respect | Their partnership is based on ___ respect: each values the other's judgement. | mutual | one-sided | blind | fake | "Each values the other's" là hai chiều, tức là lẫn nhau. "One-sided" là chỉ từ một phía, trái nghĩa.
+C sever ties | After the scandal, the university ___ all ties with the company and returned its money. | severed | split | divided | broke up | "Sever ties with" là cắt đứt quan hệ, trang trọng. "Split" và "divide" là chia ra, còn "break up" không đi với "ties".
+G maintain contact | Even after the project ended, the two teams ___ regular contact. (m…: giữ) | maintained | "Maintain contact" là giữ liên lạc. Vế trước ở quá khứ "ended" nên động từ cũng ở quá khứ.
+G symbiotic relationship | The bird and the buffalo have a ___ relationship: it gets food, and the buffalo loses its insects. (s…: cộng sinh) | symbiotic | Cả hai bên cùng có lợi là quan hệ cộng sinh. Từ này cũng dùng cho người, công ty dựa vào nhau.
+G strained relationship | Caring for two sick parents had ___ a great strain on the brothers. (p…: gây ra) | put / placed | "Put a strain on" là gây căng thẳng cho. "Place a strain on" cùng nghĩa, trang trọng hơn.
+G mutual respect | The feeling was ___: she liked him and he liked her. (m…: từ cả hai phía) | mutual | Cô ấy thích anh ấy và ngược lại nên là tình cảm hai chiều. "The feeling is mutual" là câu nói cố định.
