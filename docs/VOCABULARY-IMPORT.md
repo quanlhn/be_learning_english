@@ -104,6 +104,38 @@ java '-Dloader.main=com.learningenglish.vocabulary.VocabularyImportCommand' `
 
 Bỏ `--check` để nhập bằng `DB_*` đã đặt, thêm `--migrate` khi được phép áp dụng schema. Không cần JWT_SECRET cho command riêng này. Khi có lỗi, command trả exit code khác 0 và không in JDBC exception chain chứa thông tin kết nối; kiểm tra nguyên nhân ở máy trong phạm vi riêng.
 
+## Nhập danh sách collocation (V14)
+
+Nguồn The Academic Collocation List chỉ có cụm từ và từ loại, không có nghĩa, cấp độ hay chủ đề. Vì vậy mỗi cụm được lưu vào `vocabulary_entry` cùng một dòng chi tiết trong [`vocabulary_collocation`](../src/main/resources/db/migration/V14__create_vocabulary_collocation.sql), chưa có `vocabulary_sense`. Các cụm này chưa hiện trong tra cứu hoặc bài học cho đến khi có nghĩa.
+
+File đầu vào là CSV UTF-8 có header 10 cột:
+
+```csv
+"source_no","headword","word_1","pos_1","word_2","pos_2","phrase_pos","pattern","source_key","license_code"
+```
+
+`pos_1`/`pos_2` nhận `noun`, `verb`, `past_participle`, `adjective`, `adverb`; `phrase_pos` nhận `noun`, `verb`, `adjective`, `adverb`. `pattern` được để trống. `headword` và `source_no` không được trùng trong file, và mỗi file chỉ có một `source_key`.
+
+```powershell
+# Chỉ kiểm tra file, không kết nối DB
+.\scripts\Import-Collocations.ps1 -CsvFile <đường dẫn CSV> -CheckOnly
+
+# Áp dụng migration còn thiếu rồi nhập; bỏ -Migrate nếu DB đã ở V14
+.\scripts\Import-Collocations.ps1 -CsvFile <đường dẫn CSV> -Migrate
+```
+
+Cả file được nhập trong một transaction. Chạy lại cùng file báo `inserted=0`. Nếu nội dung của một cụm đã nhập bị đổi, hoặc `source_no` được gán cho cụm khác, lệnh báo lỗi và không ghi gì.
+
+```sql
+-- Mọi cụm có "research", kèm nghĩa nếu đã có
+SELECT e.headword, c.phrase_pos, c.pattern, s.meaning_vi
+FROM vocabulary_collocation c
+JOIN vocabulary_entry e ON e.id = c.entry_id
+LEFT JOIN vocabulary_sense s ON s.entry_id = e.id
+WHERE 'research' IN (c.word_1, c.word_2)
+ORDER BY e.headword;
+```
+
 ## Truy vấn kiểm tra
 
 Mở Query Tool của pgAdmin/DBeaver ở database local:

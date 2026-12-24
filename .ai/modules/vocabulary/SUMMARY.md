@@ -1,5 +1,8 @@
 # Vocabulary catalog, operator import and lesson generation
 
+2026-12-23 ACADEMIC-COLLOCATION-001: [VocabularyCollocationImportCommand](../../../src/main/java/com/learningenglish/vocabulary/VocabularyCollocationImportCommand.java) / [PowerShell](../../../scripts/Import-Collocations.ps1) validate a cleaned 10-column CSV ([VocabularyCollocationFile](../../../src/main/java/com/learningenglish/vocabulary/VocabularyCollocationFile.java)) and import it through `VocabularyImportService.importCollocations` into vocabulary_entry + [V14](../../../src/main/resources/db/migration/V14__create_vocabulary_collocation.sql) vocabulary_collocation, sharing the guard and entry identity. No senses/contexts are created, so lookup and lesson generation do not see these entries yet. [RESULT](../../tasks/ACADEMIC-COLLOCATION-001/RESULT.md).
+
+
 Verified 2026-11-30. Source root: `src/main/java/com/learningenglish/vocabulary`; schema [V9](../../../src/main/resources/db/migration/V9__create_vocabulary_catalog.sql) and [V10](../../../src/main/resources/db/migration/V10__create_vocabulary_generation.sql). Current task: VOCABULARY-GENERATION-001; no agent commit.
 
 Separate catalog for English entries, unreviewed Vietnamese senses, IPA, topics, level/topic contexts and complete source/batch/record provenance. Missing POS/IPA and unknown source licensing remain explicit. No REST API, scheduled job, automatic seed or new dependency. Generation/publication are explicit operator operations, never learner routes.

@@ -78,6 +78,36 @@ public class VocabularyImportService {
         return new BatchResult(file.name(), batch, file.records().size(), file.nonblankCount(), false);
     }
 
+    public record CollocationResult(int inserted, int unchanged) { }
+
+    /** Adds entries and collocation details without senses. Replays write nothing; changed content fails and rolls back. */
+    public CollocationResult importCollocations(VocabularyCollocationFile file) {
+        return transaction.execute(status -> {
+            jdbc.queryForObject("SELECT id FROM vocabulary_import_guard WHERE id=1 FOR UPDATE", Integer.class);
+            UUID source = id("source", file.sourceKey());
+            if (!exists("vocabulary_source", source)) {
+                jdbc.update("INSERT INTO vocabulary_source(id,source_key,license_code) VALUES (?,?,?)",
+                        source, file.sourceKey(), file.licenseCode());
+            }
+            int inserted = 0;
+            for (var row : file.rows()) {
+                UUID entry = entry(row.headword());
+                var stored = jdbc.query("SELECT source_id,source_no,word_1,pos_1,word_2,pos_2,phrase_pos,pattern FROM vocabulary_collocation WHERE entry_id=?",
+                        (rs, index) -> {
+                            requireEqual(source.toString(), rs.getObject(1, UUID.class).toString());
+                            return new VocabularyCollocationFile.Row(rs.getInt(2), row.headword(), rs.getString(3), rs.getString(4),
+                                    rs.getString(5), rs.getString(6), rs.getString(7), rs.getString(8));
+                        }, entry);
+                if (stored.isEmpty()) {
+                    jdbc.update("INSERT INTO vocabulary_collocation(entry_id,source_id,source_no,word_1,pos_1,word_2,pos_2,phrase_pos,pattern) VALUES (?,?,?,?,?,?,?,?,?)",
+                            entry, source, row.sourceNo(), row.word1(), row.pos1(), row.word2(), row.pos2(), row.phrasePos(), row.pattern());
+                    inserted++;
+                } else { requireEqual(row.toString(), stored.get(0).toString()); }
+            }
+            return new CollocationResult(inserted, file.rows().size() - inserted);
+        });
+    }
+
     private UUID entry(String headword) {
         // Identity retains case (e.g. Polish/polish); lookup_text is the separate case-folded search value.
         String normalized = VocabularyCsvNormalizer.clean(headword);
