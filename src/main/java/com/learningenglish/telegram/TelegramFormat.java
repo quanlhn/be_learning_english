@@ -20,7 +20,7 @@ public class TelegramFormat {
     /** Buttons under the notice about questions that did not arrive: send again, or grade what was seen. */
     static final Pattern PARTIAL=Pattern.compile("^([df]):([A-Za-z0-9_-]{22})$");
     static final String MORE_NEW="hoc",MORE_REVIEW="on";
-    private static final DateTimeFormatter MOMENT=DateTimeFormatter.ofPattern("HH:mm, dd/MM/yyyy"),DAY=DateTimeFormatter.ofPattern("dd/MM");
+    private static final DateTimeFormatter MOMENT=DateTimeFormatter.ofPattern("HH:mm, dd/MM/yyyy"),DAY=DateTimeFormatter.ofPattern("dd/MM"),CLOCK=DateTimeFormatter.ofPattern("HH:mm");
     private static final List<List<TelegramMessage.Button>> NEXT=List.of(List.of(new TelegramMessage.Button("Học tiếp",MORE_NEW),new TelegramMessage.Button("Ôn tập",MORE_REVIEW)));
 
     /** One message per question, so each has its own buttons and can be answered alone. */
@@ -31,7 +31,7 @@ public class TelegramFormat {
             var parts=TelegramHtml.split(result.isEmpty()?intro+"\n\n"+body:body);
             for(int i=0;i<parts.size();i++) {
                 boolean last=i==parts.size()-1;
-                result.add(new TelegramMessage(parts.get(i),last?choices(delivery,position,questions.get(position-1).definition()):List.of(),position,!last));
+                result.add(new TelegramMessage(parts.get(i),last?choices(delivery,position,questions.get(position-1).definition(),null):List.of(),position,!last));
             }
         }
         return List.copyOf(result);
@@ -81,12 +81,13 @@ public class TelegramFormat {
             case SINGLE_CHOICE, SELF_RECORDING -> throw new IllegalArgumentException("Unscored Telegram content.");
         };
     }
-    private List<List<TelegramMessage.Button>> choices(UUID delivery,int position,QuestionDefinition definition) {
+    /** @param chosen option that gets a check mark, or null */
+    List<List<TelegramMessage.Button>> choices(UUID delivery,int position,QuestionDefinition definition,String chosen) {
         if(definition.type()!=QuestionType.SINGLE_CHOICE) { return List.of(); }
         List<List<TelegramMessage.Button>> rows=new ArrayList<>();
         for(int i=0;i<definition.prompt().options().size();i++) {
             if(i%4==0) { rows.add(new ArrayList<>()); }
-            rows.get(rows.size()-1).add(new TelegramMessage.Button(letter(i),"a:"+shortId(delivery)+":"+position+":"+i));
+            rows.get(rows.size()-1).add(new TelegramMessage.Button((definition.prompt().options().get(i).id().equals(chosen)?"✓ ":"")+letter(i),"a:"+shortId(delivery)+":"+position+":"+i));
         }
         return rows;
     }
@@ -154,6 +155,14 @@ public class TelegramFormat {
         return new TelegramMessage("Câu "+numbers(lost)+" của đề này không gửi được. Đáp án bạn đã trả lời vẫn được giữ. "
                 +(finished?"Gửi lại câu thiếu, hoặc chấm các câu đã làm?":"Bấm nút để nhận lại, hoặc trả lời các câu đã nhận, bot sẽ chấm những câu đó."),List.of(buttons),null);
     }
+    public record Reminder(UUID delivery,TelegramDtos.Purpose purpose,Instant sentAt,int open) { }
+    /** The questions themselves come only after a tap, so a reminder never floods the chat. */
+    public TelegramMessage reminder(List<Reminder> lessons,ZoneId zone) {
+        int open=lessons.stream().mapToInt(Reminder::open).sum();var only=lessons.size()==1?lessons.get(0):null;
+        String text="<b>Nhắc bạn: còn "+open+" câu chưa trả lời</b>\n"+(only!=null?"Đề "+label(only.purpose()).toLowerCase(Locale.ROOT)+" gửi lúc "+moment(only.sentAt(),zone)+".":"Trong "+lessons.size()+" đề bot đã gửi.")+" Bấm nút để nhận lại câu hỏi.";
+        return new TelegramMessage(text,lessons.stream().map(lesson->List.of(new TelegramMessage.Button(only!=null?"Gửi lại câu hỏi":label(lesson.purpose())+", "+CLOCK.format(lesson.sentAt().atZone(zone))+": "+lesson.open()+" câu",
+                "d:"+shortId(lesson.delivery())))).toList(),null,false,lessons.stream().collect(Collectors.toMap(Reminder::delivery,Reminder::open)));
+    }
     /** @param lead line shown above the guide, may be empty */
     public TelegramMessage help(String lead) {
         return new TelegramMessage((lead.isEmpty()?"":TelegramHtml.escape(lead)+"\n\n")+"""
@@ -174,9 +183,11 @@ public class TelegramFormat {
     }
     public TelegramMessage schedule(TelegramDtos.ScheduleView schedule) {
         String days=schedule.daysOfWeek().size()==7?"mỗi ngày":schedule.daysOfWeek().stream().sorted().map(TelegramFormat::day).collect(Collectors.joining(", "));
-        return TelegramMessage.html("<b>Lịch gửi bài: "+(schedule.enabled()?"đang bật":"đang tạm dừng")+"</b>\n"+schedule.time()+", "+days+" (múi giờ "+TelegramHtml.escape(schedule.timezone())+")\n"
+        return TelegramMessage.html("<b>Lịch gửi bài: "+(schedule.enabled()?"đang bật":"đang tạm dừng")+"</b>\n"+schedule.times().stream().map(CLOCK::format).collect(Collectors.joining(", "))+", "+days+" (múi giờ "+TelegramHtml.escape(schedule.timezone())+")\n"
                 +label(schedule.purpose())+": "+topic(schedule.area(),schedule.level())+", "+schedule.questionCount()+" câu mỗi lượt\n"
-                +(schedule.nextRunAt()==null?"Gõ /tieptuc để bật lại.":"Lần gửi tới: "+moment(schedule.nextRunAt(),ZoneId.of(schedule.timezone()))+". Gõ /tamdung để tạm dừng.")+"\nĐổi giờ, kỹ năng hoặc số câu trong trang Telegram trên web.");
+                +(schedule.reminderMinutes()==null?"":"Nhắc sau "+duration(schedule.reminderMinutes())+" nếu chưa làm xong\n")
+                +(schedule.quietFrom()==null?"":"Giờ yên lặng: "+CLOCK.format(schedule.quietFrom())+" đến "+CLOCK.format(schedule.quietTo())+"\n")
+                +(schedule.nextRunAt()==null?"Gõ /tieptuc để bật lại.":"Lần gửi tới: "+moment(schedule.nextRunAt(),ZoneId.of(schedule.timezone()))+". Gõ /tamdung để tạm dừng.")+"\nĐổi lịch trong trang Telegram trên web.");
     }
     public TelegramMessage statistics(TelegramDtos.Statistics stats,long due) {
         if(stats.gradedDeliveries()==0) { return TelegramMessage.text("Bạn chưa làm xong đề nào qua Telegram. Gõ /hoc để bắt đầu."); }
@@ -187,6 +198,7 @@ public class TelegramFormat {
         for(var day:stats.lastSevenDays()) { text.append(DAY.format(day.date())).append(": ").append(day.questions()==0?"không làm":"đúng "+day.correct()+"/"+day.questions()+" câu").append('\n'); }
         return TelegramMessage.html(text.toString().strip());
     }
+    private static String duration(int minutes) { return minutes<60?minutes+" phút":minutes/60+" giờ"+(minutes%60==0?"":" "+minutes%60+" phút"); }
     static String moment(Instant at,ZoneId zone) { return MOMENT.format(at.atZone(zone)); }
     static String numbers(Collection<Integer> positions) { return positions.stream().sorted().map(String::valueOf).collect(Collectors.joining(", ")); }
     static String topic(StudyArea area,EnglishLevel level) { return label(area)+" "+level; }

@@ -19,6 +19,11 @@ public class TelegramWorker {
             try { service.prepare(owner); }
             catch(RuntimeException failure) { LOG.warn("Telegram schedule preparation deferred; inspect content/configuration privately."); }
         }
+        // After the lessons: one that was just sent again needs no reminder yet.
+        for(var owner:service.dueReminders()) {
+            try { service.remind(owner); }
+            catch(RuntimeException failure) { LOG.warn("Telegram reminder deferred; inspect content/configuration privately."); }
+        }
         flush();
     }
     public void flush() {

@@ -1,5 +1,7 @@
 # Database — verified 2026-11-19, REVIEW-MATCH-001
 
+2026-12-24 TELEGRAM-SCHEDULE-003 adds [V17](../src/main/resources/db/migration/V17__extend_telegram_schedule.sql), approved by the owner: 1–10 questions, up to 6 times in local_time, reminder_minutes, quiet_from/quiet_to, telegram_delivery.remind_at, outgoing method editMessageReplyMarkup, two lookup indexes. V2–V16 unchanged. Tested on H2 and on a scratch PostgreSQL 18, also as an upgrade with rows; not applied to any owner database. [RESULT](tasks/TELEGRAM-SCHEDULE-003/RESULT.md).
+
 2026-12-23 LEARNING-MODULE-002 adds [V16](../src/main/resources/db/migration/V16__extend_learning_lessons.sql): lesson theory/order/key, retired question versions, learner lesson notes and `learning_content_source`. V2–V15 unchanged. Current schema version is 16; applied to local PostgreSQL only. [RESULT](tasks/LEARNING-MODULE-002/RESULT.md).
 
 2026-12-23 UI-OVERHAUL-001 adds [V15](../src/main/resources/db/migration/V15__add_account_avatar.sql): nullable avatar key on learner_account. V2–V14 unchanged. Current schema version is 15; applied to local PostgreSQL only. [RESULT](tasks/UI-OVERHAUL-001/RESULT.md).

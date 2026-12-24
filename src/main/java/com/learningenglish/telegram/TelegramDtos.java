@@ -12,12 +12,20 @@ public final class TelegramDtos {
     public enum Purpose { NEW_LEARNING, REVIEW }
     @io.swagger.v3.oas.annotations.media.Schema(name="TelegramScheduleRequest")
     public record ScheduleRequest(@NotEmpty Set<@NotNull DayOfWeek> daysOfWeek,
-            @NotNull LocalTime time, @NotBlank @Size(max=80) String timezone,
+            @NotNull LocalTime time, @Size(max=6) List<@NotNull LocalTime> times, @NotBlank @Size(max=80) String timezone,
             @NotNull StudyArea area, @NotNull EnglishLevel level, @NotNull Purpose purpose,
-            @Min(1) @Max(5) int questionCount, boolean enabled) { }
+            @Min(1) @Max(10) int questionCount, boolean enabled,
+            @Min(30) @Max(720) Integer reminderMinutes, LocalTime quietFrom, LocalTime quietTo) {
+        /** Clients that know one time a day edit only "time", but may send back the "times" they loaded: a differing "time" is their choice. */
+        public ScheduleRequest {
+            if (times == null || times.isEmpty()) { times = time == null ? List.of() : List.of(time); }
+            else if (times.stream().noneMatch(Objects::isNull)) { times = times.stream().distinct().sorted().toList(); if (time == null) { time = times.get(0); } else if (!time.equals(times.get(0))) { times = List.of(time); } }
+        }
+    }
     @io.swagger.v3.oas.annotations.media.Schema(name="TelegramScheduleView")
-    public record ScheduleView(Set<DayOfWeek> daysOfWeek, LocalTime time, String timezone, StudyArea area,
-            EnglishLevel level, Purpose purpose, int questionCount, boolean enabled, Instant nextRunAt) { }
+    public record ScheduleView(Set<DayOfWeek> daysOfWeek, LocalTime time, List<LocalTime> times, String timezone, StudyArea area,
+            EnglishLevel level, Purpose purpose, int questionCount, boolean enabled, Integer reminderMinutes, LocalTime quietFrom, LocalTime quietTo,
+            Instant nextRunAt) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="TelegramSettings")
     public record Settings(boolean available, boolean linked, String botUsername, String telegramUsername,
             Instant linkedAt, ScheduleView schedule) { }

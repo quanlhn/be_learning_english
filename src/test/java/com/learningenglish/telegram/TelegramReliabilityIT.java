@@ -186,7 +186,7 @@ class TelegramReliabilityIT extends TelegramBotSupport {
         fixtures.question(StudyArea.PRONUNCIATION,EnglishLevel.B1,privateAudio(),"private-"+UUID.randomUUID());
         doCallRealMethod().when(bank).telegramReady(any(),any());
         assertThat(say("/hoc phát âm B1")).singleElement().asString().contains("Phần Phát âm hiện chỉ học được trên web").doesNotContain("hết câu mới");
-        service.saveSchedule(owner,new TelegramDtos.ScheduleRequest(EnumSet.allOf(DayOfWeek.class),LocalTime.of(20,30),"UTC",StudyArea.PRONUNCIATION,EnglishLevel.B1,TelegramDtos.Purpose.NEW_LEARNING,1,true));
+        service.saveSchedule(owner,TelegramTimesTest.once(EnumSet.allOf(DayOfWeek.class),LocalTime.of(20,30),"UTC",StudyArea.PRONUNCIATION,EnglishLevel.B1,TelegramDtos.Purpose.NEW_LEARNING,1,true));
         var skipped=nextSlot();worker.flush();
         assertThat(skipped.getReason()).isEqualTo("CONTENT_UNAVAILABLE");assertThat(texts()).last().asString().contains("chỉ học được trên web","đổi kỹ năng");
     }

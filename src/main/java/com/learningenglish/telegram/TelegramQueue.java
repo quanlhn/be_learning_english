@@ -20,17 +20,19 @@ public class TelegramQueue {
     private final TelegramScheduleRepository schedules;
     private final TelegramDeliveryRepository deliveries;
     private final TelegramOutgoingRepository outgoing;
+    private final TelegramTimes times;
     private final TelegramFormat format;
     private final TelegramProperties properties;
     private final SnapshotJson json;
     private final Clock clock;
     public TelegramQueue(TelegramGuardRepository guard,TelegramLinkRepository links,TelegramScheduleRepository schedules,TelegramDeliveryRepository deliveries,
-            TelegramOutgoingRepository outgoing,TelegramFormat format,TelegramProperties properties,SnapshotJson json,Clock clock) {
-        this.guard=guard;this.links=links;this.schedules=schedules;this.deliveries=deliveries;this.outgoing=outgoing;this.format=format;this.properties=properties;this.json=json;this.clock=clock;
+            TelegramOutgoingRepository outgoing,TelegramTimes times,TelegramFormat format,TelegramProperties properties,SnapshotJson json,Clock clock) {
+        this.guard=guard;this.links=links;this.schedules=schedules;this.deliveries=deliveries;this.outgoing=outgoing;this.times=times;this.format=format;this.properties=properties;this.json=json;this.clock=clock;
     }
     /** @param optional a failure must not change the delivery status */
     public record Draft(String method,String content,boolean optional) {
         static Draft message(TelegramMessage message,boolean optional) { return new Draft("sendMessage",message.stored(),optional); }
+        static Draft edit(long message,List<List<TelegramMessage.Button>> buttons) { return new Draft(TelegramOutgoing.EDIT_BUTTONS,TelegramMessage.edit(message,buttons),true); }
         static Draft audio(String url) { return new Draft("sendAudio",url,true); }
         @Override public String toString() { return "Draft[method="+method+", content=REDACTED]"; }
     }
@@ -59,21 +61,44 @@ public class TelegramQueue {
             stale.fail("UNCERTAIN","ACKNOWLEDGEMENT_UNKNOWN");refresh(stale.getDeliveryId());
         }
         for(var row:outgoing.findByStatusAndAvailableAtLessThanEqualOrderByAvailableAtAscIdAsc("PENDING",now,PageRequest.of(0,50))) {
-            if(!row.getStatus().equals("PENDING")) { continue; } // Cancelled with an earlier row of the same delivery.
+            // Cancelled or postponed with an earlier row of the same delivery.
+            if(!row.getStatus().equals("PENDING") || row.getAvailableAt().isAfter(now)) { continue; }
             var link=row.getAccountId()==null?null:links.findById(row.getAccountId()).orElse(null);
             if(row.getAccountId()!=null && (link==null || !link.linked() || !link.getGeneration().equals(row.getGeneration()))) {
                 row.fail("CANCELLED","UNLINKED");refresh(row.getDeliveryId());continue;
             }
-            if(followsSchedule(row) && !schedules.findById(row.getAccountId()).map(TelegramSchedule::isEnabled).orElse(false)) {
-                row.fail("CANCELLED","PAUSED");refresh(row.getDeliveryId());continue;
+            if(followsSchedule(row)) {
+                var schedule=schedules.findById(row.getAccountId()).filter(TelegramSchedule::isEnabled).orElse(null);
+                if(schedule==null) { row.fail("CANCELLED","PAUSED");refresh(row.getDeliveryId());continue; }
+                var quietEnd=times.quietEnd(schedule.request(),now);
+                if(quietEnd.isPresent()) { holdLessons(row.getChatId(),quietEnd.get());continue; }
             }
+            if(outdatedReminder(row,now)) { continue; }
             row.claim(now);return Optional.of(new SendCommand(row.getId(),row.getMethod(),row.getChatId(),row.getContent()));
         }
         return Optional.empty();
     }
+    /** A reminder may have waited for the connection. When it no longer fits, or a lesson sent again has a newer one planned, its lessons are checked again from the start. */
+    private boolean outdatedReminder(TelegramOutgoing row,Instant now) {
+        var reminded=row.getDeliveryId()==null && row.getAccountId()!=null && row.getMethod().equals("sendMessage")?TelegramMessage.reminded(row.getContent()):Map.<UUID,Integer>of();
+        if(reminded.isEmpty()) { return false; }
+        var request=schedules.findById(row.getAccountId()).filter(TelegramSchedule::isEnabled).map(TelegramSchedule::request).filter(found->found.reminderMinutes()!=null).orElse(null);
+        var lessons=deliveries.findAllById(reminded.keySet());
+        if(request!=null && times.quietEnd(request,now).isEmpty() && lessons.stream().allMatch(lesson->TelegramService.ANSWERABLE.contains(lesson.getStatus()) && lesson.getRemindAt()==null && assigned(lesson).open().size()==reminded.get(lesson.getId()))) { return false; }
+        row.fail("CANCELLED","REMINDER_OUTDATED");lessons.forEach(lesson->lesson.remind(now));return true;
+    }
+    /** A lesson delayed into the quiet hours waits until they end; replies to the learner are not held. */
+    private void holdLessons(long chat,Instant until) {
+        Instant at=until;
+        for(var row:outgoing.findByChatIdAndStatusOrderByAvailableAtAscIdAsc(chat,"PENDING")) { if(followsSchedule(row)) { row.hold(at);at=at.plus(1,ChronoUnit.MICROS); } }
+    }
     public void acknowledge(UUID id,Long messageId,TelegramGateway.SendFailure failure) {
         guard.acquire();var row=outgoing.findById(id).orElseThrow();
         if(!row.getStatus().equals("SENDING")) { return; }
+        if(row.isEdit()) { // Only decoration: tried once, so it never holds back a question or a result.
+            if(failure==null) { row.sent(null);connected(); } else { row.fail(failure.uncertain()?"UNCERTAIN":"FAILED",failure.reason()); }
+            return;
+        }
         if(failure==null) { row.sent(messageId);connected(); }
         else if(failure.reason().equals(TelegramOutgoing.UNREACHABLE)) { offline(row);return; }
         else if(failure.retryAfter()!=null && row.getAttempts()<5) {

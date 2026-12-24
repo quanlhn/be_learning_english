@@ -1,6 +1,6 @@
 # Đề xuất schema cho Telegram
 
-Trạng thái: **đề xuất, chưa áp dụng**. File này không nằm trong thư mục migration nên Flyway không chạy. Viết ngày 24/12/2026, khi migration mới nhất là V16.
+Trạng thái: **đã duyệt và đã viết thành V17** ngày 24/12/2026; hành vi hiện tại xem [TELEGRAM-SETUP](TELEGRAM-SETUP.md). Khác đề xuất ở một điểm: sau khi chấm, nút giữ dấu ✓ thay vì bị gỡ, để không gửi thêm tới 10 lệnh sửa cùng lúc với kết quả. Phần dưới giữ làm hồ sơ. Viết ngày 24/12/2026, khi migration mới nhất là V16.
 
 ## Vì sao cần đổi schema
 

@@ -112,7 +112,7 @@ public class TelegramUpdateService {
     }
     private void request(TelegramLink link,TelegramDtos.Purpose purpose,TelegramCommand command) {
         var options=command.options();
-        if(options.isEmpty()) { tell(link,"Bot chưa hiểu lựa chọn này. Kỹ năng: từ vựng, ngữ pháp, phát âm, đọc, nghe. Cấp độ: B1 đến C2. Số câu: 1 đến 5. Ví dụ: /hoc ngữ pháp C1 3");return; }
+        if(options.isEmpty()) { tell(link,"Bot chưa hiểu lựa chọn này. Kỹ năng: từ vựng, ngữ pháp, phát âm, đọc, nghe. Cấp độ: B1 đến C2. Số câu: 1 đến 10. Ví dụ: /hoc ngữ pháp C1 3");return; }
         telegram.request(link.getAccountId(),purpose,options.get()).ifPresent(notice->tell(link,notice));
     }
     private void tell(TelegramLink link,String text) { queue.say(link,TelegramMessage.text(text)); }
@@ -148,7 +148,7 @@ public class TelegramUpdateService {
         catch(LearningProblem invalid) {
             tell(link,"Chưa ghi nhận. "+invalid.getMessage()+(questions.size()>1?" Câu chưa trả lời: "+TelegramFormat.numbers(open)+".":"")+" Gõ /de để xem lại câu hỏi.");return;
         }
-        var result=record(link,delivery,questions,given);
+        var result=record(link,delivery,questions,given,null);
         if(result.isEmpty()) { tell(link,"Đã ghi câu "+TelegramFormat.numbers(given.keySet())+". Còn câu "+TelegramFormat.numbers(telegram.assigned(delivery).open())+"."); }
     }
     /** Returns the short text shown over the chat after a tap. */
@@ -173,20 +173,41 @@ public class TelegramUpdateService {
         if(!choice.matches()) {
             if(partial.group(1).equals("d")) { return telegram.resend(link,delivery).orElse("Bot đang gửi lại."); }
             if(telegram.assigned(delivery).answers().isEmpty()) { return "Bạn chưa trả lời câu nào của đề này."; }
-            return record(link,delivery,questions,Map.of()).map(value->"Đã chấm: "+score(value)+".").orElseGet(()->"Còn câu "+TelegramFormat.numbers(telegram.assigned(delivery).open())+" chưa trả lời.");
+            return record(link,delivery,questions,Map.of(),null).map(value->"Đã chấm: "+score(value)+".").orElseGet(()->"Còn câu "+TelegramFormat.numbers(telegram.assigned(delivery).open())+" chưa trả lời.");
         }
         int position=Integer.parseInt(choice.group(2)),index=Integer.parseInt(choice.group(3));
         var definition=position>=1 && position<=questions.size()?questions.get(position-1).definition():null;
         if(definition==null || definition.type()!=QuestionType.SINGLE_CHOICE || index>=definition.prompt().options().size()) { return "Nút này không còn dùng được. Gõ /de để xem lại câu hỏi."; }
         boolean changed=telegram.assigned(delivery).answers().containsKey(position);
-        var result=record(link,delivery,questions,Map.of(position,new Answer(definition.prompt().options().get(index).id(),null,null,null,null,null)));
+        var result=record(link,delivery,questions,Map.of(position,new Answer(definition.prompt().options().get(index).id(),null,null,null,null,null)),tap.message().messageId());
         return result.map(value->"Đã chấm: "+score(value)+".").orElseGet(()->(changed?"Đã đổi câu ":"Đã ghi câu ")+position+": "+TelegramFormat.letter(index)
                 +". Còn câu "+TelegramFormat.numbers(telegram.assigned(delivery).open())+".");
     }
     private String score(TelegramDtos.Result result) { return "đúng "+result.correctAnswers()+"/"+result.totalQuestions()+" câu"; }
-    /** Keeps the answers; grades once when every question that can still arrive has one. An answer may be replaced until then. */
-    private Optional<TelegramDtos.Result> record(TelegramLink link,TelegramDelivery delivery,List<QuestionBank.ReviewedQuestion> questions,Map<Integer,Answer> given) {
+    /** Keeps the answers and shows them on the buttons, after any result so that the result is never held back. */
+    private Optional<TelegramDtos.Result> record(TelegramLink link,TelegramDelivery delivery,List<QuestionBank.ReviewedQuestion> questions,Map<Integer,Answer> given,Long tapped) {
         var before=telegram.assigned(delivery);
+        var result=save(link,delivery,questions,before,given);
+        mark(link,delivery,questions,before,given,tapped);
+        return result;
+    }
+    /** @param tapped the message with the tapped button; its own row may lack the ID when the send was never confirmed */
+    private void mark(TelegramLink link,TelegramDelivery delivery,List<QuestionBank.ReviewedQuestion> questions,TelegramDtos.AssignedSet before,Map<Integer,Answer> given,Long tapped) {
+        List<TelegramQueue.Draft> edits=new ArrayList<>();var rows=outgoing.findByDeliveryId(delivery.getId());
+        for(var entry:new TreeMap<>(given).entrySet()) {
+            int position=entry.getKey();var definition=questions.get(position-1).definition();
+            if(definition.type()!=QuestionType.SINGLE_CHOICE || entry.getValue().equals(before.answers().get(position))) { continue; }
+            // A repeated question has several copies in the chat; the newest ones are enough.
+            Set<Long> messages=new LinkedHashSet<>();if(tapped!=null && tapped>0) { messages.add(tapped); }
+            rows.stream().filter(row->row.getMessageId()!=null && row.getMethod().equals("sendMessage") && Integer.valueOf(position).equals(TelegramMessage.position(row.getContent())) && !TelegramMessage.continued(row.getContent()))
+                    .sorted(Comparator.comparing(TelegramOutgoing::getAvailableAt).reversed()).limit(3).forEach(row->messages.add(row.getMessageId()));
+            var buttons=format.choices(delivery.getId(),position,definition,entry.getValue().optionId());
+            messages.forEach(message->edits.add(TelegramQueue.Draft.edit(message,buttons)));
+        }
+        if(!edits.isEmpty()) { queue.add(link,null,edits); }
+    }
+    /** Grades once when every question that can still arrive has an answer. An answer may be replaced until then. */
+    private Optional<TelegramDtos.Result> save(TelegramLink link,TelegramDelivery delivery,List<QuestionBank.ReviewedQuestion> questions,TelegramDtos.AssignedSet before,Map<Integer,Answer> given) {
         Map<Integer,Answer> merged=new HashMap<>(before.answers());merged.putAll(given);
         var all=before.with(merged);var lost=queue.progress(delivery).lost(all);
         boolean complete=lost.containsAll(all.open());

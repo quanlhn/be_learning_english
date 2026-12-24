@@ -13,13 +13,13 @@ Cập nhật **24/12/2026**, đối chiếu mã nguồn BE hiện tại. Áp d�
 
 Luồng nhận: Telegram → HTTPS Cloudflare → connector Ubuntu → BE → DB của VM. Luồng gửi: BE → `https://api.telegram.org`. Tunnel token, bot token và webhook secret là ba giá trị khác nhau. Module mặc định tắt; BE không tự gọi `setWebhook` khi startup/build/test. API web dùng [Bearer access token](AUTHENTICATION.md); webhook có header secret riêng.
 
-> **Đang chạy bản cũ và vừa cập nhật BE lên bản có nút bấm?** Triển khai BE mới trước, rồi chép lại helper ở mục 3 và chạy `telegram_admin setWebhook`, `telegram_admin setMyCommands`. Telegram giữ `allowed_updates` cũ (`["message"]`) cho tới khi đăng ký lại; khi đó nút A/B/C/D vẫn hiện nhưng bấm không có tác dụng. Trả lời bằng chữ vẫn chạy. Không cần liên kết lại tài khoản, không cần đổi token/secret, không có migration mới.
+> **Đang chạy bản cũ và vừa cập nhật BE lên bản có nút bấm?** Triển khai BE mới trước, rồi chép lại helper ở mục 3 và chạy `telegram_admin setWebhook`, `telegram_admin setMyCommands`. Telegram giữ `allowed_updates` cũ (`["message"]`) cho tới khi đăng ký lại; khi đó nút A/B/C/D vẫn hiện nhưng bấm không có tác dụng. Trả lời bằng chữ vẫn chạy. Không cần liên kết lại tài khoản, không cần đổi token/secret. Bản này có migration **V17**, tự chạy khi BE khởi động: sao lưu DB trước khi cập nhật.
 
 ## 1. Bot và cấu hình BE trên VM
 
 Tạo bot bằng `/newbot` tại [@BotFather](https://t.me/BotFather); lấy token và username. Username cấu hình **không có `@`**. Nếu đã có bot, dùng lại thông tin hiện có. [BotFather chính thức](https://core.telegram.org/bots/features#botfather).
 
-BE/DB phải hoạt động trước; bản hiện tại có schema tới V16, phần Telegram bắt đầu từ V7. Flyway của BE áp dụng migration còn thiếu; không nhập lại DB Windows hoặc reset schema chỉ để bật bot. Cần nội dung đúng level/kỹ năng đã duyệt **và xuất bản cho learner**. Bắt đầu thử với VOCABULARY hoặc GRAMMAR.
+BE/DB phải hoạt động trước; bản hiện tại có schema tới V17, phần Telegram bắt đầu từ V7. Flyway của BE áp dụng migration còn thiếu; không nhập lại DB Windows hoặc reset schema chỉ để bật bot. Cần nội dung đúng level/kỹ năng đã duyệt **và xuất bản cho learner**. Bắt đầu thử với VOCABULARY hoặc GRAMMAR.
 
 ```bash
 sudo systemctl status learning-english --no-pager
@@ -186,19 +186,25 @@ Trên web chọn kỹ năng, cấp độ, ngày/giờ/múi giờ rồi bật l�
 ```json
 {
   "daysOfWeek": ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY"],
-  "time": "20:30:00",
+  "times": ["07:00", "20:30"],
   "timezone": "Asia/Ho_Chi_Minh",
   "area": "GRAMMAR",
   "level": "C1",
   "purpose": "NEW_LEARNING",
-  "questionCount": 1,
-  "enabled": true
+  "questionCount": 3,
+  "enabled": true,
+  "reminderMinutes": 120,
+  "quietFrom": "22:00",
+  "quietTo": "06:30"
 }
 ```
 
-- Mỗi tài khoản một lịch; phải liên kết Telegram và cấu hình cấp độ trước khi lưu. Ngày MONDAY…SUNDAY; seconds/nanoseconds của `time` phải bằng 0. Múi giờ IANA, ví dụ `Asia/Ho_Chi_Minh`, `Asia/Bangkok`.
+- Mỗi tài khoản một lịch; phải liên kết Telegram và cấu hình cấp độ trước khi lưu. Ngày MONDAY…SUNDAY; giờ chỉ tính tới phút. Múi giờ IANA, ví dụ `Asia/Ho_Chi_Minh`, `Asia/Bangkok`.
 - Level: B1/B2/C1/C2; kỹ năng: VOCABULARY/GRAMMAR/PRONUNCIATION/READING/LISTENING, tùy nội dung bot đủ điều kiện bên dưới.
-- `questionCount` của lịch chỉ **1 hoặc 3/4/5**, khác lesson web 15–20 câu. Muốn 2 câu thì gõ `/hoc 2`; mở rộng cho lịch cần đổi schema, xem [đề xuất](TELEGRAM-SCHEMA-PROPOSAL.md). Bot chọn theo kỹ năng/level/kiến thức, không gửi nguyên lesson web.
+- `questionCount` từ **1 đến 10**, mỗi câu là một tin nhắn. Bot chọn theo kỹ năng/level/kiến thức, không gửi nguyên lesson web.
+- `times`: 1 đến 6 giờ mỗi ngày, áp dụng cho mọi ngày đã chọn. Client cũ chỉ gửi `time` vẫn chạy như lịch một giờ. Khi cập nhật, triển khai BE trước rồi tới FE: FE mới chạy với BE cũ thì chỉ giờ đầu tiên được lưu.
+- `reminderMinutes` (30 đến 720, bỏ trống là tắt): đề theo lịch còn câu chưa trả lời thì bot nhắc **một lần**, tính từ lúc câu hỏi tới khung chat, kèm nút gửi lại câu hỏi. Đề tự lấy bằng `/hoc`, `/on` không nhắc. Tạm dừng lịch cũng dừng nhắc.
+- `quietFrom`/`quietTo` (bỏ trống là tắt): giờ yên lặng theo múi giờ của lịch, có thể qua nửa đêm. Giờ gửi phải nằm ngoài khoảng này. Đề bị trễ và tin nhắc đợi tới `quietTo`; tin trả lời lệnh, nút và kết quả vẫn gửi ngay. Ngoại lệ: đề ôn cũ được lịch gửi lại đúng lúc mất mạng có thể tới trong giờ yên lặng khi có mạng lại.
 - Không đủ số câu thì bot gửi số câu đang có. Không có câu nào thì lượt đó là SKIPPED, bot nhắn lý do **một lần** và chỉ nhắn lại khi lý do hoặc kỹ năng/cấp độ/loại bài của lịch thay đổi.
 - `NEW_LEARNING`: kiến thức chưa trả lời trên web và chưa được gửi/giữ chỗ trong lượt Telegram khác. `REVIEW`: mục ôn đến hạn trong lịch ôn chung; mục không có câu gửi được qua bot bị bỏ qua, các mục khác vẫn gửi. Còn đề ôn chưa trả lời thì bot gửi lại các câu đó trước, rồi thêm một đề mới cho đủ số câu của lịch; không câu nào bị gửi hai bản.
 - Hết kiến thức mới thì `NEW_LEARNING` tiếp tục bằng câu chưa làm của kiến thức đã gặp, kiến thức lâu chưa gửi nhất đi trước. Trả lời đúng một mục chưa đến hạn không dời lịch ôn của mục đó.
@@ -227,6 +233,7 @@ Mỗi câu là một tin riêng. Câu trắc nghiệm có nút **A/B/C/D**, bấ
 3=C
 ```
 
+- Lựa chọn trắc nghiệm được đánh dấu ngay trên nút, ví dụ `✓ B`. Dấu này chỉ để xem: nếu Telegram không nhận lệnh sửa nút thì đáp án vẫn đã được ghi.
 - Bot nhớ từng đáp án và báo còn câu nào. Đổi đáp án được cho tới khi trả lời câu cuối; đủ câu bot chấm **một lần**. Bấm lại nút của đề đã chấm chỉ hiện điểm cũ.
 - Tin không Reply được tính cho đề chưa xong bot gửi gần nhất, **trong 24 giờ**. Đề cũ hơn: bấm nút, Reply tin câu hỏi, hoặc gõ `/de` để nhận lại rồi trả lời.
 - Khi không Reply, bot không chấm: lời chào, câu trò chuyện ngắn (`ok`, `sorry`, `skip`, `khong biet`, `bo qua`...), biểu tượng cảm xúc, tên lệnh thiếu dấu `/`. Ở câu điền từ còn thêm: tin có dấu tiếng Việt, có dấu hỏi, hoặc dài hơn 4 từ. Bot nhắc cách trả lời và không cho biết tin đó đúng hay sai. Nếu đó là đáp án thật thì Reply tin câu hỏi hoặc nhắn `1=đáp án`. `on`, `help`, `start` vẫn được chấm ở câu điền từ, vì đó là đáp án tiếng Anh hợp lý.
@@ -238,7 +245,7 @@ Mỗi câu là một tin riêng. Câu trắc nghiệm có nút **A/B/C/D**, bấ
 
 | Lệnh | Việc |
 |---|---|
-| `/hoc` | Lấy đề mới ngay, **cả khi lịch đang tạm dừng**. Chọn thêm: `/hoc ngữ pháp C1 3` (1–5 câu). Không ghi gì thì theo lịch; chưa có lịch thì Từ vựng, 3 câu, cấp độ trong hồ sơ |
+| `/hoc` | Lấy đề mới ngay, **cả khi lịch đang tạm dừng**. Chọn thêm: `/hoc ngữ pháp C1 3` (1–10 câu). Không ghi gì thì theo lịch; chưa có lịch thì Từ vựng, 3 câu, cấp độ trong hồ sơ |
 | `/on` | Ôn mục đến hạn, mọi kỹ năng; lọc được như `/hoc`. Mục đến hạn đang nằm trong đề ôn chưa trả lời thì gửi lại câu đó |
 | `/de` | Gửi lại câu chưa trả lời của đề gần nhất |
 | `/thongke` | Số đề, tỉ lệ đúng, chuỗi ngày, 7 ngày gần nhất, mục đến hạn |
@@ -283,6 +290,15 @@ Không gửi env, token, deep link hoặc dữ liệu chat riêng khi chia sẻ 
 | SENT + AUDIO_UNAVAILABLE | Đề văn bản đã gửi; kiểm tra audio HTTPS MP3/M4A công khai |
 
 Database dedup update/chấm một lần; gửi tin không bảo đảm exactly-once khi mất ACK. Khi chuyển VM/backup dữ liệu có sẵn liên kết và lịch, đối chiếu đúng bot trước khi bật lại để lịch cũ không gửi nhầm môi trường.
+
+### Quay lại BE cũ sau khi đã chạy V17
+
+V17 được giữ nguyên, không cần khôi phục DB. JAR cũ không đọc được lịch nhiều giờ, hoặc lịch 2 và 6 đến 10 câu, nên dừng BE, sao lưu DB, rồi đưa các lịch đó về dạng cũ trước khi chạy JAR cũ:
+
+```sql
+UPDATE telegram_schedule SET local_time = split_part(local_time, ',', 1),
+    question_count = CASE WHEN question_count = 2 THEN 3 WHEN question_count > 5 THEN 5 ELSE question_count END;
+```
 
 ## 8. Tạm dừng hoặc gỡ webhook
 

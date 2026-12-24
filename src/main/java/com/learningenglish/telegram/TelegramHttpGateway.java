@@ -9,6 +9,7 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class TelegramHttpGateway implements TelegramGateway {
+    private static final java.util.Set<String> METHODS=java.util.Set.of("sendMessage","sendAudio",TelegramOutgoing.EDIT_BUTTONS);
     private final TelegramProperties properties;
     private final ObjectMapper mapper;
     private final HttpClient client;
@@ -19,7 +20,7 @@ public class TelegramHttpGateway implements TelegramGateway {
     TelegramHttpGateway(TelegramProperties properties,ObjectMapper mapper,HttpClient client) { this.properties=properties; this.mapper=mapper; this.client=client; }
     @Override public long send(String method,long chatId,String content) {
         if(!properties.enabled()) { throw new SendFailure("DISABLED",null,false); }
-        if(!method.equals("sendMessage") && !method.equals("sendAudio")) { throw new SendFailure("INVALID_METHOD",null,false); }
+        if(!METHODS.contains(method)) { throw new SendFailure("INVALID_METHOD",null,false); }
         try {
             Map<String,Object> fields=new java.util.LinkedHashMap<>(method.equals("sendAudio")?Map.of("audio",content):TelegramMessage.body(content));
             fields.put("chat_id",chatId);

@@ -18,6 +18,8 @@ public class TelegramDelivery {
     @Column(columnDefinition="text") private String questionsJson;
     @Column(columnDefinition="text") private String resultJson;
     private Instant gradedAt;
+    /** When to remind about unanswered questions; null when there is nothing to remind of. */
+    private Instant remindAt;
     protected TelegramDelivery() { }
     public TelegramDelivery(TelegramLink link, Instant slot, Instant at, TelegramDtos.Purpose purpose, String questions) {
         id=UUID.randomUUID(); accountId=link.getAccountId(); generation=link.getGeneration(); chatId=link.getChatId();
@@ -25,6 +27,7 @@ public class TelegramDelivery {
     }
     public void state(String value, String why) { if (!"GRADED".equals(status)) { status=value; reason=why; } }
     public void assign(String questions) { questionsJson=questions; }
+    public void remind(Instant at) { remindAt=at; }
     public void grade(String result, Instant at) { resultJson=result; gradedAt=at; status="GRADED"; reason=null; }
     public UUID getId() { return id; }
     public UUID getAccountId() { return accountId; }
@@ -38,4 +41,5 @@ public class TelegramDelivery {
     public String getQuestionsJson() { return questionsJson; }
     public String getResultJson() { return resultJson; }
     public Instant getGradedAt() { return gradedAt; }
+    public Instant getRemindAt() { return remindAt; }
 }

@@ -1,5 +1,8 @@
 # Telegram history
 
+## 2026-12-24 | TELEGRAM-SCHEDULE-003
+- V17 (owner approved): several times a day, 1–10 questions, one reminder, quiet hours, check marks on buttons. [RESULT](../../tasks/TELEGRAM-SCHEDULE-003/RESULT.md).
+
 ## 2026-12-24 | TELEGRAM-UX-002
 - Buttons, per-question answers, no forced Reply, commands, statistics, readable messages, partial lessons and skip notices. No migration or dependency.
 - Split webhook handling and the outgoing queue out of TelegramService. Added QuestionBank.find, which returns empty instead of throwing.

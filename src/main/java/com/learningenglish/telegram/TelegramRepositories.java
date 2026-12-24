@@ -25,6 +25,8 @@ interface TelegramDeliveryRepository extends JpaRepository<TelegramDelivery,UUID
     List<TelegramDelivery> findByAccountIdAndStatusIn(UUID owner, Collection<String> statuses);
     List<TelegramDelivery> findByAccountIdAndGenerationAndStatusInOrderByCreatedAtDescIdDesc(UUID owner, UUID generation, Collection<String> statuses, Pageable page);
     List<TelegramDelivery> findByAccountIdAndCreatedAtGreaterThanEqualOrderByCreatedAtDescIdDesc(UUID owner, Instant from);
+    List<TelegramDelivery> findByRemindAtLessThanEqualOrderByRemindAtAsc(Instant at, Pageable page);
+    List<TelegramDelivery> findByAccountIdAndRemindAtLessThanEqualOrderByCreatedAtAsc(UUID owner, Instant at);
     boolean existsByAccountIdAndScheduledAt(UUID owner, Instant slot);
     @Query("select distinct s.questionVersionId from LearningSubmission s where s.accountId=:owner")
     List<UUID> answeredOnWeb(UUID owner);
@@ -38,7 +40,7 @@ interface TelegramOutgoingRepository extends JpaRepository<TelegramOutgoing,UUID
     List<TelegramOutgoing> findByDeliveryId(UUID delivery);
     List<TelegramOutgoing> findByDeliveryIdIn(Collection<UUID> deliveries);
     List<TelegramOutgoing> findByChatIdAndStatusOrderByAvailableAtAscIdAsc(long chat, String status);
-    long countByAccountIdAndAvailableAtGreaterThan(UUID owner, Instant from);
+    long countByAccountIdAndMethodNotAndAvailableAtGreaterThanAndAvailableAtLessThanEqual(UUID owner, String method, Instant from, Instant to);
     List<TelegramOutgoing> findByStatusAndReasonStartingWithOrderByAvailableAtAscIdAsc(String status, String reason);
     List<TelegramOutgoing> findByAccountIdAndStatus(UUID owner, String status);
     Optional<TelegramOutgoing> findByChatIdAndMessageId(long chat, long message);

@@ -112,7 +112,7 @@ class TelegramFormatTest {
         assertThat(TelegramCommand.parse("/hoc tuvung").orElseThrow().options()).contains(new TelegramCommand.Options(StudyArea.VOCABULARY,null,null));
         assertThat(TelegramCommand.parse("/on đọc 5 câu").orElseThrow().options()).contains(new TelegramCommand.Options(StudyArea.READING,null,5));
         assertThat(TelegramCommand.parse("/on").orElseThrow().options()).contains(TelegramCommand.Options.NONE);
-        for(String bad:List.of("/hoc 9","/hoc toan","/hoc nghe doc","/hoc b1 c1")) { assertThat(TelegramCommand.parse(bad).orElseThrow().options()).describedAs(bad).isEmpty(); }
+        for(String bad:List.of("/hoc 11","/hoc 0","/hoc toan","/hoc nghe doc","/hoc b1 c1")) { assertThat(TelegramCommand.parse(bad).orElseThrow().options()).describedAs(bad).isEmpty(); }
         assertThat(TelegramCommand.parse("/xyz").orElseThrow().name()).isEqualTo(TelegramCommand.Name.UNKNOWN);
         assertThat(TelegramCommand.parse("/meɪd/")).isEmpty();assertThat(TelegramCommand.parse("hoc")).isEmpty();assertThat(TelegramCommand.parse(null)).isEmpty();
     }

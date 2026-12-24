@@ -25,7 +25,7 @@ public class TelegramService {
     private static final Duration REQUEST_COOLDOWN=Duration.ofSeconds(10);
     private static final int MESSAGES_PER_MINUTE=20,DEFAULT_COUNT=3,OPEN_LESSONS=100,DUE_ITEMS=100;
     /** A tap or reply proves that the learner saw the question, even when the send was never confirmed. */
-    private static final Set<String> ANSWERABLE=Set.of("PREPARED","SENT","UNCERTAIN");
+    static final Set<String> ANSWERABLE=Set.of("PREPARED","SENT","UNCERTAIN");
     private final TelegramGuardRepository guard;
     private final TelegramLinkRepository links;
     private final TelegramLinkTokenRepository tokens;
@@ -125,16 +125,21 @@ public class TelegramService {
         var link=links.findById(owner).orElse(null);
         if(link==null || !link.linked()) { schedule.pause();return; }
         var request=schedule.request(); Instant slot=schedule.getNextRunAt();
+        // Times inside quiet hours are refused when saving, so this run is late: hold it until they end.
+        var quietEnd=times.quietEnd(request,now);
+        if(quietEnd.isPresent()) { schedule.advance(quietEnd.get());return; }
+        Instant remindAt=request.reminderMinutes()==null?null:now.plus(Duration.ofMinutes(request.reminderMinutes()));
         schedule.advance(times.next(request,now)); // One fresh run; do not burst-send missed slots after an outage.
         // An unanswered review comes back instead of a copy: answering both would move the next review date twice.
         if(request.purpose()==TelegramDtos.Purpose.REVIEW) {
             var repeated=repeatReview(link,request.area(),request.level(),request.questionCount());
             if(repeated.isPresent()) {
+                repeated.get().lessons().forEach(lesson->lesson.remind(remindAt));
                 int left=request.questionCount()-repeated.get().questions();
                 var more=left>0?select(link,request.purpose(),request.area(),request.level(),left):null;
                 if(more!=null && !more.questions().isEmpty()) {
                     if(repeated.get().notice().isEmpty()) { queue.say(link,TelegramMessage.text("Các câu ở trên thuộc đề ôn trước: bấm nút hoặc Reply đúng tin để trả lời. Dưới đây là đề ôn mới.")); }
-                    send(link,slot,request.purpose(),request.area(),request.level(),more.questions().size(),more,false);
+                    send(link,slot,request.purpose(),request.area(),request.level(),more.questions().size(),more,false).remind(remindAt);
                 }
                 return;
             }
@@ -142,7 +147,7 @@ public class TelegramService {
         var selection=select(link,request.purpose(),request.area(),request.level(),request.questionCount());
         if(selection.questions().isEmpty() && selection.onTheWay()) { return; }
         if(!selection.questions().isEmpty()) {
-            send(link,slot,request.purpose(),request.area(),request.level(),request.questionCount(),selection,false);return;
+            send(link,slot,request.purpose(),request.area(),request.level(),request.questionCount(),selection,false).remind(remindAt);return;
         }
         String reason=selection.unavailable()?"CONTENT_UNAVAILABLE":request.purpose()==TelegramDtos.Purpose.REVIEW?"NO_MATCHING_DUE_ITEMS":"INSUFFICIENT_NEW_CONTENT";
         String notice=String.join("|",request.purpose().name(),request.area().name(),request.level().name(),reason);
@@ -150,6 +155,37 @@ public class TelegramService {
         var skipped=new TelegramDelivery(link,slot,now,request.purpose(),json.write(new TelegramDtos.AssignedSet(List.of(),false,notice)));
         skipped.state("SKIPPED",reason);deliveries.saveAndFlush(skipped);
         if(!told) { queue.say(link,TelegramMessage.text(skipped(request.purpose(),reason,request.area(),request.level())+" Bot chỉ báo một lần, đến giờ hẹn mà có bài thì bot vẫn tự gửi.")); }
+    }
+    public List<UUID> dueReminders() {
+        if(!properties.enabled()) { return List.of(); }
+        return deliveries.findByRemindAtLessThanEqualOrderByRemindAtAsc(clock.instant(),PageRequest.of(0,50)).stream().map(TelegramDelivery::getAccountId).distinct().toList();
+    }
+    /** One message for all scheduled lessons whose reminder is due. Clearing remindAt in the same transaction keeps it to one. */
+    @Transactional
+    public void remind(UUID owner) {
+        if(!properties.enabled()) { return; } lock(owner);
+        Instant now=clock.instant();
+        var due=deliveries.findByAccountIdAndRemindAtLessThanEqualOrderByCreatedAtAsc(owner,now);
+        if(due.isEmpty()) { return; }
+        var link=links.findById(owner).filter(TelegramLink::linked).orElse(null);
+        var request=schedules.findById(owner).filter(TelegramSchedule::isEnabled).map(TelegramSchedule::request).filter(found->found.reminderMinutes()!=null).orElse(null);
+        if(link==null || request==null) { due.forEach(lesson->lesson.remind(null));return; }
+        var quietEnd=times.quietEnd(request,now);
+        if(quietEnd.isPresent()) { due.forEach(lesson->lesson.remind(quietEnd.get()));return; } // Checked again then, so it is never out of date.
+        Duration wait=Duration.ofMinutes(request.reminderMinutes());List<TelegramFormat.Reminder> reminders=new ArrayList<>();
+        for(var lesson:due) {
+            boolean stale=lesson.getRemindAt().isBefore(now.minus(TelegramQueue.OFFLINE_LIMIT));lesson.remind(null);
+            var open=assigned(lesson).open();
+            if(stale || open.isEmpty() || !lesson.getGeneration().equals(link.getGeneration()) || !answerable(lesson) || questions(lesson).isEmpty()) { continue; }
+            var rows=outgoing.findByDeliveryId(lesson.getId());
+            var shown=rows.stream().filter(TelegramOutgoing::isShown).map(TelegramOutgoing::getClaimedAt).filter(Objects::nonNull).max(Comparator.naturalOrder());
+            // The wait starts when the questions reach the chat, also after an outage or a repeat.
+            if(rows.stream().anyMatch(TelegramOutgoing::isWaiting)) { lesson.remind(now.plus(wait)); }
+            else if(shown.isEmpty()) { continue; }
+            else if(shown.get().plus(wait).isAfter(now)) { lesson.remind(shown.get().plus(wait)); }
+            else { reminders.add(new TelegramFormat.Reminder(lesson.getId(),lesson.getPurpose(),lesson.getCreatedAt(),open.size())); }
+        }
+        if(!reminders.isEmpty()) { queue.say(link,format.reminder(reminders,ZoneId.of(request.timezone()))); }
     }
     /** Every question of this skill needs something the bot cannot send. */
     private String webOnly(StudyArea area,EnglishLevel level) {
@@ -195,7 +231,11 @@ public class TelegramService {
             if(level==null) { level=schedule!=null && schedule.area()==area?schedule.level():profile.effectiveLevels().get(area); }
         }
         var selection=select(link,purpose,area,level,count);
-        if(selection.questions().isEmpty() && selection.onTheWay()) { return Optional.of("Đề ôn đang được gửi. Đợi một chút nhé."); }
+        if(selection.questions().isEmpty() && selection.onTheWay()) { 
+            var quietEnd=schedule==null?Optional.<Instant>empty():times.quietEnd(schedule,now);
+            boolean held=quietEnd.isPresent() && unfinished(link).stream().anyMatch(row->row.getStatus().equals("PREPARED") && !assigned(row).onDemand());
+            return Optional.of(held?"Đề ôn theo lịch đang đợi hết giờ yên lặng, bot sẽ gửi lúc "+TelegramFormat.moment(quietEnd.get(),zone)+". Muốn học ngay thì gõ /hoc.":"Đề ôn đang được gửi. Đợi một chút nhé.");
+        }
         if(selection.questions().isEmpty()) { return Optional.of(nothing(owner,purpose,area,level,selection.unavailable(),zone)); }
         Instant slot=now.truncatedTo(ChronoUnit.MILLIS);
         // One row per account and moment: stay off whole minutes, which belong to the schedule.
@@ -219,20 +259,20 @@ public class TelegramService {
         var waiting=queue.progress(delivery).waiting();
         var positions=wanted.stream().filter(position->!waiting.contains(position)).toList();
         if(positions.isEmpty()) { return Optional.of("Câu hỏi đang được gửi. Đợi một chút nhé."); }
-        if(outgoing.countByAccountIdAndAvailableAtGreaterThan(link.getAccountId(),clock.instant().minusSeconds(60))>=MESSAGES_PER_MINUTE) { return Optional.of("Bot vừa gửi nhiều tin. Đợi một phút rồi thử lại nhé."); }
+        if(outgoing.countByAccountIdAndMethodNotAndAvailableAtGreaterThanAndAvailableAtLessThanEqual(link.getAccountId(),TelegramOutgoing.EDIT_BUTTONS,clock.instant().minusSeconds(60),clock.instant())>=MESSAGES_PER_MINUTE) { return Optional.of("Bot vừa gửi nhiều tin. Đợi một phút rồi thử lại nhé."); }
         var questions=questions(delivery);
         if(questions.isEmpty()) { return Optional.of(withdrawn(delivery)); }
         String intro="<b>"+TelegramFormat.label(delivery.getPurpose())+": còn "+assigned(delivery).open().size()+" câu chưa trả lời</b>";
         queue.add(link,delivery.getId(),format.questions(delivery.getId(),intro,questions.get(),positions).stream().map(message->TelegramQueue.Draft.message(message,true)).toList());
         return Optional.empty();
     }
-    private record Repeated(int questions,Optional<String> notice) { }
+    private record Repeated(int questions,Optional<String> notice,List<TelegramDelivery> lessons) { }
     /**
      * Sends open reviews again, newest first, limited to their questions that are due and match the filter. Empty when there is none.
      * @param count stop after the lesson that reaches this many questions
      */
     private Optional<Repeated> repeatReview(TelegramLink link,StudyArea area,EnglishLevel level,int count) {
-        Repeated result=null;
+        Repeated result=null;List<TelegramDelivery> lessons=new ArrayList<>();
         var due=review.dueItems(link.getAccountId(),area,level,DUE_ITEMS).stream().map(ReviewInboxService.DueItem::id).collect(Collectors.toSet());
         for(var lesson:open(link)) {
             var delivery=lesson.delivery();var set=assigned(delivery);
@@ -242,8 +282,8 @@ public class TelegramService {
             if(questions(delivery).isEmpty()) { withdrawn(delivery);continue; }
             int before=result==null?0:result.questions();
             if(before>0) { positions=positions.stream().limit(count-before).toList(); }
-            var notice=resend(link,delivery,positions);
-            result=new Repeated(before+positions.size(),result==null?notice:result.notice());
+            var notice=resend(link,delivery,positions);lessons.add(delivery);
+            result=new Repeated(before+positions.size(),result==null?notice:result.notice(),lessons);
             if(result.questions()>=count) { break; }
         }
         return Optional.ofNullable(result);
@@ -309,7 +349,7 @@ public class TelegramService {
         }
         return new Selection(questions,assigned,unavailable,onTheWay);
     }
-    private void send(TelegramLink link,Instant slot,TelegramDtos.Purpose purpose,StudyArea area,EnglishLevel level,int requested,Selection selection,boolean onDemand) {
+    private TelegramDelivery send(TelegramLink link,Instant slot,TelegramDtos.Purpose purpose,StudyArea area,EnglishLevel level,int requested,Selection selection,boolean onDemand) {
         var questions=selection.questions();
         var delivery=deliveries.saveAndFlush(new TelegramDelivery(link,slot,clock.instant(),purpose,json.write(new TelegramDtos.AssignedSet(selection.assigned(),onDemand,null))));
         boolean oneTopic=questions.stream().allMatch(q->q.area()==questions.get(0).area() && q.level()==questions.get(0).level());
@@ -323,6 +363,7 @@ public class TelegramService {
             if(audio!=null && audio.matches("(?i)^https://[^\\s]+\\.(mp3|m4a)(\\?[^\\s]*)?$")) { drafts.add(TelegramQueue.Draft.audio(audio)); }
         }
         queue.add(link,delivery.getId(),drafts);
+        return delivery;
     }
     public TelegramDtos.AssignedSet assigned(TelegramDelivery delivery) { return json.read(delivery.getQuestionsJson(),TelegramDtos.AssignedSet.class); }
     private TelegramDtos.DeliveryView view(TelegramDelivery row) { return new TelegramDtos.DeliveryView(row.getId(),row.getPurpose(),row.getStatus(),row.getReason(),row.getScheduledAt(),row.getCreatedAt(),row.getGradedAt(),row.getResultJson()==null?null:json.read(row.getResultJson(),TelegramDtos.Result.class)); }

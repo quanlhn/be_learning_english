@@ -82,7 +82,7 @@ abstract class TelegramBotSupport extends ReviewMatchSupport {
         available(definitions);now.set(now.get().plusSeconds(11));say("/hoc "+definitions.length);return latest();
     }
     void schedule(TelegramDtos.Purpose purpose,int count,String zone) {
-        service.saveSchedule(owner,new TelegramDtos.ScheduleRequest(EnumSet.allOf(DayOfWeek.class),LocalTime.of(20,30),zone,StudyArea.GRAMMAR,EnglishLevel.B2,purpose,count,true));
+        service.saveSchedule(owner,TelegramTimesTest.once(EnumSet.allOf(DayOfWeek.class),LocalTime.of(20,30),zone,StudyArea.GRAMMAR,EnglishLevel.B2,purpose,count,true));
     }
     QuestionVersion mistake() {
         var q=question(LearningFixtures.choice());

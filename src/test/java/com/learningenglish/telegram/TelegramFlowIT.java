@@ -55,7 +55,7 @@ class TelegramFlowIT extends ReviewMatchSupport {
         updates.process(message(user,"/start "+token,null));worker.flush();assertThat(service.settings(account).linked()).isTrue();
     }
     TelegramDtos.ScheduleRequest config(TelegramDtos.Purpose purpose,int count,StudyArea area) {
-        return new TelegramDtos.ScheduleRequest(EnumSet.allOf(DayOfWeek.class),LocalTime.of(0,1),"UTC",area,EnglishLevel.B2,purpose,count,true);
+        return TelegramTimesTest.once(EnumSet.allOf(DayOfWeek.class),LocalTime.of(0,1),"UTC",area,EnglishLevel.B2,purpose,count,true);
     }
     QuestionVersion choice() { return fixtures.question(StudyArea.GRAMMAR,EnglishLevel.B2,LearningFixtures.choice(),"telegram-"+UUID.randomUUID()); }
     void selectNew(List<QuestionVersion> versions) {
@@ -101,8 +101,22 @@ class TelegramFlowIT extends ReviewMatchSupport {
                 .andExpect(status().isConflict());
         connect(owner,update());var d=run(TelegramDtos.Purpose.REVIEW,1);
         mvc.perform(get("/api/telegram/deliveries/{id}",d.getId()).with(learner(account()))).andExpect(status().isNotFound());
-        mvc.perform(put("/api/telegram/schedule").with(learner(owner)).with(csrf()).contentType(MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(config(TelegramDtos.Purpose.REVIEW,2,StudyArea.GRAMMAR))))
+        mvc.perform(put("/api/telegram/schedule").with(learner(owner)).with(csrf()).contentType(MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(config(TelegramDtos.Purpose.REVIEW,11,StudyArea.GRAMMAR))))
                 .andExpect(status().isBadRequest());
+    }
+    @Test void scheduleAcceptsOneTimeFromOldClientsAndSeveralWithOptionsFromNewOnes() throws Exception {
+        connect(owner,update());String base="\"daysOfWeek\":[\"MONDAY\"],\"timezone\":\"UTC\",\"area\":\"GRAMMAR\",\"level\":\"B2\",\"purpose\":\"REVIEW\",\"questionCount\":2,\"enabled\":true";
+        java.util.function.Function<String,org.springframework.test.web.servlet.ResultActions> save=extra->{
+            try { return mvc.perform(put("/api/telegram/schedule").with(learner(owner)).with(csrf()).contentType(MediaType.APPLICATION_JSON).content("{"+base+extra+"}")); } catch(Exception failure) { throw new IllegalStateException(failure); }
+        };
+        save.apply(",\"times\":[\"20:30\",\"07:00:00\"],\"reminderMinutes\":120,\"quietFrom\":\"22:00\",\"quietTo\":\"06:30\"").andExpect(status().isOk()).andExpect(jsonPath("$.schedule.time").value("07:00:00"))
+                .andExpect(jsonPath("$.schedule.times[1]").value("20:30:00")).andExpect(jsonPath("$.schedule.reminderMinutes").value(120)).andExpect(jsonPath("$.schedule.quietFrom").value("22:00:00")).andExpect(jsonPath("$.schedule.quietTo").value("06:30:00"));
+        save.apply(",\"time\":\"20:30:00\"").andExpect(status().isOk()).andExpect(jsonPath("$.schedule.times.length()").value(1)).andExpect(jsonPath("$.schedule.reminderMinutes").doesNotExist());
+        // A page from before this version edits "time" and returns the list it loaded.
+        save.apply(",\"time\":\"19:00:00\",\"times\":[\"20:30:00\"]").andExpect(status().isOk()).andExpect(jsonPath("$.schedule.time").value("19:00:00")).andExpect(jsonPath("$.schedule.times.length()").value(1));
+        save.apply(",\"time\":\"07:00:00\",\"times\":[\"07:00:00\",\"20:30:00\"]").andExpect(status().isOk()).andExpect(jsonPath("$.schedule.times.length()").value(2));
+        for(String bad:List.of("",",\"times\":[]",",\"times\":[null]",",\"times\":[\"01:00\",\"02:00\",\"03:00\",\"04:00\",\"05:00\",\"06:00\",\"07:00\"]",",\"time\":\"20:30\",\"reminderMinutes\":29",
+                ",\"time\":\"23:00\",\"quietFrom\":\"22:00\",\"quietTo\":\"06:30\"",",\"time\":\"20:30\",\"quietFrom\":\"22:00\"")) { save.apply(bad).andExpect(status().isBadRequest()); }
     }
     @Test void ac0501SingleNewQuestionRespectsSchedulePauseAndUnlinkStopsNewRuns() {
         connect(owner,update());selectNew(List.of(choice()));
@@ -145,7 +159,7 @@ class TelegramFlowIT extends ReviewMatchSupport {
         assertThat(inbox.history(owner,item.getId(),0,20).items()).extracting(ReviewInboxService.History::source).containsExactly(ReviewSource.WEB_LESSON,ReviewSource.TELEGRAM);
         var reviewDelivery=run(TelegramDtos.Purpose.REVIEW,1);updates.process(message(user,"A",questionMessage(reviewDelivery)));
         assertThat(inbox.summary(owner).dueItems()).isZero();
-        service.saveSchedule(owner,new TelegramDtos.ScheduleRequest(EnumSet.allOf(DayOfWeek.class),LocalTime.of(0,2),"UTC",StudyArea.GRAMMAR,EnglishLevel.B2,TelegramDtos.Purpose.REVIEW,1,true));
+        service.saveSchedule(owner,TelegramTimesTest.once(EnumSet.allOf(DayOfWeek.class),LocalTime.of(0,2),"UTC",StudyArea.GRAMMAR,EnglishLevel.B2,TelegramDtos.Purpose.REVIEW,1,true));
         now.set(service.settings(owner).schedule().nextRunAt());service.prepare(owner);worker.flush();
         assertThat(service.history(owner,0,20).items().get(0).reason()).isEqualTo("NO_MATCHING_DUE_ITEMS");
     }

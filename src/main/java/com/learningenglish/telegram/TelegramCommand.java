@@ -37,7 +37,7 @@ record TelegramCommand(Name name,String argument) {
         for(String word:rest.strip().split("\\s+")) {
             if(word.isEmpty() || word.equals("cau")) { continue; }
             if(level==null && word.matches("b1|b2|c1|c2")) { level=EnglishLevel.valueOf(word.toUpperCase(Locale.ROOT)); }
-            else if(count==null && word.matches("[1-5]")) { count=Integer.valueOf(word); }
+            else if(count==null && word.matches("[1-9]|10")) { count=Integer.valueOf(word); }
             else { return Optional.empty(); }
         }
         return Optional.of(new Options(area,level,count));

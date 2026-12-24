@@ -79,8 +79,8 @@ final class ApiExampleValues {
         if(name.equals("Prompt")) { return Map.of("instruction","Choose one option.","text","She ___ a decision yesterday.",
                 "context","Past simple.","options",List.of(Map.of("id","a","text","made"),Map.of("id","b","text","make")),
                 "tiles",List.of(),"sentences",List.of(),"errorSegments",List.of()); }
-        if(name.equals("TelegramScheduleRequest")) { return Map.of("daysOfWeek",List.of("MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"),
-                "time","20:30:00","timezone","Asia/Ho_Chi_Minh","area","GRAMMAR","level","B2","purpose","NEW_LEARNING","questionCount",1,"enabled",true); }
+        if(name.equals("TelegramScheduleRequest")) { return object("daysOfWeek",List.of("MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"),
+                "time","07:00:00","times",List.of("07:00:00","20:30:00"),"timezone","Asia/Ho_Chi_Minh","area","GRAMMAR","level","B2","purpose","NEW_LEARNING","questionCount",3,"enabled",true,"reminderMinutes",120,"quietFrom","22:00:00","quietTo","06:30:00"); }
         if(name.equals("LearningPreferencesRequest")) { return Map.of("defaultLevel","B2","areaLevels",Map.of("READING","C1")); }
         if(name.equals("TelegramUpdate")) { return Map.of("update_id",10001,"message",Map.of("message_id",9001,"from",Map.of("id",123456789,"is_bot",false,"username","mai_demo"),
                 "chat",Map.of("id",123456789,"type","private"),"text","B","reply_to_message",Map.of("message_id",8001))); }
@@ -177,7 +177,7 @@ final class ApiExampleValues {
             case "MatchMyResult" -> object("roomId",UUID_VALUE,"rank",2,"score",0,"correctTimeMillis",0,"mistakes",List.of(object("position",1,"questionVersionId",UUID_VALUE,"type","SINGLE_CHOICE",
                     "prompt",known("Prompt"),"status","WRONG","answer",answer(),"feedback",curated("LearningFeedback"))));
             case "TelegramSettings" -> object("available",true,"linked",true,"botUsername","learning_english_demo_bot","telegramUsername","mai_demo","linkedAt",AT,
-                    "schedule",object("daysOfWeek",List.of("MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"),"time","20:30:00","timezone","Asia/Ho_Chi_Minh","area","GRAMMAR","level","B2","purpose","NEW_LEARNING","questionCount",1,"enabled",true,"nextRunAt",AT));
+                    "schedule",object("daysOfWeek",List.of("MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY"),"time","07:00:00","times",List.of("07:00:00","20:30:00"),"timezone","Asia/Ho_Chi_Minh","area","GRAMMAR","level","B2","purpose","NEW_LEARNING","questionCount",3,"enabled",true,"reminderMinutes",120,"quietFrom","22:00:00","quietTo","06:30:00","nextRunAt",AT));
             case "TelegramItemResult" -> object("position",1,"questionVersionId",UUID_VALUE,"answer",answer(),"correct",false,"feedback",curated("LearningFeedback"),"expectedAnswer","A (made)","nextDueAt",AT);
             case "TelegramResult" -> object("totalQuestions",1,"correctAnswers",0,"submittedAt",AT,"answers",List.of(curated("TelegramItemResult")));
             case "TelegramDeliveryView" -> object("id",UUID_VALUE,"purpose","NEW_LEARNING","status","GRADED","reason",null,"scheduledAt",AT,"createdAt",AT,"gradedAt",AT,"result",curated("TelegramResult"));
