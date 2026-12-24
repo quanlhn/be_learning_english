@@ -19,7 +19,7 @@ Luồng nhận: Telegram → HTTPS Cloudflare → connector Ubuntu → BE → DB
 
 Tạo bot bằng `/newbot` tại [@BotFather](https://t.me/BotFather); lấy token và username. Username cấu hình **không có `@`**. Nếu đã có bot, dùng lại thông tin hiện có. [BotFather chính thức](https://core.telegram.org/bots/features#botfather).
 
-BE/DB phải hoạt động trước; bản hiện tại có schema tới V17, phần Telegram bắt đầu từ V7. Flyway của BE áp dụng migration còn thiếu; không nhập lại DB Windows hoặc reset schema chỉ để bật bot. Cần nội dung đúng level/kỹ năng đã duyệt **và xuất bản cho learner**. Bắt đầu thử với VOCABULARY hoặc GRAMMAR.
+BE/DB phải hoạt động trước; bản hiện tại có schema tới V18, phần Telegram bắt đầu từ V7. Flyway của BE áp dụng migration còn thiếu; không nhập lại DB Windows hoặc reset schema chỉ để bật bot. Cần nội dung đúng level/kỹ năng đã duyệt **và xuất bản cho learner**. Bắt đầu thử với VOCABULARY hoặc GRAMMAR.
 
 ```bash
 sudo systemctl status learning-english --no-pager
@@ -120,7 +120,7 @@ if method == 'setWebhook':
                'max_connections': 10, 'drop_pending_updates': False}
 elif method == 'setMyCommands':
     commands = [('hoc', 'Lấy đề mới ngay'), ('on', 'Ôn các mục đến hạn'), ('de', 'Gửi lại câu chưa trả lời'),
-                ('thongke', 'Kết quả và chuỗi ngày học'), ('lich', 'Xem lịch gửi bài'), ('tamdung', 'Tạm dừng lịch'),
+                ('dict', 'Tra từ, ví dụ: /dict bar'), ('thongke', 'Kết quả và chuỗi ngày học'), ('lich', 'Xem lịch gửi bài'), ('tamdung', 'Tạm dừng lịch'),
                 ('tieptuc', 'Bật lại lịch'), ('help', 'Cách trả lời và danh sách lệnh')]
     payload = {'commands': [{'command': name, 'description': text} for name, text in commands],
                'scope': {'type': 'all_private_chats'}}
