@@ -14,6 +14,7 @@ import com.learningenglish.account.StudyArea;
 import com.learningenglish.learning.LearningDtos.*;
 import com.learningenglish.review.MistakeSource;
 import com.learningenglish.review.ReviewInboxService;
+import com.learningenglish.shared.text.VietnameseText;
 import com.learningenglish.shared.error.ResourceNotFoundException;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
@@ -48,13 +49,50 @@ public class LearningService {
         AccountResponse profile = configured(accounts.getProfile(accountId));
         EnglishLevel selected = level == null ? profile.effectiveLevels().get(area) : level;
         var found = lessons.catalog(area, selected, topic, PageRequest.of(page, size));
-        List<UUID> ids = found.getContent().stream().map(LearningLesson::getId).toList();
-        Map<UUID, LearningAttempt> latest = ids.isEmpty() ? Map.of() : attempts.latestForLessons(accountId, ids).stream()
-                .collect(Collectors.toMap(LearningAttempt::getLessonId, Function.identity()));
         return new Catalog(area, selected, lessons.topics(area, selected).stream()
                 .map(value -> new Topic(value.getKey(), value.getTitle())).toList(),
-                found.stream().map(lesson -> summary(lesson, latest.get(lesson.getId()))).toList(),
+                summaries(accountId, found.getContent()),
                 page, size, found.getTotalElements(), found.getTotalPages());
+    }
+
+    /** Vocabulary lessons by topic and category. level null means every level, unlike catalog. */
+    public VocabularyLessons vocabularyLessons(UUID accountId, LessonKind kind, EnglishLevel level, String topic, String category, String text, int page, int size) {
+        String query = text == null ? "" : java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFC).replaceAll("\\p{Cntrl}", " ").strip().toLowerCase(java.util.Locale.ROOT);
+        String like = query.isEmpty() ? null : "%" + query.replace("!", "!!").replace("%", "!%").replace("_", "!_") + "%";
+        var found = lessons.vocabulary(kind, level, topic, category, like, VietnameseText.hasAccents(query) ? "" : VietnameseText.ACCENTED,
+                VietnameseText.hasAccents(query) ? "" : VietnameseText.PLAIN, PageRequest.of(page, size));
+        return new VocabularyLessons(summaries(accountId, found.getContent()), page, size, found.getTotalElements(), found.getTotalPages());
+    }
+
+    public VocabularyOutline vocabularyOutline(UUID accountId, LessonKind kind, EnglishLevel level) {
+        var rows = lessons.vocabularyTopics(kind);
+        Map<EnglishLevel, Long> levels = new java.util.EnumMap<>(EnglishLevel.class);
+        rows.forEach(row -> levels.merge(row.getLevel(), row.getLessons(), Long::sum));
+        Map<String, Long> done = lessons.vocabularyCompleted(accountId).stream().filter(row -> level == null || row.getLevel() == level)
+                .collect(Collectors.toMap(LearningLessonRepository.VocabularyDone::getTopicKey, LearningLessonRepository.VocabularyDone::getLessons, Long::sum));
+        Map<String, Map<String, Map<String, VocabularyCategory>>> tree = new java.util.LinkedHashMap<>();
+        Map<String, String> titles = new java.util.HashMap<>();
+        for (var row : rows) {
+            if (level != null && row.getLevel() != level) { continue; }
+            titles.putIfAbsent(row.getParentKey(), row.getParentTitle());
+            tree.computeIfAbsent(row.getGroupTitle() == null ? "" : row.getGroupTitle(), key -> new java.util.LinkedHashMap<>())
+                    .computeIfAbsent(row.getParentKey(), key -> new java.util.LinkedHashMap<>())
+                    .merge(row.getTopicKey(), new VocabularyCategory(row.getTopicKey(), row.getTopicTitle(), row.getLessons(), done.getOrDefault(row.getTopicKey(), 0L)),
+                            (a, b) -> new VocabularyCategory(a.key(), a.title(), a.lessons() + b.lessons(), a.completedLessons()));
+        }
+        return new VocabularyOutline(kind, level, levels.entrySet().stream().map(entry -> new VocabularyLevelCount(entry.getKey(), entry.getValue())).toList(),
+                tree.entrySet().stream().map(group -> new VocabularyTopicGroup(group.getKey(), group.getValue().entrySet().stream().map(topic -> {
+                    var categories = List.copyOf(topic.getValue().values());
+                    return new VocabularyTopic(topic.getKey(), titles.get(topic.getKey()), categories.stream().mapToLong(VocabularyCategory::lessons).sum(),
+                            categories.stream().mapToLong(VocabularyCategory::completedLessons).sum(), categories);
+                }).toList())).toList());
+    }
+
+    private List<LessonSummary> summaries(UUID accountId, List<LearningLesson> found) {
+        List<UUID> ids = found.stream().map(LearningLesson::getId).toList();
+        Map<UUID, LearningAttempt> latest = ids.isEmpty() ? Map.of() : attempts.latestForLessons(accountId, ids).stream()
+                .collect(Collectors.toMap(LearningAttempt::getLessonId, Function.identity()));
+        return found.stream().map(lesson -> summary(lesson, latest.get(lesson.getId()))).toList();
     }
 
     /** Published lesson counts plus the caller's own finished lessons; levels without lessons are omitted. */
@@ -207,7 +245,8 @@ public class LearningService {
         return new LessonSummary(lesson.getId(), lesson.getTitle(), lesson.getObjective(), lesson.getExample(),
                 lesson.getTopicKey(), lesson.getArea(), lesson.getLevel(), lesson.getQuestionVersionIds().size(),
                 latest == null ? "NOT_STARTED" : latest.getStatus().name(), latest == null ? null : latest.getId(),
-                lesson.getEstimatedMinutes(), lesson.getTheoryJson() != null);
+                lesson.getEstimatedMinutes(), lesson.getTheoryJson() != null,
+                lesson.getTopicTitle(), lesson.getParentTopicTitle(), lesson.getKind());
     }
 
     private Progress progress(LearningAttempt attempt) {

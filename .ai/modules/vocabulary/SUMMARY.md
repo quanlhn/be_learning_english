@@ -1,5 +1,7 @@
 # Vocabulary catalog, operator import and lesson generation
 
+2026-12-24 VOCABULARY-DICTIONARY-004: VocabularyV1ImportCommand / [PowerShell](../../../scripts/Import-VocabularyV1.ps1) import topic_map.csv and vocab-v1 CSV files; a sense is identified by source, headword, type, POS and definition, never by its translation. The `dictionary` package serves lookup for web and Telegram. Search ignores accents only when the query has none; senses are ordered by the easiest part of speech. Lessons come from scripts/build_vocabulary_pack.py. [RESULT](../../tasks/VOCABULARY-DICTIONARY-004/RESULT.md).
+
 2026-12-23 ACADEMIC-COLLOCATION-001: [VocabularyCollocationImportCommand](../../../src/main/java/com/learningenglish/vocabulary/VocabularyCollocationImportCommand.java) / [PowerShell](../../../scripts/Import-Collocations.ps1) validate a cleaned 10-column CSV ([VocabularyCollocationFile](../../../src/main/java/com/learningenglish/vocabulary/VocabularyCollocationFile.java)) and import it through `VocabularyImportService.importCollocations` into vocabulary_entry + [V14](../../../src/main/resources/db/migration/V14__create_vocabulary_collocation.sql) vocabulary_collocation, sharing the guard and entry identity. No senses/contexts are created, so lookup and lesson generation do not see these entries yet. [RESULT](../../tasks/ACADEMIC-COLLOCATION-001/RESULT.md).
 
 

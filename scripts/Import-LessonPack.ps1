@@ -3,7 +3,9 @@ param(
     [string]$EnvFile,
     [string]$PostgresBin = 'C:\Program Files\PostgreSQL\18\bin',
     [string]$ExpectedDatabase = 'learning_english',
-    [switch]$HidePrevious
+    [switch]$HidePrevious,
+    # After a rebuilt pack: hides lessons of the same families that the pack no longer has.
+    [switch]$HideMissing
 )
 # Imports a lesson pack into the local database. A backup is taken before anything is written.
 $ErrorActionPreference = 'Stop'
@@ -13,7 +15,8 @@ if (-not $PackDirectory) { $PackDirectory = Join-Path $projectRoot 'data/lesson-
 $PackDirectory = (Resolve-Path -LiteralPath $PackDirectory).Path
 $jar = Join-Path $projectRoot 'target/be-learning-english-0.0.1-SNAPSHOT.jar'
 if (-not (Test-Path -LiteralPath $jar)) { throw 'Build the application jar first: ./mvnw.cmd -DskipTests package' }
-if (-not (Get-ChildItem -LiteralPath (Join-Path $PackDirectory 'audio') -Filter '*.wav' -ErrorAction SilentlyContinue)) {
+$usesAudio = Get-ChildItem -LiteralPath (Join-Path $PackDirectory 'lessons') -Filter '*.json' | Select-String -Pattern '"audio"\s*:\s*"' -List | Select-Object -First 1
+if ($usesAudio -and -not (Get-ChildItem -LiteralPath (Join-Path $PackDirectory 'audio') -Filter '*.wav' -ErrorAction SilentlyContinue)) {
     throw 'The pack has no audio. Build it first with scripts/build_lesson_pack.py.'
 }
 $settings = @{}
@@ -50,6 +53,7 @@ try {
     $arguments = @('-Dloader.main=com.learningenglish.authoring.LessonPackImportCommand', '-cp', $jar,
         'org.springframework.boot.loader.launch.PropertiesLauncher', $PackDirectory)
     if ($HidePrevious) { $arguments += '--hide-previous' }
+    if ($HideMissing) { $arguments += '--hide-missing' }
     Push-Location $projectRoot
     try { & java @arguments } finally { Pop-Location }
     if ($LASTEXITCODE -ne 0) { throw 'Some lessons were not imported; see the messages above.' }

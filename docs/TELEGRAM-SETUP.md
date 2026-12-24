@@ -250,6 +250,7 @@ Mỗi câu là một tin riêng. Câu trắc nghiệm có nút **A/B/C/D**, bấ
 | `/de` | Gửi lại câu chưa trả lời của đề gần nhất |
 | `/thongke` | Số đề, tỉ lệ đúng, chuỗi ngày, 7 ngày gần nhất, mục đến hạn |
 | `/lich`, `/tamdung`, `/tieptuc` | Xem, tạm dừng, bật lại lịch |
+| `/dict bar` | Tra từ, thành ngữ, kết hợp từ: tối đa 20 nút, từ khớp nhất ở trên; bấm một nút để xem giải nghĩa |
 | `/help` | Cách trả lời và danh sách lệnh |
 
 Giới hạn: hai lần lấy đề cách nhau 10 giây; tối đa 100 câu tự lấy mỗi ngày (theo múi giờ của lịch); `/de` dừng khi đã có 20 tin trong một phút. Đề theo lịch không tính vào các giới hạn này.

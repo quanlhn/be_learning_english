@@ -1,5 +1,7 @@
 # Learning catalog and lesson attempts
 
+2026-12-24 VOCABULARY-DICTIONARY-004: vocabulary lessons have a kind (WORD/IDIOM/COLLOCATION), a parent topic and a group; two endpoints browse them. MATCHING: prompt.tiles are words, prompt.options meanings, answer.tileIds lists option ids in tile order; web only. QuestionBank picks ids before reading content. [RESULT](../../tasks/VOCABULARY-DICTIONARY-004/RESULT.md).
+
 2026-12-23 LEARNING-MODULE-002: LearningGuideService serves topics, recommendations, theory and sources; LessonNoteService keeps one private note per learner and lesson. Sentence-order grading compares tile text, so identical tiles are interchangeable. [RESULT](../../tasks/LEARNING-MODULE-002/RESULT.md).
 
 2026-12-23 UI-OVERHAUL-001: `GET /api/learning/overview` returns published lesson counts and completed counts per area and level; `GET /api/learning/attempts` lists the caller's own attempts. [RESULT](../../tasks/UI-OVERHAUL-001/RESULT.md).

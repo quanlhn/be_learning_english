@@ -39,6 +39,15 @@ public class LearningLesson {
     private int lessonPosition = 1000;
     @Column(name = "estimated_minutes")
     private Integer estimatedMinutes;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "lesson_kind", length = 20)
+    private LessonKind kind;
+    @Column(name = "parent_topic_key", length = 80)
+    private String parentTopicKey;
+    @Column(name = "parent_topic_title", length = 160)
+    private String parentTopicTitle;
+    @Column(name = "topic_group_title", length = 160)
+    private String topicGroupTitle;
     @ElementCollection
     @org.hibernate.annotations.BatchSize(size = 50)
     @CollectionTable(name = "learning_lesson_question", joinColumns = @JoinColumn(name = "lesson_id"))
@@ -74,5 +83,7 @@ public class LearningLesson {
     public int getTopicPosition() { return topicPosition; }
     public int getLessonPosition() { return lessonPosition; }
     public Integer getEstimatedMinutes() { return estimatedMinutes; }
+    public LessonKind getKind() { return kind; }
+    public String getParentTopicTitle() { return parentTopicTitle; }
     public List<UUID> getQuestionVersionIds() { return List.copyOf(questionVersionIds); }
 }

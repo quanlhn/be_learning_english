@@ -66,7 +66,7 @@ class AdminAuthoringFlowIT {
         mvc.perform(post("/api/admin/accounts").header("Authorization","Bearer "+learner.token()).contentType("application/json").content("{}" )).andExpect(status().isForbidden());
         mvc.perform(post("/api/auth/register").contentType("application/json").content(mapper.writeValueAsString(Map.of("email",UUID.randomUUID()+"@example.com","password","test-password-123","roles",List.of("ADMIN")))))
                 .andExpect(status().isCreated()).andExpect(jsonPath("$.account.roles[0]").value("LEARNER"));
-        mvc.perform(get("/api/admin/question-templates").header("Authorization","Bearer "+admin.token())).andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(15));
+        mvc.perform(get("/api/admin/question-templates").header("Authorization","Bearer "+admin.token())).andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(17));
         jdbc.update("DELETE FROM account_role WHERE account_id=? AND role='ADMIN'",admin.id());
         mvc.perform(get("/api/admin/questions").header("Authorization","Bearer "+admin.token())).andExpect(status().isForbidden());
         mvc.perform(post("/api/auth/admin/bootstrap").header("X-Admin-Bootstrap-Secret","some-secret").contentType("application/json").content(mapper.writeValueAsString(Map.of("email",UUID.randomUUID()+"@example.com","password","test-password-123")))).andExpect(status().isForbidden());

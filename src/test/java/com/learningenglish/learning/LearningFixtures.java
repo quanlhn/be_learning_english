@@ -69,6 +69,12 @@ public final class LearningFixtures {
                 "Use the collocation make a decision.", "We need to make a decision today.", null);
     }
 
+    public static QuestionDefinition matching() {
+        return new QuestionDefinition(QuestionType.MATCHING, prompt("Nối 2 từ với nghĩa.", List.of(new Part("a", "con mèo"), new Part("b", "con chó")),
+                List.of(new Part("1", "dog"), new Part("2", "cat")), null, null, null),
+                new QuestionDefinition.Rules(null, null, List.of(List.of("b", "a")), null, null, false, false), "dog là con chó.", null, null);
+    }
+
     static QuestionDefinition order() {
         return new QuestionDefinition(QuestionType.SENTENCE_ORDER,
                 prompt("Xếp các thẻ thành câu.", null, List.of(new Part("left", "had left"),

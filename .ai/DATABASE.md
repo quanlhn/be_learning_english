@@ -1,5 +1,7 @@
 # Database — verified 2026-11-19, REVIEW-MATCH-001
 
+2026-12-24 VOCABULARY-DICTIONARY-004 adds [V18](../src/main/resources/db/migration/V18__extend_vocabulary_dictionary.sql): topic tree (GROUP/TOPIC/CATEGORY) in vocabulary_topic, dictionary columns on vocabulary_sense (meaning_vi may be NULL when definition_en exists), vocabulary_sense_topic (assigned = topic chosen by us, not by the source), lesson_kind/parent topic/group on learning_lesson, lookup indexes. Additive; V2–V17 unchanged. [RESULT](tasks/VOCABULARY-DICTIONARY-004/RESULT.md).
+
 2026-12-24 TELEGRAM-SCHEDULE-003 adds [V17](../src/main/resources/db/migration/V17__extend_telegram_schedule.sql), approved by the owner: 1–10 questions, up to 6 times in local_time, reminder_minutes, quiet_from/quiet_to, telegram_delivery.remind_at, outgoing method editMessageReplyMarkup, two lookup indexes. V2–V16 unchanged. Tested on H2 and on a scratch PostgreSQL 18, also as an upgrade with rows; applied on 2026-12-24 to the local PostgreSQL and to the Ubuntu VM (V13 to V17 in place, with lesson packs v1 and v2 and the collocations). [RESULT](tasks/TELEGRAM-SCHEDULE-003/RESULT.md).
 
 2026-12-23 LEARNING-MODULE-002 adds [V16](../src/main/resources/db/migration/V16__extend_learning_lessons.sql): lesson theory/order/key, retired question versions, learner lesson notes and `learning_content_source`. V2–V15 unchanged. Current schema version is 16; applied to local PostgreSQL only. [RESULT](tasks/LEARNING-MODULE-002/RESULT.md).

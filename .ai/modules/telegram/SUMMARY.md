@@ -1,5 +1,7 @@
 # Telegram scheduled learning and review
 
+2026-12-24 VOCABULARY-DICTIONARY-004: `/dict <word>` lists up to 20 buttons (`w:<short id>`), a tap sends the entry. No migration of telegram tables. [RESULT](../../tasks/VOCABULARY-DICTIONARY-004/RESULT.md).
+
 2026-12-24 TELEGRAM-SCHEDULE-003 (working tree, migration V17): several times a day, 1–10 questions, one reminder for unanswered scheduled lessons, quiet hours, check mark on the chosen button. [LOGIC](LOGIC.md), [RESULT](../../tasks/TELEGRAM-SCHEDULE-003/RESULT.md).
 
 2026-12-24 TELEGRAM-UX-002 (working tree, no migration): one message per question with inline A/B/C/D buttons, answers kept per question and graded once when complete, plain messages without Reply, commands /hoc /on /de /thongke /lich /tamdung /tieptuc /help, readable HTML messages in the schedule's zone, partial lessons instead of silence, one notice per skip reason, GET /api/telegram/statistics. The webhook must be registered again with allowed_updates message + callback_query. Current behaviour: [LOGIC](LOGIC.md). Schema proposal, since applied as V17: [proposal](../../../docs/TELEGRAM-SCHEMA-PROPOSAL.md). [PLAN](../../tasks/TELEGRAM-UX-002/PLAN.md), [RESULT](../../tasks/TELEGRAM-UX-002/RESULT.md). Older notes below that require Reply or a complete answer set are superseded.

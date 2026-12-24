@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet('com.learningenglish.vocabulary.VocabularyImportCommand', 'com.learningenglish.vocabulary.VocabularyCollocationImportCommand', 'com.learningenglish.vocabulary.VocabularyLessonGenerationCommand')]
+    [ValidateSet('com.learningenglish.vocabulary.VocabularyImportCommand', 'com.learningenglish.vocabulary.VocabularyCollocationImportCommand', 'com.learningenglish.vocabulary.VocabularyLessonGenerationCommand', 'com.learningenglish.vocabulary.VocabularyV1ImportCommand')]
     [string]$MainClass,
     [string[]]$CommandArguments,
     [string]$EnvFile,

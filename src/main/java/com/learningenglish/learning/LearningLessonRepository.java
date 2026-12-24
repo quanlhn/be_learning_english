@@ -28,6 +28,44 @@ public interface LearningLessonRepository extends JpaRepository<LearningLesson, 
             + "order by l.topicPosition, l.lessonPosition, l.title, l.id")
     List<OutlineProjection> outline(StudyArea area, EnglishLevel level);
 
+    /** One row per category and level. Lessons without a parent topic are their own topic. */
+    @Query("select l.topicGroupTitle as groupTitle, coalesce(l.parentTopicKey, l.topicKey) as parentKey, coalesce(l.parentTopicTitle, l.topicTitle) as parentTitle, "
+            + "l.topicKey as topicKey, l.topicTitle as topicTitle, l.level as level, count(l) as lessons, min(l.topicPosition) as position "
+            + "from LearningLesson l where l.published = true and l.area = com.learningenglish.account.StudyArea.VOCABULARY "
+            + "and (l.kind = :kind or (l.kind is null and :kind = com.learningenglish.learning.LessonKind.WORD)) "
+            + "group by l.topicGroupTitle, coalesce(l.parentTopicKey, l.topicKey), coalesce(l.parentTopicTitle, l.topicTitle), l.topicKey, l.topicTitle, l.level "
+            + "order by min(l.topicPosition), l.topicKey, l.level")
+    List<VocabularyTopicCount> vocabularyTopics(LessonKind kind);
+
+    @Query("select l.topicKey as topicKey, l.level as level, count(distinct l.id) as lessons from LearningLesson l, LearningAttempt a "
+            + "where a.lessonId = l.id and l.published = true and l.area = com.learningenglish.account.StudyArea.VOCABULARY "
+            + "and a.accountId = :owner and a.status = com.learningenglish.learning.AttemptStatus.COMPLETED group by l.topicKey, l.level")
+    List<VocabularyDone> vocabularyCompleted(UUID owner);
+
+    /** accented and plain are the two arguments of TRANSLATE; empty when accents count. */
+    @Query("select l from LearningLesson l where l.published = true and l.area = com.learningenglish.account.StudyArea.VOCABULARY "
+            + "and (l.kind = :kind or (l.kind is null and :kind = com.learningenglish.learning.LessonKind.WORD)) and (:level is null or l.level = :level) "
+            + "and (:topic is null or coalesce(l.parentTopicKey, l.topicKey) = :topic) and (:category is null or l.topicKey = :category) "
+            + "and (:text is null or cast(function('translate', lower(l.title), :accented, :plain) as String) like :text escape '!' or cast(function('translate', lower(l.topicTitle), :accented, :plain) as String) like :text escape '!' or cast(function('translate', lower(l.parentTopicTitle), :accented, :plain) as String) like :text escape '!') "
+            + "order by l.topicPosition, l.level, l.lessonPosition, l.title, l.id")
+    Page<LearningLesson> vocabulary(LessonKind kind, EnglishLevel level, String topic, String category, String text, String accented, String plain, Pageable page);
+
+    interface VocabularyTopicCount {
+        String getGroupTitle();
+        String getParentKey();
+        String getParentTitle();
+        String getTopicKey();
+        String getTopicTitle();
+        EnglishLevel getLevel();
+        long getLessons();
+    }
+
+    interface VocabularyDone {
+        String getTopicKey();
+        EnglishLevel getLevel();
+        long getLessons();
+    }
+
     @Query("select l.area as area, l.level as level, count(l) as lessons from LearningLesson l "
             + "where l.published = true group by l.area, l.level")
     List<LevelCount> countPublished();

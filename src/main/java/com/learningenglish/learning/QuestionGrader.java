@@ -20,7 +20,7 @@ public class QuestionGrader {
 
     public Grade grade(QuestionDefinition definition, Answer answer) {
         Set<String> allowed = switch (definition.type()) {
-            case WORD_ASSEMBLY, SENTENCE_ORDER -> Set.of("tileIds");
+            case WORD_ASSEMBLY, SENTENCE_ORDER, MATCHING -> Set.of("tileIds");
             case SINGLE_CHOICE -> Set.of("optionId");
             case TEXT_INPUT -> Set.of("text");
             case ERROR_CORRECTION -> Set.of("segmentId", "text");
@@ -59,6 +59,11 @@ public class QuestionGrader {
                 definition.prompt().tiles().forEach(part -> text.put(part.id(), part.text()));
                 List<String> words = answer.tileIds().stream().map(text::get).toList();
                 boolean correct = rules.acceptedOrders().stream().anyMatch(order -> order.stream().map(text::get).toList().equals(words));
+                yield new Grade(true, correct, correct, null, null);
+            }
+            case MATCHING -> {
+                validateTiles(answer.tileIds(), definition.prompt().options());
+                boolean correct = rules.acceptedOrders().contains(answer.tileIds());
                 yield new Grade(true, correct, correct, null, null);
             }
             case ERROR_CORRECTION -> {

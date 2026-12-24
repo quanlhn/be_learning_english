@@ -4,6 +4,7 @@ import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 
+import com.fasterxml.jackson.annotation.JsonInclude;
 import com.learningenglish.account.EnglishLevel;
 import com.learningenglish.account.StudyArea;
 import jakarta.validation.Valid;
@@ -33,7 +34,27 @@ public final class LearningDtos {
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningLessonSummary")
     public record LessonSummary(UUID id, String title, String objective, String example,
             String topicKey, StudyArea area, EnglishLevel level, int questionCount,
-            String status, Long latestAttemptId, Integer estimatedMinutes, boolean hasTheory) { }
+            String status, Long latestAttemptId, Integer estimatedMinutes, boolean hasTheory,
+            String topicTitle, String parentTopicTitle, LessonKind kind) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="VocabularyCategory")
+    public record VocabularyCategory(String key, String title, long lessons, long completedLessons) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="VocabularyTopic")
+    public record VocabularyTopic(String key, String title, long lessons, long completedLessons, List<VocabularyCategory> categories) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="VocabularyTopicGroup")
+    public record VocabularyTopicGroup(String title, List<VocabularyTopic> topics) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="VocabularyLevelCount")
+    public record VocabularyLevelCount(EnglishLevel level, long lessons) { }
+
+    /** levels always counts every level of the kind; groups only holds the chosen level, or all when level is null. */
+    @io.swagger.v3.oas.annotations.media.Schema(name="VocabularyOutline")
+    public record VocabularyOutline(LessonKind kind, EnglishLevel level, List<VocabularyLevelCount> levels, List<VocabularyTopicGroup> groups) { }
+
+    @io.swagger.v3.oas.annotations.media.Schema(name="VocabularyLessons")
+    public record VocabularyLessons(List<LessonSummary> items, int page, int size, long totalElements, int totalPages) { }
 
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheoryPoint")
     public record TheoryPoint(String title, String body) { }
@@ -45,7 +66,10 @@ public final class LearningDtos {
     public record TheoryPitfall(String wrong, String right, String reason) { }
 
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheoryWord")
-    public record TheoryWord(String term, String ipa, String meaning) { }
+    public record TheoryWord(String term, String ipa, String meaning,
+            @JsonInclude(JsonInclude.Include.NON_NULL) String partOfSpeech, @JsonInclude(JsonInclude.Include.NON_NULL) String example) {
+        public TheoryWord(String term, String ipa, String meaning) { this(term, ipa, meaning, null, null); }
+    }
 
     /** Shown before practice. Every list may be empty; it never contains an answer key. */
     @io.swagger.v3.oas.annotations.media.Schema(name="LearningTheory")

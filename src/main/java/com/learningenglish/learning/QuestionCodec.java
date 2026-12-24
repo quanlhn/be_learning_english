@@ -75,6 +75,15 @@ public class QuestionCodec {
                 }
                 acceptedText(rules.acceptedText());
             }
+            // tiles are the words in display order; an accepted order lists the option that belongs to each of them.
+            case MATCHING -> {
+                check(area == StudyArea.VOCABULARY && prompt.tiles().size() >= 2 && prompt.tiles().size() == prompt.options().size()
+                        && rules.acceptedOrders().size() == 1);
+                // A repeated word or meaning would have two right answers.
+                check(distinctText(prompt.tiles()) && distinctText(prompt.options()));
+                List<String> order = rules.acceptedOrders().get(0);
+                check(order.size() == prompt.options().size() && new HashSet<>(order).equals(ids(prompt.options())));
+            }
             case SINGLE_CHOICE -> check(!rules.correctOptionIds().isEmpty()
                     && ids(prompt.options()).containsAll(rules.correctOptionIds()));
             case ERROR_CORRECTION -> {
@@ -95,6 +104,10 @@ public class QuestionCodec {
 
     private Set<String> ids(List<Part> values) {
         return values.stream().map(Part::id).collect(Collectors.toSet());
+    }
+
+    private boolean distinctText(List<Part> values) {
+        return values.stream().map(part -> part.text().strip().toLowerCase(java.util.Locale.ROOT)).distinct().count() == values.size();
     }
 
     private void acceptedText(List<String> values) { check(!values.isEmpty() && values.stream().allMatch(this::text)); }

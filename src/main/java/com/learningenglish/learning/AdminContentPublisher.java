@@ -30,13 +30,15 @@ public class AdminContentPublisher {
         for(UUID version:versions) {
             if(jdbc.queryForObject("SELECT COUNT(*) FROM learning_question_version WHERE id=? AND area=? AND english_level=? AND approved=TRUE",Integer.class,version,area.name(),level.name())!=1) { throw LearningProblem.invalid("questionIds","Choose approved questions of the lesson skill and level."); }
         }
-        jdbc.update("INSERT INTO learning_lesson(id,title,objective,topic_key,topic_title,area,english_level,published) VALUES (?,?,?,?,?,?,?,TRUE)",id,title,objective,topicKey,topicTitle,area.name(),level.name());
+        jdbc.update("INSERT INTO learning_lesson(id,title,objective,topic_key,topic_title,area,english_level,published,lesson_kind) VALUES (?,?,?,?,?,?,?,TRUE,?)",id,title,objective,topicKey,topicTitle,area.name(),level.name(),
+                area==StudyArea.VOCABULARY?LessonKind.ofTopic(topicKey).name():null);
         for(int i=0;i<versions.size();i++) { jdbc.update("INSERT INTO learning_lesson_question(lesson_id,position,question_version_id) VALUES (?,?,?)",id,i,versions.get(i)); }
         versions.stream().sorted(Comparator.comparing(UUID::toString)).forEach(version->jdbc.update("UPDATE learning_question_version SET learner_visible=TRUE WHERE id=?",version));
         return id;
     }
     public record PackLesson(String key,String contentHash,String title,String objective,StudyArea area,EnglishLevel level,String topicKey,String topicTitle,
-            int topicPosition,int lessonPosition,Integer estimatedMinutes,LearningDtos.Theory theory) { }
+            int topicPosition,int lessonPosition,Integer estimatedMinutes,LearningDtos.Theory theory,
+            LessonKind kind,String parentTopicKey,String parentTopicTitle,String topicGroupTitle) { }
     /** Creates or updates the lesson with this key. Past attempts keep their own pinned question versions. */
     public UUID packLesson(PackLesson lesson,List<UUID> versions) {
         transaction();
@@ -46,9 +48,10 @@ public class AdminContentPublisher {
             jdbc.update("INSERT INTO learning_lesson(id,title,objective,topic_key,topic_title,area,english_level,published,lesson_key) VALUES (?,?,?,?,?,?,?,TRUE,?)",
                     id,lesson.title(),lesson.objective(),lesson.topicKey(),lesson.topicTitle(),lesson.area().name(),lesson.level().name(),lesson.key());
         }
-        jdbc.update("UPDATE learning_lesson SET title=?,objective=?,topic_key=?,topic_title=?,area=?,english_level=?,published=TRUE,content_hash=?,theory_json=?,topic_position=?,lesson_position=?,estimated_minutes=? WHERE id=?",
+        jdbc.update("UPDATE learning_lesson SET title=?,objective=?,topic_key=?,topic_title=?,area=?,english_level=?,published=TRUE,content_hash=?,theory_json=?,topic_position=?,lesson_position=?,estimated_minutes=?,lesson_kind=?,parent_topic_key=?,parent_topic_title=?,topic_group_title=? WHERE id=?",
                 lesson.title(),lesson.objective(),lesson.topicKey(),lesson.topicTitle(),lesson.area().name(),lesson.level().name(),lesson.contentHash(),
-                lesson.theory()==null?null:json(lesson.theory()),lesson.topicPosition(),lesson.lessonPosition(),lesson.estimatedMinutes(),id);
+                lesson.theory()==null?null:json(lesson.theory()),lesson.topicPosition(),lesson.lessonPosition(),lesson.estimatedMinutes(),
+                lesson.kind()==null?null:lesson.kind().name(),lesson.parentTopicKey(),lesson.parentTopicTitle(),lesson.topicGroupTitle(),id);
         jdbc.update("UPDATE learning_question_version SET retired=TRUE WHERE id IN (SELECT question_version_id FROM learning_lesson_question WHERE lesson_id=?)",id);
         jdbc.update("DELETE FROM learning_lesson_question WHERE lesson_id=?",id);
         for(int i=0;i<versions.size();i++) {

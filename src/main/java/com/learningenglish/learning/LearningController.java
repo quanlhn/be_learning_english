@@ -10,6 +10,7 @@ import jakarta.validation.Valid;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.Pattern;
+import jakarta.validation.constraints.Size;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -42,6 +43,21 @@ public class LearningController {
     public TopicOutline topics(Principal principal, @RequestParam StudyArea area,
             @RequestParam(required = false) EnglishLevel level) {
         return guide.topics(owner(principal), area, level);
+    }
+    @GetMapping("/vocabulary/topics")
+    public VocabularyOutline vocabularyTopics(Principal principal, @RequestParam(defaultValue = "WORD") LessonKind kind,
+            @RequestParam(required = false) EnglishLevel level) {
+        return service.vocabularyOutline(owner(principal), kind, level);
+    }
+    @GetMapping("/vocabulary/lessons")
+    public VocabularyLessons vocabularyLessons(Principal principal, @RequestParam(defaultValue = "WORD") LessonKind kind,
+            @RequestParam(required = false) EnglishLevel level,
+            @RequestParam(required = false) @Pattern(regexp = "[a-z0-9-]{1,80}") String topic,
+            @RequestParam(required = false) @Pattern(regexp = "[a-z0-9-]{1,80}") String category,
+            @RequestParam(required = false) @Size(max = 100) String q,
+            @RequestParam(defaultValue = "0") @Min(0) @Max(100000) int page,
+            @RequestParam(defaultValue = "20") @Min(1) @Max(50) int size) {
+        return service.vocabularyLessons(owner(principal), kind, level, topic, category, q, page, size);
     }
     @GetMapping("/recommendations")
     public Recommendations recommendations(Principal principal) { return guide.recommendations(owner(principal)); }

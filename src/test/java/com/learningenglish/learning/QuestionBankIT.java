@@ -33,6 +33,12 @@ class QuestionBankIT extends ReviewMatchSupport {
         assertThatThrownBy(() -> bank.matchQuestions(StudyArea.LISTENING, EnglishLevel.C2, 2))
                 .isInstanceOf(LearningProblem.class).extracting("code").isEqualTo("INSUFFICIENT_CONTENT");
     }
+    @Test void drawsDifferentQuestionsFromASmallPool() {
+        for (int index = 0; index < 12; index++) { fixtures.question(StudyArea.READING, EnglishLevel.C2, LearningFixtures.choice(), "small-" + UUID.randomUUID()); }
+        var seen = new java.util.HashSet<UUID>();
+        for (int round = 0; round < 12; round++) { bank.matchQuestions(StudyArea.READING, EnglishLevel.C2, 3).forEach(question -> seen.add(question.id())); }
+        assertThat(seen.size()).isGreaterThan(6);
+    }
     @Test void selfRecordingCannotEnterScoredMatchPool() {
         fixtures.question(StudyArea.PRONUNCIATION, EnglishLevel.C2, LearningFixtures.recording(), "self-" + UUID.randomUUID());
         assertThatThrownBy(() -> bank.matchQuestions(StudyArea.PRONUNCIATION, EnglishLevel.C2, 1))

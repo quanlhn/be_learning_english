@@ -102,6 +102,68 @@ class LessonPackIT {
         assertThat(jdbc.queryForObject("SELECT published FROM learning_lesson WHERE lesson_key='test-pack'",Boolean.class)).isTrue();
     }
 
+    @Test void vocabularyLessonsAreFoundByKindTopicCategoryLevelAndText() throws Exception {
+        UUID admin=account(true),learner=account(false);
+        importer.importLesson(admin,vocabulary("v-birds-b1","birds","Chim",EnglishLevel.B1,LessonKind.WORD),directory);
+        importer.importLesson(admin,vocabulary("v-birds-c1","birds","Chim",EnglishLevel.C1,LessonKind.WORD),directory);
+        importer.importLesson(admin,vocabulary("v-fish-b1","fish","Cá 100%",EnglishLevel.B1,LessonKind.WORD),directory);
+        importer.importLesson(admin,vocabulary("v-idiom-b1","idiom-luck","May mắn",EnglishLevel.B1,LessonKind.IDIOM),directory);
+        old("VOCABULARY");
+        var attempt=learning.start(learner,id("v-birds-b1"),UUID.randomUUID());
+        learning.submit(learner,attempt.id(),1,new SubmitRequest(UUID.randomUUID(),new Answer(null,null,List.of("b","a"),null,null,null)));
+
+        var all=learning.vocabularyOutline(learner,LessonKind.WORD,null);
+        var animals=all.groups().stream().filter(group->group.title().equals("Thiên nhiên")).findFirst().orElseThrow().topics().get(0);
+        assertThat(animals.key()).isEqualTo("animals");assertThat(animals.lessons()).isEqualTo(3);assertThat(animals.completedLessons()).isEqualTo(1);
+        assertThat(animals.categories()).extracting(VocabularyCategory::key).containsExactlyInAnyOrder("birds","fish");
+        // Lessons made before topics had parents stay reachable, in the untitled group.
+        assertThat(all.groups()).filteredOn(group->group.title().isEmpty()).flatExtracting(VocabularyTopicGroup::topics).extracting(VocabularyTopic::key).contains("old");
+        var c1=learning.vocabularyOutline(learner,LessonKind.WORD,EnglishLevel.C1);
+        assertThat(c1.groups()).flatExtracting(VocabularyTopicGroup::topics).singleElement().satisfies(topic->{ assertThat(topic.lessons()).isEqualTo(1);assertThat(topic.completedLessons()).isZero(); });
+        assertThat(c1.levels()).hasSizeGreaterThan(1);
+        assertThat(learning.vocabularyOutline(learner,LessonKind.IDIOM,null).groups()).flatExtracting(VocabularyTopicGroup::topics).hasSize(1);
+
+        assertThat(titles(learner,LessonKind.WORD,null,"animals",null,null)).containsExactlyInAnyOrder("v-birds-b1","v-birds-c1","v-fish-b1");
+        assertThat(titles(learner,LessonKind.WORD,null,"animals","birds",null)).containsExactly("v-birds-b1","v-birds-c1");
+        assertThat(titles(learner,LessonKind.WORD,EnglishLevel.C1,null,null,"CHIM")).containsExactly("v-birds-c1");
+        assertThat(titles(learner,LessonKind.WORD,null,null,null,"100%")).containsExactly("v-fish-b1");
+        assertThat(titles(learner,LessonKind.WORD,EnglishLevel.C1,null,null,"dong VAT")).isEqualTo(titles(learner,LessonKind.WORD,EnglishLevel.C1,null,null,"động vật")).isNotEmpty();
+        assertThat(titles(learner,LessonKind.WORD,null,null,null,"%_%")).isEmpty();
+        assertThat(titles(learner,LessonKind.WORD,null,"old",null,null)).containsExactly("Old");
+        assertThat(titles(learner,LessonKind.IDIOM,null,null,null,null)).containsExactly("v-idiom-b1");
+        var first=learning.vocabularyLessons(learner,LessonKind.WORD,null,"animals",null,null,0,2);
+        assertThat(first.items()).hasSize(2);assertThat(first.totalElements()).isEqualTo(3);assertThat(first.totalPages()).isEqualTo(2);
+        assertThat(first.items().get(0).status()).isEqualTo("COMPLETED");
+    }
+
+    @Test void rebuiltPackHidesOnlyItsOwnMissingLessonsAndTheyCanComeBack() throws Exception {
+        UUID admin=account(true);
+        for(String key:List.of("word-v3-kept","word-v3-gone","word-v2-other")) { importer.importLesson(admin,vocabulary(key,key,key,EnglishLevel.B1,LessonKind.WORD),directory); }
+        assertThat(importer.hideMissingLessons(Set.of("word-v3-kept"))).isEqualTo(1);
+        assertThat(published(id("word-v3-gone"))).isFalse();assertThat(published(id("word-v3-kept"))).isTrue();assertThat(published(id("word-v2-other"))).isTrue();
+        assertThat(retired("word-v3-gone")).isTrue();assertThat(retired("word-v3-kept")).isFalse();
+        importer.importLesson(admin,vocabulary("word-v3-gone","word-v3-gone","word-v3-gone",EnglishLevel.B1,LessonKind.WORD),directory);
+        assertThat(published(id("word-v3-gone"))).isTrue();
+    }
+    private boolean retired(String key) {
+        return jdbc.queryForObject("SELECT v.retired FROM learning_question_version v JOIN learning_lesson_question q ON q.question_version_id=v.id JOIN learning_lesson l ON l.id=q.lesson_id WHERE l.lesson_key=?",Boolean.class,key);
+    }
+
+    @Test void packWithoutTheNewFieldsKeepsItsStoredForm() throws Exception {
+        assertThat(mapper.writeValueAsString(lesson("An explanation that is long enough."))).doesNotContain("\"kind\":null","parentTopic","topicGroup","partOfSpeech");
+    }
+
+    private List<String> titles(UUID learner,LessonKind kind,EnglishLevel level,String topic,String category,String text) {
+        return learning.vocabularyLessons(learner,kind,level,topic,category,text,0,20).items().stream().map(LessonSummary::title).toList();
+    }
+    private UUID id(String key) { return jdbc.queryForObject("SELECT id FROM learning_lesson WHERE lesson_key=?",UUID.class,key); }
+    private static LessonPack.Lesson vocabulary(String key,String category,String title,EnglishLevel level,LessonKind kind) {
+        var definition=new QuestionDefinition(QuestionType.MATCHING,new Prompt("Nối từ với nghĩa.","Nối 2 từ với nghĩa.",null,List.of(new Part("a","con mèo"),new Part("b","con chó")),List.of(new Part("1","dog"),new Part("2","cat")),List.of(),List.of(),null),
+                new Rules(List.of(),List.of(),List.of(List.of("b","a")),List.of(),null,false,false),"dog là con chó, cat là con mèo.",null,null);
+        return new LessonPack.Lesson(key,StudyArea.VOCABULARY,level,category,title,1,1,key,"Nắm hai từ.",5,null,List.of(new LessonPack.Source("TEXT",key,"Test","Test credit",null)),
+                List.of(new LessonPack.Question("VOCAB_MATCHING","Nối từ","vocab:"+key,title,definition,null,null,null,List.of())),kind,kind==LessonKind.WORD?"animals":"idioms","Động vật","Thiên nhiên");
+    }
+
     private boolean published(UUID id) { return jdbc.queryForObject("SELECT published FROM learning_lesson WHERE id=?",Boolean.class,id); }
     private UUID old(String area) {
         UUID id=UUID.randomUUID();
@@ -112,7 +174,7 @@ class LessonPackIT {
                 new Rules(List.of(),List.of("a"),List.of(),List.of(),null,false,true),explanation,"A cat.","A cat.");
         return new LessonPack.Lesson("test-pack",StudyArea.LISTENING,EnglishLevel.B1,"animals","Động vật",1,1,"Animals","Nghe tên con vật.",5,
                 new Theory(null,null,null,List.of(new TheoryWord("cat",null,"mèo"))),List.of(new LessonPack.Source("AUDIO","clip-source","Clip","Test credit","https://example.com")),
-                List.of(new LessonPack.Question("LISTENING_CHOICE","Which animal?","listening:test:1","Animals",definition,"clip.wav","Test credit",null,List.of())));
+                List.of(new LessonPack.Question("LISTENING_CHOICE","Which animal?","listening:test:1","Animals",definition,"clip.wav","Test credit",null,List.of())),null,null,null,null);
     }
     /** Long enough for every shadowing segment of the pack. */
     private static byte[] longWav() {

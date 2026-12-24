@@ -22,6 +22,7 @@ class QuestionGraderTest {
                 Arguments.of(LearningFixtures.text(), answer(null, "  MAKE.  ", null, null, null, null)),
                 Arguments.of(LearningFixtures.order(), answer(null, null, List.of("train", "left", "before", "arrived"), null, null, null)),
                 Arguments.of(LearningFixtures.order(), answer(null, null, List.of("before", "arrived", "train", "left"), null, null, null)),
+                Arguments.of(LearningFixtures.matching(), answer(null, null, List.of("b", "a"), null, null, null)),
                 Arguments.of(LearningFixtures.correction(), answer(null, "for", null, "since", null, null)),
                 Arguments.of(LearningFixtures.evidence(), answer("a", null, null, null, "s1", null)));
     }
@@ -39,6 +40,8 @@ class QuestionGraderTest {
                 Arguments.of(LearningFixtures.choice(), answer("a", "spoofed answer", null, null, null, null)),
                 Arguments.of(LearningFixtures.word(), answer(null, null, List.of("s", "t", "u", "d"), null, null, null)),
                 Arguments.of(LearningFixtures.word(), answer(null, null, List.of("s", "s", "u", "d", "y"), null, null, null)),
+                Arguments.of(LearningFixtures.matching(), answer(null, null, List.of("b", "b"), null, null, null)),
+                Arguments.of(LearningFixtures.matching(), answer(null, null, List.of("2", "1"), null, null, null)),
                 Arguments.of(LearningFixtures.evidence(), answer("a", null, null, null, null, null)),
                 Arguments.of(LearningFixtures.text(), answer(null, " ", null, null, null, null)),
                 Arguments.of(LearningFixtures.recording(), answer(null, null, null, null, null, null)));
@@ -49,6 +52,11 @@ class QuestionGraderTest {
     void invalidOrIncompleteInteractionIsNotScored(QuestionDefinition definition, Answer answer) {
         assertThatThrownBy(() -> grader.grade(definition, answer)).isInstanceOf(LearningProblem.class)
                 .extracting("code").isEqualTo("INVALID_ANSWER");
+    }
+
+    @Test
+    void matchingWithTwoMeaningsSwappedIsWrong() {
+        assertThat(grader.grade(LearningFixtures.matching(), answer(null, null, List.of("a", "b"), null, null, null)).correct()).isFalse();
     }
 
     @Test

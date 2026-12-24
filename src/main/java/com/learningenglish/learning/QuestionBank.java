@@ -53,24 +53,27 @@ public class QuestionBank {
     }
     /** Random approved questions that fit a timed round; retired ones only fill a shortage. */
     public List<ReviewedQuestion> matchQuestions(StudyArea area, EnglishLevel level, int count) {
-        List<ReviewedQuestion> current = new ArrayList<>(), retired = new ArrayList<>();
-        for (int page = 0; ; page++) {
-            var batch = repository.findByAreaAndLevelAndApprovedTrueOrderByRetiredAscIdAsc(area, level,
-                    org.springframework.data.domain.PageRequest.of(page, 64));
-            for (QuestionVersion candidate : batch) {
-                ReviewedQuestion question = optional(candidate);
-                if (question != null && question.definition().type() != QuestionType.SELF_RECORDING && fitsTimedRound(question.definition())) {
-                    (candidate.isRetired() ? retired : current).add(question);
+        List<ReviewedQuestion> result = new ArrayList<>();
+        // Shuffling IDs first means only a few of possibly thousands of questions are read.
+        for (boolean retired : new boolean[] { false, true }) {
+            List<UUID> ids = new ArrayList<>(repository.selectableIds(area, level, retired));
+            java.util.Collections.shuffle(ids);
+            for (int from = 0; from < ids.size(); from += 64) {
+                var batch = ids.subList(from, Math.min(ids.size(), from + 64));
+                java.util.Map<UUID, QuestionVersion> versions = new java.util.HashMap<>();
+                repository.findAllById(batch).forEach(version -> versions.put(version.getId(), version));
+                // The database returns a batch in its own order; the shuffled one decides.
+                for (UUID id : batch) {
+                    ReviewedQuestion question = versions.containsKey(id) ? optional(versions.get(id)) : null;
+                    if (question != null && question.definition().type() != QuestionType.SELF_RECORDING
+                            && question.definition().type() != QuestionType.MATCHING && fitsTimedRound(question.definition())) {
+                        result.add(question);
+                        if (result.size() == count) { return List.copyOf(result); }
+                    }
                 }
             }
-            if (batch.size() < 64) { break; }
         }
-        if (current.size() + retired.size() < count) {
-            throw LearningProblem.conflict("INSUFFICIENT_CONTENT", "Not enough approved scored questions for this configuration.");
-        }
-        java.util.Collections.shuffle(current); java.util.Collections.shuffle(retired);
-        current.addAll(retired);
-        return List.copyOf(current.subList(0, count));
+        throw LearningProblem.conflict("INSUFFICIENT_CONTENT", "Not enough approved scored questions for this configuration.");
     }
     /** A round lasts at most two minutes per question, too short for a full article or recording. */
     private boolean fitsTimedRound(QuestionDefinition definition) {
@@ -87,20 +90,8 @@ public class QuestionBank {
     public List<ReviewedQuestion> newQuestions(UUID owner, StudyArea area, EnglishLevel level, int count, java.util.Set<String> previouslySent) {
         java.util.Set<String> seen = new java.util.HashSet<>(repository.learnedKnowledge(owner));
         seen.addAll(previouslySent);
-        List<ReviewedQuestion> result = new ArrayList<>();
-        for (int page=0;;page++) {
-            var batch=repository.findByAreaAndLevelAndApprovedTrueAndRetiredFalseOrderByIdAsc(area,level,org.springframework.data.domain.PageRequest.of(page,64));
-            for (QuestionVersion candidate:batch) {
-                if (seen.contains(candidate.getKnowledgeKey())) { continue; }
-                ReviewedQuestion q=optional(candidate);
-                if(q!=null && q.definition().type()!=QuestionType.SELF_RECORDING && telegramMedia(q)) {
-                    result.add(q); seen.add(q.knowledgeKey());
-                    if(result.size()==count) { return List.copyOf(result); }
-                }
-            }
-            if(batch.size()<64) { break; }
-        }
-        return List.copyOf(result);
+        return telegramQuestions(repository.candidates(area, level).stream().filter(candidate -> !seen.contains(candidate.getKnowledgeKey()))
+                .map(QuestionVersionRepository.Candidate::getId).toList(), count, question -> seen.add(question.knowledgeKey()));
     }
     /**
      * Unused questions on knowledge the learner has met, for when newQuestions runs out.
@@ -109,18 +100,37 @@ public class QuestionBank {
      * @param recentKeys knowledge keys sent before, least recent first
      */
     public List<ReviewedQuestion> furtherQuestions(StudyArea area, EnglishLevel level, int count, java.util.Set<UUID> used, List<String> recentKeys) {
-        java.util.Map<String, java.util.ArrayDeque<ReviewedQuestion>> byKey = new java.util.LinkedHashMap<>();
-        for (ReviewedQuestion question : telegramQuestions(area, level, Integer.MAX_VALUE)) {
-            if (!used.contains(question.id())) { byKey.computeIfAbsent(question.knowledgeKey(), key -> new java.util.ArrayDeque<>()).add(question); }
+        java.util.Map<String, java.util.ArrayDeque<UUID>> byKey = new java.util.LinkedHashMap<>();
+        for (var candidate : repository.candidates(area, level)) {
+            if (!used.contains(candidate.getId())) { byKey.computeIfAbsent(candidate.getKnowledgeKey(), key -> new java.util.ArrayDeque<>()).add(candidate.getId()); }
         }
+        java.util.Map<String, Integer> sentAt = new java.util.HashMap<>();
+        for (String key : recentKeys) { sentAt.putIfAbsent(key, sentAt.size()); }
         List<String> order = new ArrayList<>(byKey.keySet());
-        order.sort(java.util.Comparator.comparingInt(recentKeys::indexOf));
-        List<ReviewedQuestion> result = new ArrayList<>();
-        for (boolean found = true; found && result.size() < count; ) {
+        order.sort(java.util.Comparator.comparingInt(key -> sentAt.getOrDefault(key, -1)));
+        List<UUID> turns = new ArrayList<>();
+        for (boolean found = true; found; ) {
             found = false;
             for (String key : order) {
-                var next = byKey.get(key).poll();
-                if (next != null && result.size() < count) { result.add(next); found = true; }
+                UUID next = byKey.get(key).poll();
+                if (next != null) { turns.add(next); found = true; }
+            }
+        }
+        return telegramQuestions(turns, count, question -> true);
+    }
+    /** The first questions Telegram can show, in the given order; reads a few at a time. */
+    private List<ReviewedQuestion> telegramQuestions(List<UUID> ids, int count, java.util.function.Predicate<ReviewedQuestion> wanted) {
+        List<ReviewedQuestion> result = new ArrayList<>();
+        for (int from = 0; from < ids.size(); from += 64) {
+            var batch = ids.subList(from, Math.min(ids.size(), from + 64));
+            java.util.Map<UUID, QuestionVersion> versions = new java.util.HashMap<>();
+            repository.findAllById(batch).forEach(version -> versions.put(version.getId(), version));
+            for (UUID id : batch) {
+                ReviewedQuestion question = versions.containsKey(id) ? optional(versions.get(id)) : null;
+                if (question != null && question.definition().type() != QuestionType.SELF_RECORDING && telegramMedia(question) && wanted.test(question)) {
+                    result.add(question);
+                    if (result.size() == count) { return List.copyOf(result); }
+                }
             }
         }
         return List.copyOf(result);
@@ -159,7 +169,11 @@ public class QuestionBank {
         if(!value.isLearnerVisible()) { return null; }
         try { return reviewed(value); } catch (LearningProblem problem) { return null; }
     }
-    private boolean telegramMedia(ReviewedQuestion question) { var url=question.definition().prompt().audioUrl();return url==null || !url.startsWith("/api/learning/media/"); }
+    /** False for private recordings and for pairs, which need the web page. */
+    private boolean telegramMedia(ReviewedQuestion question) {
+        var url=question.definition().prompt().audioUrl();
+        return question.definition().type()!=QuestionType.MATCHING && (url==null || !url.startsWith("/api/learning/media/"));
+    }
     public record ReviewedQuestion(UUID id, String knowledgeKey, String knowledgeTitle, StudyArea area,
             EnglishLevel level, QuestionDefinition definition) { }
     public record Evaluation(ReviewedQuestion question, QuestionGrader.Grade grade, Feedback feedback) { }

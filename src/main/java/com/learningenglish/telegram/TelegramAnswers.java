@@ -76,6 +76,7 @@ public class TelegramAnswers {
         return switch(definition.type()) {
             case SINGLE_CHOICE -> new Answer(option(value,prompt.options(),position),null,null,null,null,null);
             case TEXT_INPUT -> new Answer(null,english(value,definition,position),null,null,null,null);
+            case MATCHING -> throw problem("Câu "+position+": câu nối từ chỉ làm được trên web.");
             case WORD_ASSEMBLY, SENTENCE_ORDER -> new Answer(null,null,order(value,prompt.tiles(),position),null,null,null);
             case ERROR_CORRECTION -> correction(value,definition,position);
             case READING_EVIDENCE -> evidence(value,prompt,position);

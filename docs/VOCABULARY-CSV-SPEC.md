@@ -4,7 +4,7 @@ Cập nhật 22/12/2026. Tài liệu này quy định **một cấu trúc CSV du
 
 Ba file cũ `english_b1.csv`, `english_b2.csv`, `english_c1.csv` **không** theo định dạng này. Chúng vẫn được nhập bằng các adapter riêng mô tả trong [Nhập kho từ vựng](VOCABULARY-IMPORT.md). Dữ liệu mới phải theo định dạng v1 dưới đây.
 
-> **Trạng thái:** đây là quy định định dạng. Importer hiện tại chưa đọc được định dạng v1, và schema còn thiếu một số cột. Xem [Ánh xạ vào database](#ánh-xạ-vào-database-và-phần-chưa-hỗ-trợ).
+> **Trạng thái:** từ V18, định dạng v1 nhập được bằng [Import-VocabularyV1.ps1](../scripts/Import-VocabularyV1.ps1). Xem [Ánh xạ vào database](#ánh-xạ-vào-database-và-phần-chưa-hỗ-trợ).
 
 ## 1. Quy tắc chung
 
@@ -201,25 +201,14 @@ Nên lưu riêng dữ liệu gốc (HTML/JSON) mỗi lần cào. Coi file CSV l�
 
 ## Ánh xạ vào database và phần chưa hỗ trợ
 
-| Cột CSV | Bảng/cột ([V9](../src/main/resources/db/migration/V9__create_vocabulary_catalog.sql)) | Hiện trạng |
-|---|---|---|
-| `headword` | `vocabulary_entry.headword` | Có |
-| `part_of_speech` | `vocabulary_sense.part_of_speech` | Có |
-| `meaning_vi` | `vocabulary_sense.meaning_vi` | Có, nhưng đang `NOT NULL` |
-| `ipa_uk`, `ipa_us` | `vocabulary_pronunciation.ipa` | Có, nhưng chưa lưu giọng (accent) |
-| `english_level`, `topic` | `vocabulary_sense_context`, `vocabulary_topic` | Có, nhưng cả hai đang bắt buộc để tạo context |
-| `source_key`, `source_url`, `license_code` | `vocabulary_source` | Có |
-| Toàn bộ dòng gốc | `vocabulary_import_record.raw_fields_json` | Có, giữ nguyên để truy vết |
-| `entry_type`, `base_word`, `definition_en`, `example_*`, `pattern`, `usage_labels`, `synonyms`, `antonyms`, `meaning_vi_origin`, `sense_no` | — | **Chưa có cột**; tạm thời chỉ còn lại trong `raw_fields_json` |
+[V18](../src/main/resources/db/migration/V18__extend_vocabulary_dictionary.sql) thêm các cột còn thiếu vào `vocabulary_sense`; mỗi dòng CSV là một nghĩa.
 
-Để nhập đầy đủ định dạng v1 còn cần:
+| Cột CSV | Nơi lưu |
+|---|---|
+| `headword` | `vocabulary_entry.headword` |
+| `entry_type`, `part_of_speech`, `english_level`, `definition_en`, `meaning_vi`, ví dụ, IPA Anh/Mỹ, cấu trúc, nhãn, đồng/trái nghĩa, `source_url` | cột tương ứng của `vocabulary_sense` |
+| `topic` | `vocabulary_sense_topic`, nối tới cây GROUP > TOPIC > CATEGORY trong `vocabulary_topic` (đọc từ `topic_map.csv`) |
 
-1. **Migration mới** cho các thay đổi sau:
-   - cho `meaning_vi` được trống, thêm `definition_en` và điều kiện `CHECK (meaning_vi IS NOT NULL OR definition_en IS NOT NULL)`;
-   - thêm `entry_type`/`base_word`;
-   - thêm bảng câu ví dụ;
-   - thêm cột accent cho phát âm;
-   - thêm nơi lưu nhãn văn phong và từ đồng/trái nghĩa.
-2. **Quyết định cách xử lý dòng thiếu `english_level`/`topic`**: hiện `vocabulary_sense_context` bắt buộc cả hai.
-3. **Adapter v1 trong [VocabularyCsvNormalizer](../src/main/java/com/learningenglish/vocabulary/VocabularyCsvNormalizer.java)**, nhận diện file v1 bằng header. Hiện importer từ chối mọi định dạng lạ.
-4. **Bộ tạo câu hỏi**: dòng chỉ có `definition_en` sẽ chưa vào bài học cho đến khi có `meaning_vi`, hoặc khi có thêm dạng câu hỏi theo định nghĩa tiếng Anh.
+- `meaning_vi` được để trống khi có `definition_en`. Nghĩa chưa dịch vẫn tra cứu được, nhưng chưa vào bài học.
+- Một nghĩa được nhận ra bằng nguồn, mục từ, loại, từ loại và định nghĩa. Nhập lại file đã sửa bản dịch thì nghĩa đó được cập nhật, không tạo trùng.
+- Ba file cũ B1/B2/C1 vẫn dùng importer riêng.

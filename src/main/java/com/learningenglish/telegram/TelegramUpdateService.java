@@ -4,6 +4,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.*;
 import java.util.*;
 import com.learningenglish.account.AccountService;
+import com.learningenglish.dictionary.*;
 import com.learningenglish.learning.*;
 import com.learningenglish.learning.LearningDtos.Answer;
 import com.learningenglish.review.*;
@@ -35,12 +36,13 @@ public class TelegramUpdateService {
     private final TelegramProperties properties;
     private final SnapshotJson json;
     private final Clock clock;
+    private final DictionaryService dictionary;
     public TelegramUpdateService(TelegramGuardRepository guard,TelegramLinkRepository links,TelegramLinkTokenRepository tokens,TelegramDeliveryRepository deliveries,
             TelegramOutgoingRepository outgoing,TelegramUpdateReceiptRepository updates,TelegramService telegram,TelegramQueue queue,AccountService accounts,
-            QuestionBank bank,QuestionGrader grader,ReviewInboxService review,TelegramAnswers answers,TelegramFormat format,TelegramProperties properties,SnapshotJson json,Clock clock) {
+            QuestionBank bank,QuestionGrader grader,ReviewInboxService review,TelegramAnswers answers,TelegramFormat format,TelegramProperties properties,SnapshotJson json,Clock clock,DictionaryService dictionary) {
         this.guard=guard;this.links=links;this.tokens=tokens;this.deliveries=deliveries;this.outgoing=outgoing;this.updates=updates;this.telegram=telegram;
         this.queue=queue;this.accounts=accounts;this.bank=bank;this.grader=grader;this.review=review;this.answers=answers;this.format=format;
-        this.properties=properties;this.json=json;this.clock=clock;
+        this.properties=properties;this.json=json;this.clock=clock;this.dictionary=dictionary;
     }
     /** The returned value is the webhook response body. */
     public TelegramDtos.WebhookAck process(TelegramDtos.Update update) {
@@ -102,9 +104,14 @@ public class TelegramUpdateService {
                 else { telegram.pause(owner);tell(link,"Đã tạm dừng lịch. Bạn vẫn dùng được /hoc và /on. Gõ /tieptuc để bật lại."); }
             }
             case TIEPTUC -> showSchedule(link,telegram.resume(owner));
+            case DICT -> lookUp(link,command.argument());
             case START, HELP -> queue.say(link,format.help(""));
             case UNKNOWN -> tell(link,"Bot không có lệnh này. Gõ /help để xem các lệnh.");
         }
+    }
+    private void lookUp(TelegramLink link,String word) {
+        if(word.isBlank() || word.length()>100) { tell(link,"Gõ từ cần tra sau lệnh, ví dụ: /dict bar");return; }
+        queue.say(link,format.matches(dictionary.search(word,DictionaryDtos.Kind.ALL,DictionaryService.MAX_RESULTS),word.strip()));
     }
     private void showSchedule(TelegramLink link,TelegramDtos.Settings settings) {
         if(settings.schedule()==null) { tell(link,"Bạn chưa đặt lịch. Đặt lịch trong trang Telegram trên web, hoặc gõ /hoc để học ngay."); }
@@ -161,6 +168,12 @@ public class TelegramUpdateService {
             var notice=telegram.request(link.getAccountId(),purpose,TelegramCommand.Options.NONE);
             notice.ifPresent(text->tell(link,text));
             return notice.isPresent()?null:"Bot đang gửi bài.";
+        }
+        var word=TelegramFormat.WORD.matcher(data);
+        if(word.matches()) {
+            var entry=dictionary.find(TelegramFormat.longId(word.group(1)));
+            if(entry.isEmpty()) { return "Từ này không còn trong từ điển. Gõ /dict để tra lại."; }
+            queue.say(link,format.entry(entry.get()));return null;
         }
         var choice=TelegramFormat.CHOICE.matcher(data);var partial=TelegramFormat.PARTIAL.matcher(data);
         String id=choice.matches()?choice.group(1):partial.matches()?partial.group(2):null;

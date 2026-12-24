@@ -8,6 +8,7 @@ import java.util.function.Function;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 import com.learningenglish.account.*;
+import com.learningenglish.dictionary.DictionaryDtos;
 import com.learningenglish.learning.*;
 import com.learningenglish.learning.LearningDtos.Answer;
 import com.learningenglish.learning.QuestionDefinition.*;
@@ -19,6 +20,8 @@ public class TelegramFormat {
     static final Pattern CHOICE=Pattern.compile("^a:([A-Za-z0-9_-]{22}):(\\d{1,2}):(\\d{1,2})$");
     /** Buttons under the notice about questions that did not arrive: send again, or grade what was seen. */
     static final Pattern PARTIAL=Pattern.compile("^([df]):([A-Za-z0-9_-]{22})$");
+    /** A word in the result list of /dict. */
+    static final Pattern WORD=Pattern.compile("^w:([A-Za-z0-9_-]{22})$");
     static final String MORE_NEW="hoc",MORE_REVIEW="on";
     private static final DateTimeFormatter MOMENT=DateTimeFormatter.ofPattern("HH:mm, dd/MM/yyyy"),DAY=DateTimeFormatter.ofPattern("dd/MM"),CLOCK=DateTimeFormatter.ofPattern("HH:mm");
     private static final List<List<TelegramMessage.Button>> NEXT=List.of(List.of(new TelegramMessage.Button("Học tiếp",MORE_NEW),new TelegramMessage.Button("Ôn tập",MORE_REVIEW)));
@@ -78,7 +81,7 @@ public class TelegramFormat {
             case SENTENCE_ORDER -> "thứ tự các mảnh, ví dụ <code>"+order+"</code>, hoặc gõ cả câu.";
             case ERROR_CORRECTION -> "số của phần sai và cách sửa, ví dụ <code>"+part+" cách sửa</code>.";
             case READING_EVIDENCE -> "chữ của đáp án và số câu chứng minh, ví dụ <code>B "+part+"</code>.";
-            case SINGLE_CHOICE, SELF_RECORDING -> throw new IllegalArgumentException("Unscored Telegram content.");
+            case SINGLE_CHOICE, SELF_RECORDING, MATCHING -> throw new IllegalArgumentException("Unscored Telegram content.");
         };
     }
     /** @param chosen option that gets a check mark, or null */
@@ -163,6 +166,55 @@ public class TelegramFormat {
         return new TelegramMessage(text,lessons.stream().map(lesson->List.of(new TelegramMessage.Button(only!=null?"Gửi lại câu hỏi":label(lesson.purpose())+", "+CLOCK.format(lesson.sentAt().atZone(zone))+": "+lesson.open()+" câu",
                 "d:"+shortId(lesson.delivery())))).toList(),null,false,lessons.stream().collect(Collectors.toMap(Reminder::delivery,Reminder::open)));
     }
+    private static final int BUTTON_TEXT=60,SHORT_WORD=16,MAX_SENSES=12;
+    private static final Map<String,String> TYPES=Map.of("phrasal_verb","cụm động từ","idiom","thành ngữ","collocation","kết hợp từ","phrase","cụm từ","proverb","tục ngữ");
+    private static final Map<String,String> PARTS=Map.ofEntries(Map.entry("noun","danh từ"),Map.entry("verb","động từ"),Map.entry("adjective","tính từ"),Map.entry("adverb","trạng từ"),
+            Map.entry("preposition","giới từ"),Map.entry("conjunction","liên từ"),Map.entry("pronoun","đại từ"),Map.entry("determiner","từ hạn định"),Map.entry("interjection","thán từ"));
+    /** One button per headword, best match first; two short words share a row. */
+    public TelegramMessage matches(DictionaryDtos.Search found,String query) {
+        if(found.items().isEmpty()) { return TelegramMessage.text("Không tìm thấy \""+query+"\". Kiểm tra lại chính tả, hoặc thử một phần của từ."); }
+        List<List<TelegramMessage.Button>> rows=new ArrayList<>();boolean open=false;
+        for(var item:found.items()) {
+            boolean small=item.headword().length()<=SHORT_WORD;
+            String label=item.headword().length()<=BUTTON_TEXT?item.headword():item.headword().substring(0,BUTTON_TEXT-1)+"…";
+            var button=new TelegramMessage.Button(label,"w:"+shortId(item.id()));
+            if(small && open) { rows.get(rows.size()-1).add(button);open=false; }
+            else { rows.add(new ArrayList<>(List.of(button)));open=small; }
+        }
+        return new TelegramMessage("<b>Tra cứu: "+TelegramHtml.escape(query)+"</b>\nCó "+found.items().size()+" kết quả phù hợp nhất. Bấm một từ để xem nghĩa.",rows,null);
+    }
+    /** The first senses of every part of speech in turn, so a long noun never hides the verb; the order of the entry stays. */
+    private static List<DictionaryDtos.Sense> chosen(List<DictionaryDtos.Sense> senses) {
+        Map<String,Integer> seen=new HashMap<>();Map<DictionaryDtos.Sense,Integer> turn=new IdentityHashMap<>();
+        for(var sense:senses) { turn.put(sense,seen.merge(sense.type()+" "+sense.partOfSpeech(),1,Integer::sum)); }
+        var kept=Collections.newSetFromMap(new IdentityHashMap<DictionaryDtos.Sense,Boolean>());
+        senses.stream().sorted(Comparator.comparing(turn::get)).limit(MAX_SENSES).forEach(kept::add);
+        return senses.stream().filter(kept::contains).toList();
+    }
+    public List<TelegramMessage> entry(DictionaryDtos.Entry entry) {
+        StringBuilder text=new StringBuilder("<b>"+TelegramHtml.escape(entry.headword())+"</b>");
+        if(entry.ipaUk()!=null) { text.append("  ").append(TelegramHtml.escape(entry.ipaUk())); }
+        if(entry.ipaUs()!=null && !entry.ipaUs().equals(entry.ipaUk())) { text.append("  (Mỹ) ").append(TelegramHtml.escape(entry.ipaUs())); }
+        text.append('\n');String heading="";int number=0;
+        for(var sense:chosen(entry.senses())) {
+            String own=TYPES.containsKey(sense.type())?TYPES.get(sense.type()):PARTS.getOrDefault(sense.partOfSpeech(),"");
+            if(!own.equals(heading)) { heading=own;number=0;text.append(own.isEmpty()?"\n":"\n<i>"+own+"</i>\n"); }
+            text.append("<b>").append(++number).append(".</b> ").append(TelegramHtml.escape(sense.meaning()==null?"(chưa có nghĩa tiếng Việt)":sense.meaning()));
+            if(sense.level()!=null) { text.append(" [").append(sense.level()).append(']'); }
+            text.append('\n');
+            line(text,"",sense.definition());
+            if(sense.example()!=null) { text.append("<i>").append(TelegramHtml.escape(sense.example())).append("</i>\n"); }
+            if(!sense.synonyms().isEmpty()) { line(text,"Đồng nghĩa: ",String.join(", ",sense.synonyms())); }
+            if(!sense.antonyms().isEmpty()) { line(text,"Trái nghĩa: ",String.join(", ",sense.antonyms())); }
+        }
+        if(entry.senses().size()>MAX_SENSES) { text.append("\nCòn ").append(entry.senses().size()-MAX_SENSES).append(" nghĩa khác, xem ở mục Tra cứu trên web.\n"); }
+        var idioms=entry.related().stream().filter(value->value.type().equals("idiom")).limit(5).toList();
+        if(!idioms.isEmpty()) {
+            text.append("\n<b>Thành ngữ</b>\n");
+            idioms.forEach(value->text.append(TelegramHtml.escape(value.headword())).append(value.meaning()==null?"":": "+TelegramHtml.escape(value.meaning())).append('\n'));
+        }
+        return TelegramHtml.split(text.toString()).stream().map(TelegramMessage::html).toList();
+    }
     /** @param lead line shown above the guide, may be empty */
     public TelegramMessage help(String lead) {
         return new TelegramMessage((lead.isEmpty()?"":TelegramHtml.escape(lead)+"\n\n")+"""
@@ -175,6 +227,7 @@ public class TelegramFormat {
                 /hoc: lấy đề mới ngay. Chọn thêm được: <code>/hoc ngữ pháp C1 3</code>
                 /on: ôn các mục đến hạn
                 /de: gửi lại câu chưa trả lời
+                /dict: tra từ hoặc thành ngữ, ví dụ <code>/dict bar</code>
                 /thongke: kết quả và chuỗi ngày học
                 /lich: xem lịch gửi bài
                 /tamdung: tạm dừng lịch

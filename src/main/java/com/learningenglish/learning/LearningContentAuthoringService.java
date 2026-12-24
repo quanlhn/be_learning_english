@@ -34,7 +34,7 @@ public class LearningContentAuthoringService {
         require(!lesson.questions().isEmpty() && lesson.questions().size() <= 50
                 && lesson.questions().stream().allMatch(q -> q.level() == lesson.level())
                 && lesson.questions().stream().map(Question::id).distinct().count() == lesson.questions().size(), "Invalid authored lesson questions.");
-        jdbc.update("INSERT INTO learning_lesson(id,title,objective,topic_key,topic_title,area,english_level,published) VALUES (?,?,?,?,?,'VOCABULARY',?,FALSE)",
+        jdbc.update("INSERT INTO learning_lesson(id,title,objective,topic_key,topic_title,area,english_level,published,lesson_kind) VALUES (?,?,?,?,?,'VOCABULARY',?,FALSE,'WORD')",
                 lesson.id(), lesson.title(), lesson.objective(), lesson.topicKey(), lesson.topicTitle(), lesson.level().name());
         for (int position = 0; position < lesson.questions().size(); position++) {
             Question question = lesson.questions().get(position);

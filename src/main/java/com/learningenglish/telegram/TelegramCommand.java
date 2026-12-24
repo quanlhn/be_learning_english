@@ -7,7 +7,7 @@ import com.learningenglish.account.*;
 
 /** A slash command typed in the private chat. IPA answers such as /meɪd/ are not commands. */
 record TelegramCommand(Name name,String argument) {
-    enum Name { START, HOC, ON, DE, THONGKE, LICH, TAMDUNG, TIEPTUC, HELP, UNKNOWN }
+    enum Name { START, HOC, ON, DE, THONGKE, LICH, TAMDUNG, TIEPTUC, DICT, HELP, UNKNOWN }
     /** Filters after /hoc or /on; null means the learner did not choose one. */
     record Options(StudyArea area,EnglishLevel level,Integer count) { static final Options NONE=new Options(null,null,null); }
     private static final Pattern COMMAND=Pattern.compile("^/([A-Za-z_]{1,32})(?:@[A-Za-z0-9_]+)?(?:\\s+(.*))?$",Pattern.DOTALL);
