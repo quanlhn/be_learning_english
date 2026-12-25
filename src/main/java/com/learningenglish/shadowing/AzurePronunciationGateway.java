@@ -32,7 +32,8 @@ public class AzurePronunciationGateway implements PronunciationAssessmentGateway
             config.put("Granularity","Phoneme");config.put("Dimension","Comprehensive");config.put("EnableMiscue",true);
             config.put("EnableProsodyAssessment",settings.prosody() && locale.equals("en-US"));
             String header=Base64.getEncoder().encodeToString(mapper.writeValueAsBytes(config));
-            var uri=URI.create("https://"+settings.azureRegion()+".stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language="
+            String host=settings.azureResource().isEmpty()?settings.azureRegion()+".stt.speech.microsoft.com/speech":settings.azureResource()+".cognitiveservices.azure.com/stt/speech";
+            var uri=URI.create("https://"+host+"/recognition/conversation/cognitiveservices/v1?language="
                     +URLEncoder.encode(locale,StandardCharsets.UTF_8)+"&format=detailed");
             var request=HttpRequest.newBuilder(uri).timeout(Duration.ofSeconds(35)).header("Ocp-Apim-Subscription-Key",settings.azureKey())
                     .header("Pronunciation-Assessment",header).header("Content-Type","audio/wav; codecs=audio/pcm; samplerate=16000")

@@ -140,7 +140,7 @@ class VocabularyLessonGenerationIT {
         Flyway.configure().dataSource(ds).locations("classpath:db/migration").target("9").load().migrate();
         var old = new JdbcTemplate(ds); VocabularyGenerationFixtures.seed(old);
         var upgraded = Flyway.configure().dataSource(ds).locations("classpath:db/migration").load(); upgraded.migrate();
-        assertThat(upgraded.info().current().getVersion().toString()).isEqualTo("18");
+        assertThat(upgraded.info().current().getVersion().toString()).isEqualTo("19");
         assertThat(old.queryForObject("SELECT COUNT(*) FROM vocabulary_sense", Integer.class)).isEqualTo(8);
         assertThat(old.queryForObject("SELECT COUNT(*) FROM vocabulary_generation_run", Integer.class)).isZero();
     }

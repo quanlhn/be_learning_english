@@ -221,7 +221,8 @@ Mỗi câu là một tin riêng. Câu trắc nghiệm có nút **A/B/C/D**, bấ
 |---|---|
 | Trắc nghiệm | bấm nút, hoặc `B` |
 | Điền từ | `made` |
-| Ghép từ / sắp xếp câu | số thứ tự các mảnh `3 1 2`, hoặc gõ cả từ/cả câu |
+| Ghép chữ | cả từ, ví dụ `study` |
+| Sắp xếp câu | `3 1 2` hoặc gõ cả câu |
 | Sửa lỗi | `2 for` (số của phần sai, cách sửa) |
 | Reading: đáp án + bằng chứng | `B 1` (chữ đáp án, số câu chứng minh) |
 
@@ -236,10 +237,10 @@ Mỗi câu là một tin riêng. Câu trắc nghiệm có nút **A/B/C/D**, bấ
 - Lựa chọn trắc nghiệm được đánh dấu ngay trên nút, ví dụ `✓ B`. Dấu này chỉ để xem: nếu Telegram không nhận lệnh sửa nút thì đáp án vẫn đã được ghi.
 - Bot nhớ từng đáp án và báo còn câu nào. Đổi đáp án được cho tới khi trả lời câu cuối; đủ câu bot chấm **một lần**. Bấm lại nút của đề đã chấm chỉ hiện điểm cũ.
 - Tin không Reply được tính cho đề chưa xong bot gửi gần nhất, **trong 24 giờ**. Đề cũ hơn: bấm nút, Reply tin câu hỏi, hoặc gõ `/de` để nhận lại rồi trả lời.
-- Khi không Reply, bot không chấm: lời chào, câu trò chuyện ngắn (`ok`, `sorry`, `skip`, `khong biet`, `bo qua`...), biểu tượng cảm xúc, tên lệnh thiếu dấu `/`. Ở câu điền từ còn thêm: tin có dấu tiếng Việt, có dấu hỏi, hoặc dài hơn 4 từ. Bot nhắc cách trả lời và không cho biết tin đó đúng hay sai. Nếu đó là đáp án thật thì Reply tin câu hỏi hoặc nhắn `1=đáp án`. `on`, `help`, `start` vẫn được chấm ở câu điền từ, vì đó là đáp án tiếng Anh hợp lý.
+- Khi không Reply, bot không chấm: lời chào, câu trò chuyện ngắn (`ok`, `sorry`, `skip`, `khong biet`, `bo qua`...), biểu tượng cảm xúc, tên lệnh thiếu dấu `/`. Ở câu điền từ còn thêm: tin có dấu tiếng Việt, có dấu hỏi, hoặc dài hơn 4 từ. Bot nhắc cách trả lời và không cho biết tin đó đúng hay sai. Nếu đó là đáp án thật thì Reply tin câu hỏi hoặc nhắn `1=đáp án`. `on`, `help`, `start` vẫn được chấm ở câu điền từ, vì đó là đáp án tiếng Anh hợp lý. Ở câu ghép chữ, tin dùng đúng các chữ đã cho luôn được chấm.
 - Khi Reply một câu, cả tin là đáp án của câu đó; chỉ `2=...` mới chuyển sang câu 2. Ghi lại số của chính câu đó cũng được: Reply câu 2 với `2. made` hay `2 made` đều là `made`.
 - Có câu không gửi được: các câu đã nhận vẫn làm được. Bấm **Gửi lại** (hoặc `/de`) để nhận câu thiếu, hoặc **Chấm câu đã làm**. Trả lời hết câu đã nhận thì bot chấm luôn và ghi rõ câu nào không tính.
-- Mã cũ (`t1,t2,t3`, `e2|for`, `2|for`, `B|s1`) vẫn dùng được.
+- Mã cũ (`t1,t2,t3`, `e2|for`, `2|for`, `B|s1`) vẫn dùng được. Câu ghép chữ vẫn nhận số thứ tự các chữ.
 - Sai cú pháp thì bot chỉ cách sửa và chưa chấm. Đáp án tiếng Anh lẫn dấu tiếng Việt bị hỏi lại, vì thường do quên tắt bộ gõ.
 - Update trùng không tạo kết quả thứ hai. Bot trả điểm, đáp án, giải thích và giờ ôn lại theo múi giờ của lịch; kiến thức sai trên web/bot gộp vào mục ôn chung.
 

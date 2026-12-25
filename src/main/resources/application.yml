@@ -53,6 +53,9 @@ app:
     azure-region: ${AZURE_SPEECH_REGION:}
     azure-key: ${AZURE_SPEECH_KEY:}
     prosody: ${SHADOWING_PROSODY:false}
+    azure-resource: ${AZURE_SPEECH_RESOURCE:}
+    max-stored-mb: ${SHADOWING_MAX_STORED_MB:60}
+    total-stored-mb: ${SHADOWING_TOTAL_STORED_MB:200}
   auth:
     admin-bootstrap-secret: ${ADMIN_BOOTSTRAP_SECRET:}
     access-token-ttl: ${ACCESS_TOKEN_TTL:30d}

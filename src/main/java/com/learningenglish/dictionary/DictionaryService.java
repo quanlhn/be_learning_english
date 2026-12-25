@@ -21,6 +21,7 @@ public class DictionaryService {
     /** Imported senses come first; a word of the older lists has senses without a source. */
     private static final String SENSE_ORDER = " ORDER BY CASE WHEN s.source_id IS NULL THEN 1 ELSE 0 END,"
             + "CASE s.entry_type WHEN 'word' THEN 0 WHEN 'phrasal_verb' THEN 1 WHEN 'collocation' THEN 2 ELSE 3 END,s.part_of_speech,s.sense_no,s.id";
+    private static final Set<String> SMALL_WORDS = Set.of("an", "the", "to", "of", "in", "on", "at", "for", "and", "or", "by", "with", "my", "your", "his", "her", "its", "our", "their");
     private static final List<String> TYPE_ORDER = List.of("word", "phrasal_verb", "collocation");
     private final JdbcTemplate jdbc;
     public DictionaryService(JdbcTemplate jdbc) { this.jdbc = jdbc; }
@@ -28,8 +29,8 @@ public class DictionaryService {
     private record Row(UUID entry, String headword, Sense sense, boolean imported) { }
 
     /**
-     * Best match first: the same headword, headwords that start with the query, a later word that starts with it, any other match, then
-     * Vietnamese meanings that contain the query as whole words, then the same without accents when the query has none.
+     * Best match first: the same headword, the plain form of an inflected word (went finds go), headwords that start with the query, a later word
+     * that starts with it, any other match unless a plain form was found, then Vietnamese meanings that contain the query as whole words, then the same without accents when the query has none.
      * Within one group easier levels and shorter headwords lead.
      */
     public Search search(String text, Kind kind, int limit) {
@@ -48,21 +49,48 @@ public class DictionaryService {
             }
         }
         arguments.add(limit);
-        List<UUID> found = new ArrayList<>(ids("SELECT id FROM (SELECT e.id,e.lookup_text,e.headword,"
+        Set<UUID> first = new LinkedHashSet<>(exact(List.of(query), types)), plain = new LinkedHashSet<>(exact(plainForms(query), types));
+        first.addAll(plain);
+        Set<UUID> ranked = new LinkedHashSet<>(first);
+        ranked.addAll(ids("SELECT id FROM (SELECT e.id,e.lookup_text,e.headword,"
                 + "CASE WHEN e.lookup_text=? THEN 0 WHEN e.lookup_text LIKE ? ESCAPE '!' THEN 1 WHEN e.lookup_text LIKE ? ESCAPE '!' THEN 2 ELSE 3 END AS place,"
                 + "(SELECT MIN(COALESCE(s.english_level,'Z')) FROM vocabulary_sense s WHERE s.entry_id=e.id" + types + ") AS easiest "
-                + "FROM vocabulary_entry e WHERE " + where + ") matches WHERE easiest IS NOT NULL "
+                + "FROM vocabulary_entry e WHERE " + where + ") matches WHERE easiest IS NOT NULL " + (plain.isEmpty() ? "" : "AND place<3 ")
                 + "ORDER BY place,easiest,LENGTH(lookup_text),lookup_text,headword LIMIT ?", arguments));
+        List<UUID> found = new ArrayList<>(ranked.stream().limit(limit).toList());
         if (query.length() > 1) {
             byMeaning(query, "LOWER(s.meaning_vi)", types, limit, found);
             if (!VietnameseText.hasAccents(query)) {
                 byMeaning(query, "TRANSLATE(LOWER(s.meaning_vi),'" + VietnameseText.ACCENTED + "','" + VietnameseText.PLAIN + "')", types, limit, found);
             }
         }
+        boolean byWord = found.isEmpty() && query.indexOf(' ') > 0 && !VietnameseText.hasAccents(query);
+        if (byWord) { found.addAll(eachWord(query, types).stream().limit(limit).toList()); }
         if (found.isEmpty()) { return new Search(query, List.of()); }
         Map<UUID, List<Row>> rows = rows("s.entry_id IN (" + marks(found.size()) + ")" + types, found.toArray()).stream()
                 .collect(Collectors.groupingBy(Row::entry));
-        return new Search(query, found.stream().map(id -> item(rows.get(id))).toList());
+        return new Search(query, found.stream().map(id -> item(rows.get(id))).toList(), byWord);
+    }
+
+    /** Entries with exactly these headwords, in this order. */
+    private List<UUID> exact(List<String> headwords, String types) {
+        return headwords.stream().flatMap(word -> ids("SELECT e.id FROM vocabulary_entry e WHERE e.lookup_text=? AND EXISTS (SELECT 1 FROM vocabulary_sense s WHERE s.entry_id=e.id"
+                + types + ") ORDER BY e.headword,e.id", List.of(word)).stream()).toList();
+    }
+    /** A phrase is usually inflected at its first word: broke the ice. */
+    private static List<String> plainForms(String query) {
+        int end = query.indexOf(' ');
+        return end < 0 ? WordForms.bases(query) : WordForms.bases(query.substring(0, end)).stream().map(word -> word + query.substring(end)).toList();
+    }
+    /** The words of a phrase that is no entry itself; long words say more than short ones. */
+    private Set<UUID> eachWord(String query, String types) {
+        Set<UUID> found = new LinkedHashSet<>();
+        Arrays.stream(query.split(" ")).distinct().filter(word -> word.length() > 1 && !SMALL_WORDS.contains(word)).limit(MAX_WORDS)
+                .sorted(Comparator.comparingInt(String::length).reversed()).forEach(word -> {
+                    found.addAll(exact(List.of(word), types));
+                    found.addAll(exact(WordForms.bases(word), types));
+                });
+        return found;
     }
 
     /** Fills found up to the limit with words whose meaning, read through the SQL expression, contains the query as whole words. */

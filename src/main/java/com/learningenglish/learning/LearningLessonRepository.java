@@ -42,13 +42,17 @@ public interface LearningLessonRepository extends JpaRepository<LearningLesson, 
             + "and a.accountId = :owner and a.status = com.learningenglish.learning.AttemptStatus.COMPLETED group by l.topicKey, l.level")
     List<VocabularyDone> vocabularyCompleted(UUID owner);
 
-    /** accented and plain are the two arguments of TRANSLATE; empty when accents count. */
+    /**
+     * accented and plain are the two arguments of TRANSLATE; empty when accents count. word finds the English words a generated lesson lists after
+     * the colon of its objective. Lessons outside every topic share a topic when they share its title, as in vocabularyOutline.
+     */
     @Query("select l from LearningLesson l where l.published = true and l.area = com.learningenglish.account.StudyArea.VOCABULARY "
             + "and (l.kind = :kind or (l.kind is null and :kind = com.learningenglish.learning.LessonKind.WORD)) and (:level is null or l.level = :level) "
-            + "and (:topic is null or coalesce(l.parentTopicKey, l.topicKey) = :topic) and (:category is null or l.topicKey = :category) "
-            + "and (:text is null or cast(function('translate', lower(l.title), :accented, :plain) as String) like :text escape '!' or cast(function('translate', lower(l.topicTitle), :accented, :plain) as String) like :text escape '!' or cast(function('translate', lower(l.parentTopicTitle), :accented, :plain) as String) like :text escape '!') "
+            + "and (:topic is null or coalesce(l.parentTopicKey, l.topicKey) = :topic or (l.parentTopicKey is null and l.topicGroupTitle is null and l.topicTitle = "
+            + "(select min(t.topicTitle) from LearningLesson t where t.published = true and t.topicKey = :topic and t.parentTopicKey is null and t.topicGroupTitle is null))) and (:category is null or l.topicKey = :category) "
+            + "and (:text is null or cast(function('translate', lower(l.title), :accented, :plain) as String) like :text escape '!' or cast(function('translate', lower(l.topicTitle), :accented, :plain) as String) like :text escape '!' or cast(function('translate', lower(l.parentTopicTitle), :accented, :plain) as String) like :text escape '!' or lower(l.objective) like :word escape '!') "
             + "order by l.topicPosition, l.level, l.lessonPosition, l.title, l.id")
-    Page<LearningLesson> vocabulary(LessonKind kind, EnglishLevel level, String topic, String category, String text, String accented, String plain, Pageable page);
+    Page<LearningLesson> vocabulary(LessonKind kind, EnglishLevel level, String topic, String category, String text, String word, String accented, String plain, Pageable page);
 
     interface VocabularyTopicCount {
         String getGroupTitle();

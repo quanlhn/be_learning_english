@@ -191,10 +191,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/schedule",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/schedule",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -222,6 +222,329 @@
             "reminderMinutes" : 120,
             "quietFrom" : "22:00:00",
             "quietTo" : "06:30:00"
+          }
+        }
+      }
+    },
+    "/api/speech/consents/{purpose}" : {
+      "put" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Đồng ý gửi bản thu đi chấm",
+        "description" : "Bản thu chỉ được gửi tới nhà cung cấp chấm điểm khi người học đã đồng ý với đúng nhà cung cấp và phiên bản thông báo. GET capabilities trả nhà cung cấp, vùng, phiên bản thông báo, trạng thái đồng ý và các giới hạn; không bao giờ trả khóa API. PUT gửi noticeVersion đang hiển thị; thông báo đã đổi trả 409 CONSENT_OUTDATED. DELETE trả 204 và hủy các yêu cầu chấm còn đang chờ. Xác thực Authorization Bearer, chỉ áp dụng cho chính người gọi.",
+        "operationId" : "agree",
+        "parameters" : [ {
+          "name" : "purpose",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "enum" : [ "ASSESSMENT" ]
+          },
+          "example" : "ASSESSMENT"
+        } ],
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/ConsentRequest"
+              },
+              "examples" : {
+                "request" : {
+                  "summary" : "Representative request",
+                  "value" : {
+                    "noticeVersion" : 1
+                  }
+                }
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/Capabilities"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "assessmentEnabled" : true,
+                      "provider" : "Example provider",
+                      "region" : "Example region",
+                      "noticeVersion" : 1,
+                      "consented" : true,
+                      "maxDurationSeconds" : 1,
+                      "maxBytes" : 1,
+                      "retentionDays" : 1,
+                      "maxStoredMb" : 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/speech/consents/{purpose}",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/speech/consents/{purpose}",
+                      "errors" : [ {
+                        "field" : "requestId",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404" : {
+            "description" : "HTTP 404 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "notFound" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Resource not found",
+                      "status" : 404,
+                      "detail" : "Resource not found.",
+                      "instance" : "/api/speech/consents/{purpose}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "409" : {
+            "description" : "HTTP 409 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "CONSENT_OUTDATED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "The notice changed. Read it again before agreeing.",
+                      "instance" : "/api/speech/consents/{purpose}",
+                      "code" : "CONSENT_OUTDATED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503" : {
+            "description" : "HTTP 503 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "ASSESSMENT_DISABLED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Service Unavailable",
+                      "status" : 503,
+                      "detail" : "Automatic pronunciation assessment is not configured.",
+                      "instance" : "/api/speech/consents/{purpose}",
+                      "code" : "ASSESSMENT_DISABLED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/speech/consents/{purpose}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "PUT",
+          "path" : "/api/speech/consents/ASSESSMENT",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "body" : {
+            "noticeVersion" : 1
+          }
+        }
+      },
+      "delete" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Rút lại đồng ý gửi bản thu",
+        "description" : "Bản thu chỉ được gửi tới nhà cung cấp chấm điểm khi người học đã đồng ý với đúng nhà cung cấp và phiên bản thông báo. GET capabilities trả nhà cung cấp, vùng, phiên bản thông báo, trạng thái đồng ý và các giới hạn; không bao giờ trả khóa API. PUT gửi noticeVersion đang hiển thị; thông báo đã đổi trả 409 CONSENT_OUTDATED. DELETE trả 204 và hủy các yêu cầu chấm còn đang chờ. Xác thực Authorization Bearer, chỉ áp dụng cho chính người gọi.",
+        "operationId" : "withdraw",
+        "parameters" : [ {
+          "name" : "purpose",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "enum" : [ "ASSESSMENT" ]
+          },
+          "example" : "ASSESSMENT"
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content",
+            "x-response-example" : {
+              "status" : 204,
+              "description" : "Empty body"
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/speech/consents/{purpose}",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/speech/consents/{purpose}",
+                      "errors" : [ {
+                        "field" : "page",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404" : {
+            "description" : "HTTP 404 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "notFound" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Resource not found",
+                      "status" : 404,
+                      "detail" : "Resource not found.",
+                      "instance" : "/api/speech/consents/{purpose}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/speech/consents/{purpose}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "DELETE",
+          "path" : "/api/speech/consents/ASSESSMENT",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
         }
       }
@@ -403,10 +726,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/ready",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/ready",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -635,10 +958,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/configuration",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/configuration",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -659,6 +982,123 @@
             "questionCount" : 1,
             "secondsPerQuestion" : 20,
             "maxPlayers" : 4
+          }
+        }
+      }
+    },
+    "/api/listening/practice" : {
+      "put" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Ghi tiến độ luyện một câu",
+        "description" : "Bài nghe riêng do người học tạo; trình duyệt tự đọc bằng giọng có sẵn, server chỉ lưu văn bản. Một bài có tên, 1 đến 40 câu, mỗi câu tối đa 400 ký tự, cả bài tối đa 3000 ký tự, mỗi người tối đa 50 bài. requestId giữ nguyên khi gửi lại; dùng lại cho bài khác hoặc bài đã xóa trả 409. PUT practice nhận đúng một trong segmentId (câu thư viện) hoặc sentenceId (câu của mình); không có số từ nghe chép nghĩa là đã nói theo. DELETE xóa nội dung, tiến độ, bản thu và kết quả chấm của bài. Bài của người khác trả 404. Xác thực Authorization Bearer, không gửi cookie/CSRF.",
+        "operationId" : "practise",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/PracticeRequest"
+              },
+              "examples" : {
+                "request" : {
+                  "summary" : "Representative request",
+                  "value" : {
+                    "segmentId" : "11111111-1111-4111-8111-111111111111",
+                    "sentenceId" : "11111111-1111-4111-8111-111111111111",
+                    "dictationCorrect" : 1,
+                    "dictationTotal" : 1
+                  }
+                }
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "204" : {
+            "description" : "No Content",
+            "x-response-example" : {
+              "status" : 204,
+              "description" : "Empty body"
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/listening/practice",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/listening/practice",
+                      "errors" : [ {
+                        "field" : "requestId",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/listening/practice",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "PUT",
+          "path" : "/api/listening/practice",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "body" : {
+            "segmentId" : "11111111-1111-4111-8111-111111111111",
+            "sentenceId" : "11111111-1111-4111-8111-111111111111",
+            "dictationCorrect" : 1,
+            "dictationTotal" : 1
           }
         }
       }
@@ -775,10 +1215,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons/{lessonId}/note",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons/{lessonId}/note",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -924,10 +1364,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons/{lessonId}/note",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons/{lessonId}/note",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -989,11 +1429,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -1001,7 +1440,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -1171,10 +1611,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -1227,11 +1667,10 @@
                       "definition" : {
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -1239,7 +1678,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "rules" : {
                           "acceptedText" : [ ],
@@ -1297,11 +1737,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -1309,7 +1748,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -1479,10 +1919,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -1509,11 +1949,10 @@
               "definition" : {
                 "type" : "SINGLE_CHOICE",
                 "prompt" : {
-                  "instruction" : "Choose one option.",
-                  "text" : "She ___ a decision yesterday.",
                   "sentences" : [ ],
-                  "errorSegments" : [ ],
-                  "tiles" : [ ],
+                  "text" : "She ___ a decision yesterday.",
+                  "instruction" : "Choose one option.",
+                  "context" : "Past simple.",
                   "options" : [ {
                     "text" : "made",
                     "id" : "a"
@@ -1521,7 +1960,8 @@
                     "text" : "make",
                     "id" : "b"
                   } ],
-                  "context" : "Past simple."
+                  "tiles" : [ ],
+                  "errorSegments" : [ ]
                 },
                 "rules" : {
                   "acceptedText" : [ ],
@@ -1728,10 +2168,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -1951,10 +2391,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -2000,10 +2440,10 @@
                 "request" : {
                   "summary" : "Representative request",
                   "value" : {
+                    "defaultLevel" : "B2",
                     "areaLevels" : {
                       "READING" : "C1"
-                    },
-                    "defaultLevel" : "B2"
+                    }
                   }
                 }
               }
@@ -2029,10 +2469,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "PRONUNCIATION" : "B2",
-                        "READING" : "C1",
-                        "LISTENING" : "B2",
                         "VOCABULARY" : "B2",
+                        "LISTENING" : "B2",
+                        "READING" : "C1",
+                        "PRONUNCIATION" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -2121,10 +2561,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/accounts/me/learning-preferences",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/accounts/me/learning-preferences",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -2140,10 +2580,10 @@
             "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           },
           "body" : {
+            "defaultLevel" : "B2",
             "areaLevels" : {
               "READING" : "C1"
-            },
-            "defaultLevel" : "B2"
+            }
           }
         }
       }
@@ -2190,10 +2630,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "PRONUNCIATION" : "B2",
-                        "READING" : "C1",
-                        "LISTENING" : "B2",
                         "VOCABULARY" : "B2",
+                        "LISTENING" : "B2",
+                        "READING" : "C1",
+                        "PRONUNCIATION" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -2282,10 +2722,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/accounts/me/avatar",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/accounts/me/avatar",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -2324,18 +2764,18 @@
                   "value" : {
                     "update_id" : 10001,
                     "message" : {
+                      "reply_to_message" : {
+                        "message_id" : 8001
+                      },
+                      "text" : "B",
+                      "from" : {
+                        "id" : 123456789,
+                        "username" : "mai_demo",
+                        "is_bot" : false
+                      },
                       "chat" : {
                         "type" : "private",
                         "id" : 123456789
-                      },
-                      "from" : {
-                        "username" : "mai_demo",
-                        "id" : 123456789,
-                        "is_bot" : false
-                      },
-                      "text" : "B",
-                      "reply_to_message" : {
-                        "message_id" : 8001
                       },
                       "message_id" : 9001
                     }
@@ -2346,12 +2786,12 @@
                   "value" : {
                     "update_id" : 10002,
                     "message" : {
-                      "text" : "/start AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-                      "message_id" : 9002,
                       "from" : {
                         "is_bot" : false,
                         "id" : 123456789
                       },
+                      "message_id" : 9002,
+                      "text" : "/start AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                       "chat" : {
                         "type" : "private",
                         "id" : 123456789
@@ -2362,22 +2802,22 @@
                 "button" : {
                   "summary" : "Tapped answer button; the response body answers the callback query",
                   "value" : {
+                    "update_id" : 10003,
                     "callback_query" : {
-                      "data" : "a:EREREREREREREREREREREQ:1:1",
-                      "id" : "4382bfdwdsb323b2d9",
                       "from" : {
                         "is_bot" : false,
                         "id" : 123456789
                       },
+                      "id" : "4382bfdwdsb323b2d9",
+                      "data" : "a:EREREREREREREREREREREQ:1:1",
                       "message" : {
+                        "message_id" : 8001,
                         "chat" : {
                           "type" : "private",
                           "id" : 123456789
-                        },
-                        "message_id" : 8001
+                        }
                       }
-                    },
-                    "update_id" : 10003
+                    }
                   }
                 }
               }
@@ -2480,10 +2920,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/webhook",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/webhook",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -2501,18 +2941,18 @@
           "body" : {
             "update_id" : 10001,
             "message" : {
+              "reply_to_message" : {
+                "message_id" : 8001
+              },
+              "text" : "B",
+              "from" : {
+                "id" : 123456789,
+                "username" : "mai_demo",
+                "is_bot" : false
+              },
               "chat" : {
                 "type" : "private",
                 "id" : 123456789
-              },
-              "from" : {
-                "username" : "mai_demo",
-                "id" : 123456789,
-                "is_bot" : false
-              },
-              "text" : "B",
-              "reply_to_message" : {
-                "message_id" : 8001
               },
               "message_id" : 9001
             }
@@ -2593,10 +3033,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/schedule/pause",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/schedule/pause",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -2713,10 +3153,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/link-token",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/link-token",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -2738,7 +3178,7 @@
       "get" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: GET",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "takes",
         "parameters" : [ {
           "name" : "attemptId",
@@ -2749,6 +3189,24 @@
             "format" : "int64"
           },
           "example" : 1
+        }, {
+          "name" : "segmentId",
+          "in" : "query",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "example" : "11111111-1111-4111-8111-111111111111"
+        }, {
+          "name" : "sentenceId",
+          "in" : "query",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "example" : "11111111-1111-4111-8111-111111111111"
         }, {
           "name" : "page",
           "in" : "query",
@@ -2791,6 +3249,7 @@
                         "questionPosition" : 1,
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "segmentId" : "11111111-1111-4111-8111-111111111111",
+                        "listeningSentenceId" : "11111111-1111-4111-8111-111111111111",
                         "referenceText" : "Example referenceText",
                         "mode" : "LISTEN_REPEAT",
                         "playbackRate" : 1,
@@ -2899,6 +3358,16 @@
                       "instance" : "/api/shadowing/takes",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/takes",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -3000,10 +3469,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/takes",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/takes",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -3020,6 +3489,8 @@
           },
           "query" : {
             "attemptId" : 1,
+            "segmentId" : "11111111-1111-4111-8111-111111111111",
+            "sentenceId" : "11111111-1111-4111-8111-111111111111",
             "page" : 0,
             "size" : 1
           }
@@ -3028,12 +3499,12 @@
       "post" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: POST",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "upload",
         "parameters" : [ {
           "name" : "attemptId",
           "in" : "query",
-          "required" : true,
+          "required" : false,
           "schema" : {
             "type" : "integer",
             "format" : "int64",
@@ -3043,7 +3514,7 @@
         }, {
           "name" : "position",
           "in" : "query",
-          "required" : true,
+          "required" : false,
           "schema" : {
             "type" : "integer",
             "format" : "int32",
@@ -3053,7 +3524,16 @@
         }, {
           "name" : "segmentId",
           "in" : "query",
-          "required" : true,
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "example" : "11111111-1111-4111-8111-111111111111"
+        }, {
+          "name" : "sentenceId",
+          "in" : "query",
+          "required" : false,
           "schema" : {
             "type" : "string",
             "format" : "uuid"
@@ -3127,6 +3607,7 @@
                       "questionPosition" : 1,
                       "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                       "segmentId" : "11111111-1111-4111-8111-111111111111",
+                      "listeningSentenceId" : "11111111-1111-4111-8111-111111111111",
                       "referenceText" : "Example referenceText",
                       "mode" : "LISTEN_REPEAT",
                       "playbackRate" : 1,
@@ -3230,6 +3711,16 @@
                       "instance" : "/api/shadowing/takes",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/takes",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -3331,10 +3822,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/takes",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/takes",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -3356,6 +3847,7 @@
             "attemptId" : 1,
             "position" : 1,
             "segmentId" : "11111111-1111-4111-8111-111111111111",
+            "sentenceId" : "11111111-1111-4111-8111-111111111111",
             "requestId" : "11111111-1111-4111-8111-111111111111",
             "mode" : "LISTEN_REPEAT",
             "playbackRate" : 1
@@ -3367,7 +3859,7 @@
       "post" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: POST",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "assess",
         "parameters" : [ {
           "name" : "id",
@@ -3505,6 +3997,38 @@
                       "instance" : "/api/shadowing/takes/{id}/assessments",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/takes/{id}/assessments",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403" : {
+            "description" : "HTTP 403 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "CONSENT_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Forbidden",
+                      "status" : 403,
+                      "detail" : "Agree to send this recording to the assessment provider first.",
+                      "instance" : "/api/shadowing/takes/{id}/assessments",
+                      "code" : "CONSENT_REQUIRED"
+                    }
                   }
                 }
               }
@@ -3606,10 +4130,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/takes/{id}/assessments",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/takes/{id}/assessments",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -3677,11 +4201,10 @@
                         "lessonId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -3689,7 +4212,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "hintAvailable" : true,
                         "hintUsed" : false,
@@ -3809,10 +4333,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/sessions",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/sessions",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -3911,8 +4435,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "segmentId" : "since",
-                      "text" : "for"
+                      "text" : "for",
+                      "segmentId" : "since"
                     }
                   }
                 },
@@ -4116,10 +4640,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/sessions/{id}/questions/{position}/responses",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/sessions/{id}/questions/{position}/responses",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -4308,10 +4832,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/sessions/{id}/questions/{position}/hint",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/sessions/{id}/questions/{position}/hint",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -4488,10 +5012,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -4578,11 +5102,10 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -4590,7 +5113,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         }
                       },
                       "ownSubmission" : null
@@ -4730,10 +5254,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/start",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/start",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -4825,8 +5349,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "segmentId" : "since",
-                      "text" : "for"
+                      "text" : "for",
+                      "segmentId" : "since"
                     }
                   }
                 },
@@ -5029,10 +5553,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/questions/{position}/answers",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/questions/{position}/answers",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -5178,10 +5702,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/leave",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/leave",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -5387,10 +5911,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/join",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/join",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -5408,6 +5932,358 @@
           "body" : {
             "code" : "ABCDEF0123456789",
             "displayName" : "Mai"
+          }
+        }
+      }
+    },
+    "/api/listening/sets" : {
+      "get" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Danh sách bài nghe của mình",
+        "description" : "Bài nghe riêng do người học tạo; trình duyệt tự đọc bằng giọng có sẵn, server chỉ lưu văn bản. Một bài có tên, 1 đến 40 câu, mỗi câu tối đa 400 ký tự, cả bài tối đa 3000 ký tự, mỗi người tối đa 50 bài. requestId giữ nguyên khi gửi lại; dùng lại cho bài khác hoặc bài đã xóa trả 409. PUT practice nhận đúng một trong segmentId (câu thư viện) hoặc sentenceId (câu của mình); không có số từ nghe chép nghĩa là đã nói theo. DELETE xóa nội dung, tiến độ, bản thu và kết quả chấm của bài. Bài của người khác trả 404. Xác thực Authorization Bearer, không gửi cookie/CSRF.",
+        "operationId" : "list",
+        "parameters" : [ {
+          "name" : "page",
+          "in" : "query",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "format" : "int32",
+            "default" : 0,
+            "maximum" : 1000,
+            "minimum" : 0
+          },
+          "example" : 0
+        }, {
+          "name" : "size",
+          "in" : "query",
+          "required" : false,
+          "schema" : {
+            "type" : "integer",
+            "format" : "int32",
+            "default" : 20,
+            "maximum" : 50,
+            "minimum" : 1
+          },
+          "example" : 1
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/SetPage"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "items" : [ {
+                        "id" : "11111111-1111-4111-8111-111111111111",
+                        "title" : "Example title",
+                        "locale" : "Example locale",
+                        "voiceName" : "Example voiceName",
+                        "playbackRate" : 1,
+                        "createdAt" : "2030-01-07T13:30:00Z",
+                        "sentences" : 1,
+                        "practised" : 1,
+                        "lastPractisedAt" : "2030-01-07T13:30:00Z"
+                      } ],
+                      "page" : 0,
+                      "size" : 1,
+                      "totalElements" : 1,
+                      "maxSets" : 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/listening/sets",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/listening/sets",
+                      "errors" : [ {
+                        "field" : "page",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/listening/sets",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "GET",
+          "path" : "/api/listening/sets",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "query" : {
+            "page" : 0,
+            "size" : 1
+          }
+        }
+      },
+      "post" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Tạo bài nghe từ văn bản của mình",
+        "description" : "Bài nghe riêng do người học tạo; trình duyệt tự đọc bằng giọng có sẵn, server chỉ lưu văn bản. Một bài có tên, 1 đến 40 câu, mỗi câu tối đa 400 ký tự, cả bài tối đa 3000 ký tự, mỗi người tối đa 50 bài. requestId giữ nguyên khi gửi lại; dùng lại cho bài khác hoặc bài đã xóa trả 409. PUT practice nhận đúng một trong segmentId (câu thư viện) hoặc sentenceId (câu của mình); không có số từ nghe chép nghĩa là đã nói theo. DELETE xóa nội dung, tiến độ, bản thu và kết quả chấm của bài. Bài của người khác trả 404. Xác thực Authorization Bearer, không gửi cookie/CSRF.",
+        "operationId" : "create_1",
+        "requestBody" : {
+          "content" : {
+            "application/json" : {
+              "schema" : {
+                "$ref" : "#/components/schemas/CreateSet"
+              },
+              "examples" : {
+                "request" : {
+                  "summary" : "Representative request",
+                  "value" : {
+                    "requestId" : "11111111-1111-4111-8111-111111111111",
+                    "title" : "A day off",
+                    "locale" : "en-US",
+                    "voiceName" : "Microsoft Zira",
+                    "playbackRate" : 1,
+                    "sentences" : [ "Example sentences" ]
+                  }
+                }
+              }
+            }
+          },
+          "required" : true
+        },
+        "responses" : {
+          "201" : {
+            "description" : "Created",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/SetDetail"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "id" : "11111111-1111-4111-8111-111111111111",
+                      "title" : "Example title",
+                      "locale" : "Example locale",
+                      "voiceName" : "Example voiceName",
+                      "playbackRate" : 1,
+                      "createdAt" : "2030-01-07T13:30:00Z",
+                      "sentences" : [ {
+                        "id" : "11111111-1111-4111-8111-111111111111",
+                        "position" : 1,
+                        "text" : "Choose the correct answer.",
+                        "progress" : {
+                          "lastShadowedAt" : "2030-01-07T13:30:00Z",
+                          "dictationCorrect" : 1,
+                          "dictationTotal" : 1,
+                          "dictationAt" : "2030-01-07T13:30:00Z"
+                        }
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/listening/sets",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/listening/sets",
+                      "errors" : [ {
+                        "field" : "requestId",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  },
+                  "INVALID_LISTENING_SET" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "A listening set has a name, 1 to 40 sentences of up to 400 characters, and at most 3000 characters in total.",
+                      "instance" : "/api/listening/sets",
+                      "code" : "INVALID_LISTENING_SET"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "409" : {
+            "description" : "HTTP 409 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "LISTENING_SET_LIMIT" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "You already have 50 listening sets. Delete one first.",
+                      "instance" : "/api/listening/sets",
+                      "code" : "LISTENING_SET_LIMIT"
+                    }
+                  },
+                  "LISTENING_SET_DELETED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "This listening set was deleted.",
+                      "instance" : "/api/listening/sets",
+                      "code" : "LISTENING_SET_DELETED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429" : {
+            "description" : "HTTP 429 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "LISTENING_SET_QUOTA" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 429,
+                      "detail" : "Too many listening sets were made today.",
+                      "instance" : "/api/listening/sets",
+                      "code" : "LISTENING_SET_QUOTA"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/listening/sets",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "POST",
+          "path" : "/api/listening/sets",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "body" : {
+            "requestId" : "11111111-1111-4111-8111-111111111111",
+            "title" : "A day off",
+            "locale" : "en-US",
+            "voiceName" : "Microsoft Zira",
+            "playbackRate" : 1,
+            "sentences" : [ "Example sentences" ]
           }
         }
       }
@@ -5474,11 +6350,10 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -5486,7 +6361,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "submission" : null
                       },
@@ -5615,10 +6491,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons/{lessonId}/attempts",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons/{lessonId}/attempts",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -5714,8 +6590,8 @@
                   "value" : {
                     "requestId" : "11111111-1111-4111-8111-111111111111",
                     "answer" : {
-                      "segmentId" : "since",
-                      "text" : "for"
+                      "text" : "for",
+                      "segmentId" : "since"
                     }
                   }
                 },
@@ -5951,10 +6827,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}/submissions",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -6090,10 +6966,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/auth/register",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/auth/register",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -6154,10 +7030,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/auth/logout",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/auth/logout",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -6220,10 +7096,10 @@
                           "READING" : "C1"
                         },
                         "effectiveLevels" : {
-                          "PRONUNCIATION" : "B2",
-                          "READING" : "C1",
-                          "LISTENING" : "B2",
                           "VOCABULARY" : "B2",
+                          "LISTENING" : "B2",
+                          "READING" : "C1",
+                          "PRONUNCIATION" : "B2",
                           "GRAMMAR" : "B2"
                         },
                         "levelConfigured" : true,
@@ -6296,10 +7172,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/auth/login",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/auth/login",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -6369,10 +7245,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "PRONUNCIATION" : "B2",
-                        "READING" : "C1",
-                        "LISTENING" : "B2",
                         "VOCABULARY" : "B2",
+                        "LISTENING" : "B2",
+                        "READING" : "C1",
+                        "PRONUNCIATION" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -6471,10 +7347,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/auth/admin/bootstrap",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/auth/admin/bootstrap",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -6588,11 +7464,10 @@
                           "definition" : {
                             "type" : "SINGLE_CHOICE",
                             "prompt" : {
-                              "instruction" : "Choose one option.",
-                              "text" : "She ___ a decision yesterday.",
                               "sentences" : [ ],
-                              "errorSegments" : [ ],
-                              "tiles" : [ ],
+                              "text" : "She ___ a decision yesterday.",
+                              "instruction" : "Choose one option.",
+                              "context" : "Past simple.",
                               "options" : [ {
                                 "text" : "made",
                                 "id" : "a"
@@ -6600,7 +7475,8 @@
                                 "text" : "make",
                                 "id" : "b"
                               } ],
-                              "context" : "Past simple."
+                              "tiles" : [ ],
+                              "errorSegments" : [ ]
                             },
                             "rules" : {
                               "acceptedText" : [ ],
@@ -6753,10 +7629,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -6785,7 +7661,7 @@
         "tags" : [ "Admin" ],
         "summary" : "Quản trị nội dung: POST",
         "description" : "Các thao tác quản trị yêu cầu role ADMIN hiện tại trong database, xác thực Authorization Bearer. Tạo tài khoản admin chỉ dành cho admin; bootstrap admin đầu tiên cần X-Admin-Bootstrap-Secret riêng trên server và chỉ chạy khi chưa có admin. Câu hỏi dùng mẫu theo kỹ năng, lưu nháp, xem trước, gửi duyệt, duyệt hoặc từ chối với version chống ghi đè. Duyệt tạo phiên bản mới bất biến; bài học chỉ xuất hiện khi ghép câu đã duyệt và xuất bản. Audio chưa xuất bản chỉ admin đọc được; learner chỉ đọc audio đã có trong bài xuất bản. Request dùng version mới nhất, lỗi DRAFT_CHANGED yêu cầu tải lại.",
-        "operationId" : "create_1",
+        "operationId" : "create_2",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -6805,11 +7681,10 @@
                     "definition" : {
                       "type" : "SINGLE_CHOICE",
                       "prompt" : {
-                        "instruction" : "Choose one option.",
-                        "text" : "She ___ a decision yesterday.",
                         "sentences" : [ ],
-                        "errorSegments" : [ ],
-                        "tiles" : [ ],
+                        "text" : "She ___ a decision yesterday.",
+                        "instruction" : "Choose one option.",
+                        "context" : "Past simple.",
                         "options" : [ {
                           "text" : "made",
                           "id" : "a"
@@ -6817,7 +7692,8 @@
                           "text" : "make",
                           "id" : "b"
                         } ],
-                        "context" : "Past simple."
+                        "tiles" : [ ],
+                        "errorSegments" : [ ]
                       },
                       "rules" : {
                         "acceptedText" : [ ],
@@ -6874,11 +7750,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -6886,7 +7761,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7035,10 +7911,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -7063,11 +7939,10 @@
             "definition" : {
               "type" : "SINGLE_CHOICE",
               "prompt" : {
-                "instruction" : "Choose one option.",
-                "text" : "She ___ a decision yesterday.",
                 "sentences" : [ ],
-                "errorSegments" : [ ],
-                "tiles" : [ ],
+                "text" : "She ___ a decision yesterday.",
+                "instruction" : "Choose one option.",
+                "context" : "Past simple.",
                 "options" : [ {
                   "text" : "made",
                   "id" : "a"
@@ -7075,7 +7950,8 @@
                   "text" : "make",
                   "id" : "b"
                 } ],
-                "context" : "Past simple."
+                "tiles" : [ ],
+                "errorSegments" : [ ]
               },
               "rules" : {
                 "acceptedText" : [ ],
@@ -7164,11 +8040,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7176,7 +8051,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7346,10 +8222,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}/submit",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}/submit",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -7431,11 +8307,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7443,7 +8318,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7613,10 +8489,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}/reject",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}/reject",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -7697,11 +8573,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7709,7 +8584,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -7879,10 +8755,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}/copy",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}/copy",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -7963,11 +8839,10 @@
                         "definition" : {
                           "type" : "SINGLE_CHOICE",
                           "prompt" : {
-                            "instruction" : "Choose one option.",
-                            "text" : "She ___ a decision yesterday.",
                             "sentences" : [ ],
-                            "errorSegments" : [ ],
-                            "tiles" : [ ],
+                            "text" : "She ___ a decision yesterday.",
+                            "instruction" : "Choose one option.",
+                            "context" : "Past simple.",
                             "options" : [ {
                               "text" : "made",
                               "id" : "a"
@@ -7975,7 +8850,8 @@
                               "text" : "make",
                               "id" : "b"
                             } ],
-                            "context" : "Past simple."
+                            "tiles" : [ ],
+                            "errorSegments" : [ ]
                           },
                           "rules" : {
                             "acceptedText" : [ ],
@@ -8145,10 +9021,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}/approve",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}/approve",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -8196,11 +9072,10 @@
                       "definition" : {
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -8208,7 +9083,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "rules" : {
                           "acceptedText" : [ ],
@@ -8258,11 +9134,10 @@
                       "definition" : {
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -8270,7 +9145,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "rules" : {
                           "acceptedText" : [ ],
@@ -8408,10 +9284,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/preview",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/preview",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -8437,11 +9313,10 @@
               "definition" : {
                 "type" : "SINGLE_CHOICE",
                 "prompt" : {
-                  "instruction" : "Choose one option.",
-                  "text" : "She ___ a decision yesterday.",
                   "sentences" : [ ],
-                  "errorSegments" : [ ],
-                  "tiles" : [ ],
+                  "text" : "She ___ a decision yesterday.",
+                  "instruction" : "Choose one option.",
+                  "context" : "Past simple.",
                   "options" : [ {
                     "text" : "made",
                     "id" : "a"
@@ -8449,7 +9324,8 @@
                     "text" : "make",
                     "id" : "b"
                   } ],
-                  "context" : "Past simple."
+                  "tiles" : [ ],
+                  "errorSegments" : [ ]
                 },
                 "rules" : {
                   "acceptedText" : [ ],
@@ -8640,10 +9516,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/bulk-approve",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/bulk-approve",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -8846,10 +9722,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/media",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/media",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -9077,10 +9953,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -9276,10 +10152,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -9505,10 +10381,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons/{id}/publish",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons/{id}/publish",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -9688,10 +10564,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons/bulk-publish",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons/bulk-publish",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -9717,7 +10593,7 @@
         "tags" : [ "Admin" ],
         "summary" : "Quản trị nội dung: POST",
         "description" : "Các thao tác quản trị yêu cầu role ADMIN hiện tại trong database, xác thực Authorization Bearer. Tạo tài khoản admin chỉ dành cho admin; bootstrap admin đầu tiên cần X-Admin-Bootstrap-Secret riêng trên server và chỉ chạy khi chưa có admin. Câu hỏi dùng mẫu theo kỹ năng, lưu nháp, xem trước, gửi duyệt, duyệt hoặc từ chối với version chống ghi đè. Duyệt tạo phiên bản mới bất biến; bài học chỉ xuất hiện khi ghép câu đã duyệt và xuất bản. Audio chưa xuất bản chỉ admin đọc được; learner chỉ đọc audio đã có trong bài xuất bản. Request dùng version mới nhất, lỗi DRAFT_CHANGED yêu cầu tải lại.",
-        "operationId" : "create_2",
+        "operationId" : "create_3",
         "requestBody" : {
           "content" : {
             "application/json" : {
@@ -9755,10 +10631,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "PRONUNCIATION" : "B2",
-                        "READING" : "C1",
-                        "LISTENING" : "B2",
                         "VOCABULARY" : "B2",
+                        "LISTENING" : "B2",
+                        "READING" : "C1",
+                        "PRONUNCIATION" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -9879,10 +10755,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/accounts",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/accounts",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -9969,10 +10845,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/statistics",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/statistics",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -10063,10 +10939,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/settings",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/settings",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -10224,10 +11100,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/deliveries",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/deliveries",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -10390,10 +11266,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/deliveries/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/deliveries/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -10411,11 +11287,94 @@
         }
       }
     },
+    "/api/speech/capabilities" : {
+      "get" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Khả năng chấm phát âm và trạng thái đồng ý",
+        "description" : "Bản thu chỉ được gửi tới nhà cung cấp chấm điểm khi người học đã đồng ý với đúng nhà cung cấp và phiên bản thông báo. GET capabilities trả nhà cung cấp, vùng, phiên bản thông báo, trạng thái đồng ý và các giới hạn; không bao giờ trả khóa API. PUT gửi noticeVersion đang hiển thị; thông báo đã đổi trả 409 CONSENT_OUTDATED. DELETE trả 204 và hủy các yêu cầu chấm còn đang chờ. Xác thực Authorization Bearer, chỉ áp dụng cho chính người gọi.",
+        "operationId" : "capabilities",
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/Capabilities"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "assessmentEnabled" : true,
+                      "provider" : "Example provider",
+                      "region" : "Example region",
+                      "noticeVersion" : 1,
+                      "consented" : true,
+                      "maxDurationSeconds" : 1,
+                      "maxBytes" : 1,
+                      "retentionDays" : 1,
+                      "maxStoredMb" : 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/speech/capabilities",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/speech/capabilities",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "GET",
+          "path" : "/api/speech/capabilities",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          }
+        }
+      }
+    },
     "/api/shadowing/takes/{id}" : {
       "get" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: GET",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "take",
         "parameters" : [ {
           "name" : "id",
@@ -10443,6 +11402,7 @@
                       "questionPosition" : 1,
                       "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                       "segmentId" : "11111111-1111-4111-8111-111111111111",
+                      "listeningSentenceId" : "11111111-1111-4111-8111-111111111111",
                       "referenceText" : "Example referenceText",
                       "mode" : "LISTEN_REPEAT",
                       "playbackRate" : 1,
@@ -10567,6 +11527,16 @@
                       "instance" : "/api/shadowing/takes/{id}",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/takes/{id}",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -10668,10 +11638,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/takes/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/takes/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -10691,7 +11661,7 @@
       "delete" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: DELETE",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "delete",
         "parameters" : [ {
           "name" : "id",
@@ -10796,6 +11766,16 @@
                       "instance" : "/api/shadowing/takes/{id}",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/takes/{id}",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -10897,10 +11877,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/takes/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/takes/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -10922,7 +11902,7 @@
       "get" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: GET",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "recording",
         "parameters" : [ {
           "name" : "id",
@@ -11036,6 +12016,16 @@
                       "instance" : "/api/shadowing/takes/{id}/audio",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/takes/{id}/audio",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -11137,10 +12127,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/takes/{id}/audio",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/takes/{id}/audio",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -11158,11 +12148,536 @@
         }
       }
     },
+    "/api/shadowing/library" : {
+      "get" : {
+        "tags" : [ "02 Shadowing" ],
+        "summary" : "Shadowing: GET",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "operationId" : "library",
+        "parameters" : [ {
+          "name" : "level",
+          "in" : "query",
+          "required" : false,
+          "schema" : {
+            "type" : "string",
+            "enum" : [ "B1", "B2", "C1", "C2" ]
+          },
+          "example" : "B2"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/Library"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "levels" : [ "Example levels" ],
+                      "lessons" : [ {
+                        "id" : "11111111-1111-4111-8111-111111111111",
+                        "title" : "Example title",
+                        "level" : "Example level",
+                        "segments" : 1,
+                        "practised" : 1,
+                        "durationMs" : 1,
+                        "lastPractisedAt" : "2030-01-07T13:30:00Z"
+                      } ],
+                      "resume" : {
+                        "id" : "11111111-1111-4111-8111-111111111111",
+                        "title" : "Example title",
+                        "level" : "Example level",
+                        "segments" : 1,
+                        "practised" : 1,
+                        "durationMs" : 1,
+                        "lastPractisedAt" : "2030-01-07T13:30:00Z"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/shadowing/library",
+                      "errors" : [ {
+                        "field" : "page",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "409" : {
+            "description" : "HTTP 409 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "REQUEST_ID_REUSED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "This request ID belongs to a different recording.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "REQUEST_ID_REUSED"
+                    }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "410" : {
+            "description" : "HTTP 410 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "RECORDING_EXPIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 410,
+                      "detail" : "Recording expired or was deleted.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "RECORDING_EXPIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "413" : {
+            "description" : "HTTP 413 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUDIO_TOO_LARGE" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 413,
+                      "detail" : "Recording exceeds the upload limit.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "AUDIO_TOO_LARGE"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429" : {
+            "description" : "HTTP 429 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "SHADOWING_QUOTA" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 429,
+                      "detail" : "Daily recording or assessment limit reached.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "SHADOWING_QUOTA"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503" : {
+            "description" : "HTTP 503 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "ASSESSMENT_DISABLED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Service Unavailable",
+                      "status" : 503,
+                      "detail" : "Automatic assessment is not configured; recordings can still be saved.",
+                      "instance" : "/api/shadowing/library",
+                      "code" : "ASSESSMENT_DISABLED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/shadowing/library",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "GET",
+          "path" : "/api/shadowing/library",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "query" : {
+            "level" : "B2"
+          }
+        }
+      }
+    },
+    "/api/shadowing/library/{lessonId}" : {
+      "get" : {
+        "tags" : [ "02 Shadowing" ],
+        "summary" : "Shadowing: GET",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "operationId" : "libraryLesson",
+        "parameters" : [ {
+          "name" : "lessonId",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "example" : "11111111-1111-4111-8111-111111111111"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/LibraryDetail"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "id" : "11111111-1111-4111-8111-111111111111",
+                      "title" : "Example title",
+                      "objective" : "Example objective",
+                      "level" : "Example level",
+                      "parts" : [ {
+                        "questionVersionId" : "11111111-1111-4111-8111-111111111111",
+                        "locale" : "Example locale",
+                        "audioUrl" : "https://media.example.com/lesson.mp3",
+                        "sourceCredit" : "Example sourceCredit",
+                        "segments" : [ {
+                          "id" : "11111111-1111-4111-8111-111111111111",
+                          "position" : 1,
+                          "startMs" : 1,
+                          "endMs" : 1,
+                          "text" : "Choose the correct answer.",
+                          "focusNote" : "Example focusNote",
+                          "progress" : {
+                            "lastShadowedAt" : "2030-01-07T13:30:00Z",
+                            "dictationCorrect" : 1,
+                            "dictationTotal" : 1,
+                            "dictationAt" : "2030-01-07T13:30:00Z"
+                          }
+                        } ]
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "errors" : [ {
+                        "field" : "page",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404" : {
+            "description" : "HTTP 404 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "notFound" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Resource not found",
+                      "status" : 404,
+                      "detail" : "Resource not found.",
+                      "instance" : "/api/shadowing/library/{lessonId}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "409" : {
+            "description" : "HTTP 409 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "REQUEST_ID_REUSED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "This request ID belongs to a different recording.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "REQUEST_ID_REUSED"
+                    }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "410" : {
+            "description" : "HTTP 410 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "RECORDING_EXPIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 410,
+                      "detail" : "Recording expired or was deleted.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "RECORDING_EXPIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "413" : {
+            "description" : "HTTP 413 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUDIO_TOO_LARGE" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 413,
+                      "detail" : "Recording exceeds the upload limit.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "AUDIO_TOO_LARGE"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "429" : {
+            "description" : "HTTP 429 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "SHADOWING_QUOTA" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 429,
+                      "detail" : "Daily recording or assessment limit reached.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "SHADOWING_QUOTA"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503" : {
+            "description" : "HTTP 503 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "ASSESSMENT_DISABLED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Service Unavailable",
+                      "status" : 503,
+                      "detail" : "Automatic assessment is not configured; recordings can still be saved.",
+                      "instance" : "/api/shadowing/library/{lessonId}",
+                      "code" : "ASSESSMENT_DISABLED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/shadowing/library/{lessonId}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "GET",
+          "path" : "/api/shadowing/library/11111111-1111-4111-8111-111111111111",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          }
+        }
+      }
+    },
     "/api/shadowing/exercises/{id}/audio" : {
       "get" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: GET",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "model",
         "parameters" : [ {
           "name" : "id",
@@ -11276,6 +12791,16 @@
                       "instance" : "/api/shadowing/exercises/{id}/audio",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/exercises/{id}/audio",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -11377,10 +12902,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/exercises/{id}/audio",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/exercises/{id}/audio",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -11402,7 +12927,7 @@
       "get" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: GET",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "exercise",
         "parameters" : [ {
           "name" : "attemptId",
@@ -11544,6 +13069,16 @@
                       "instance" : "/api/shadowing/attempts/{attemptId}/questions/{position}",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/attempts/{attemptId}/questions/{position}",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -11645,10 +13180,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/attempts/{attemptId}/questions/{position}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/attempts/{attemptId}/questions/{position}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -11670,7 +13205,7 @@
       "get" : {
         "tags" : [ "02 Shadowing" ],
         "summary" : "Shadowing: GET",
-        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
+        "description" : "Luyện nhại mẫu theo đoạn và quản lý bản thu riêng của người học. Xác thực Authorization Bearer, không gửi cookie/CSRF. GET exercise kiểm tra lượt học và phiên bản câu; bản thu chỉ chủ sở hữu truy cập được. Upload multipart audio PCM WAV mono 16 kHz, tối đa 30 giây/2 MB, requestId giữ nguyên khi gửi lại. Nguồn bản thu là một trong ba: attemptId, position và segmentId của lượt học; chỉ segmentId của câu trong thư viện; hoặc chỉ sentenceId của bài nghe tự tạo. GET library trả bài đang xuất bản kèm tiến độ của người gọi. Audio trả binary audio/wav; client tải bằng Bearer rồi phát Blob. Chấm điểm bất đồng bộ bằng Azure khi được bật; lỗi dịch vụ không làm sai bài học. Hoạt động vẫn không tính vào số câu chấm điểm. Bản thu hết hạn hoặc bị xóa trả 410; giới hạn theo ngày trả 429.",
         "operationId" : "assessment",
         "parameters" : [ {
           "name" : "id",
@@ -11808,6 +13343,16 @@
                       "instance" : "/api/shadowing/assessments/{id}",
                       "code" : "REQUEST_ID_REUSED"
                     }
+                  },
+                  "SHADOWING_STORAGE_FULL" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Conflict",
+                      "status" : 409,
+                      "detail" : "Your saved recordings are full. Delete some of them first.",
+                      "instance" : "/api/shadowing/assessments/{id}",
+                      "code" : "SHADOWING_STORAGE_FULL"
+                    }
                   }
                 }
               }
@@ -11909,10 +13454,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/shadowing/assessments/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/shadowing/assessments/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -11988,10 +13533,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/summary",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/summary",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -12049,11 +13594,10 @@
                         "lessonId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12061,7 +13605,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "hintAvailable" : true,
                         "hintUsed" : false,
@@ -12150,10 +13695,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/sessions/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/sessions/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -12235,11 +13780,10 @@
                       "prompts" : [ {
                         "position" : 1,
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12247,7 +13791,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         }
                       } ]
                     }
@@ -12354,10 +13899,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/sessions/{id}/result",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/sessions/{id}/result",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -12404,11 +13949,10 @@
                         "lessonId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12416,7 +13960,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "hintAvailable" : true,
                         "hintUsed" : false,
@@ -12480,10 +14025,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/sessions/continue",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/sessions/continue",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -12506,7 +14051,7 @@
         "tags" : [ "03 Review" ],
         "summary" : "Xem danh sách kiến thức cần ôn",
         "description" : "Danh sách riêng phân trang, một mục mỗi knowledgeKey, gồm nguồn lỗi gần nhất, dueAt, wrongCount, correctStreak và cờ đến hạn. Danh sách bao gồm cả mục chưa đến hạn; dùng summary để biết có thể bắt đầu ôn không. Xác thực bằng Authorization: Bearer <accessToken>; không gửi cookie/CSRF.",
-        "operationId" : "list",
+        "operationId" : "list_1",
         "parameters" : [ {
           "name" : "page",
           "in" : "query",
@@ -12625,10 +14170,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/items",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/items",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -12713,15 +14258,14 @@
                           "optionId" : "b"
                         },
                         "feedback" : {
-                          "explanation" : "Use past simple.",
-                          "correctOptionIds" : [ "a" ]
+                          "correctOptionIds" : [ "a" ],
+                          "explanation" : "Use past simple."
                         },
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -12729,7 +14273,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         }
                       } ],
                       "page" : 0,
@@ -12817,10 +14362,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/review/items/{id}/history",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/review/items/{id}/history",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -12974,10 +14519,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13031,11 +14576,10 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -13043,7 +14587,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "status" : "WRONG",
                         "answer" : {
@@ -13164,10 +14709,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/me/mistakes",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/me/mistakes",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13330,10 +14875,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/matches/rooms/{id}/leaderboard",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/matches/rooms/{id}/leaderboard",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13345,6 +14890,272 @@
         "x-request-example" : {
           "method" : "GET",
           "path" : "/api/matches/rooms/11111111-1111-4111-8111-111111111111/leaderboard",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          }
+        }
+      }
+    },
+    "/api/listening/sets/{id}" : {
+      "get" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Xem một bài nghe của mình",
+        "description" : "Bài nghe riêng do người học tạo; trình duyệt tự đọc bằng giọng có sẵn, server chỉ lưu văn bản. Một bài có tên, 1 đến 40 câu, mỗi câu tối đa 400 ký tự, cả bài tối đa 3000 ký tự, mỗi người tối đa 50 bài. requestId giữ nguyên khi gửi lại; dùng lại cho bài khác hoặc bài đã xóa trả 409. PUT practice nhận đúng một trong segmentId (câu thư viện) hoặc sentenceId (câu của mình); không có số từ nghe chép nghĩa là đã nói theo. DELETE xóa nội dung, tiến độ, bản thu và kết quả chấm của bài. Bài của người khác trả 404. Xác thực Authorization Bearer, không gửi cookie/CSRF.",
+        "operationId" : "get_2",
+        "parameters" : [ {
+          "name" : "id",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "example" : "11111111-1111-4111-8111-111111111111"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "OK",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "$ref" : "#/components/schemas/SetDetail"
+                },
+                "examples" : {
+                  "response" : {
+                    "value" : {
+                      "id" : "11111111-1111-4111-8111-111111111111",
+                      "title" : "Example title",
+                      "locale" : "Example locale",
+                      "voiceName" : "Example voiceName",
+                      "playbackRate" : 1,
+                      "createdAt" : "2030-01-07T13:30:00Z",
+                      "sentences" : [ {
+                        "id" : "11111111-1111-4111-8111-111111111111",
+                        "position" : 1,
+                        "text" : "Choose the correct answer.",
+                        "progress" : {
+                          "lastShadowedAt" : "2030-01-07T13:30:00Z",
+                          "dictationCorrect" : 1,
+                          "dictationTotal" : 1,
+                          "dictationAt" : "2030-01-07T13:30:00Z"
+                        }
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/listening/sets/{id}",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/listening/sets/{id}",
+                      "errors" : [ {
+                        "field" : "page",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404" : {
+            "description" : "HTTP 404 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "notFound" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Resource not found",
+                      "status" : 404,
+                      "detail" : "Resource not found.",
+                      "instance" : "/api/listening/sets/{id}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/listening/sets/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "GET",
+          "path" : "/api/listening/sets/11111111-1111-4111-8111-111111111111",
+          "headers" : {
+            "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          }
+        }
+      },
+      "delete" : {
+        "tags" : [ "02 Listening and speaking" ],
+        "summary" : "Xóa bài nghe của mình",
+        "description" : "Bài nghe riêng do người học tạo; trình duyệt tự đọc bằng giọng có sẵn, server chỉ lưu văn bản. Một bài có tên, 1 đến 40 câu, mỗi câu tối đa 400 ký tự, cả bài tối đa 3000 ký tự, mỗi người tối đa 50 bài. requestId giữ nguyên khi gửi lại; dùng lại cho bài khác hoặc bài đã xóa trả 409. PUT practice nhận đúng một trong segmentId (câu thư viện) hoặc sentenceId (câu của mình); không có số từ nghe chép nghĩa là đã nói theo. DELETE xóa nội dung, tiến độ, bản thu và kết quả chấm của bài. Bài của người khác trả 404. Xác thực Authorization Bearer, không gửi cookie/CSRF.",
+        "operationId" : "delete_1",
+        "parameters" : [ {
+          "name" : "id",
+          "in" : "path",
+          "required" : true,
+          "schema" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "example" : "11111111-1111-4111-8111-111111111111"
+        } ],
+        "responses" : {
+          "204" : {
+            "description" : "No Content",
+            "x-response-example" : {
+              "status" : 204,
+              "description" : "Empty body"
+            }
+          },
+          "401" : {
+            "description" : "HTTP 401 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "AUTHENTICATION_REQUIRED" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Unauthorized",
+                      "status" : 401,
+                      "detail" : "A valid Bearer access token is required; the token may be expired or revoked.",
+                      "instance" : "/api/listening/sets/{id}",
+                      "code" : "AUTHENTICATION_REQUIRED"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400" : {
+            "description" : "HTTP 400 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "validation" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Validation failed",
+                      "status" : 400,
+                      "detail" : "Request fields failed validation.",
+                      "instance" : "/api/listening/sets/{id}",
+                      "errors" : [ {
+                        "field" : "page",
+                        "message" : "must not be null"
+                      } ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404" : {
+            "description" : "HTTP 404 — see named error examples",
+            "content" : {
+              "application/problem+json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "examples" : {
+                  "notFound" : {
+                    "value" : {
+                      "type" : "about:blank",
+                      "title" : "Resource not found",
+                      "status" : 404,
+                      "detail" : "Resource not found.",
+                      "instance" : "/api/listening/sets/{id}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500" : {
+            "description" : "Unexpected server failure; no private exception detail.",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "object"
+                },
+                "example" : {
+                  "status" : 500,
+                  "path" : "/api/listening/sets/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
+                }
+              }
+            }
+          }
+        },
+        "security" : [ {
+          "bearerAuth" : [ ]
+        } ],
+        "x-request-example" : {
+          "method" : "DELETE",
+          "path" : "/api/listening/sets/11111111-1111-4111-8111-111111111111",
           "headers" : {
             "Authorization" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJiZS1sZWFybmluZy1lbmdsaXNoIiwiYXVkIjoiYmUtbGVhcm5pbmctZW5nbGlzaC1hcGkiLCJzdWIiOiIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiLCJlbWFpbCI6Im1haUBleGFtcGxlLmNvbSIsInJvbGVzIjpbIkxFQVJORVIiXSwiaWF0IjoxODk0MDIzMDAwLCJleHAiOjE4OTY2MTUwMDAsImp0aSI6IjIyMjIyMjIyLTIyMjItNDIyMi04MjIyLTIyMjIyMjIyMjIyMiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
           }
@@ -13470,10 +15281,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/vocabulary/topics",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/vocabulary/topics",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13663,10 +15474,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/vocabulary/lessons",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/vocabulary/lessons",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13801,10 +15612,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/topics",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/topics",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13894,10 +15705,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/recommendations",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/recommendations",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -13974,10 +15785,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/overview",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/overview",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -14104,10 +15915,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/media/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/media/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -14301,10 +16112,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -14472,10 +16283,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons/{lessonId}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons/{lessonId}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -14628,10 +16439,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons/{lessonId}/theory",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons/{lessonId}/theory",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -14693,11 +16504,10 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -14705,7 +16515,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "submission" : null
                       },
@@ -14792,10 +16603,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/lessons/{lessonId}/continue",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/lessons/{lessonId}/continue",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -14847,11 +16658,10 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -14859,7 +16669,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "submission" : null
                       },
@@ -14921,10 +16732,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/continue",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/continue",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15061,10 +16872,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/attempts",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/attempts",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15131,11 +16942,10 @@
                         "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                         "type" : "SINGLE_CHOICE",
                         "prompt" : {
-                          "instruction" : "Choose one option.",
-                          "text" : "She ___ a decision yesterday.",
                           "sentences" : [ ],
-                          "errorSegments" : [ ],
-                          "tiles" : [ ],
+                          "text" : "She ___ a decision yesterday.",
+                          "instruction" : "Choose one option.",
+                          "context" : "Past simple.",
                           "options" : [ {
                             "text" : "made",
                             "id" : "a"
@@ -15143,7 +16953,8 @@
                             "text" : "make",
                             "id" : "b"
                           } ],
-                          "context" : "Past simple."
+                          "tiles" : [ ],
+                          "errorSegments" : [ ]
                         },
                         "submission" : null
                       },
@@ -15230,10 +17041,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/attempts/{attemptId}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/attempts/{attemptId}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15454,10 +17265,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/attempts/{attemptId}/result",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/attempts/{attemptId}/result",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15517,11 +17328,10 @@
                       "questionVersionId" : "11111111-1111-4111-8111-111111111111",
                       "type" : "SINGLE_CHOICE",
                       "prompt" : {
-                        "instruction" : "Choose one option.",
-                        "text" : "She ___ a decision yesterday.",
                         "sentences" : [ ],
-                        "errorSegments" : [ ],
-                        "tiles" : [ ],
+                        "text" : "She ___ a decision yesterday.",
+                        "instruction" : "Choose one option.",
+                        "context" : "Past simple.",
                         "options" : [ {
                           "text" : "made",
                           "id" : "a"
@@ -15529,7 +17339,8 @@
                           "text" : "make",
                           "id" : "b"
                         } ],
-                        "context" : "Past simple."
+                        "tiles" : [ ],
+                        "errorSegments" : [ ]
                       },
                       "submission" : null
                     }
@@ -15636,10 +17447,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/learning/attempts/{attemptId}/questions/{position}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15779,10 +17590,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/dictionary/search",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/dictionary/search",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15945,10 +17756,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/dictionary/entries/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/dictionary/entries/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -15999,10 +17810,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/auth/csrf",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/auth/csrf",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -16190,10 +18001,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/vocabulary",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/vocabulary",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -16389,10 +18200,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/vocabulary/{id}/alternatives",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/vocabulary/{id}/alternatives",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -16582,10 +18393,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/{id}/events",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/{id}/events",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -16776,10 +18587,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/questions/ids",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/questions/ids",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -16931,10 +18742,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/question-templates",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/question-templates",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17120,10 +18931,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/media/{id}",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/media/{id}",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17304,10 +19115,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/media/{id}/audio",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/media/{id}/audio",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17488,10 +19299,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/lessons/ids",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/lessons/ids",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17705,10 +19516,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/admin/content-sources",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/admin/content-sources",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17756,10 +19567,10 @@
                         "READING" : "C1"
                       },
                       "effectiveLevels" : {
-                        "PRONUNCIATION" : "B2",
-                        "READING" : "C1",
-                        "LISTENING" : "B2",
                         "VOCABULARY" : "B2",
+                        "LISTENING" : "B2",
+                        "READING" : "C1",
+                        "PRONUNCIATION" : "B2",
                         "GRAMMAR" : "B2"
                       },
                       "levelConfigured" : true,
@@ -17801,10 +19612,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/accounts/me",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/accounts/me",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17877,10 +19688,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/accounts/learning-options",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/accounts/learning-options",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -17942,10 +19753,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/api/telegram/link",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/api/telegram/link",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -18006,10 +19817,10 @@
                   "type" : "object"
                 },
                 "example" : {
-                  "path" : "/actuator/health",
                   "status" : 500,
-                  "error" : "Internal Server Error",
-                  "timestamp" : "2030-01-07T13:30:00Z"
+                  "path" : "/actuator/health",
+                  "timestamp" : "2030-01-07T13:30:00Z",
+                  "error" : "Internal Server Error"
                 }
               }
             }
@@ -18176,6 +19987,54 @@
           },
           "schedule" : {
             "$ref" : "#/components/schemas/TelegramScheduleView"
+          }
+        }
+      },
+      "ConsentRequest" : {
+        "type" : "object",
+        "properties" : {
+          "noticeVersion" : {
+            "type" : "integer",
+            "format" : "int32",
+            "example" : 1,
+            "minimum" : 1
+          }
+        }
+      },
+      "Capabilities" : {
+        "type" : "object",
+        "properties" : {
+          "assessmentEnabled" : {
+            "type" : "boolean"
+          },
+          "provider" : {
+            "type" : "string"
+          },
+          "region" : {
+            "type" : "string"
+          },
+          "noticeVersion" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "consented" : {
+            "type" : "boolean"
+          },
+          "maxDurationSeconds" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "maxBytes" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "retentionDays" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "maxStoredMb" : {
+            "type" : "integer",
+            "format" : "int32"
           }
         }
       },
@@ -18380,6 +20239,31 @@
           },
           "audioUrl" : {
             "type" : "string"
+          }
+        }
+      },
+      "PracticeRequest" : {
+        "type" : "object",
+        "properties" : {
+          "segmentId" : {
+            "type" : [ "string", "null" ],
+            "format" : "uuid"
+          },
+          "sentenceId" : {
+            "type" : [ "string", "null" ],
+            "format" : "uuid"
+          },
+          "dictationCorrect" : {
+            "type" : "integer",
+            "format" : "int32",
+            "maximum" : 400,
+            "minimum" : 0
+          },
+          "dictationTotal" : {
+            "type" : "integer",
+            "format" : "int32",
+            "maximum" : 400,
+            "minimum" : 1
           }
         }
       },
@@ -19000,6 +20884,10 @@
             "type" : "string",
             "format" : "uuid"
           },
+          "listeningSentenceId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
           "referenceText" : {
             "type" : "string"
           },
@@ -19371,6 +21259,120 @@
           }
         },
         "required" : [ "code", "displayName" ]
+      },
+      "CreateSet" : {
+        "type" : "object",
+        "properties" : {
+          "requestId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "title" : {
+            "type" : "string",
+            "example" : "A day off",
+            "maxLength" : 120,
+            "minLength" : 0
+          },
+          "locale" : {
+            "type" : "string",
+            "example" : "en-US",
+            "pattern" : "en-US|en-GB"
+          },
+          "voiceName" : {
+            "type" : "string",
+            "example" : "Microsoft Zira",
+            "maxLength" : 160,
+            "minLength" : 0
+          },
+          "playbackRate" : {
+            "type" : "number",
+            "format" : "double",
+            "example" : 1
+          },
+          "sentences" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string",
+              "maxLength" : 400,
+              "minLength" : 0
+            },
+            "maxItems" : 40,
+            "minItems" : 0
+          }
+        },
+        "required" : [ "locale", "requestId", "sentences", "title" ]
+      },
+      "Progress" : {
+        "type" : "object",
+        "properties" : {
+          "lastShadowedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "dictationCorrect" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "dictationTotal" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "dictationAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
+      "Sentence" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "position" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "text" : {
+            "type" : "string"
+          },
+          "progress" : {
+            "$ref" : "#/components/schemas/Progress"
+          }
+        }
+      },
+      "SetDetail" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "locale" : {
+            "type" : "string"
+          },
+          "voiceName" : {
+            "type" : "string"
+          },
+          "playbackRate" : {
+            "type" : "number",
+            "format" : "double"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "sentences" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/Sentence"
+            }
+          }
+        }
       },
       "LearningStartRequest" : {
         "type" : "object",
@@ -19929,6 +21931,135 @@
           }
         }
       },
+      "Library" : {
+        "type" : "object",
+        "properties" : {
+          "levels" : {
+            "type" : "array",
+            "items" : {
+              "type" : "string"
+            }
+          },
+          "lessons" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/LibraryLesson"
+            }
+          },
+          "resume" : {
+            "$ref" : "#/components/schemas/LibraryLesson"
+          }
+        }
+      },
+      "LibraryLesson" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "level" : {
+            "type" : "string"
+          },
+          "segments" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "practised" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "durationMs" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "lastPractisedAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          }
+        }
+      },
+      "LibraryDetail" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "objective" : {
+            "type" : "string"
+          },
+          "level" : {
+            "type" : "string"
+          },
+          "parts" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/LibraryPart"
+            }
+          }
+        }
+      },
+      "LibraryPart" : {
+        "type" : "object",
+        "properties" : {
+          "questionVersionId" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "locale" : {
+            "type" : "string"
+          },
+          "audioUrl" : {
+            "type" : "string"
+          },
+          "sourceCredit" : {
+            "type" : "string"
+          },
+          "segments" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/LibrarySegment"
+            }
+          }
+        }
+      },
+      "LibrarySegment" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "position" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "startMs" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "endMs" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "text" : {
+            "type" : "string"
+          },
+          "focusNote" : {
+            "type" : "string"
+          },
+          "progress" : {
+            "$ref" : "#/components/schemas/Progress"
+          }
+        }
+      },
       "Exercise" : {
         "type" : "object",
         "properties" : {
@@ -20320,6 +22451,71 @@
           "correctTimeMillis" : {
             "type" : "integer",
             "format" : "int64"
+          }
+        }
+      },
+      "SetPage" : {
+        "type" : "object",
+        "properties" : {
+          "items" : {
+            "type" : "array",
+            "items" : {
+              "$ref" : "#/components/schemas/SetSummary"
+            }
+          },
+          "page" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "size" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "totalElements" : {
+            "type" : "integer",
+            "format" : "int64"
+          },
+          "maxSets" : {
+            "type" : "integer",
+            "format" : "int32"
+          }
+        }
+      },
+      "SetSummary" : {
+        "type" : "object",
+        "properties" : {
+          "id" : {
+            "type" : "string",
+            "format" : "uuid"
+          },
+          "title" : {
+            "type" : "string"
+          },
+          "locale" : {
+            "type" : "string"
+          },
+          "voiceName" : {
+            "type" : "string"
+          },
+          "playbackRate" : {
+            "type" : "number",
+            "format" : "double"
+          },
+          "createdAt" : {
+            "type" : "string",
+            "format" : "date-time"
+          },
+          "sentences" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "practised" : {
+            "type" : "integer",
+            "format" : "int32"
+          },
+          "lastPractisedAt" : {
+            "type" : "string",
+            "format" : "date-time"
           }
         }
       },

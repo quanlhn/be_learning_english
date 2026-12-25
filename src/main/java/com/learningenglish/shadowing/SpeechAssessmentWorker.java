@@ -20,11 +20,12 @@ public class SpeechAssessmentWorker {
     private final ShadowingSettings settings;
     private final ObjectMapper mapper;
     private final AccountService accounts;
+    private final SpeechConsentService consents;
     public SpeechAssessmentWorker(JdbcTemplate jdbc,PlatformTransactionManager manager,RecordingStorage storage,
-            PronunciationAssessmentGateway gateway,ShadowingSettings settings,ObjectMapper mapper,AccountService accounts) {
-        this.jdbc=jdbc;this.tx=new TransactionTemplate(manager);this.storage=storage;this.gateway=gateway;this.settings=settings;this.mapper=mapper;this.accounts=accounts;
+            PronunciationAssessmentGateway gateway,ShadowingSettings settings,ObjectMapper mapper,AccountService accounts,SpeechConsentService consents) {
+        this.jdbc=jdbc;this.tx=new TransactionTemplate(manager);this.storage=storage;this.gateway=gateway;this.settings=settings;this.mapper=mapper;this.accounts=accounts;this.consents=consents;
     }
-    record Work(UUID id,UUID token,UUID media,String text,String locale,int attempts) { }
+    record Work(UUID owner,UUID id,UUID token,UUID media,String text,String locale,int attempts) { }
     @Scheduled(fixedDelayString="${app.shadowing.worker-delay-ms:3000}",scheduler="shadowingScheduler")
     public void tick() {
         if(!settings.workerEnabled() || !settings.assessmentEnabled()) { return; }
@@ -35,6 +36,11 @@ public class SpeechAssessmentWorker {
         Work work=claim();if(work==null) { return; }
         try {
             byte[] audio=storage.read(work.media());
+            // Checked last, right before the voice leaves the server: consent or the job may have changed since the claim.
+            if(!consents.agreed(work.owner())) {
+                jdbc.update("UPDATE speech_assessment_job SET status='CANCELLED',error_code='CONSENT_WITHDRAWN',lease_token=NULL,lease_until=NULL,updated_at=CURRENT_TIMESTAMP WHERE id=? AND lease_token=?",work.id(),work.token());return;
+            }
+            if(jdbc.queryForObject("SELECT COUNT(*) FROM speech_assessment_job WHERE id=? AND lease_token=? AND status='PROCESSING'",Integer.class,work.id(),work.token())==0) { return; }
             var scores=gateway.assess(audio,work.text(),work.locale());
             String json=mapper.writeValueAsString(scores);
             tx.executeWithoutResult(status->{
@@ -53,7 +59,7 @@ public class SpeechAssessmentWorker {
             for(UUID id:ids) {
                 UUID token=UUID.randomUUID();
                 if(jdbc.update("UPDATE speech_assessment_job SET status='PROCESSING',attempts=attempts+1,lease_token=?,lease_until=?,updated_at=CURRENT_TIMESTAMP WHERE id=? AND attempts<3 AND ((status='QUEUED' AND next_run_at<=CURRENT_TIMESTAMP) OR (status='PROCESSING' AND lease_until<CURRENT_TIMESTAMP))",token,Timestamp.from(Instant.now().plusSeconds(120)),id)!=1) { continue; }
-                var items=jdbc.query("SELECT t.media_id,t.reference_text,t.locale,j.attempts FROM speech_assessment_job j JOIN shadowing_take t ON t.id=j.take_id JOIN shadowing_media m ON m.id=t.media_id WHERE j.id=? AND m.deleted_at IS NULL AND m.expires_at>CURRENT_TIMESTAMP",(rs,n)->new Work(id,token,rs.getObject(1,UUID.class),rs.getString(2),rs.getString(3),rs.getInt(4)),id);
+                var items=jdbc.query("SELECT t.account_id,t.media_id,t.reference_text,t.locale,j.attempts FROM speech_assessment_job j JOIN shadowing_take t ON t.id=j.take_id JOIN shadowing_media m ON m.id=t.media_id WHERE j.id=? AND m.deleted_at IS NULL AND m.expires_at>CURRENT_TIMESTAMP",(rs,n)->new Work(rs.getObject(1,UUID.class),id,token,rs.getObject(2,UUID.class),rs.getString(3),rs.getString(4),rs.getInt(5)),id);
                 if(!items.isEmpty()) { return items.get(0); }
                 jdbc.update("UPDATE speech_assessment_job SET status='CANCELLED',error_code='RECORDING_EXPIRED',lease_token=NULL,lease_until=NULL WHERE id=? AND lease_token=?",id,token);
             } return null;

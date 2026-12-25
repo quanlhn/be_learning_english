@@ -2,6 +2,7 @@ package com.learningenglish.telegram;
 
 import java.util.*;
 import java.util.regex.Pattern;
+import com.learningenglish.learning.*;
 
 /**
  * Chat that must not be graded as an answer by accident. The rules never look at the answer key:
@@ -23,6 +24,12 @@ final class TelegramChatter {
     /** English words that learners also type to fill a gap, most of all the preposition "on". */
     private static final Set<String> ENGLISH=Set.of("on","start","help");
 
+    /** @param only the one question still open, or null when several are */
+    static Optional<String> hint(String text,QuestionDefinition only) {
+        // "help" is an answer when these are the letters to arrange. Every order counts, so nothing is said about the right one.
+        if(only!=null && only.type()==QuestionType.WORD_ASSEMBLY && TelegramAnswers.usesAll(text,only.prompt().tiles())) { return Optional.empty(); }
+        return hint(text,only!=null && only.type()==QuestionType.TEXT_INPUT);
+    }
     /**
      * What to tell the learner instead of grading; empty for a normal answer.
      * @param gap the open question asks for typed English words

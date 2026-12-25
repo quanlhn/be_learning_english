@@ -33,6 +33,7 @@ public class ApiDocumentationConfiguration {
                 if(path.contains("/reference/")) { operation.addExtension("x-required-profiles",List.of("Maven reference","Spring reference & !prod")); }
                 ApiOperationDescriptions.describe(method.name()+" "+path,operation);
                 if(path.startsWith("/api/shadowing/")) { operation.setTags(List.of("02 Shadowing")); }
+                if(path.startsWith("/api/speech/") || path.startsWith("/api/listening/")) { operation.setTags(List.of("02 Listening and speaking")); }
                 if(path.startsWith("/api/admin/") || path.equals("/api/auth/admin/bootstrap")) { operation.setTags(List.of("Admin")); }
                 if(!publicRoute) { operation.setSecurity(List.of(new SecurityRequirement().addList("bearerAuth"))); }
                 if(publicRoute && !webhook) { operation.setSecurity(List.of()); }
@@ -102,10 +103,22 @@ public class ApiDocumentationConfiguration {
                 }
                 if(path.startsWith("/api/shadowing/")) {
                     error(operation,"409","REQUEST_ID_REUSED","This request ID belongs to a different recording.",path,Map.of());
+                    error(operation,"409","SHADOWING_STORAGE_FULL","Your saved recordings are full. Delete some of them first.",path,Map.of());
+                    if(path.endsWith("/assessments")) { error(operation,"403","CONSENT_REQUIRED","Agree to send this recording to the assessment provider first.",path,Map.of()); }
                     error(operation,"410","RECORDING_EXPIRED","Recording expired or was deleted.",path,Map.of());
                     error(operation,"413","AUDIO_TOO_LARGE","Recording exceeds the upload limit.",path,Map.of());
                     error(operation,"429","SHADOWING_QUOTA","Daily recording or assessment limit reached.",path,Map.of());
                     error(operation,"503","ASSESSMENT_DISABLED","Automatic assessment is not configured; recordings can still be saved.",path,Map.of());
+                }
+                if(path.startsWith("/api/speech/consents") && method==PathItem.HttpMethod.PUT) {
+                    error(operation,"409","CONSENT_OUTDATED","The notice changed. Read it again before agreeing.",path,Map.of());
+                    error(operation,"503","ASSESSMENT_DISABLED","Automatic pronunciation assessment is not configured.",path,Map.of());
+                }
+                if(path.equals("/api/listening/sets") && method==PathItem.HttpMethod.POST) {
+                    error(operation,"400","INVALID_LISTENING_SET","A listening set has a name, 1 to 40 sentences of up to 400 characters, and at most 3000 characters in total.",path,Map.of());
+                    error(operation,"409","LISTENING_SET_LIMIT","You already have 50 listening sets. Delete one first.",path,Map.of());
+                    error(operation,"409","LISTENING_SET_DELETED","This listening set was deleted.",path,Map.of());
+                    error(operation,"429","LISTENING_SET_QUOTA","Too many listening sets were made today.",path,Map.of());
                 }
                 operation.getResponses().addApiResponse("500",new ApiResponse().description("Unexpected server failure; no private exception detail.").content(new Content().addMediaType("application/json",new MediaType().schema(new ObjectSchema()).example(Map.of("timestamp",ApiExampleValues.AT,"status",500,"error","Internal Server Error","path",path)))));
             }));

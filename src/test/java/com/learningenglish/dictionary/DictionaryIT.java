@@ -48,6 +48,24 @@ class DictionaryIT {
         assertThat(words("   ", Kind.ALL)).isEmpty();
     }
 
+    @Test void inflectedWordsFindTheirPlainForm() {
+        assertThat(WordForms.bases("went")).containsExactly("go"); assertThat(WordForms.bases("children")).containsExactly("child");
+        assertThat(WordForms.bases("cities")).startsWith("city"); assertThat(WordForms.bases("stopped")).startsWith("stop"); assertThat(WordForms.bases("hoping")).startsWith("hope");
+        assertThat(WordForms.bases("singing")).startsWith("sing"); assertThat(WordForms.bases("make")).isEmpty(); assertThat(WordForms.bases("glass")).isEmpty();
+        sense("zgop", "word", "verb", "A1", "nghĩa", "d"); sense("zgopping", "word", "noun", "B1", "nghĩa", "d"); sense("azgopped", "word", "noun", "B1", "nghĩa", "d"); sense("zgop the ice", "idiom", "idiom", "B2", "nghĩa", "d");
+        assertThat(words("zgopped", Kind.ALL)).containsExactly("zgop");
+        assertThat(words("zgopping", Kind.ALL)).containsExactly("zgopping", "zgop");
+        assertThat(words("zgopped", Kind.IDIOM)).isEmpty();
+        assertThat(words("zgops the ice", Kind.ALL)).containsExactly("zgop the ice");
+    }
+
+    @Test void aPhraseWithoutAnEntryOffersItsWords() {
+        sense("zmake", "word", "verb", "A1", "làm", "d"); sense("zdecision", "word", "noun", "B1", "quyết định", "d");
+        var found = dictionary.search("zmakes a zdecision", Kind.ALL, 20);
+        assertThat(found.byWord()).isTrue(); assertThat(found.items()).extracting(Item::headword).containsExactly("zdecision", "zmake");
+        assertThat(dictionary.search("zdecision", Kind.ALL, 20).byWord()).isFalse(); assertThat(dictionary.search("zzz qqq", Kind.ALL, 20).items()).isEmpty();
+    }
+
     @Test void easierWordsLeadAmongEqualMatches() {
         sense("zqa", "word", "noun", "C1", "a", "d"); sense("zqbb", "word", "noun", "A1", "b", "d"); sense("zqc", "word", "noun", null, "c", "d");
         assertThat(words("zq", Kind.ALL)).containsExactly("zqbb", "zqa", "zqc");

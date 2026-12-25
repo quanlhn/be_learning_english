@@ -27,7 +27,7 @@ class WavAudioTest {
         assertThatThrownBy(()->WavAudio.duration("fake.wav".getBytes(StandardCharsets.UTF_8),30,true)).isInstanceOf(ShadowingProblem.class);
     }
     @Test void parsesBothDocumentedRestAndNestedSdkAssessmentShapes() throws Exception {
-        var settings=new ShadowingSettings(2097152,30,7,100,30,"",false,"","",false,false);
+        var settings=new ShadowingSettings(2097152,30,7,100,30,"",false,"","",false,false,"",60,200);
         var mapper=new ObjectMapper();var gateway=new AzurePronunciationGateway(settings,mapper);
         var scores=gateway.parse(mapper.readTree("""
                 {"RecognitionStatus":"Success","NBest":[{"Display":"Good morning.","AccuracyScore":81,"PronScore":80,"FluencyScore":79,"CompletenessScore":100,"Words":[{"Word":"good","AccuracyScore":70,"ErrorType":"Mispronunciation","Offset":1000000,"Duration":3000000,"Phonemes":[{"Phoneme":"g","AccuracyScore":65}]}]}]}

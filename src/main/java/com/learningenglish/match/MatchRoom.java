@@ -44,6 +44,8 @@ public class MatchRoom {
     public void start(List<UUID> ids, Instant at) {
         questionVersionIds.addAll(ids); startedAt = at; endsAt = at.plusSeconds((long) questionCount * secondsPerQuestion); status = "RUNNING";
     }
+    /** Every player has answered the current question: the rest of the shared timeline moves forward by the time nobody needs. */
+    public void skip(java.time.Duration unused) { startedAt = startedAt.minus(unused); endsAt = endsAt.minus(unused); }
     public void transferHost(UUID next) { hostId = next; }
     public void finish() { status = "FINISHED"; finishedAt = endsAt; }
     public MatchDtos.Config config() { return new MatchDtos.Config(area, level, questionCount, secondsPerQuestion, maxPlayers); }

@@ -48,6 +48,21 @@ class TelegramAnswersTest {
         assertThatThrownBy(()->one(LearningFixtures.text()," ")).isInstanceOf(LearningProblem.class);
         assertThatThrownBy(()->one(LearningFixtures.text(),null)).isInstanceOf(LearningProblem.class);
     }
+    static QuestionDefinition letters(String word) {
+        List<Part> tiles=new ArrayList<>();for(int i=word.length()-1;i>=0;i--) { tiles.add(new Part("t"+(word.length()-i),word.substring(i,i+1))); }
+        return new QuestionDefinition(QuestionType.WORD_ASSEMBLY,LearningFixtures.prompt("Ghép các chữ cái thành từ đúng.",null,tiles,null,null,null),new Rules(List.of(word),null,null,null,null,false,false),"E","X",null);
+    }
+    @Test void spelledWordsNeedEveryLetterOfAnyLengthAndNoVietnameseAccent() {
+        correct(letters("highlight"),"highlight","HighLight","1. highlight","1 highlight","h/i/g/h/l/i/g/h/t");
+        correct(letters("accommodation"),"accommodation");correct(letters("responsibilities"),"responsibilities");
+        correct(letters("dog"),"3 2 1","t3,t2,t1");
+        assertThat(grader.grade(letters("dog"),one(letters("dog"),"god")).correct()).isFalse();
+        for(String text:List.of("highligh","highlights","1 2 3")) { assertThatThrownBy(()->one(letters("highlight"),text)).hasMessageContaining("đủ các chữ").hasMessageNotContaining("số thứ tự"); }
+        assertThatThrownBy(()->one(letters("highlight"),"hightlíght")).hasMessageContaining("bộ gõ");
+        var set=List.of(q(LearningFixtures.choice()),q(word()),q(letters("dog")));var open=List.of(1,2,3);
+        for(String text:List.of("2. study","2 study","2) study","study","2 1","2=study")) { assertThat(answers.parse(text,set,2,open).get(2).tileIds()).describedAs(text).containsExactly("b","a"); }
+        assertThat(answers.parse("3 2 1",set,3,open).get(3).tileIds()).containsExactly("t3","t2","t1");
+    }
     @Test void vietnameseTypingAccidentsAreAskedAgainButEnglishAccentsInTheKeyPass() {
         assertThatThrownBy(()->one(LearningFixtures.text(),"mâke")).hasMessageContaining("bộ gõ");assertThatThrownBy(()->one(LearningFixtures.text(),"cảm ơn")).hasMessageContaining("bộ gõ");
         var cafe=new QuestionDefinition(QuestionType.TEXT_INPUT,LearningFixtures.prompt("___",null,null,null,null,null),new Rules(List.of("café"),null,null,null,null,false,false),"E","X",null);

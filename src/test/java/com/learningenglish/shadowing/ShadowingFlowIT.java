@@ -39,7 +39,11 @@ class ShadowingFlowIT {
     @Autowired ShadowingContentAuthoringService author;
     @Autowired ShadowingService service;
     @Autowired SpeechAssessmentWorker worker;
+    @Autowired SpeechConsentService consents;
+    @Autowired RecordingStorage storage;
+    @Autowired ShadowingSettings settings;
     @MockitoBean PronunciationAssessmentGateway gateway;
+    void agree(Context c) { consents.agree(c.owner(),ConsentPurpose.ASSESSMENT,SpeechConsentService.NOTICE_VERSION); }
     record Context(UUID owner,String token,long attempt,Exercise exercise) { }
     Context context() throws Exception {
         var response=mvc.perform(post("/api/auth/register").contentType("application/json")
@@ -53,7 +57,7 @@ class ShadowingFlowIT {
         var attempt=learning.start(owner,lesson,UUID.randomUUID());
         return new Context(owner,body.path("accessToken").asText(),attempt.id(),service.exercise(owner,attempt.id(),1));
     }
-    Take upload(Context c,UUID request) { return service.upload(c.owner(),c.attempt(),1,c.exercise().segments().get(0).id(),request,Mode.SHADOWING,1,WavAudioTest.wav(1)); }
+    Take upload(Context c,UUID request) { return service.upload(c.owner(),new TakeSource(c.attempt(),1,c.exercise().segments().get(0).id(),null),request,Mode.SHADOWING,1,WavAudioTest.wav(1)); }
     @Test void uploadPlaybackOwnershipIdempotencyAndCompletionRemainCompatible() throws Exception {
         var c=context();var request=UUID.randomUUID();var segment=c.exercise().segments().get(0);
         var upload=mvc.perform(multipart("/api/shadowing/takes").file(new MockMultipartFile("audio","voice.wav","audio/wav",WavAudioTest.wav(1)))
@@ -62,7 +66,7 @@ class ShadowingFlowIT {
                 .andExpect(status().isCreated()).andReturn();
         UUID id=UUID.fromString(mapper.readTree(upload.getResponse().getContentAsByteArray()).path("id").asText());
         assertThat(upload(c,request).id()).isEqualTo(id);
-        assertThatThrownBy(()->service.upload(c.owner(),c.attempt(),1,segment.id(),request,Mode.LISTEN_REPEAT,1,WavAudioTest.wav(1))).isInstanceOf(ShadowingProblem.class);
+        assertThatThrownBy(()->service.upload(c.owner(),new TakeSource(c.attempt(),1,segment.id(),null),request,Mode.LISTEN_REPEAT,1,WavAudioTest.wav(1))).isInstanceOf(ShadowingProblem.class);
         mvc.perform(get("/api/shadowing/takes/{id}/audio",id).header("Authorization","Bearer "+c.token()))
                 .andExpect(status().isOk()).andExpect(header().string("Cache-Control","no-store")).andExpect(content().bytes(WavAudioTest.wav(1)));
         var other=context();
@@ -74,8 +78,8 @@ class ShadowingFlowIT {
                 .andExpect(status().isOk()).andExpect(jsonPath("$.graded").value(false));
         mvc.perform(get("/api/learning/attempts/{id}/result",c.attempt()).header("Authorization","Bearer "+c.token()))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.gradedQuestions").value(0)).andExpect(jsonPath("$.activities.length()").value(1));
-        assertThat(service.takes(c.owner(),null,0,20).items()).hasSize(1);
-        assertThat(service.takes(c.owner(),null,0,20).assessmentEnabled()).isTrue();
+        assertThat(service.takes(c.owner(),null,null,null,0,20).items()).hasSize(1);
+        assertThat(service.takes(c.owner(),null,null,null,0,20).assessmentEnabled()).isTrue();
     }
     @Test void concurrentUploadReplaysOneTakeAndQuotaDoesNotBlockReplay() throws Exception {
         var c=context();var request=UUID.randomUUID();var pool=Executors.newFixedThreadPool(2);
@@ -88,7 +92,7 @@ class ShadowingFlowIT {
         assertThat(upload(c,request)).isNotNull();
     }
     @Test void assessmentRunsOutsideTransactionsPersistsFeedbackAndDoesNotChargeAgainOnReplay() throws Exception {
-        var c=context();var take=upload(c,UUID.randomUUID());
+        var c=context();agree(c);var take=upload(c,UUID.randomUUID());
         var scores=new Scores(80.0,81.0,79.0,100.0,null,"Good morning.",List.of());
         when(gateway.assess(any(),anyString(),anyString())).thenAnswer(invocation->{
             assertThat(TransactionSynchronizationManager.isActualTransactionActive()).isFalse();return scores;
@@ -102,7 +106,7 @@ class ShadowingFlowIT {
         assertThatThrownBy(()->service.recording(c.owner(),take.id())).isInstanceOf(ShadowingProblem.class);
     }
     @Test void staleLeasesRecoverAndExpiryCancelsQueuedWorkWithoutLosingCompletedScores() throws Exception {
-        var c=context();var take=upload(c,UUID.randomUUID());var job=service.assess(c.owner(),take.id());
+        var c=context();agree(c);var take=upload(c,UUID.randomUUID());var job=service.assess(c.owner(),take.id());
         jdbc.update("UPDATE speech_assessment_job SET status='PROCESSING',lease_token=?,lease_until=? WHERE id=?",UUID.randomUUID(),Timestamp.from(Instant.now().minusSeconds(10)),job.id());
         when(gateway.assess(any(),anyString(),anyString())).thenReturn(new Scores(80.0,80.0,80.0,100.0,null,"Good morning",List.of()));
         worker.processOne();assertThat(service.assessment(c.owner(),job.id()).status()).isEqualTo("SUCCEEDED");
@@ -114,12 +118,52 @@ class ShadowingFlowIT {
         assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM shadowing_media WHERE account_id=? AND payload IS NOT NULL",Integer.class,c.owner())).isZero();
     }
     @Test void invalidMediaIsRejectedAndProviderRetriesAreBounded() throws Exception {
-        var c=context();
-        assertThatThrownBy(()->service.upload(c.owner(),c.attempt(),1,c.exercise().segments().get(0).id(),UUID.randomUUID(),Mode.SHADOWING,1,new byte[80])).isInstanceOf(ShadowingProblem.class);
+        var c=context();agree(c);
+        assertThatThrownBy(()->service.upload(c.owner(),new TakeSource(c.attempt(),1,c.exercise().segments().get(0).id(),null),UUID.randomUUID(),Mode.SHADOWING,1,new byte[80])).isInstanceOf(ShadowingProblem.class);
         var take=upload(c,UUID.randomUUID());var job=service.assess(c.owner(),take.id());
         when(gateway.assess(any(),anyString(),anyString())).thenThrow(new PronunciationAssessmentGateway.Failure("PROVIDER_BUSY",true));
         for(int i=0;i<3;i++) { jdbc.update("UPDATE speech_assessment_job SET next_run_at=? WHERE id=?",Timestamp.from(Instant.now().minusSeconds(1)),job.id());worker.processOne(); }
         assertThat(service.assessment(c.owner(),job.id()).status()).isEqualTo("FAILED");
         worker.processOne();verify(gateway,times(3)).assess(any(),anyString(),anyString());
+    }
+    /** The same worker, with something happening between the claim and the call to the provider. */
+    void processWhile(Runnable event) {
+        var slow=new RecordingStorage() {
+            public void write(UUID id,byte[] bytes) { storage.write(id,bytes); }
+            public byte[] read(UUID id) { var bytes=storage.read(id);event.run();return bytes; }
+            public void remove(UUID id) { storage.remove(id); }
+        };
+        new SpeechAssessmentWorker(jdbc,manager,slow,gateway,settings,mapper,accounts,consents).processOne();
+    }
+    @Test void aConsentOrJobLostAfterTheClaimStopsTheRecordingBeforeItLeaves() throws Exception {
+        var c=context();agree(c);var job=service.assess(c.owner(),upload(c,UUID.randomUUID()).id());
+        processWhile(()->consents.withdraw(c.owner(),ConsentPurpose.ASSESSMENT));
+        assertThat(service.assessment(c.owner(),job.id()).status()).isEqualTo("CANCELLED");assertThat(service.assessment(c.owner(),job.id()).errorCode()).isEqualTo("CONSENT_WITHDRAWN");
+        // Agreeing again does not revive the old claim.
+        agree(c);assertThat(service.assess(c.owner(),job.takeId()).status()).isEqualTo("QUEUED");
+        processWhile(()->{ consents.withdraw(c.owner(),ConsentPurpose.ASSESSMENT);agree(c); });
+        assertThat(service.assessment(c.owner(),job.id()).status()).isEqualTo("CANCELLED");
+        verify(gateway,never()).assess(any(),anyString(),anyString());
+    }
+    @Test void nothingIsSentWithoutConsentAndWithdrawingCancelsWaitingWork() throws Exception {
+        var c=context();var take=upload(c,UUID.randomUUID());String auth="Bearer "+c.token();
+        mvc.perform(get("/api/speech/capabilities").header("Authorization",auth)).andExpect(status().isOk()).andExpect(jsonPath("$.consented").value(false))
+                .andExpect(jsonPath("$.provider").value("AZURE")).andExpect(jsonPath("$.region").value("eastus")).andExpect(content().string(org.hamcrest.Matchers.not(org.hamcrest.Matchers.containsString("test-only"))));
+        mvc.perform(post("/api/shadowing/takes/{id}/assessments",take.id()).header("Authorization",auth)).andExpect(status().isForbidden()).andExpect(jsonPath("$.code").value("CONSENT_REQUIRED"));
+        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM speech_assessment_job WHERE take_id=?",Integer.class,take.id())).isZero();
+        mvc.perform(put("/api/speech/consents/ASSESSMENT").header("Authorization",auth).contentType("application/json").content("{\"noticeVersion\":99}")).andExpect(status().isConflict());
+        mvc.perform(put("/api/speech/consents/OTHER").header("Authorization",auth).contentType("application/json").content("{\"noticeVersion\":1}")).andExpect(status().isBadRequest());
+        mvc.perform(put("/api/speech/consents/ASSESSMENT").header("Authorization",auth).contentType("application/json").content("{\"noticeVersion\":1}")).andExpect(status().isOk()).andExpect(jsonPath("$.consented").value(true));
+        var job=service.assess(c.owner(),take.id());
+        mvc.perform(delete("/api/speech/consents/ASSESSMENT").header("Authorization",auth)).andExpect(status().isNoContent());
+        assertThat(service.assessment(c.owner(),job.id()).status()).isEqualTo("CANCELLED");
+        // A job that slips through, for example from an older server, is stopped by the worker as well.
+        jdbc.update("UPDATE speech_assessment_job SET status='QUEUED' WHERE id=?",job.id());worker.processOne();
+        assertThat(service.assessment(c.owner(),job.id()).errorCode()).isEqualTo("CONSENT_WITHDRAWN");
+        verify(gateway,never()).assess(any(),anyString(),anyString());
+        assertThatThrownBy(()->service.assess(c.owner(),take.id())).isInstanceOfSatisfying(ShadowingProblem.class,p->assertThat(p.code()).isEqualTo("CONSENT_REQUIRED"));
+        agree(c);when(gateway.assess(any(),anyString(),anyString())).thenReturn(new Scores(80.0,80.0,80.0,100.0,null,"Good morning",List.of()));
+        assertThat(service.assess(c.owner(),take.id()).status()).isEqualTo("QUEUED");worker.processOne();
+        assertThat(service.assessment(c.owner(),job.id()).status()).isEqualTo("SUCCEEDED");verify(gateway,times(1)).assess(any(),anyString(),anyString());
     }
 }

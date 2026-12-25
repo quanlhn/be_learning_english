@@ -147,7 +147,7 @@ public class TelegramUpdateService {
         var open=telegram.assigned(delivery).open();
         if(!lesson) {
             Integer only=open.size()==1?open.get(0):null;
-            var chatter=TelegramChatter.hint(message.text(),only!=null && questions.get(only-1).definition().type()==QuestionType.TEXT_INPUT);
+            var chatter=TelegramChatter.hint(message.text(),only==null?null:questions.get(only-1).definition());
             if(chatter.isPresent()) { tell(link,chatter.get()+" Nếu đây là đáp án thật, Reply tin câu hỏi hoặc thêm số câu ở trước, ví dụ "+open.get(0)+"=đáp án.");return; }
         }
         Map<Integer,Answer> given;

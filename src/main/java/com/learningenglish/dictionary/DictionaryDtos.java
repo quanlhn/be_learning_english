@@ -18,8 +18,11 @@ public final class DictionaryDtos {
     @Schema(name = "DictionaryItem")
     public record Item(UUID id, String headword, String type, List<String> partsOfSpeech, String ipa, String level, String meaning, String definition) { }
 
+    /** byWord: nothing matches the whole phrase, so items are the entries of its single words. */
     @Schema(name = "DictionarySearch")
-    public record Search(String query, List<Item> items) { }
+    public record Search(String query, List<Item> items, boolean byWord) {
+        public Search(String query, List<Item> items) { this(query, items, false); }
+    }
 
     @Schema(name = "DictionaryTopic")
     public record Topic(String title, String parentTitle) { }

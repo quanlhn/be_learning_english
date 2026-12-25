@@ -35,6 +35,8 @@ public class TelegramAnswers {
     }
     /** "2. made" or "2A" about question 2 means "made" or "A", unless the number belongs to the answer, as in "2 hours". */
     private String withoutNumber(String text,QuestionDefinition definition,int position) {
+        // Only before a whole word: "2 1" still means the second piece, then the first.
+        if(definition.type()==QuestionType.WORD_ASSEMBLY) { return text.replaceFirst("^"+position+"\\s*[.):]?\\s*(?=\\p{L}+$)",""); }
         boolean choice=definition.type()==QuestionType.SINGLE_CHOICE;
         if(!choice && definition.type()!=QuestionType.TEXT_INPUT) { return text; }
         var own=Pattern.compile("^"+position+(choice?"\\s*[.):]?\\s*([A-Za-z])$":"(?:\\s*[.):]\\s+|\\s*[.):](?=\\D)|\\s+)(.+)$")).matcher(text);
@@ -77,7 +79,8 @@ public class TelegramAnswers {
             case SINGLE_CHOICE -> new Answer(option(value,prompt.options(),position),null,null,null,null,null);
             case TEXT_INPUT -> new Answer(null,english(value,definition,position),null,null,null,null);
             case MATCHING -> throw problem("Câu "+position+": câu nối từ chỉ làm được trên web.");
-            case WORD_ASSEMBLY, SENTENCE_ORDER -> new Answer(null,null,order(value,prompt.tiles(),position),null,null,null);
+            case WORD_ASSEMBLY -> new Answer(null,null,order(english(value,definition,position),prompt.tiles(),"hãy nhắn cả từ, dùng đủ các chữ đã cho, mỗi chữ một lần.",position),null,null,null);
+            case SENTENCE_ORDER -> new Answer(null,null,order(value,prompt.tiles(),"dùng đủ các mảnh, mỗi mảnh một lần. Nhắn số thứ tự như 3 1 2, hoặc gõ cả câu.",position),null,null,null);
             case ERROR_CORRECTION -> correction(value,definition,position);
             case READING_EVIDENCE -> evidence(value,prompt,position);
             case SELF_RECORDING -> throw problem("Câu "+position+" chỉ làm được trên web.");
@@ -98,14 +101,20 @@ public class TelegramAnswers {
         return value;
     }
     static boolean vietnamese(String value) { return VIETNAMESE.matcher(Normalizer.normalize(value,Normalizer.Form.NFC)).find(); }
-    private List<String> order(String value,List<Part> tiles,int position) {
+    private List<String> order(String value,List<Part> tiles,String guide,int position) {
         List<String> ids=new ArrayList<>();
         for(String token:value.strip().split("[\\s,;]+")) { ids.add(part(token,tiles)); }
-        if(ids.contains(null)) { ids=tiles.size()>MAX_ASSEMBLED_TILES?null:assemble(key(value),tiles); }
+        // Single letters never branch, so words of any length can be spelled out.
+        boolean slow=tiles.size()>MAX_ASSEMBLED_TILES && tiles.stream().anyMatch(tile->tile.text().length()>1);
+        if(ids.contains(null)) { ids=slow?null:assemble(key(value),tiles); }
         if(ids==null || ids.size()!=tiles.size() || new HashSet<>(ids).size()!=ids.size()) {
-            throw problem("Câu "+position+": dùng đủ các mảnh, mỗi mảnh một lần. Nhắn số thứ tự như 3 1 2, hoặc gõ cả câu.");
+            throw problem("Câu "+position+": "+guide);
         }
         return ids;
+    }
+    /** Whether the text is made of exactly the given letters, in any order. */
+    static boolean usesAll(String text,List<Part> tiles) {
+        return text!=null && Arrays.equals(key(text).chars().sorted().toArray(),key(tiles.stream().map(Part::text).collect(java.util.stream.Collectors.joining())).chars().sorted().toArray());
     }
     /** Finds a tile order that spells the typed text; null when there is none. */
     private List<String> assemble(String text,List<Part> remaining) {

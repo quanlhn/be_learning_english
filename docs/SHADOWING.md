@@ -2,6 +2,33 @@
 
 Triển khai 01/12/2026. Khu Phát âm sử dụng bài SELF_RECORDING và giữ quy tắc FR-02.11: hoàn thành/bỏ qua, không tính vào số câu đúng/sai. Nội dung shadowing có phiên bản, audio mẫu và các đoạn có timestamp. Listening giữ nguyên quy tắc mở transcript sau khi nộp.
 
+## Khu Nghe nói (25/12/2026)
+
+Mục **Nghe nói** trên menu (`/speaking`) có hai phần:
+
+- **Shadowing**: mọi bài SELF_RECORDING đang xuất bản, lọc theo cấp độ. Luyện từng câu, không cần mở lượt làm bài.
+- **Bài nghe của tôi**: người học dán văn bản, trình duyệt đọc thành tiếng. Tối đa 50 bài, mỗi bài 3000 ký tự, 40 câu, 400 ký tự một câu; tạo tối đa 100 bài một ngày.
+
+Cả hai có hai cách luyện: Nói theo và Nghe chép. Không cần key nào.
+
+[V19](../src/main/resources/db/migration/V19__create_listening_and_speaking.sql) thêm bài nghe, tiến độ từng câu, lựa chọn đồng ý, và cho phép bản thu không gắn với lượt làm bài. **Chạy `pg_dump` trước khi lên V19.** Tiến độ gắn với từng câu mẫu: nhập lại bài với câu đã sửa thì câu mới bắt đầu lại từ đầu.
+
+### Dữ liệu đi đâu
+
+| Việc | Gửi tới | Hỏi trước |
+|---|---|---|
+| Nghe mẫu, thu, nghe lại, xem sóng âm, giọng đọc có trên máy | Không gửi đi đâu | Không cần |
+| Lưu bản thu, lưu bài nghe | Máy chủ này | Người học bấm Lưu |
+| Giọng đọc qua mạng | Nhà cung cấp trình duyệt nhận văn bản | Có, một lần |
+| Kiểm tra từ | Nhà cung cấp trình duyệt có thể nhận giọng đọc | Có, một lần |
+| Chấm phát âm | Microsoft Azure nhận bản thu và câu mẫu | Có, lưu ở máy chủ |
+
+Đổi ý trong Bản thu của tôi. Rút đồng ý chấm phát âm thì các bản đang chờ chấm bị hủy. **Kiểm tra từ** dùng nhận dạng giọng nói của trình duyệt, chỉ nói máy nghe ra từ nào, không chấm điểm.
+
+### Trần dung lượng
+
+`SHADOWING_MAX_STORED_MB` (mặc định 60) cho mỗi người, `SHADOWING_TOTAL_STORED_MB` (mặc định 200) cho tất cả. Hết chỗ thì không lưu thêm được, bản thu vẫn nghe được trên máy người học.
+
 ## Lưu trữ đang dùng
 
 Phiên bản này lưu **PCM WAV bằng PostgreSQL `bytea`** trong `shadowing_media.payload`, không dùng Base64 hay PostgreSQL large object/OID. Không cần tài khoản cloud để luyện, lưu, tải và xóa bản thu. Metadata, nội dung và kết quả nằm trong sáu bảng mới của [V11](../src/main/resources/db/migration/V11__create_shadowing.sql). Không sửa migration đã có.
@@ -59,7 +86,7 @@ Ví dụ manifest không kèm audio học giả. Thay `audioFile`, timestamps v�
 
 ## Luồng người học và API
 
-Mở Học → Phát âm → bài shadowing → chọn đoạn/chế độ/tốc độ → nghe mẫu → ghi âm → nghe hết → Lưu bản thu. Việc lưu là hành động gửi audio lên server, có thông báo thời hạn lưu; người học có thể bỏ bản thu trước khi gửi. Dùng tai nghe khi nói bám theo. Hoàn thành hoạt động sau khi đã có bản thu; khi từ chối mic có thể bỏ qua.
+Mở Nghe nói → chọn bài → Nghe mẫu → Thu âm → so sóng âm, nghe lại. Bài shadowing trong Học → Phát âm dùng cùng màn hình này. Bản thu nằm trên máy người học cho tới khi bấm Lưu bản thu. Đổi câu không mất bản thu; rời trang mới hỏi. Trong bài học, thu ít nhất một câu thì hoàn thành được, không cần lưu; từ chối micro thì bỏ qua được. Phím tắt: Space nghe mẫu, R thu hoặc dừng, phím mũi tên đổi câu.
 
 `/profile/recordings` hiển thị lịch sử, nghe/xóa và kết quả chấm; có phân trang. Chấm tự động chỉ chạy khi người học yêu cầu. Tại bài học, điểm hiện riêng, không đưa tự động vào review_item hoặc leaderboard.
 
@@ -67,7 +94,12 @@ Mở Học → Phát âm → bài shadowing → chọn đoạn/chế độ/tốc
 |---|---|
 | GET /api/shadowing/attempts/{attemptId}/questions/{position} | Bài/đoạn theo phiên bản câu và quyền sở hữu lượt học |
 | GET /api/shadowing/exercises/{id}/audio | Audio mẫu đã duyệt, cần Bearer |
-| POST /api/shadowing/takes | Multipart: attemptId, position, segmentId, requestId, mode, playbackRate, audio; 201 |
+| GET /api/shadowing/library, /library/{lessonId} | Bài shadowing đang xuất bản, các câu, tiến độ |
+| POST /api/shadowing/takes | Multipart: requestId, mode, playbackRate, audio và một trong ba: attemptId + position + segmentId, segmentId, sentenceId; 201 |
+| /api/listening/sets, /sets/{id} | Tạo, xem, xóa bài nghe tự tạo |
+| PUT /api/listening/practice | Ghi đã luyện một câu, kèm kết quả nghe chép nếu có; 204 |
+| GET /api/speech/capabilities | Có chấm được không, vùng, giới hạn, đã đồng ý chưa |
+| PUT, DELETE /api/speech/consents/ASSESSMENT | Đồng ý hoặc rút đồng ý chấm phát âm |
 | GET /api/shadowing/takes?attemptId=&page=0&size=20 | Lịch sử riêng, mới nhất trước |
 | GET /api/shadowing/takes/{id} | Metadata, trạng thái còn audio và job hiện tại |
 | GET /api/shadowing/takes/{id}/audio | WAV riêng; hết hạn/xóa trả 410 |

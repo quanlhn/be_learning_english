@@ -251,6 +251,23 @@ class MatchFlowIT extends ReviewMatchSupport {
         assertThat(service.leaderboard(owner, room.id()).leaderboard().get(0).correctTimeMillis()).isEqualTo(1000);
         assertThat(service.mistakes(owner, room.id()).mistakes().get(0).status()).isEqualTo("SKIPPED");
     }
+    @Test void aQuestionEndsSoonAfterEverybodyAnsweredAndTimesStayFair() {
+        var room = running(2); var opened = room.questionOpenedAt();
+        now.set(opened.plusMillis(1000)); service.submit(owner, room.id(), 1, answer("a"));
+        var waiting = service.get(owner, room.id());
+        assertThat(waiting.answeredPlayers()).isEqualTo(1); assertThat(waiting.deadline()).isEqualTo(opened.plusSeconds(5));
+        now.set(opened.plusMillis(1500)); var last = answer("a"); var receipt = service.submit(other, room.id(), 1, last);
+        assertThat(service.get(owner, room.id()).deadline()).isEqualTo(opened.plusMillis(3500));
+        // The same request again must not move the clock a second time.
+        assertThat(service.submit(other, room.id(), 1, last)).isEqualTo(receipt);
+        now.set(opened.plusMillis(3500)); var next = service.get(other, room.id());
+        assertThat(next.currentQuestion().position()).isEqualTo(2); assertThat(next.answeredPlayers()).isZero(); assertThat(next.deadline()).isEqualTo(opened.plusMillis(8500));
+        // Less than the pause is left, so the deadline stays.
+        now.set(opened.plusMillis(7500)); service.submit(owner, room.id(), 2, answer("a")); service.submit(other, room.id(), 2, answer("b"));
+        assertThat(service.get(owner, room.id()).deadline()).isEqualTo(opened.plusMillis(8500));
+        now.set(opened.plusMillis(8500));
+        assertThat(service.leaderboard(owner, room.id()).leaderboard().get(0).correctTimeMillis()).isEqualTo(5000);
+    }
     private boolean tryJoin(UUID who, MatchDtos.Room room) {
         try { service.join(who, new MatchDtos.JoinRequest(room.code(), "Player")); return true; }
         catch (LearningProblem problem) { assertThat(problem.getCode()).isEqualTo("ROOM_FULL"); return false; }

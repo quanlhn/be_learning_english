@@ -1,5 +1,7 @@
 # API index — verified 2026-11-27, ACCESS-TOKEN-001
 
+2026-12-25 SPEAKING-006: /api/shadowing/library, /api/listening/sets, /api/listening/practice, /api/speech/capabilities, /api/speech/consents/{purpose}. [Result](tasks/SPEAKING-006/RESULT.md).
+
 2026-12-24 VOCABULARY-DICTIONARY-004: GET /api/dictionary/search, /api/dictionary/entries/{id}, /api/learning/vocabulary/topics, /api/learning/vocabulary/lessons; question type MATCHING. [RESULT](tasks/VOCABULARY-DICTIONARY-004/RESULT.md).
 
 JWT-ACCESS-001: accessToken is now HS256 JWT containing sub/email/roles and lifetime/issuer/audience/jti. Bearer header and response fields unchanged; no refresh token. [Guide](../docs/AUTHENTICATION.md).

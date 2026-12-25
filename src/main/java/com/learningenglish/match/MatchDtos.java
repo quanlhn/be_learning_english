@@ -45,7 +45,7 @@ public final class MatchDtos {
     @io.swagger.v3.oas.annotations.media.Schema(name="MatchRoom")
     public record Room(UUID id, String code, String status, Config config, List<Player> players, UUID selfPlayerId,
             boolean host, Instant serverTime, Instant questionOpenedAt, Instant deadline, Question currentQuestion,
-            Receipt ownSubmission) { }
+            Receipt ownSubmission, Integer answeredPlayers) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="MatchLeaderboardRow")
     public record LeaderboardRow(int rank, String displayName, int score, int correctAnswers, long correctTimeMillis) { }
     @io.swagger.v3.oas.annotations.media.Schema(name="MatchLeaderboard")

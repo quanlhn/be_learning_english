@@ -1,5 +1,7 @@
 # Telegram scheduled learning and review
 
+2026-12-24 UI-REDESIGN-005 (working tree, no migration): WORD_ASSEMBLY shows its letters in one line and asks for the whole word; numbers and old codes are still graded. `TelegramChatter.hint` lets a word through when it uses exactly the given letters. [RESULT](../../tasks/UI-REDESIGN-005/RESULT.md).
+
 2026-12-24 VOCABULARY-DICTIONARY-004: `/dict <word>` lists up to 20 buttons (`w:<short id>`), a tap sends the entry. No migration of telegram tables. [RESULT](../../tasks/VOCABULARY-DICTIONARY-004/RESULT.md).
 
 2026-12-24 TELEGRAM-SCHEDULE-003 (working tree, migration V17): several times a day, 1–10 questions, one reminder for unanswered scheduled lessons, quiet hours, check mark on the chosen button. [LOGIC](LOGIC.md), [RESULT](../../tasks/TELEGRAM-SCHEDULE-003/RESULT.md).

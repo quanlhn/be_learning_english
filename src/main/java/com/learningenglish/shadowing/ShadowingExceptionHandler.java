@@ -6,7 +6,7 @@ import org.springframework.http.ProblemDetail;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MaxUploadSizeExceededException;
 
-@RestControllerAdvice(basePackages={"com.learningenglish.shadowing","com.learningenglish.authoring"})
+@RestControllerAdvice(basePackages={"com.learningenglish.shadowing","com.learningenglish.authoring","com.learningenglish.listening"})
 @Order(Ordered.HIGHEST_PRECEDENCE)
 public class ShadowingExceptionHandler {
     @ExceptionHandler(ShadowingProblem.class)

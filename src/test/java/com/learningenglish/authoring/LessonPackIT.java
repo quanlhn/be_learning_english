@@ -131,6 +131,15 @@ class LessonPackIT {
         assertThat(titles(learner,LessonKind.WORD,null,null,null,"%_%")).isEmpty();
         assertThat(titles(learner,LessonKind.WORD,null,"old",null,null)).containsExactly("Old");
         assertThat(titles(learner,LessonKind.IDIOM,null,null,null,null)).containsExactly("v-idiom-b1");
+        // Generated lessons with one topic each and the same title are one topic to the learner.
+        jdbc.update("UPDATE learning_lesson SET topic_key='old-2',title='Second' WHERE id=?",old("VOCABULARY"));
+        assertThat(learning.vocabularyOutline(learner,LessonKind.WORD,null).groups()).filteredOn(group->group.title().isEmpty()).flatExtracting(VocabularyTopicGroup::topics).filteredOn(topic->topic.title().equals("Old"))
+                .singleElement().satisfies(topic->{ assertThat(topic.key()).isEqualTo("old");assertThat(topic.lessons()).isEqualTo(2);assertThat(topic.categories()).hasSize(1); });
+        assertThat(titles(learner,LessonKind.WORD,null,"old",null,null)).containsExactlyInAnyOrder("Old","Second");
+        // The words after the colon of an objective are searched, from the start of a word.
+        jdbc.update("UPDATE learning_lesson SET objective='Học 3 từ: heavy rain, storm, thunder.' WHERE id=?",id("v-fish-b1"));
+        assertThat(titles(learner,LessonKind.WORD,null,null,null,"Rain")).containsExactly("v-fish-b1");
+        assertThat(titles(learner,LessonKind.WORD,null,null,null,"ain")).isEmpty();assertThat(titles(learner,LessonKind.WORD,null,null,null,"học 3")).isEmpty();
         var first=learning.vocabularyLessons(learner,LessonKind.WORD,null,"animals",null,null,0,2);
         assertThat(first.items()).hasSize(2);assertThat(first.totalElements()).isEqualTo(3);assertThat(first.totalPages()).isEqualTo(2);
         assertThat(first.items().get(0).status()).isEqualTo("COMPLETED");

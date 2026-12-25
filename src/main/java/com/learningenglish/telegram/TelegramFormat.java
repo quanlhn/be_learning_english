@@ -55,7 +55,8 @@ public class TelegramFormat {
         block(text,"b",prompt.text());
         for(int i=0;i<prompt.options().size();i++) { text.append("<b>").append(letter(i)).append(".</b> ").append(TelegramHtml.escape(prompt.options().get(i).text())).append('\n'); }
         if(!prompt.options().isEmpty()) { text.append('\n'); }
-        list(text,prompt.tiles());list(text,prompt.errorSegments());
+        if(definition.type()==QuestionType.WORD_ASSEMBLY) { text.append(letters(prompt.tiles())); } else { list(text,prompt.tiles()); }
+        list(text,prompt.errorSegments());
         if(prompt.audioUrl()!=null) {
             text.append(prompt.audioUrl().matches("(?i)^https://\\S+$")?"<a href=\""+TelegramHtml.escape(prompt.audioUrl())+"\">Nghe bản ghi</a>":"Phần nghe của câu này chỉ mở được trên web.").append("\n\n");
         }
@@ -70,6 +71,12 @@ public class TelegramFormat {
         for(int i=0;i<parts.size();i++) { text.append("<b>").append(TelegramHtml.escape(number(parts,i))).append(".</b> ").append(TelegramHtml.escape(parts.get(i).text())).append('\n'); }
         if(!parts.isEmpty()) { text.append('\n'); }
     }
+    /** Letters in one line. Monospace also keeps Telegram from turning "/l" into a command link. */
+    private String letters(List<Part> tiles) {
+        var shown=tiles.stream().map(part->part.text().strip()).filter(text->!text.isEmpty()).toList();
+        boolean single=shown.stream().allMatch(text->text.length()==1 && !text.equals("/"));
+        return "<code>"+TelegramHtml.escape(String.join(single?"/":" / ",shown))+"</code>\n\n";
+    }
     /** Reading passages often repeat every numbered evidence sentence. */
     private boolean shownAsSentences(Prompt prompt) { return !prompt.sentences().isEmpty() && prompt.sentences().stream().allMatch(part->prompt.context().contains(part.text())); }
     /** Example digits differ from the question number, so the two are not mixed up. */
@@ -77,7 +84,7 @@ public class TelegramFormat {
         String order=position==3?"2 1 3":"3 1 2",part=position==2?"1":"2";
         return switch(type) {
             case TEXT_INPUT -> "phần cần điền.";
-            case WORD_ASSEMBLY -> "thứ tự các mảnh, ví dụ <code>"+order+"</code>, hoặc gõ cả từ.";
+            case WORD_ASSEMBLY -> "cả từ ghép được.";
             case SENTENCE_ORDER -> "thứ tự các mảnh, ví dụ <code>"+order+"</code>, hoặc gõ cả câu.";
             case ERROR_CORRECTION -> "số của phần sai và cách sửa, ví dụ <code>"+part+" cách sửa</code>.";
             case READING_EVIDENCE -> "chữ của đáp án và số câu chứng minh, ví dụ <code>B "+part+"</code>.";
@@ -124,7 +131,11 @@ public class TelegramFormat {
     private String given(Answer answer,Prompt prompt) {
         List<String> parts=new ArrayList<>();
         if(answer.optionId()!=null) { parts.add(choice(prompt.options(),answer.optionId())); }
-        if(!answer.tileIds().isEmpty()) { parts.add(answer.tileIds().stream().map(id->text(prompt.tiles(),id)).collect(Collectors.joining(" "))); }
+        if(!answer.tileIds().isEmpty()) {
+            // Single letters spell a word; longer pieces are words of a sentence.
+            boolean letters=prompt.tiles().stream().allMatch(part->part.text().length()==1);
+            parts.add(answer.tileIds().stream().map(id->text(prompt.tiles(),id)).collect(Collectors.joining(letters?"":" ")));
+        }
         if(answer.segmentId()!=null) { parts.add(text(prompt.errorSegments(),answer.segmentId())+" →"); }
         if(answer.text()!=null) { parts.add(answer.text()); }
         if(answer.evidenceId()!=null) { parts.add("câu chứng minh "+position(prompt.sentences(),answer.evidenceId())); }
@@ -181,7 +192,7 @@ public class TelegramFormat {
             if(small && open) { rows.get(rows.size()-1).add(button);open=false; }
             else { rows.add(new ArrayList<>(List.of(button)));open=small; }
         }
-        return new TelegramMessage("<b>Tra cứu: "+TelegramHtml.escape(query)+"</b>\nCó "+found.items().size()+" kết quả phù hợp nhất. Bấm một từ để xem nghĩa.",rows,null);
+        return new TelegramMessage("<b>Tra cứu: "+TelegramHtml.escape(query)+"</b>\n"+(found.byWord()?"Chưa có mục cho cả cụm. Đây là các từ trong cụm.":"Có "+found.items().size()+" kết quả phù hợp nhất.")+" Bấm một từ để xem nghĩa.",rows,null);
     }
     /** The first senses of every part of speech in turn, so a long noun never hides the verb; the order of the entry stays. */
     private static List<DictionaryDtos.Sense> chosen(List<DictionaryDtos.Sense> senses) {

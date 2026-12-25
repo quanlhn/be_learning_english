@@ -60,6 +60,16 @@ class TelegramFormatTest {
         var definition=new QuestionDefinition(base.type(),new Prompt("Bấm các thẻ theo đúng thứ tự.",p.text(),null,null,p.tiles(),null,null,null),base.rules(),"E","X",null);
         assertThat(render(definition).get(0).html()).doesNotContain("Bấm các thẻ").contains("Nhắn thứ tự các mảnh, ví dụ <code>3 1 2</code>");
     }
+    @Test void spellingShowsTheLettersInOneLineAndAsksForTheWholeWord() {
+        var definition=new QuestionDefinition(QuestionType.WORD_ASSEMBLY,new Prompt("Ghép các chữ cái thành từ đúng.","học (5 chữ cái)",null,null,TelegramAnswersTest.parts("t1","d","t2","y","t3","s","t4","u","t5","t"),null,null,null),
+                new Rules(List.of("study"),null,null,null,null,false,false),"E","X",null);
+        var html=render(definition).get(0).html();balanced(html);
+        assertThat(html).endsWith("<code>d/y/s/u/t</code>\n\nNhắn cả từ ghép được.").doesNotContain("<b>1.</b>","thứ tự","mảnh");
+        assertThat(render(LearningFixtures.choice(),definition).get(1).html()).endsWith("Reply tin này với cả từ ghép được. Không Reply thì thêm <code>2=</code> ở đầu.");
+        assertThat(render(TelegramAnswersTest.word()).get(0).html()).contains("<code>dy / stu</code>");
+        var id=UUID.randomUUID();var wrong=new TelegramDtos.ItemResult(1,id,new Answer(null,null,List.of("t1","t2","t3","t4","t5"),null,null,null),false,new Feedback(null,null,null,null,null,null,null,null),format.solution(definition),Instant.EPOCH);
+        assertThat(format.feedback(new TelegramDtos.Result(1,0,Instant.EPOCH,List.of(wrong)),List.of(),VIETNAM,version->Optional.of(definition.prompt())).get(0).html()).contains("Bạn trả lời: dysut","Đáp án: study");
+    }
     @Test void feedbackIsReadableAndUsesTheLearnersTimeZone() {
         var definition=TelegramAnswersTest.order();var id=UUID.randomUUID();
         var wrong=new TelegramDtos.ItemResult(1,id,new Answer(null,null,List.of("t1","t2","t3","t4","t5"),null,null,null),false,new Feedback(null,null,null,null,null,"Vì <never> đứng trước động từ.","She never drinks.",null),format.solution(definition),Instant.parse("2026-12-24T13:30:00Z"));
@@ -87,6 +97,17 @@ class TelegramFormatTest {
         for(String text:List.of("no","yes","on","on time","help","B","made","okay-ish plan","highlight","1=ok","1=what?","dance","she thanks him","met","an","to do","had been","would have been told")) { assertThat(TelegramChatter.hint(text,true)).describedAs(text).isEmpty(); }
         for(String text:List.of("cái này khó thế","what is this?","can you give me another one","cau nay kho qua","minh lam sau nhe","sorry bot")) { assertThat(TelegramChatter.hint(text,true)).describedAs(text).isPresent(); }
         assertThat(TelegramChatter.hint(null,true)).isEmpty();
+    }
+    @Test void aChatWordSpelledWithAllGivenLettersIsAnAnswerOnlyToThatQuestion() {
+        var help=assembly("p","l","e","h");var recipe=assembly("e","i","r","p","e","c");
+        for(String text:List.of("help","Help","h e l p","pleh")) { assertThat(TelegramChatter.hint(text,help)).describedAs(text).isEmpty(); }
+        assertThat(TelegramChatter.hint("help",recipe).orElseThrow()).contains("/help");assertThat(TelegramChatter.hint("hoc",help).orElseThrow()).contains("/hoc");
+        for(String text:List.of("skip","sorry","ok","bo qua cau nay")) { assertThat(TelegramChatter.hint(text,help)).describedAs(text).isPresent(); }
+        assertThat(TelegramChatter.hint("skip",assembly("s","k","i","p"))).isEmpty();assertThat(TelegramChatter.hint("help",(QuestionDefinition)null)).isPresent();
+    }
+    private QuestionDefinition assembly(String... letters) {
+        List<Part> tiles=new ArrayList<>();for(String letter:letters) { tiles.add(new Part("t"+(tiles.size()+1),letter)); }
+        return new QuestionDefinition(QuestionType.WORD_ASSEMBLY,new Prompt("Ghép các chữ cái thành từ đúng.",null,null,null,tiles,null,null,null),null,"E","X",null);
     }
     @Test void streakCrossesBothClockChanges() {
         // Berlin: 25 hours on 27 October 2030, 23 hours on 31 March 2030.

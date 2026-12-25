@@ -58,8 +58,8 @@ public class LearningService {
     /** Vocabulary lessons by topic and category. level null means every level, unlike catalog. */
     public VocabularyLessons vocabularyLessons(UUID accountId, LessonKind kind, EnglishLevel level, String topic, String category, String text, int page, int size) {
         String query = text == null ? "" : java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFC).replaceAll("\\p{Cntrl}", " ").strip().toLowerCase(java.util.Locale.ROOT);
-        String like = query.isEmpty() ? null : "%" + query.replace("!", "!!").replace("%", "!%").replace("_", "!_") + "%";
-        var found = lessons.vocabulary(kind, level, topic, category, like, VietnameseText.hasAccents(query) ? "" : VietnameseText.ACCENTED,
+        String escaped = query.replace("!", "!!").replace("%", "!%").replace("_", "!_");
+        var found = lessons.vocabulary(kind, level, topic, category, query.isEmpty() ? null : "%" + escaped + "%", "%:% " + escaped + "%", VietnameseText.hasAccents(query) ? "" : VietnameseText.ACCENTED,
                 VietnameseText.hasAccents(query) ? "" : VietnameseText.PLAIN, PageRequest.of(page, size));
         return new VocabularyLessons(summaries(accountId, found.getContent()), page, size, found.getTotalElements(), found.getTotalPages());
     }
@@ -68,16 +68,21 @@ public class LearningService {
         var rows = lessons.vocabularyTopics(kind);
         Map<EnglishLevel, Long> levels = new java.util.EnumMap<>(EnglishLevel.class);
         rows.forEach(row -> levels.merge(row.getLevel(), row.getLessons(), Long::sum));
+        // Older generated lessons each have a topic of their own under one title; the first of these topics stands for all.
+        Map<String, String> firstByTitle = new java.util.HashMap<>(), merged = new java.util.HashMap<>();
+        rows.stream().filter(row -> row.getGroupTitle() == null && row.getParentKey().equals(row.getTopicKey()))
+                .forEach(row -> merged.put(row.getTopicKey(), firstByTitle.computeIfAbsent(row.getTopicTitle(), title -> row.getTopicKey())));
         Map<String, Long> done = lessons.vocabularyCompleted(accountId).stream().filter(row -> level == null || row.getLevel() == level)
-                .collect(Collectors.toMap(LearningLessonRepository.VocabularyDone::getTopicKey, LearningLessonRepository.VocabularyDone::getLessons, Long::sum));
+                .collect(Collectors.toMap(row -> merged.getOrDefault(row.getTopicKey(), row.getTopicKey()), LearningLessonRepository.VocabularyDone::getLessons, Long::sum));
         Map<String, Map<String, Map<String, VocabularyCategory>>> tree = new java.util.LinkedHashMap<>();
         Map<String, String> titles = new java.util.HashMap<>();
         for (var row : rows) {
             if (level != null && row.getLevel() != level) { continue; }
-            titles.putIfAbsent(row.getParentKey(), row.getParentTitle());
-            tree.computeIfAbsent(row.getGroupTitle() == null ? "" : row.getGroupTitle(), key -> new java.util.LinkedHashMap<>())
-                    .computeIfAbsent(row.getParentKey(), key -> new java.util.LinkedHashMap<>())
-                    .merge(row.getTopicKey(), new VocabularyCategory(row.getTopicKey(), row.getTopicTitle(), row.getLessons(), done.getOrDefault(row.getTopicKey(), 0L)),
+            String key = merged.getOrDefault(row.getTopicKey(), row.getTopicKey()), parent = merged.getOrDefault(row.getParentKey(), row.getParentKey());
+            titles.putIfAbsent(parent, row.getParentTitle());
+            tree.computeIfAbsent(row.getGroupTitle() == null ? "" : row.getGroupTitle(), group -> new java.util.LinkedHashMap<>())
+                    .computeIfAbsent(parent, topic -> new java.util.LinkedHashMap<>())
+                    .merge(key, new VocabularyCategory(key, row.getTopicTitle(), row.getLessons(), done.getOrDefault(key, 0L)),
                             (a, b) -> new VocabularyCategory(a.key(), a.title(), a.lessons() + b.lessons(), a.completedLessons()));
         }
         return new VocabularyOutline(kind, level, levels.entrySet().stream().map(entry -> new VocabularyLevelCount(entry.getKey(), entry.getValue())).toList(),

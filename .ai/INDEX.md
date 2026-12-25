@@ -1,5 +1,7 @@
 # AI Project Index
 
+2026-12-25 SPEAKING-006: V19, module `listening`, shadowing library, speech consent. [Result](tasks/SPEAKING-006/RESULT.md).
+
 2026-12-03 TELEGRAM-UBUNTU-DOCS: Telegram guide now targets native Ubuntu systemd + existing cloudflared tunnel, api.quanlhn.com webhook, persisted app.env and safe Bot API admin helper. Covers routing/Access checks, FE linking/schedule, private-audio limitation and web lesson vs bot question counts. Embedded Bash/Python/JSON and local links validated; no live bot/VM configuration performed. [Guide](../docs/TELEGRAM-SETUP.md), [result](tasks/TELEGRAM-UBUNTU-DOCS/RESULT.md).
 
 2026-12-03 C1-MIXED-LESSONS-V2: revised operator sampling to 15–20 unique questions/lesson, reuse across lessons with balanced source frequency. Default run c1-mix-v2, format-2 plans pin size/reuse settings; legacy format-1 plans remain resumable. Sixteen tests passed; actual Windows preview produced 75 planned lessons/1,329 assignments from 400 approved C1 sources. No new lessons published in this tool revision. Separate v2 Ubuntu bundle prepared. [Guide](../docs/C1-MIXED-LESSONS.md), [result](tasks/C1-MIXED-LESSONS-V2/RESULT.md).

@@ -20,6 +20,7 @@ import org.springframework.transaction.annotation.Transactional;
 @Service
 @Transactional(readOnly = true)
 public class MatchService {
+    static final Duration ALL_ANSWERED_PAUSE = Duration.ofSeconds(2);
     private final MatchRoomRepository rooms;
     private final MatchPlayerRepository players;
     private final MatchAnswerRepository answers;
@@ -128,6 +129,11 @@ public class MatchService {
         answers.saveAndFlush(new MatchAnswer(id, owner, position, request.requestId(), version,
                 Boolean.TRUE.equals(evaluated.grade().correct()), elapsed, now,
                 json.write(new MatchDtos.StoredAnswer(request.answer(), evaluated.feedback())), json.write(receipt)));
+        // Nobody is left to wait for: the next question opens, or the match ends, after a short pause. The room lock is held.
+        if (answers.countByRoomIdAndPosition(id, position) >= players.findByRoomIdOrderByIdAsc(id).size()) {
+            Duration unused = Duration.between(now.plus(ALL_ANSWERED_PAUSE), opened(room, position).plusSeconds(room.getSecondsPerQuestion()));
+            if (!unused.isNegative()) { room.skip(unused); }
+        }
         return receipt;
     }
     @Transactional
@@ -185,18 +191,20 @@ public class MatchService {
         MatchDtos.Question current = null;
         MatchDtos.Receipt receipt = null;
         Instant open = null, deadline = null;
+        Integer answered = null;
         if (room.getStatus().equals("RUNNING") && now.isBefore(room.getEndsAt())) {
             int p = position(room, now);
             var content = bank.get(room.getQuestionVersionIds().get(p - 1));
             current = new MatchDtos.Question(p, content.id(), content.definition().type(), content.definition().prompt());
             open = opened(room, p); deadline = open.plusSeconds(room.getSecondsPerQuestion());
+            answered = (int) answers.countByRoomIdAndPosition(room.getId(), p);
             receipt = answers.findByRoomIdAndAccountIdAndPosition(room.getId(), owner, p)
                     .map(value -> json.read(value.getReceiptJson(), MatchDtos.Receipt.class)).orElse(null);
         }
         return new MatchDtos.Room(room.getId(), room.getCode(), room.getStatus(), room.config(),
                 players.findByRoomIdOrderByIdAsc(room.getId()).stream().map(player -> new MatchDtos.Player(player.getId(),
                         player.getDisplayName(), player.isReady(), player.getAccountId().equals(room.getHostId()))).toList(),
-                self.getId(), owner.equals(room.getHostId()), now, open, deadline, current, receipt);
+                self.getId(), owner.equals(room.getHostId()), now, open, deadline, current, receipt, answered);
     }
     private int position(MatchRoom room, Instant now) {
         return (int) Math.max(0, Duration.between(room.getStartedAt(), now).getSeconds() / room.getSecondsPerQuestion()) + 1;
