@@ -1,0 +1,134 @@
+# room-with-a-view | B1 | travel | A Room with a View | Nghe cuộc gọi đặt phòng và ghi thông tin chính.
+R Trước khi nghe :: Cuộc gọi đặt phòng luôn có: ngày, số đêm, loại phòng, giá, tên. Kẻ sẵn năm ô rồi điền.
+R Sửa thông tin :: Người nói có thể đổi ý: "Oh, sorry, I mean…". Luôn lấy thông tin sau cùng.
+X I want book two tickets. > I'd like to book two tickets. :: "I'd like to" lịch sự hơn và phải có "to".
+K available = còn trống ; include = bao gồm ; balcony = ban công ; spell = đánh vần ; double room = phòng đôi ; lift = thang máy
+Y Clerk = Zira ; David = David
+P Clerk: Good afternoon, Seaview Hotel. How can I help you?
+P David: Hello. I'd like to book a double room for my parents, please. It's their wedding anniversary.
+P Clerk: How lovely. When would they like to come?
+P David: On the twelfth of June, for two nights. Oh, sorry, I mean three nights. They want to stay until Monday.
+P Clerk: Three nights from the twelfth. Let me see. We have two rooms available. One is on the first floor, and it looks over the car park. The other is on the fourth floor, with a balcony and a view of the sea.
+P David: The one with the balcony sounds perfect. How much is it?
+P Clerk: It's ninety-five pounds a night. The other one is seventy.
+P David: Is breakfast included?
+P Clerk: Yes, it is, from seven to ten.
+P David: Great. My father has a bad knee. Is there a lift?
+P Clerk: There is, but I'm afraid it only goes to the third floor. He would have to walk up the last twelve steps.
+P David: Hmm. Twelve steps are fine if he goes slowly. My mother would never forgive me if I chose the car park.
+P Clerk: I understand! Could I have a name, please?
+P David: It's Hartley. H, A, R, T, L, E, Y. Could you do one more thing? Could you put some flowers in the room? Yellow ones, not red. Red ones make her sneeze.
+P Clerk: Of course. Shall I write a card, too?
+P David: Yes, please. Just write "From your favourite son".
+P Clerk: That's nice. Do they have many sons?
+P David: Three. That's why I want it on the card.
+C Why is David booking the room? | It is a special day for his parents | He is going on holiday with his wife | He has a business meeting by the sea | It is his father's birthday in June | It's their wedding anniversary. | Bố mẹ David kỷ niệm ngày cưới. Anh đặt phòng làm quà.
+C How many nights will the parents stay? | Three | Two | Four | Twelve | Oh, sorry, I mean three nights. | Anh nói "two" rồi sửa thành "three". Số 12 là ngày đến, cũng là số bậc thang.
+C What can you see from the more expensive room? | The sea | The car park | The garden | The town | with a balcony and a view of the sea | Phòng tầng bốn có ban công nhìn ra biển, giá 95 bảng. Phòng tầng một nhìn ra bãi đỗ xe.
+L Breakfast is from seven to ___. | ten / 10 | Yes, it is, from seven to ten. | Bữa sáng đã gồm trong giá, từ bảy đến mười giờ.
+C What is the problem with the lift? | It does not go to the fourth floor | It is not working this week | It is too small for two people | It is only for people with bags | I'm afraid it only goes to the third floor | Thang máy chỉ tới tầng ba, phòng ở tầng bốn nên phải đi bộ mười hai bậc.
+C Why does David choose the room on the fourth floor? | His mother would prefer it | His father likes climbing stairs | It is cheaper than the other room | It is the only room available | My mother would never forgive me if I chose the car park. | Mẹ anh sẽ giận nếu phòng nhìn ra bãi đỗ xe, nên anh chọn phòng có biển dù bố đau đầu gối.
+L Could you put some flowers in the room? ___ ones, not red. | yellow | Yellow ones, not red. | Hoa đỏ làm mẹ anh hắt hơi nên phải là màu vàng.
+C What is funny about the message on the card? | David has two brothers | David is an only child | David forgot his mother's name | David wants to pay for the flowers | Three. That's why I want it on the card. | Bố mẹ có ba con trai. David muốn ghi "đứa con yêu quý nhất" để hơn hai anh em kia.
+
+# first-day | B1 | work-study | First Day in the Office | Nghe hướng dẫn trong ngày đầu đi làm và nhớ ai làm gì, ở đâu.
+R Nghe vị trí :: "Next to", "at the end of", "on your left" cho biết chỗ. Vẽ nhanh sơ đồ khi nghe.
+R Lời khuyên :: "Don't worry if…", "Make sure you…" là chỗ người nói đưa lời khuyên.
+K colleague = đồng nghiệp ; password = mật khẩu ; printer = máy in ; meeting room = phòng họp ; nervous = hồi hộp ; fridge = tủ lạnh
+Y Anna = Zira ; Tuan = David
+P Anna: Good morning! You must be Tuan. I'm Anna. I'm going to show you around today.
+P Tuan: Nice to meet you, Anna. I'm a little nervous.
+P Anna: Everybody is on the first day. On my first day I called the director "Mum". So, this is your desk, next to the window. The computer is new, but you need a password. Peter from the second floor will bring it at ten.
+P Tuan: Thank you. Where can I print things?
+P Anna: The printer is at the end of the corridor, opposite the meeting room. It's very slow in the morning, so if you have something long, print it after lunch.
+P Tuan: And where do people have lunch?
+P Anna: There's a small kitchen on your left. You can put your food in the fridge, but write your name on it. If you don't write your name, somebody will eat it.
+P Tuan: Really? Who?
+P Anna: We don't know. We've been trying to find out for two years.
+P Tuan: I'll write my name in very big letters. What time do we finish?
+P Anna: At half past five. On Fridays we stop at four, and some of us go for a coffee together. You should come.
+P Tuan: I'd love to. Is there anything I have to do this morning?
+P Anna: Just one thing. Read this book about safety. It's sixty pages and it's not very exciting, but there's a short test at the end. And don't worry if you forget people's names. I'll send you a photo of the team with all the names on it.
+P Tuan: That's a great idea. Did somebody do that for you?
+P Anna: No. That's why I called the director "Mum".
+C How does Tuan feel at the beginning? | Nervous | Bored | Angry | Tired | I'm a little nervous. | Tuấn nói thẳng là hơi hồi hộp. Anna kể chuyện vui của mình để anh bớt lo.
+C What will Peter bring? | A password | A new computer | A book about safety | A photo of the team | Peter from the second floor will bring it at ten. | "It" là mật khẩu vừa nhắc ở câu trước. Máy tính đã có sẵn trên bàn.
+C When should Tuan print long documents? | After lunch | Early in the morning | At ten o'clock | On Friday evening | if you have something long, print it after lunch | Buổi sáng máy in rất chậm nên tài liệu dài hãy in sau bữa trưa.
+C What happens to food without a name on it? | Another person eats it | Anna throws it away | It is put in the kitchen | It is given to the director | If you don't write your name, somebody will eat it. | Có ai đó hay ăn đồ của người khác, và suốt hai năm chưa ai biết là ai.
+L On Fridays we stop at ___. | four / 4 | On Fridays we stop at four | Ngày thường kết thúc lúc năm giờ rưỡi, riêng thứ Sáu nghỉ lúc bốn giờ.
+C What does Tuan have to do this morning? | Read a book and take a test | Take a photo of the team | Meet the director of the company | Go for a coffee with colleagues | there's a short test at the end | Anh phải đọc cuốn sách an toàn sáu mươi trang và làm bài kiểm tra ngắn ở cuối.
+L I'll send you a ___ of the team with all the names on it. | photo / picture | I'll send you a photo of the team with all the names on it. | Anna gửi ảnh có tên từng người để anh dễ nhớ mặt đồng nghiệp.
+C Why did Anna call the director "Mum"? | She did not know the director's name | The director is really her mother | Everybody in the office does it | The director had asked her to do it | No. That's why I called the director "Mum". | Ngày đầu không ai giúp Anna nhớ tên, lại hồi hộp nên lỡ miệng. Vì vậy cô giúp Tuấn.
+
+# phone-pho | B1 | daily-life | Cooking Phở on the Phone | Nghe mẹ hướng dẫn nấu ăn qua điện thoại và nắm thứ tự các bước.
+R Thứ tự :: Nghe "first", "then", "after that", "at the end". Đánh số 1, 2, 3 cho từng bước.
+R Số lượng mơ hồ :: "Enough", "you stop when it's good" không có con số chính xác. Đó cũng là chỗ gây cười trong bài.
+X Boil the bones since three hours. > Boil the bones for three hours. :: Khoảng thời gian dùng "for".
+K bone = xương ; ginger = gừng ; onion = hành tây ; boil = đun sôi ; star anise = hoa hồi ; pour = rót, đổ
+Y Mum = Zira ; Huy = David
+P Huy: Hi, Mum. I need your help. I've invited six friends for dinner tomorrow, and I told them I can make phở.
+P Mum: You can't even make rice.
+P Huy: I know. That's why I'm calling. What do I need?
+P Mum: Beef bones, about two kilos. Ginger, onions, star anise and cinnamon. Do you have a big pot?
+P Huy: I have a pot. I'm not sure it's big.
+P Mum: Borrow one from a neighbour. First, put the bones in boiling water for ten minutes, and then throw that water away.
+P Huy: Throw it away? Why?
+P Mum: Because it's dirty. If you don't do this, your soup will be grey. After that, wash the bones and start again with clean water.
+P Huy: All right. And the ginger?
+P Mum: Burn it a little over the fire, with the onions. The outside should be black.
+P Huy: Mum, this is the first time you've ever told me to burn something.
+P Mum: Then put everything in the pot and cook it slowly. Never let it boil hard.
+P Huy: For how long? One hour?
+P Mum: One hour! At least six. Your grandmother did it all night.
+P Huy: Six hours? They're coming at seven. How much fish sauce do I put in?
+P Mum: Enough.
+P Huy: Mum, how much is enough?
+P Mum: You put in a little, you taste it, and you stop when it's good. At the end, cut the beef very thin and pour the hot soup over it.
+P Huy: Okay. I've written everything down. What if it goes wrong?
+P Mum: There's a good restaurant in your street. Buy seven bowls, put them in your own pot, and open the window so that the smell goes out to the neighbours.
+P Huy: Mum! Have you ever done that?
+P Mum: Ask your father. No, don't ask your father.
+C What is Huy's problem? | He promised to cook something he can't make | He has no money to go to a restaurant | He forgot to invite some of his friends | He does not like the taste of phở | I told them I can make phở | Huy khoe nấu được phở trong khi mẹ bảo đến cơm còn chưa biết nấu.
+C What should Huy do if his pot is too small? | Borrow a bigger one | Buy a new one | Use two small pots | Cook less soup | Borrow one from a neighbour. | "One" thay cho "a pot". Mẹ bảo mượn hàng xóm một cái nồi to, không bảo đi mua.
+L First, put the bones in boiling water for ten ___. | minutes | put the bones in boiling water for ten minutes | Bước đầu là chần xương mười phút. Sáu giờ là thời gian ninh sau đó.
+C Why must the first water be thrown away? | It would make the soup look bad | It would make the soup too salty | It would make the bones too soft | It would make the pot very hot | If you don't do this, your soup will be grey. | Nước đầu bẩn, nếu giữ lại thì nước phở đục, màu xám.
+C What does Huy find funny? | His mother is telling him to burn food | His mother is using a very old recipe | His mother does not have a big pot | His mother has never made phở | this is the first time you've ever told me to burn something | Gừng và hành phải nướng cháy vỏ. Bình thường mẹ luôn dặn đừng làm cháy đồ ăn.
+C How long should the soup cook? | Six hours or more | About one hour | Ten minutes | Seven hours exactly | One hour! At least six. | "At least six" là ít nhất sáu tiếng. Bà ngoại còn ninh cả đêm.
+C How does his mother explain the amount of fish sauce? | Add some, taste it, and stop when it is good | Add two big spoons after the first hour | Add as much as grandmother used to add | Add nothing until the friends arrive | You put in a little, you taste it, and you stop when it's good. | Mẹ không cho con số mà dạy cách nếm. Đây là kiểu "nêm vừa ăn" quen thuộc.
+C What do her last words suggest? | She has probably bought phở and said it was hers | She has never eaten phở in a restaurant in her street | She thinks that his father is a better cook | She wants his father to come to the dinner | Ask your father. No, don't ask your father. | Bà vội rút lại câu "Ask your father", tức là có lẽ bà từng mua phở về rồi nhận là mình nấu.
+
+# lost-umbrella | B1 | daily-life | The Lost Property Office | Nghe hội thoại ở phòng đồ thất lạc và nắm lời mô tả đồ vật.
+R Mô tả đồ vật :: Thứ tự thường gặp: kích thước, màu, chất liệu, chi tiết riêng: a small black leather bag with a broken zip.
+R Nghe chi tiết riêng :: Chi tiết lạ là thứ giúp tìm đúng đồ. Ghi lại nó đầu tiên.
+X I forgot my bag on the bus. > I left my bag on the bus. :: Có nơi chốn đi kèm thì dùng "leave", không dùng "forget".
+K lost property = đồ thất lạc ; umbrella = cái ô ; handle = tay cầm ; describe = mô tả ; shelf = kệ ; duck = con vịt
+Y Clerk = David ; Woman = Zira
+P Clerk: Good morning, lost property. What have you lost?
+P Woman: An umbrella. I left it on the number eight bus yesterday.
+P Clerk: An umbrella. Come with me, please. Do you see that wall?
+P Woman: Oh my goodness. Are those all umbrellas?
+P Clerk: Three hundred and twelve. It rained on Monday and then it stopped. That's when people forget them. Can you describe yours?
+P Woman: Yes, it's black.
+P Clerk: Madam, two hundred and ninety of them are black.
+P Woman: It's quite long, and the handle is made of wood. It's in the shape of a duck's head.
+P Clerk: Now that's better. A duck. Is it a happy duck or a serious duck?
+P Woman: I'm sorry?
+P Clerk: We've got two.
+P Woman: Oh! Serious, I think. It has a small piece missing from its nose. My husband dropped it at our wedding.
+P Clerk: Let me look on the top shelf. Is this the one?
+P Woman: Yes! That's him! Thank you so much. You don't know how happy I am. It belonged to my grandfather.
+P Clerk: You're welcome. People usually don't come back for umbrellas. They buy a new one.
+P Woman: What happens to the others?
+P Clerk: We keep them for three months, and then we give them to schools and hospitals. The strange things are more difficult. Last year somebody left a wedding cake on the train.
+P Woman: A whole wedding cake? What did you do?
+P Clerk: We waited until five o'clock. Then we got some plates.
+P Woman: And do I have to pay anything?
+P Clerk: It's two pounds, please. And, madam? It's raining outside. Today you can use it.
+C Where did the woman leave her umbrella? | On a bus | On a train | At a wedding | In a hospital | I left it on the number eight bus yesterday. | Cô để quên trên xe buýt số tám. Trên tàu là chiếc bánh cưới của người khác.
+C When do people usually lose umbrellas? | When the rain stops | When it rains all day | When it is very windy | When they are at work | It rained on Monday and then it stopped. That's when people forget them. | Trời đang mưa rồi tạnh thì người ta không cần ô nữa nên bỏ quên.
+C Why is "It's black" not a helpful answer? | Most of the umbrellas are black | The office is too dark to see | The clerk cannot see colours well | The umbrella is really brown | two hundred and ninety of them are black | 290 trên 312 chiếc màu đen, nên màu sắc không giúp nhận ra.
+L The ___ is made of wood. | handle | the handle is made of wood | "Handle" là tay cầm. Tay cầm hình đầu vịt là chi tiết riêng giúp tìm ra chiếc ô.
+C How did the duck lose a piece of its nose? | Somebody dropped the umbrella | A dog bit the umbrella in the park | It was broken on the bus | It was made that way | My husband dropped it at our wedding. | Chồng cô làm rơi trong ngày cưới nên mũi vịt bị sứt.
+C Why is the umbrella important to her? | It was her grandfather's | It was very expensive | It was a wedding present | It was made by her husband | It belonged to my grandfather. | "Belonged to" là từng thuộc về. Chiếc ô là kỷ vật của ông cô.
+L We keep them for three ___, and then we give them to schools and hospitals. | months | We keep them for three months | Giữ ba tháng, không ai nhận thì tặng trường học và bệnh viện.
+C What probably happened to the wedding cake? | The people in the office ate it | It was sent to a hospital | The owner came back at five | It was put on the top shelf | Then we got some plates. | Chờ tới năm giờ không ai tới, họ lấy đĩa ra. Câu này ngầm nói họ đã ăn chiếc bánh.

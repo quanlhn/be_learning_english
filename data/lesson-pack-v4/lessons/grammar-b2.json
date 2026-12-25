@@ -1,0 +1,3142 @@
+{
+ "lessons": [
+  {
+   "key": "grammar-v4-passive-continuous-modal",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 301,
+   "title": "Bị động tiếp diễn và bị động với modal",
+   "objective": "Nói về việc đang được làm hoặc phải được làm.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Bị động tiếp diễn",
+      "body": "am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     {
+      "title": "Bị động với modal",
+      "body": "can/must/should + be + V3: The form must be signed."
+     },
+     {
+      "title": "Bị động hoàn thành",
+      "body": "has/have been + V3: The match has been cancelled."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Our kitchen is being painted this week.",
+      "vietnamese": "Tuần này bếp nhà tôi đang được sơn."
+     },
+     {
+      "english": "Medicines should be kept out of reach of children.",
+      "vietnamese": "Thuốc nên được để xa tầm tay trẻ em."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "The house is building.",
+      "right": "The house is being built.",
+      "reason": "Ngôi nhà không tự xây nên cần bị động: is being + V3."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "You can't use the lift at the moment. It ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "You can't use the lift at the moment. It ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "repairs"
+        },
+        {
+         "id": "o2",
+         "text": "has repaired"
+        },
+        {
+         "id": "o3",
+         "text": "is repairing"
+        },
+        {
+         "id": "o4",
+         "text": "is being repaired"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Thang máy đang được sửa ngay lúc này: is being + V3. \"Is repairing\" nghĩa là thang máy đang đi sửa thứ khác.",
+      "example": "You can't use the lift at the moment. It is being repaired.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "All library books must ___ by the end of June.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "All library books must ___ by the end of June.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "been returned"
+        },
+        {
+         "id": "o2",
+         "text": "be returned"
+        },
+        {
+         "id": "o3",
+         "text": "return"
+        },
+        {
+         "id": "o4",
+         "text": "be returning"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"must\" là \"be + V3\" vì sách được trả lại. Sách không tự trả nên \"must return\" sai.",
+      "example": "All library books must be returned by the end of June.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "When we arrived, the injured man ___ into an ambulance.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "When we arrived, the injured man ___ into an ambulance.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "was carrying"
+        },
+        {
+         "id": "o2",
+         "text": "has been carried"
+        },
+        {
+         "id": "o3",
+         "text": "was being carried"
+        },
+        {
+         "id": "o4",
+         "text": "is being carried"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Việc đang diễn ra lúc chúng tôi đến nên dùng quá khứ tiếp diễn bị động. \"Was carrying\" nghĩa là chính ông ấy đang bê thứ gì đó.",
+      "example": "When we arrived, the injured man was being carried into an ambulance.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Don't touch that wall. It ___ just been painted.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Don't touch that wall. It ___ just been painted.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "has"
+        },
+        {
+         "id": "o2",
+         "text": "had to"
+        },
+        {
+         "id": "o3",
+         "text": "is"
+        },
+        {
+         "id": "o4",
+         "text": "was"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Has just been painted\": vừa được sơn xong. Có \"just been\" nên cần trợ động từ \"has\".",
+      "example": "Don't touch that wall. It has just been painted.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The concert has been ___ because of the storm. (cancel)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The concert has been ___ because of the storm. (cancel)"
+      },
+      "rules": {
+       "acceptedText": [
+        "cancelled",
+        "canceled"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Has been + V3\" là bị động hoàn thành. Viết một hay hai chữ l đều được, theo kiểu Mỹ hoặc Anh.",
+      "example": "The concert has been cancelled because of the storm.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "This jacket can't be ___ in a machine. (wash)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "This jacket can't be ___ in a machine. (wash)"
+      },
+      "rules": {
+       "acceptedText": [
+        "washed"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Modal + be + V3: áo không thể được giặt bằng máy. Dùng V3 vì áo là vật chịu tác động.",
+      "example": "This jacket can't be washed in a machine.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "A new school is ___ built near my house at the moment. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "A new school is ___ built near my house at the moment. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "being"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"At the moment\" cho biết việc đang diễn ra nên dùng bị động tiếp diễn: is being + V3.",
+      "example": "A new school is being built near my house at the moment.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The old cinema is being turned into a library.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "a library"
+        },
+        {
+         "id": "t2",
+         "text": "is"
+        },
+        {
+         "id": "t3",
+         "text": "turned into"
+        },
+        {
+         "id": "t4",
+         "text": "The old cinema"
+        },
+        {
+         "id": "t5",
+         "text": "being"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The old cinema is being turned into a library."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t2",
+         "t5",
+         "t3",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Is being + V3\": rạp cũ đang được biến thành thư viện. \"Turn into\" là biến thành.",
+      "example": "The old cinema is being turned into a library.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Children must be accompanied by an adult.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "by an adult"
+        },
+        {
+         "id": "t2",
+         "text": "be"
+        },
+        {
+         "id": "t3",
+         "text": "must"
+        },
+        {
+         "id": "t4",
+         "text": "accompanied"
+        },
+        {
+         "id": "t5",
+         "text": "Children"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Children must be accompanied by an adult."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t5",
+         "t3",
+         "t2",
+         "t4",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Modal + be + V3 + by + người làm. Câu này hay gặp trên bảng thông báo.",
+      "example": "Children must be accompanied by an adult.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "A new bridge is building across the river this year.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "A new bridge is building across the river this year.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "A new bridge"
+        },
+        {
+         "id": "e2",
+         "text": "is building"
+        },
+        {
+         "id": "e3",
+         "text": "across the river"
+        },
+        {
+         "id": "e4",
+         "text": "this year."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "is being built"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cây cầu được xây chứ không tự xây nên dùng \"is being built\".",
+      "example": "A new bridge is being built across the river this year.",
+      "transcript": null,
+      "hint": "Bị động tiếp diễn: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-passive-continuous-modal",
+     "knowledgeTitle": "Bị động tiếp diễn và bị động với modal"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-both-either-neither",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 301,
+   "title": "Both, either, neither, each, every",
+   "objective": "Nói về hai người, hai vật hoặc từng cái một.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Hai đối tượng",
+      "body": "both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     {
+      "title": "Có hay không có of",
+      "body": "both of the books, either of them, neither of us. Không có the/đại từ thì bỏ of: neither book."
+     },
+     {
+      "title": "Each, every",
+      "body": "Luôn đi với danh từ số ít: every student has. Each of + danh từ số nhiều: each of the students."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Neither answer is correct.",
+      "vietnamese": "Cả hai câu trả lời đều sai."
+     },
+     {
+      "english": "You can park on either side of the street.",
+      "vietnamese": "Bạn có thể đỗ xe ở bên nào của đường cũng được."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Both of them doesn't like coffee.",
+      "right": "Neither of them likes coffee.",
+      "reason": "Phủ định cả hai thì dùng \"neither\", không dùng \"both\" với \"not\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I tried two keys, but ___ of them opened the door.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I tried two keys, but ___ of them opened the door.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "either"
+        },
+        {
+         "id": "o2",
+         "text": "none"
+        },
+        {
+         "id": "o3",
+         "text": "neither"
+        },
+        {
+         "id": "o4",
+         "text": "both"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Có hai chìa và chữ \"but\" báo là không mở được nên dùng \"neither\". \"None\" dùng cho từ ba vật trở lên.",
+      "example": "I tried two keys, but neither of them opened the door.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"Tea or coffee?\" \"___. I really don't mind.\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"Tea or coffee?\" \"___. I really don't mind.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Every"
+        },
+        {
+         "id": "o2",
+         "text": "Both"
+        },
+        {
+         "id": "o3",
+         "text": "Neither"
+        },
+        {
+         "id": "o4",
+         "text": "Either"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"I don't mind\" nghĩa là sao cũng được, nên chọn \"either\": một trong hai, cái nào cũng được.",
+      "example": "\"Tea or coffee?\" \"Either. I really don't mind.\"",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ student in the class has a different opinion.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ student in the class has a different opinion.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Most"
+        },
+        {
+         "id": "o2",
+         "text": "Every"
+        },
+        {
+         "id": "o3",
+         "text": "Both"
+        },
+        {
+         "id": "o4",
+         "text": "All"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Danh từ \"student\" số ít và động từ \"has\" nên chỉ \"every\" hợp. \"All\", \"both\", \"most\" đi với danh từ số nhiều.",
+      "example": "Every student in the class has a different opinion.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My parents ___ work at the hospital.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My parents ___ work at the hospital.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "both"
+        },
+        {
+         "id": "o2",
+         "text": "either"
+        },
+        {
+         "id": "o3",
+         "text": "each of"
+        },
+        {
+         "id": "o4",
+         "text": "neither"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Both\" có thể đứng giữa chủ ngữ và động từ. \"Neither\" cần viết là \"neither of my parents works\".",
+      "example": "My parents both work at the hospital.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "There are trees on ___ side of the avenue.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "There are trees on ___ side of the avenue.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "either"
+        },
+        {
+         "id": "o2",
+         "text": "all"
+        },
+        {
+         "id": "o3",
+         "text": "two"
+        },
+        {
+         "id": "o4",
+         "text": "both"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Danh từ \"side\" số ít nên dùng \"either side\", nghĩa là cả hai bên. Dùng \"both\" thì phải là \"both sides\".",
+      "example": "There are trees on either side of the avenue.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "___ of the two films is worth seeing. They are terrible. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "___ of the two films is worth seeing. They are terrible. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "neither"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hai phim đều dở nên không phim nào đáng xem: \"neither of the two films is\".",
+      "example": "Neither of the two films is worth seeing. They are terrible.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Each of the players ___ a different number. (wear)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Each of the players ___ a different number. (wear)"
+      },
+      "rules": {
+       "acceptedText": [
+        "wears",
+        "is wearing"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Chủ ngữ là \"each\" (từng cầu thủ một) nên động từ chia số ít \"wears\", dù \"players\" là số nhiều.",
+      "example": "Each of the players wears a different number.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Neither of my brothers can swim.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "Neither"
+        },
+        {
+         "id": "t2",
+         "text": "can"
+        },
+        {
+         "id": "t3",
+         "text": "of my brothers"
+        },
+        {
+         "id": "t4",
+         "text": "swim"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Neither of my brothers can swim."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t2",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Neither of + danh từ số nhiều\" đã mang nghĩa phủ định nên động từ ở dạng khẳng định \"can\".",
+      "example": "Neither of my brothers can swim.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Every seat in the theatre was taken.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "in the theatre"
+        },
+        {
+         "id": "t2",
+         "text": "Every"
+        },
+        {
+         "id": "t3",
+         "text": "was"
+        },
+        {
+         "id": "t4",
+         "text": "taken"
+        },
+        {
+         "id": "t5",
+         "text": "seat"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Every seat in the theatre was taken."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t5",
+         "t1",
+         "t3",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Every seat\" là số ít nên dùng \"was\". Nghĩa là không còn ghế trống nào.",
+      "example": "Every seat in the theatre was taken.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "I have two sisters. Both of them doesn't eat meat, but they love fish.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "I have two sisters. Both of them doesn't eat meat, but they love fish.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "I have two sisters."
+        },
+        {
+         "id": "e2",
+         "text": "Both of them doesn't eat"
+        },
+        {
+         "id": "e3",
+         "text": "meat,"
+        },
+        {
+         "id": "e4",
+         "text": "but they love fish."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "neither of them eats",
+        "neither of them eat"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Neither of them eats\" nghĩa là cả hai đều không ăn. Tiếng Anh không dùng \"both\" với động từ phủ định cho nghĩa này.",
+      "example": "I have two sisters. neither of them eats meat, but they love fish.",
+      "transcript": null,
+      "hint": "Hai đối tượng: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-both-either-neither",
+     "knowledgeTitle": "Both, either, neither, each, every"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-in-case-unless",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "conditionals",
+   "topicTitle": "Câu điều kiện và điều ước",
+   "topicPosition": 4,
+   "lessonPosition": 301,
+   "title": "In case, unless, as long as, even if",
+   "objective": "Chọn đúng từ nối chỉ điều kiện và sự đề phòng.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "In case",
+      "body": "Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     {
+      "title": "Unless",
+      "body": "= if not: I'll go unless it rains. Động từ sau unless ở dạng khẳng định."
+     },
+     {
+      "title": "As long as, even if",
+      "body": "As long as = miễn là. Even if = cho dù."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I'll write it down in case I forget.",
+      "vietnamese": "Tôi sẽ ghi lại phòng khi quên."
+     },
+     {
+      "english": "You can stay as long as you keep quiet.",
+      "vietnamese": "Bạn được ở lại miễn là giữ yên lặng."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Take a coat in case it will be cold.",
+      "right": "Take a coat in case it is cold.",
+      "reason": "Sau \"in case\" dùng hiện tại đơn cho tương lai, giống như sau \"if\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I always carry a spare battery ___ my phone dies.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I always carry a spare battery ___ my phone dies.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "as long as"
+        },
+        {
+         "id": "o2",
+         "text": "in case"
+        },
+        {
+         "id": "o3",
+         "text": "unless"
+        },
+        {
+         "id": "o4",
+         "text": "if"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Mang pin từ trước để đề phòng nên dùng \"in case\". Dùng \"if\" thì có nghĩa là điện thoại tắt rồi mới mang.",
+      "example": "I always carry a spare battery in case my phone dies.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "You won't pass ___ you start revising now.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "You won't pass ___ you start revising now.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "if"
+        },
+        {
+         "id": "o2",
+         "text": "in case"
+        },
+        {
+         "id": "o3",
+         "text": "unless"
+        },
+        {
+         "id": "o4",
+         "text": "as long as"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Unless\" nghĩa là trừ khi: không ôn từ bây giờ thì không đỗ. Dùng \"if\" thì câu thành vô lý.",
+      "example": "You won't pass unless you start revising now.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "You can borrow my bike ___ you bring it back by six.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "You can borrow my bike ___ you bring it back by six.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "unless"
+        },
+        {
+         "id": "o2",
+         "text": "even if"
+        },
+        {
+         "id": "o3",
+         "text": "in case"
+        },
+        {
+         "id": "o4",
+         "text": "as long as"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đây là điều kiện để được mượn: miễn là trả trước sáu giờ. \"Unless\" sẽ mang nghĩa ngược lại.",
+      "example": "You can borrow my bike as long as you bring it back by six.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I'm going to finish this race ___ I have to walk the last mile.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I'm going to finish this race ___ I have to walk the last mile.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "as long as"
+        },
+        {
+         "id": "o2",
+         "text": "in case"
+        },
+        {
+         "id": "o3",
+         "text": "even if"
+        },
+        {
+         "id": "o4",
+         "text": "unless"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Even if\" nghĩa là cho dù phải đi bộ dặm cuối thì vẫn về đích. Nó nêu tình huống khó mà quyết tâm vẫn giữ.",
+      "example": "I'm going to finish this race even if I have to walk the last mile.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Unless you ___ up, we'll miss the start of the film. (hurry)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Unless you ___ up, we'll miss the start of the film. (hurry)"
+      },
+      "rules": {
+       "acceptedText": [
+        "hurry"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"unless\" dùng hiện tại đơn dạng khẳng định vì từ này đã có nghĩa phủ định.",
+      "example": "Unless you hurry up, we'll miss the start of the film.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I've bought some extra food in case Tom ___ hungry. (be)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I've bought some extra food in case Tom ___ hungry. (be)"
+      },
+      "rules": {
+       "acceptedText": [
+        "is",
+        "gets"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"In case + hiện tại đơn\" để nói về tương lai. Không dùng \"will be\" sau \"in case\".",
+      "example": "I've bought some extra food in case Tom is hungry.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "You can go out as ___ as you're home by ten. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "You can go out as ___ as you're home by ten. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "long"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"As long as\" nghĩa là miễn là. Ở đây nó không nói về độ dài.",
+      "example": "You can go out as long as you're home by ten.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Don't call me unless it is an emergency.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "it"
+        },
+        {
+         "id": "t2",
+         "text": "is"
+        },
+        {
+         "id": "t3",
+         "text": "an emergency"
+        },
+        {
+         "id": "t4",
+         "text": "Don't call me"
+        },
+        {
+         "id": "t5",
+         "text": "unless"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Don't call me unless it is an emergency."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t5",
+         "t1",
+         "t2",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Unless it is\" nghĩa là trừ khi đó là việc khẩn cấp. Mệnh đề chính đứng trước.",
+      "example": "Don't call me unless it is an emergency.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Write down the address in case your phone stops working.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "Write down"
+        },
+        {
+         "id": "t2",
+         "text": "in case"
+        },
+        {
+         "id": "t3",
+         "text": "your phone"
+        },
+        {
+         "id": "t4",
+         "text": "the address"
+        },
+        {
+         "id": "t5",
+         "text": "stops working"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Write down the address in case your phone stops working."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t4",
+         "t2",
+         "t3",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ghi địa chỉ trước để đề phòng điện thoại hỏng: \"in case + hiện tại đơn\".",
+      "example": "Write down the address in case your phone stops working.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "I won't go to the party unless you don't come with me.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "I won't go to the party unless you don't come with me.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "I won't go"
+        },
+        {
+         "id": "e2",
+         "text": "to the party"
+        },
+        {
+         "id": "e3",
+         "text": "unless you don't come"
+        },
+        {
+         "id": "e4",
+         "text": "with me."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "unless you come",
+        "if you don't come"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Unless\" đã có nghĩa \"nếu không\" nên thêm \"don't\" sẽ thành hai lần phủ định.",
+      "example": "I won't go to the party unless you come with me.",
+      "transcript": null,
+      "hint": "In case: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-in-case-unless",
+     "knowledgeTitle": "In case, unless, as long as, even if"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-phrasal-verb-order",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 302,
+   "title": "Turn it off hay turn off it? Trật tự trong cụm động từ",
+   "objective": "Đặt tân ngữ đúng chỗ trong phrasal verb.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Tách được",
+      "body": "turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     {
+      "title": "Không tách được",
+      "body": "look after, run into, get over, look for: She looks after them, không nói \"looks them after\"."
+     },
+     {
+      "title": "Ba từ",
+      "body": "look forward to, put up with, run out of: không tách, tân ngữ đứng cuối."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Your shoes are dirty. Take them off.",
+      "vietnamese": "Giày bạn bẩn. Cởi ra đi."
+     },
+     {
+      "english": "I ran into an old friend yesterday.",
+      "vietnamese": "Hôm qua tôi tình cờ gặp một người bạn cũ."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Please pick up it.",
+      "right": "Please pick it up.",
+      "reason": "\"Pick up\" tách được, và đại từ \"it\" phải đứng giữa động từ và \"up\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The music is too loud. Can you ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The music is too loud. Can you ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "turn down"
+        },
+        {
+         "id": "o2",
+         "text": "turn it down"
+        },
+        {
+         "id": "o3",
+         "text": "it turn down"
+        },
+        {
+         "id": "o4",
+         "text": "turn down it"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Turn down\" tách được và tân ngữ là đại từ nên \"it\" phải đứng ở giữa.",
+      "example": "The music is too loud. Can you turn it down?",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My aunt ___ when my parents are away.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My aunt ___ when my parents are away.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "looks after we"
+        },
+        {
+         "id": "o2",
+         "text": "looks for us after"
+        },
+        {
+         "id": "o3",
+         "text": "looks us after"
+        },
+        {
+         "id": "o4",
+         "text": "looks after us"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Look after\" (chăm sóc) không tách được nên tân ngữ đứng sau \"after\" và ở dạng \"us\".",
+      "example": "My aunt looks after us when my parents are away.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I found some old letters, but I didn't ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I found some old letters, but I didn't ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "throw them away"
+        },
+        {
+         "id": "o2",
+         "text": "throw away them"
+        },
+        {
+         "id": "o3",
+         "text": "throw away they"
+        },
+        {
+         "id": "o4",
+         "text": "them throw away"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Throw away\" tách được; đại từ \"them\" bắt buộc đứng giữa \"throw\" và \"away\".",
+      "example": "I found some old letters, but I didn't throw them away.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "We've ___ milk. Could you buy some?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "We've ___ milk. Could you buy some?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "out run"
+        },
+        {
+         "id": "o2",
+         "text": "run it out of"
+        },
+        {
+         "id": "o3",
+         "text": "run out of"
+        },
+        {
+         "id": "o4",
+         "text": "run of out"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Run out of\" là cụm ba từ nghĩa là hết, không tách và tân ngữ đứng cuối.",
+      "example": "We've run out of milk. Could you buy some?",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Here's the form. Please fill it ___ and sign at the bottom. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Here's the form. Please fill it ___ and sign at the bottom. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "in",
+        "out"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Fill in\" và \"fill out\" đều nghĩa là điền vào mẫu. Đại từ \"it\" đứng giữa.",
+      "example": "Here's the form. Please fill it in and sign at the bottom.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I'm looking forward ___ meeting your family. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I'm looking forward ___ meeting your family. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "to"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Look forward to\" có \"to\" là giới từ nên sau nó là V-ing: meeting.",
+      "example": "I'm looking forward to meeting your family.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I can't put up ___ this noise any longer. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I can't put up ___ this noise any longer. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "with"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Put up with\" nghĩa là chịu đựng. Đây là cụm ba từ, tân ngữ đứng sau \"with\".",
+      "example": "I can't put up with this noise any longer.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The dress was lovely, so she tried it on.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "so"
+        },
+        {
+         "id": "t2",
+         "text": "tried"
+        },
+        {
+         "id": "t3",
+         "text": "was lovely,"
+        },
+        {
+         "id": "t4",
+         "text": "it"
+        },
+        {
+         "id": "t5",
+         "text": "she"
+        },
+        {
+         "id": "t6",
+         "text": "The dress"
+        },
+        {
+         "id": "t7",
+         "text": "on"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The dress was lovely, so she tried it on."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t6",
+         "t3",
+         "t1",
+         "t5",
+         "t2",
+         "t4",
+         "t7"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Try on\" (mặc thử) tách được. Đại từ \"it\" bắt buộc đứng giữa \"tried\" và \"on\".",
+      "example": "The dress was lovely, so she tried it on.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "It took him a year to get over the accident.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "It"
+        },
+        {
+         "id": "t2",
+         "text": "to get over"
+        },
+        {
+         "id": "t3",
+         "text": "took him"
+        },
+        {
+         "id": "t4",
+         "text": "a year"
+        },
+        {
+         "id": "t5",
+         "text": "the accident"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "It took him a year to get over the accident."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t4",
+         "t2",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Get over\" (vượt qua) không tách được nên \"the accident\" đứng sau \"over\".",
+      "example": "It took him a year to get over the accident.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "I don't know this word. I'll look up it in the dictionary.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "I don't know this word. I'll look up it in the dictionary.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "I don't know this word."
+        },
+        {
+         "id": "e2",
+         "text": "I'll"
+        },
+        {
+         "id": "e3",
+         "text": "look up it"
+        },
+        {
+         "id": "e4",
+         "text": "in the dictionary."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "look it up"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Look up\" (tra cứu) tách được, và đại từ \"it\" phải đứng giữa: look it up.",
+      "example": "I don't know this word. I'll look it up in the dictionary.",
+      "transcript": null,
+      "hint": "Tách được: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-phrasal-verb-order",
+     "knowledgeTitle": "Turn it off hay turn off it? Trật tự trong cụm động từ"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-first-time-its-been",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "tenses",
+   "topicTitle": "Thì của động từ",
+   "topicPosition": 1,
+   "lessonPosition": 301,
+   "title": "This is the first time, It's been years since",
+   "objective": "Dùng đúng thì trong các mẫu câu về lần đầu và khoảng thời gian.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "This is the first time",
+      "body": "+ hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     {
+      "title": "It's… since",
+      "body": "It's (been) two years since we met. Sau since là quá khứ đơn."
+     },
+     {
+      "title": "The last time",
+      "body": "The last time I saw him was in May = I haven't seen him since May."
+     }
+    ],
+    "examples": [
+     {
+      "english": "This is the second time you've asked me that.",
+      "vietnamese": "Đây là lần thứ hai bạn hỏi tôi câu đó."
+     },
+     {
+      "english": "It's been ages since we had a holiday.",
+      "vietnamese": "Lâu lắm rồi chúng tôi chưa đi nghỉ."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "This is the first time I see snow.",
+      "right": "This is the first time I have seen snow.",
+      "reason": "Tiếng Việt không đổi thì, nhưng tiếng Anh dùng hiện tại hoàn thành sau mẫu này."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "This is the best meal I ___ this year.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "This is the best meal I ___ this year.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "have had"
+        },
+        {
+         "id": "o2",
+         "text": "have"
+        },
+        {
+         "id": "o3",
+         "text": "am having"
+        },
+        {
+         "id": "o4",
+         "text": "had had"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"the best… I\" ở hiện tại dùng hiện tại hoàn thành, vì so với mọi bữa từ trước đến nay.",
+      "example": "This is the best meal I have had this year.",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It was the first time she ___ on stage, and her hands were shaking.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It was the first time she ___ on stage, and her hands were shaking.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "has sung"
+        },
+        {
+         "id": "o2",
+         "text": "had sung"
+        },
+        {
+         "id": "o3",
+         "text": "is singing"
+        },
+        {
+         "id": "o4",
+         "text": "sings"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"It was the first time\" ở quá khứ nên mệnh đề sau lùi thành quá khứ hoàn thành.",
+      "example": "It was the first time she had sung on stage, and her hands were shaking.",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It's three years since we ___ to this town.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It's three years since we ___ to this town.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "have moved"
+        },
+        {
+         "id": "o2",
+         "text": "move"
+        },
+        {
+         "id": "o3",
+         "text": "had been moving"
+        },
+        {
+         "id": "o4",
+         "text": "moved"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"since\" là mốc thời gian trong quá khứ nên dùng quá khứ đơn.",
+      "example": "It's three years since we moved to this town.",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"The last time I ate meat was in 2019.\" This means",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"The last time I ate meat was in 2019.\" This means",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I didn't eat meat in 2019"
+        },
+        {
+         "id": "o2",
+         "text": "I haven't eaten meat since 2019"
+        },
+        {
+         "id": "o3",
+         "text": "I have eaten meat for years"
+        },
+        {
+         "id": "o4",
+         "text": "I started eating meat in 2019"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Lần cuối ăn thịt là năm 2019, tức là từ đó đến nay không ăn nữa.",
+      "example": null,
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Is this the first time you ___ tried Vietnamese coffee? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Is this the first time you ___ tried Vietnamese coffee? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "have"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"This is the first time + hiện tại hoàn thành\", ở dạng câu hỏi vẫn giữ \"you have tried\".",
+      "example": "Is this the first time you have tried Vietnamese coffee?",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "It has ___ a long time since I laughed so much. (be)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "It has ___ a long time since I laughed so much. (be)"
+      },
+      "rules": {
+       "acceptedText": [
+        "been"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"It has been + khoảng thời gian + since\": đã lâu rồi kể từ khi. V3 của \"be\" là \"been\".",
+      "example": "It has been a long time since I laughed so much.",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "That was the last time we spoke.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "spoke"
+        },
+        {
+         "id": "t2",
+         "text": "the last time"
+        },
+        {
+         "id": "t3",
+         "text": "That"
+        },
+        {
+         "id": "t4",
+         "text": "we"
+        },
+        {
+         "id": "t5",
+         "text": "was"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "That was the last time we spoke."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t5",
+         "t2",
+         "t4",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The last time + quá khứ đơn\": đó là lần cuối chúng tôi nói chuyện. Không dùng hiện tại hoàn thành ở đây.",
+      "example": "That was the last time we spoke.",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "How long is it since you had a haircut?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "since"
+        },
+        {
+         "id": "t2",
+         "text": "How long"
+        },
+        {
+         "id": "t3",
+         "text": "is it"
+        },
+        {
+         "id": "t4",
+         "text": "you"
+        },
+        {
+         "id": "t5",
+         "text": "had a haircut?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "How long is it since you had a haircut?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t3",
+         "t1",
+         "t4",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu hỏi \"How long is it since…\" hỏi khoảng thời gian kể từ một việc; sau \"since\" là quá khứ đơn.",
+      "example": "How long is it since you had a haircut?",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "This is the third time the machine breaks down this week.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "This is the third time the machine breaks down this week.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "This is"
+        },
+        {
+         "id": "e2",
+         "text": "the third time"
+        },
+        {
+         "id": "e3",
+         "text": "the machine"
+        },
+        {
+         "id": "e4",
+         "text": "breaks down"
+        },
+        {
+         "id": "e5",
+         "text": "this week."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "has broken down"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e4",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"this is the third time\" phải dùng hiện tại hoàn thành vì tính cả những lần trước.",
+      "example": "This is the third time the machine has broken down this week.",
+      "transcript": null,
+      "hint": "This is the first time: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-first-time-its-been",
+     "knowledgeTitle": "This is the first time, It's been years since"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-as-like-as-if",
+   "area": "GRAMMAR",
+   "level": "B2",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 301,
+   "title": "As, like, as if, such as",
+   "objective": "Phân biệt \"như\", \"với tư cách là\" và \"cứ như thể\".",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "As + nghề, vai trò",
+      "body": "She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     {
+      "title": "Like + danh từ, as + mệnh đề",
+      "body": "He swims like a fish. Do as I say. Thân mật có thể nói \"like I say\"."
+     },
+     {
+      "title": "As if, as though",
+      "body": "= cứ như thể. Điều không thật có thể lùi thì: He talks as if he owned the place."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Leave everything as you found it.",
+      "vietnamese": "Hãy để mọi thứ như lúc bạn thấy."
+     },
+     {
+      "english": "Fruits such as mangoes and papayas grow here.",
+      "vietnamese": "Các loại quả như xoài và đu đủ mọc ở đây."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "He works like a teacher at our school.",
+      "right": "He works as a teacher at our school.",
+      "reason": "Nói nghề thật thì dùng \"as\". \"Like a teacher\" nghĩa là làm việc giống giáo viên."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Before university, she spent a year working ___ a waitress.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Before university, she spent a year working ___ a waitress.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "as if"
+        },
+        {
+         "id": "o2",
+         "text": "such as"
+        },
+        {
+         "id": "o3",
+         "text": "as"
+        },
+        {
+         "id": "o4",
+         "text": "like"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bồi bàn là công việc thật của cô ấy nên dùng \"as\". \"Like\" chỉ sự giống nhau.",
+      "example": "Before university, she spent a year working as a waitress.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It looks ___ it's going to rain.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It looks ___ it's going to rain.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "as if"
+        },
+        {
+         "id": "o2",
+         "text": "as"
+        },
+        {
+         "id": "o3",
+         "text": "such as"
+        },
+        {
+         "id": "o4",
+         "text": "like as"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Look as if + mệnh đề\": trông có vẻ như. \"As\" một mình không dùng sau \"look\" theo nghĩa này.",
+      "example": "It looks as if it's going to rain.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Your sister looks just ___ you.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Your sister looks just ___ you.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "as if"
+        },
+        {
+         "id": "o2",
+         "text": "as"
+        },
+        {
+         "id": "o3",
+         "text": "such as"
+        },
+        {
+         "id": "o4",
+         "text": "like"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "So sánh giống với một người (danh từ, đại từ) thì dùng \"like\". \"As\" cần một mệnh đề phía sau.",
+      "example": "Your sister looks just like you.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Exactly ___ I expected, nobody had read the email.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Exactly ___ I expected, nobody had read the email.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "like as"
+        },
+        {
+         "id": "o2",
+         "text": "such as"
+        },
+        {
+         "id": "o3",
+         "text": "as"
+        },
+        {
+         "id": "o4",
+         "text": "as if"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"As I expected\" nghĩa là đúng như tôi dự đoán: \"as + chủ ngữ + động từ\". \"As if\" nghĩa là cứ như thể nên không hợp.",
+      "example": "Exactly as I expected, nobody had read the email.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "He spends money as if he ___ a millionaire. In fact, he has debts.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "He spends money as if he ___ a millionaire. In fact, he has debts.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "will be"
+        },
+        {
+         "id": "o2",
+         "text": "has been"
+        },
+        {
+         "id": "o3",
+         "text": "is being"
+        },
+        {
+         "id": "o4",
+         "text": "were"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Điều này không có thật nên sau \"as if\" lùi về \"were\". Câu sau xác nhận anh ta đang nợ.",
+      "example": "He spends money as if he were a millionaire. In fact, he has debts.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Green vegetables, ___ as spinach and broccoli, contain iron. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Green vegetables, ___ as spinach and broccoli, contain iron. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "such"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Such as\" dùng để đưa ví dụ. Sau đó là danh từ, không có động từ.",
+      "example": "Green vegetables, such as spinach and broccoli, contain iron.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "He used his coat ___ a pillow. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "He used his coat ___ a pillow. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "as"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Áo khoác đóng vai trò cái gối nên dùng \"as\": use something as something.",
+      "example": "He used his coat as a pillow.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "She talks to her cat as if it could understand.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "talks"
+        },
+        {
+         "id": "t2",
+         "text": "to her cat"
+        },
+        {
+         "id": "t3",
+         "text": "She"
+        },
+        {
+         "id": "t4",
+         "text": "it could understand"
+        },
+        {
+         "id": "t5",
+         "text": "as if"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "She talks to her cat as if it could understand."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t1",
+         "t2",
+         "t5",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"As if + mệnh đề\" nêu điều tưởng tượng: cứ như thể con mèo hiểu được.",
+      "example": "She talks to her cat as if it could understand.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Please do exactly as the doctor says.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "the doctor says"
+        },
+        {
+         "id": "t2",
+         "text": "exactly"
+        },
+        {
+         "id": "t3",
+         "text": "as"
+        },
+        {
+         "id": "t4",
+         "text": "do"
+        },
+        {
+         "id": "t5",
+         "text": "Please"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Please do exactly as the doctor says."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t5",
+         "t4",
+         "t2",
+         "t3",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"As + chủ ngữ + động từ\": làm đúng như bác sĩ dặn. \"Exactly\" đứng trước \"as\" để nhấn mạnh.",
+      "example": "Please do exactly as the doctor says.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "Like a parent of two children, I know how expensive shoes are.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "Like a parent of two children, I know how expensive shoes are.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "Like a parent"
+        },
+        {
+         "id": "e2",
+         "text": "of two children,"
+        },
+        {
+         "id": "e3",
+         "text": "I know"
+        },
+        {
+         "id": "e4",
+         "text": "how expensive"
+        },
+        {
+         "id": "e5",
+         "text": "shoes are."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "as a parent",
+        "being a parent"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e1",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người nói thật sự là phụ huynh nên dùng \"as\". \"Like a parent\" nghĩa là chỉ giống phụ huynh.",
+      "example": "As a parent of two children, I know how expensive shoes are.",
+      "transcript": null,
+      "hint": "As + nghề, vai trò: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-as-like-as-if",
+     "knowledgeTitle": "As, like, as if, such as"
+    }
+   ]
+  }
+ ]
+}

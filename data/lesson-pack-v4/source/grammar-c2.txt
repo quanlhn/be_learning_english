@@ -1,0 +1,179 @@
+# v4-so-such-little | C2 | emphasis | Đảo ngữ với so, such, little và not a | Nhấn mạnh mức độ và sự không hay biết bằng trật tự đảo.
+R So + tính từ đứng đầu :: So + tính từ + be/trợ động từ + chủ ngữ + that…: So loud was the noise that… Such + be + danh từ + that…: Such was the noise that…
+R Little :: Little did he know = anh ấy không hề biết. Little ở đây mang nghĩa phủ định nên phải đảo.
+R Not a + danh từ :: Not a word did she say: danh từ là tân ngữ thì đảo. Not a soul was there: danh từ là chủ ngữ thì giữ trật tự thường.
+V So convincing was the forgery that two museums bought copies. = Bức tranh giả thuyết phục đến mức hai bảo tàng đã mua bản sao.
+V Little did they realise how close the storm was. = Họ không hề nhận ra cơn bão gần đến thế nào.
+X So was the heat intense that we stopped. > So intense was the heat that we stopped. :: "So" phải đi liền với tính từ, rồi mới đến động từ và chủ ngữ.
+C ___ was the demand for tickets that the website crashed twice. | Such | So | So much that | Such a | Sau chỗ trống là "was + danh từ" nên dùng "such" một mình: nhu cầu lớn đến mức. "So" cần một tính từ ngay sau, ví dụ "So great was the demand".
+C So ___ that nobody dared to interrupt her. | angry was the judge | the judge was angry | was the judge angry | angry the judge was | Trật tự là so + tính từ + động từ + chủ ngữ. "So" không thể tách khỏi "angry", và chủ ngữ phải đứng sau "was".
+C Little ___ that her diary would one day be read by millions. | did she imagine | she imagined | she did imagine | imagined she | "Little" mang nghĩa phủ định, đứng đầu câu thì mượn trợ động từ "did" và đảo. "Imagined she" sai vì động từ thường không tự đảo ở đây.
+C Not a single letter ___ during his ten years abroad. | did he write | he wrote | wrote he | he did write | "Not a single letter" là tân ngữ của "write" được đưa lên đầu, nên phải đảo: did + he + write.
+C Not a single guest ___ before midnight. | left | did leave | did he leave | leaving | "Not a single guest" là chủ ngữ của câu chứ không phải tân ngữ, nên giữ trật tự thường và không cần "did".
+G Such ___ his popularity that streets were named after him while he was alive. (be) | was | "Such" đứng đầu thì động từ "be" đứng ngay sau, trước chủ ngữ "his popularity". Câu nói về quá khứ nên dùng "was".
+G So rapidly ___ the virus spread that schools closed within a week. (one word) | did | Đưa trạng từ "so rapidly" lên đầu thì cần trợ động từ. "Spread" ở đây là nguyên mẫu, và "closed" cho biết câu ở quá khứ nên dùng "did".
+O So heavy / was / the statue / that / it took ten men / to move it | "So + tính từ" đứng đầu, rồi đến "was" và chủ ngữ. Mệnh đề "that" nêu kết quả: cần mười người mới di chuyển được.
+O Little / did / the thieves / suspect / that they were being filmed | "Little" đứng đầu mang nghĩa phủ định nên "did" đứng trước chủ ngữ và "suspect" ở nguyên mẫu. Nghĩa là bọn trộm không hề ngờ.
+F *So was their joy* / that they danced / in the street / until dawn. | such was their joy / so great was their joy | Sau chỗ này không có tính từ nên phải dùng "such was + danh từ". Muốn giữ "so" thì cần thêm tính từ: so great was their joy.
+
+# v4-if-any-if-anything | C2 | clauses | Mệnh đề if rút gọn: if any, if anything, if at all | Hiểu và dùng các cụm if ngắn trong văn viết trang trọng.
+R If any, if ever :: Few, if any, … = rất ít, có khi chẳng có ai/cái nào. Seldom, if ever, … = hiếm khi, có khi chưa bao giờ.
+R If anything :: Dùng để nói điều ngược lại mới đúng hơn: He isn't lazy. If anything, he works too hard.
+R If not và albeit :: Difficult, if not impossible = khó, thậm chí là không thể. A small, albeit useful, change = một thay đổi nhỏ, tuy vậy có ích.
+V Few, if any, of the original houses remain. = Còn rất ít, có khi không còn, ngôi nhà gốc nào.
+V Prices haven't fallen. If anything, they have gone up. = Giá không giảm. Nói đúng ra là còn tăng.
+X He seldom, if any, eats meat. > He seldom, if ever, eats meat. :: "Seldom" chỉ tần suất nên đi với "ever"; "any" đi với danh từ đếm được hoặc lượng.
+C Very few tourists, ___, visit the island in winter. | if any | if ever | if so | if anything | "Few" đếm số khách nên đi với "if any": rất ít, có khi không có ai. "If ever" chỉ tần suất, đi với seldom hoặc rarely.
+C She rarely, ___, admits that she is wrong. | if ever | if any | if not | if so | "Rarely" là trạng từ tần suất nên đi với "if ever": hiếm khi, có khi chưa bao giờ. "If any" cần một danh từ để đếm.
+C The new law has not reduced traffic. ___, the roads are busier than before. | If anything | If any | If so | If only | "If anything" đính chính theo hướng ngược lại: không giảm mà còn đông hơn. "If so" nghĩa là nếu đúng vậy, trái với ý câu sau.
+C It will be hard, ___ impossible, to finish by Monday. | if not | if so | unless | if any | "Hard, if not impossible" nghĩa là khó, thậm chí không thể: từ sau mạnh hơn từ trước. "Unless" cần một mệnh đề đầy đủ.
+C The film was a success, ___ a modest one. | albeit | despite | however | unless | "Albeit" nghĩa là "mặc dù là" và nối được thẳng với cụm danh từ. "Despite" cũng đi với danh từ nhưng không dùng để bổ nghĩa thêm cho "a success" như thế này.
+C Some of you may already have a password. ___, please log in now. | If so | If not | If any | If ever | "If so" thay cho "nếu đã có mật khẩu", hợp với lời mời đăng nhập ngay. "If not" sẽ là nếu chưa có, khi đó không đăng nhập được.
+G There is little, if ___, evidence to support this claim. (one word) | any | "Evidence" là danh từ không đếm được đi với "little", nên dùng "if any": rất ít, có khi không có bằng chứng nào.
+G He writes to us occasionally, if at ___. (one word) | all | "If at all" nghĩa là nếu có thì cũng vậy: họa hoằn lắm anh ấy mới viết, có khi không viết. Đây là cụm cố định.
+O Children / seldom, if ever, / complain / about / too much freedom | Cụm "seldom, if ever," đứng ở vị trí của trạng từ tần suất, tức là trước động từ thường "complain".
+F Few people, / *if ever*, / understood / the final chapter. | if any | "Few people" nói về số người nên phải dùng "if any". "If ever" chỉ đi với các từ tần suất như seldom, rarely.
+
+# v4-past-for-distance | C2 | tenses | Lùi thì để giữ khoảng cách và phép lịch sự | Dùng thì quá khứ và would để nói mềm hơn, không phải để chỉ thời gian.
+R Lùi thì là lùi khoảng cách :: I wonder → I wondered → I was wondering: càng lùi thì càng lịch sự, dù đang nói về hiện tại.
+R Had hoped, had thought :: I had hoped to see her = tôi đã hy vọng nhưng không được. Quá khứ hoàn thành báo rằng điều mong đợi không xảy ra.
+R Would trước động từ ý kiến :: I would argue, I would say, it would seem: nêu ý kiến mà để ngỏ khả năng mình sai.
+V I was wondering if you could spare ten minutes. = Không biết anh có thể dành cho tôi mười phút không.
+V It would seem that the letter was never sent. = Có vẻ như lá thư chưa từng được gửi.
+X I want that you check my essay. > I was hoping you could check my essay. :: "Want" vừa quá thẳng, vừa không đi với mệnh đề "that".
+C (To a professor) "___ if you had time to look at my proposal." | I was wondering | I am wondered | I wonder you | I have wondered | "I was wondering if" là lời nhờ lịch sự về hiện tại. "Am wondered" sai dạng, còn "I wonder you" thiếu "if" theo đúng trật tự.
+C "I had hoped to finish today." The speaker implies that the work | is not finished | is already finished | was easy to finish | will never be finished | Quá khứ hoàn thành với "hope" cho biết hy vọng đã không thành. Câu không nói là công việc sẽ không bao giờ xong.
+C In an essay, "I would argue that the policy failed" is mainly used to | present an opinion with caution | describe a past habit | report another writer's view | make a polite request | "Would" trước động từ nêu ý kiến làm lời khẳng định nhẹ đi. Đây là ý kiến của chính người viết, không phải thói quen cũ.
+C (Shop assistant) "___ you looking for anything in particular, madam?" | Were | Had | Did | Would | Người bán hỏi về hiện tại nhưng lùi về quá khứ tiếp diễn cho lịch sự: "Were you looking for…?" Các từ khác không đi với "looking".
+C "How much did you want to spend?" asked by a salesperson refers to | the customer's present plan | a past shopping trip | money already spent | a plan that failed | Dạng quá khứ ở đây chỉ để hỏi cho tế nhị. Khách chưa mua gì, người bán đang hỏi dự định lúc này.
+G It would ___ that nobody checked the figures. (seem) | seem / appear | "It would seem that" là cách nêu nhận xét dè dặt. Sau "would" là động từ nguyên mẫu.
+G I had ___ that you might join us, but I see you're busy. (hope) | hoped / been hoping | "Had hoped" cho biết mong muốn không thành, vì vế sau nói người nghe đang bận. Sau "had" là dạng V3.
+O I / was / just wondering / whether / you were free / on Friday | Lời mời lịch sự: "was wondering whether" rồi đến mệnh đề có trật tự thường "you were free", không đảo như câu hỏi.
+O I / would have thought / that / the answer / was obvious | "I would have thought that" diễn đạt sự ngạc nhiên nhẹ: tôi cứ tưởng câu trả lời quá rõ ràng rồi.
+F I was wondering / *could you* / send me / the final version. | if you could / whether you could / if you would / whether you would | Sau "wondering" là câu hỏi gián tiếp nên cần "if" hoặc "whether" và trật tự thường, không đảo "could you".
+
+# v4-scope-of-negation | C2 | emphasis | Phạm vi phủ định và cách nói phủ định kép | Hiểu đúng phủ định áp vào phần nào của câu.
+R Not đứng trước all, every :: Not all birds can fly = một số loài không bay được. None of the birds can fly = không con nào bay được.
+R Not… because :: He didn't leave because he was angry có hai nghĩa. Viết rõ: It was not because he was angry that he left.
+R Not un- :: Not uncommon = khá phổ biến; not without risk = có rủi ro. Cách nói này nhẹ hơn khẳng định thẳng.
+V Not everyone who smiles is happy. = Không phải ai cười cũng hạnh phúc.
+V Mistakes like this are not unheard of. = Những sai sót như vậy không phải chưa từng có.
+X All students did not pass, only half did. > Not all students passed, only half did. :: "Not" cần đứng ngay trước "all" thì câu mới rõ nghĩa là chỉ một phần.
+C "Not all of the witnesses agreed" means that | some of them disagreed | none of them agreed | most of them disagreed | all of them disagreed | "Not all" phủ định sự trọn vẹn: ít nhất một số người không đồng ý. Câu không cho biết đó là đa số.
+C "Her success was not unexpected." The writer thinks her success was | fairly predictable | a complete surprise | undeserved | never discussed | "Not unexpected" là phủ định của "bất ngờ", tức là có thể đoán trước, nói theo cách nhẹ nhàng. "Undeserved" là chuyện khác: không xứng đáng.
+C "The plan is not without its critics" means that | some people criticise it | nobody criticises it | critics wrote the plan | it needs more critics | "Not without" là hai phủ định triệt tiêu nhau: kế hoạch có người chỉ trích.
+C "You can't not go to your own sister's wedding" means | you have to go | you must not go | you are unable to go | you may stay at home | "Can't not go" nghĩa là không thể không đi, tức là phải đi. Đây là cách nói thân mật, nhấn mạnh.
+C Which sentence clearly says that anger was NOT the reason he resigned? | It was not out of anger that he resigned. | He didn't resign out of anger alone. | Out of anger, he did not resign. | He did not resign, out of anger. | Câu chẻ "It was not out of anger that…" cho biết ông có từ chức nhưng vì lý do khác. "Alone" cho thấy tức giận vẫn là một phần lý do; hai câu cuối nói ông không từ chức.
+G ___ every question has a simple answer. (one word) | not | "Not every" nghĩa là không phải câu nào cũng. Từ phủ định đứng ngay trước "every" để giới hạn phạm vi.
+G It is not ___ for the river to flood in May; it happens most years. (common) | uncommon | Vế sau nói năm nào cũng gần như xảy ra, nên cần nghĩa "khá phổ biến": not uncommon. "Not common" sẽ mang nghĩa ngược lại.
+O Not / every / scientist / agrees / with this theory | "Not every + danh từ số ít" làm chủ ngữ nên động từ là "agrees". Nghĩa là có người không đồng ý.
+O The journey / was / not / without / its dangers | "Not without its dangers" nghĩa là cũng có hiểm nguy. Hai từ phủ định đi liền nhau tạo ra nghĩa khẳng định nhẹ.
+F *Every of the rooms don't have* / a window, / so ask for / one that does. | not every room has / not all the rooms have / not all of the rooms have / not all rooms have | Muốn nói "không phải phòng nào cũng có" thì dùng "not every room has" hoặc "not all the rooms have". "Every of" cũng sai ngữ pháp.
+
+# v4-formal-linkers | C2 | linkers | Từ nối tinh tế: that said, to that end, by the same token | Nối các ý trong bài luận bằng quan hệ chính xác.
+R That said, for all that :: That said = nói vậy nhưng cũng phải thừa nhận; for all that = dù có tất cả những điều đó.
+R To that end :: Nêu việc làm để đạt mục đích vừa nhắc tới. Câu trước phải có mục tiêu.
+R By the same token, all the more so :: By the same token = cùng lý lẽ đó thì; all the more so = lại càng đúng hơn.
+V The city wants cleaner air. To that end, it has banned old buses. = Thành phố muốn không khí sạch hơn. Vì mục đích đó, họ đã cấm xe buýt cũ.
+V The hotel is old and noisy. For all that, I love it. = Khách sạn cũ và ồn. Dù vậy tôi vẫn yêu nó.
+X He is rich. By contrary, his brother is poor. > He is rich. By contrast, his brother is poor. :: So sánh hai người khác nhau dùng "by contrast". "On the contrary" để bác bỏ một ý vừa nêu.
+C The museum hopes to attract younger visitors. ___, it now opens until midnight on Fridays. | To that end | That said | By contrast | For all that | Câu đầu nêu mục tiêu, câu sau là việc làm để đạt mục tiêu đó nên dùng "to that end". Ba cụm kia đều báo ý trái ngược.
+C The drug works well in most patients. ___, it can cause severe headaches. | That said | To that end | By the same token | Hence | Câu sau đưa ra mặt hạn chế sau khi đã khen, đúng vai trò của "that said". "Hence" chỉ kết quả, không hợp.
+C If you want freedom of speech, you must, ___, allow others to disagree with you. | by the same token | for all that | to that end | on the contrary | "By the same token" nghĩa là theo cùng một lý lẽ: quyền của mình cũng là quyền của người khác.
+C "You must be tired of the noise." "___, I find it relaxing." | On the contrary | By contrast | To that end | In other words | "On the contrary" bác bỏ điều người kia vừa nói. "By contrast" chỉ so sánh hai đối tượng khác nhau, không dùng để cãi lại.
+C Winters here are hard, ___ for people who live alone. | all the more so | all the more | so much for | the more so that | "All the more so for…" nghĩa là càng đúng hơn với. "So" thay cho cả tính từ "hard" nên không thể bỏ.
+C The two studies used the same method; ___, their results can be compared directly. | hence | whereas | albeit | that said | Vế sau là hệ quả logic của vế trước nên dùng "hence" (do đó). "Whereas" và "albeit" chỉ sự tương phản.
+G For ___ his faults, he was a generous man. (one word) | all | "For all his faults" nghĩa là mặc dù có những khuyết điểm. Đây là cụm cố định, đi trước danh từ.
+G The law protects tenants; by the same ___, it limits what they can do. (one word) | token | "By the same token" nghĩa là cùng lý lẽ đó. "Token" ở đây không mang nghĩa đồng xu hay mã thông báo.
+O That said, / the plan / still / has / one serious weakness | "That said," mở đầu câu và ngăn bằng dấu phẩy. "Still" đứng trước động từ thường "has".
+F The team needed funds. / *For that end,* / they organised / a charity concert. | to that end | Giới từ đúng trong cụm này là "to": to that end, nghĩa là nhằm mục đích đó.
+
+# v4-gerund-own-subject | C2 | verb-forms | V-ing có chủ ngữ riêng: his leaving, there being | Dùng danh động từ có chủ ngữ riêng trong văn trang trọng.
+R Sở hữu + V-ing :: Trang trọng: I appreciate your helping me. Thường ngày: I appreciate you helping me.
+R There being, it being :: There being no objections, the meeting ended = vì không có ý kiến phản đối.
+R Without/with + danh từ + V-ing :: He left without anyone noticing = ông rời đi mà không ai để ý.
+V Do you mind my opening the window? = Bạn có phiền nếu tôi mở cửa sổ không?
+V We were surprised at there being so few people. = Chúng tôi ngạc nhiên vì có ít người đến thế.
+X I appreciate that you helping me. > I appreciate your helping me. :: Sau "appreciate" là V-ing có thể kèm từ sở hữu; "that" cần một mệnh đề có động từ chia thì.
+C (Formal letter) We would appreciate ___ to this matter promptly. | your attending | you to attend | you attend | yours attending | Trong văn trang trọng, "appreciate" đi với tính từ sở hữu + V-ing. "Appreciate" không đi với "to + động từ", và "yours" là đại từ nên không đứng trước V-ing.
+C ___ no further business, the chairman closed the meeting. | There being | There was | It being | Being there | "There being" là dạng V-ing của "there is", dùng để nêu lý do. "There was" sẽ tạo hai câu độc lập chỉ nối bằng dấu phẩy.
+C The thief climbed in without ___ him. | anyone seeing | anyone saw | that anyone saw | anyone to see | Sau giới từ "without" là danh từ hoặc đại từ + V-ing. Giới từ không đi thẳng với mệnh đề chia thì.
+C The success of the project depends on ___ enough volunteers. | there being | there is | being there | that there are | Sau giới từ "on" cần dạng V-ing. "There is" chuyển thành "there being" để giữ nghĩa "có".
+C "He objected to my smoking." Who smokes? | The speaker | The man called "he" | Both of them | Another guest | "My smoking" là việc tôi hút thuốc, nên người hút là người nói. Nếu bỏ "my" thì mới hiểu là chính anh ta.
+G I can't imagine ___ agreeing to such a plan. (she: formal possessive or object form) | her | "Her" vừa là dạng sở hữu vừa là tân ngữ nên dùng được trong cả văn trang trọng và văn thường ngày. Không dùng "she" sau "imagine".
+G With so many people ___ on her, she could not fail. (depend) | depending | "With + danh từ + V-ing" nêu hoàn cảnh kèm theo. "People" thực hiện hành động nên dùng dạng chủ động -ing.
+O There / being / no taxis, / we / walked home / in the rain | "There being no taxis" nêu lý do (vì không có taxi). Vế chính "we walked home" theo trật tự thường.
+O She / left / without / anyone / noticing / her absence | "Without + anyone + V-ing": mà không ai nhận ra. Không dùng "without anyone noticed".
+F The manager / insisted on / *we signing* / the contract / that day. | our signing / us signing | Sau giới từ "on", chủ ngữ của V-ing ở dạng sở hữu (our) hoặc tân ngữ (us), không ở dạng chủ ngữ "we".
+
+# v4-passive-meaning-active-form | C2 | passive | Dạng chủ động mang nghĩa bị động: needs doing, to blame, sells well | Nhận ra và dùng những cấu trúc không có be + V3 mà vẫn mang nghĩa bị động.
+R Need, want, require + V-ing :: The roof needs repairing = The roof needs to be repaired.
+R Worth, bear, stand + V-ing :: The film is worth seeing. The idea doesn't bear thinking about.
+R Động từ kiểu sell, read, wash :: The book sells well. The sentence reads oddly. Chủ ngữ là vật, có trạng từ chỉ cách thức.
+V Your hair wants cutting. = Tóc bạn cần cắt rồi đấy.
+V These shirts wash easily. = Mấy cái áo này dễ giặt.
+X The car needs being washed. > The car needs washing. :: "Need" đi với V-ing đã đủ nghĩa bị động, không thêm "being".
+C The grass in the front garden needs ___. | cutting | being cut | to cut | cut it | "Need + V-ing" mang nghĩa bị động: cỏ cần được cắt. Nếu dùng "to" thì phải là "to be cut".
+C Nobody knows who is ___ for the accident. | to blame | blaming | to blame it | blame | "Be to blame" là cụm cố định nghĩa là có lỗi, dạng chủ động nhưng nghĩa bị động. "Is blaming" lại là người đang đổ lỗi.
+C Her latest novel is ___ extremely well in Japan. | selling | being sold | sold | to sell | "Sell well" nói về tính chất của sách: bán chạy. "Is being sold well" nghe như khen người bán khéo, không phải cách nói tự nhiên.
+C His excuse does not bear ___. | examining | examined | to examine | being examine | "Not bear + V-ing" nghĩa là không chịu nổi việc xem xét kỹ, tức là vô lý. "To examine" thiếu nghĩa bị động.
+C This contract ___ like a threat rather than an offer. | reads | is read | is reading | has read | "Read" với chủ ngữ là văn bản nghĩa là đọc lên nghe như. Nội dung này là tính chất cố định nên dùng hiện tại đơn chủ động.
+G It is a small museum, but it is well worth ___. (visit) | visiting | "Worth + V-ing" mang nghĩa bị động: đáng được ghé thăm. Không dùng "to visit" ngay sau "worth".
+G The door won't ___. Is there another key? (open) | open | "Won't open" nghĩa là cửa không chịu mở ra. Dùng dạng chủ động vì nói về tính chất của chính cánh cửa.
+O The engine / requires / checking / every / six months | "Require + V-ing" nghĩa là cần được kiểm tra. Cụm thời gian "every six months" đứng cuối câu.
+O There / is / a lot of work / to do / before Friday | Sau "there is + danh từ" có thể dùng "to do" dạng chủ động dù nghĩa là việc cần được làm.
+F The old bridge / badly needs / *repair it* / before winter. | repairing / to be repaired / repair | Sau "need" dùng "repairing" hoặc "to be repaired", hoặc danh từ "repair" đứng một mình. "It" thừa vì chủ ngữ đã là cây cầu.
+
+# v4-as-what-little | C2 | clauses | Mệnh đề as và what little: as was expected, what little money | Bình luận về cả câu và nói "chút ít mà tôi có".
+R As thay cho cả mệnh đề :: As is often the case, … = như thường thấy. Không thêm "it" sau "as".
+R What little, what few :: What little money he had = tất cả số tiền ít ỏi mà anh có. Little đi với danh từ không đếm được, few với danh từ số nhiều.
+R Such as it is :: You can use my office, such as it is = cứ dùng văn phòng của tôi, dù nó chẳng ra gì.
+V As was predicted, the river flooded. = Đúng như dự đoán, con sông đã gây lụt.
+V What few friends she had lived far away. = Số ít bạn bè mà cô có đều sống ở xa.
+X As it is known, water boils at 100 degrees. > As is known, water boils at 100 degrees. :: "As" đã đóng vai chủ ngữ trong mệnh đề này nên không thêm "it".
+C ___ is often the case with first novels, the hero resembles the author. | As | What | It | Which | "As is often the case with" bình luận về cả câu và có thể đứng đầu câu. "Which" cũng thay cho cả mệnh đề nhưng không đứng đầu câu.
+C She gave the children ___ food she had left. | what little | what few | that little | little what | "Food" không đếm được nên dùng "what little": toàn bộ chút thức ăn còn lại. "What few" đi với danh từ số nhiều.
+C He spent ___ coins he had on a bus ticket. | what few | what little | which few | few that | "Coins" là danh từ số nhiều nên dùng "what few": mấy đồng xu ít ỏi mà anh có.
+C "Here is my contribution, such as it is." The speaker feels the contribution is | not very impressive | extremely generous | exactly as requested | already too late | "Such as it is" là lời khiêm tốn, thừa nhận thứ mình đưa ra không đáng kể.
+C The company cut two hundred jobs, ___ had been widely expected. | as | what | that | it | "As had been widely expected" bình luận về cả mệnh đề trước. "That" không dùng sau dấu phẩy, còn "what" không thay cho cả mệnh đề.
+G As ___ to be expected, the first version had several errors. (be: quá khứ) | was | "As was to be expected" nghĩa là đúng như có thể đoán trước. "As" làm chủ ngữ nên động từ chia số ít.
+G They sold what ___ furniture they owned and moved to the coast. (one word) | little | "Furniture" là danh từ không đếm được nên dùng "what little": tất cả chút đồ đạc mà họ có.
+O As / so often happens, / the simplest answer / was the right one | "As so often happens" không có "it": từ "as" tự làm chủ ngữ. Phần bình luận đứng đầu, sau đó là câu chính.
+O What little / he knew / about cooking / came / from his grandmother | "What little he knew about cooking" là cả cụm chủ ngữ, nghĩa là chút hiểu biết ít ỏi về nấu ăn. Động từ chính là "came".
+F *As it was mentioned* / earlier, / the results / are not final. | as was mentioned / as mentioned / as has been mentioned | "As" đã làm chủ ngữ của mệnh đề nên bỏ "it". Có thể rút gọn thành "as mentioned earlier".
+
+# v4-adjective-after-noun | C2 | nouns | The people concerned, concerned people: tính từ đứng sau danh từ | Phân biệt nghĩa của tính từ khi đứng trước và sau danh từ.
+R Đổi chỗ là đổi nghĩa :: Concerned parents = phụ huynh lo lắng. The parents concerned = những phụ huynh có liên quan.
+R Các từ hay gặp :: present (có mặt / hiện tại), responsible (chịu trách nhiệm / đáng tin), involved (có liên quan / phức tạp), proper (chính, đúng nghĩa / phù hợp).
+R Luôn đứng sau :: Sau đại từ bất định và trong cụm cố định: something odd, the only seat available, time immemorial, the best hotel imaginable.
+V The people present were asked to sign. = Những người có mặt được mời ký tên.
+V The present manager started in May. = Người quản lý hiện tại bắt đầu từ tháng Năm.
+X Everyone presents agreed. > Everyone present agreed. :: "Present" ở đây là tính từ đứng sau đại từ, không chia như động từ.
+C All the members ___ voted in favour, though half the committee was absent. | present | presented | presently | presence | "The members present" là những thành viên có mặt. "Presently" là trạng từ (lát nữa, hiện nay) nên không bổ nghĩa cho danh từ.
+C In "the parents concerned", the parents are | the ones the matter is about | worried about their children | difficult to deal with | interested in many subjects | "Concerned" đứng sau danh từ nghĩa là có liên quan. Nghĩa "lo lắng" xuất hiện khi nó đứng trước: concerned parents.
+C Which phrase means "a complicated explanation"? | an involved explanation | an explanation involved | the explanation involving | an involving explanation | "Involved" đứng trước danh từ nghĩa là phức tạp, rối. Đứng sau, như "the people involved", nghĩa là có liên quan.
+C The village ___ lies a mile inland; what you see here is only the harbour. | proper | properly | in proper | own | "The village proper" là phần chính của ngôi làng, đúng nghĩa là làng. "Properly" là trạng từ nên không đứng ở đây.
+C It was the only ticket ___, so we took it. | available | availably | avail | availability | "The only + danh từ + available" là trật tự quen thuộc: tấm vé duy nhất còn. Cần tính từ, không dùng trạng từ hay danh từ.
+C Which sentence says that the officer can be trusted? | She is a responsible officer. | She is the officer responsible. | She is responsible for the officer. | The officer is the one responsible. | "Responsible" đứng trước danh từ nghĩa là có tinh thần trách nhiệm, đáng tin. Đứng sau, nó chỉ người phụ trách hoặc gây ra việc.
+G There was something ___ (oddly) about his smile. | odd | Sau "something" phải là tính từ và tính từ đứng sau: something odd. "Oddly" là trạng từ nên không bổ nghĩa cho đại từ.
+G The customs have existed since time ___ (memory). | immemorial | "Since time immemorial" là cụm cố định: từ thời xa xưa không ai nhớ nổi. Tính từ luôn đứng sau "time" trong cụm này.
+O We interviewed / everyone / involved in / the accident. | "Involved in the accident" rút gọn từ "who was involved in", nên đứng ngay sau "everyone".
+F The / *concerned person* / should contact / the office. | person concerned | Muốn nói "người có liên quan" thì đặt "concerned" sau danh từ. "The concerned person" nghĩa là người đang lo lắng.
+
+# v4-hidden-conditions | C2 | conditionals | Điều kiện ngầm: another minute and…, to hear him talk… | Nhận ra và dùng câu điều kiện không có "if".
+R Cụm danh từ + and :: Another minute and we would have missed the train. = Chỉ chậm thêm một phút là chúng tôi lỡ tàu.
+R Chủ ngữ mang điều kiện :: A true friend would have told you. = Nếu là bạn thật thì đã nói với bạn rồi.
+R To-V và V3 đầu câu :: To hear him talk, you'd think he was the boss. Given more time, she would have won.
+V One more step and he would have fallen. = Bước thêm một bước là anh ấy ngã.
+V Say you lost your job. What would you do? = Giả sử bạn mất việc thì bạn làm gì?
+X Giving more time, I would have finished. > Given more time, I would have finished. :: Nghĩa là "nếu được cho thêm thời gian", mang nghĩa bị động nên dùng "given".
+C ___ and the bridge would have collapsed. | One more truck | If one more truck | Had one more truck | With one more truck | Cấu trúc "cụm danh từ + and + mệnh đề" đã mang nghĩa điều kiện. Thêm "if" hoặc "had" thì không còn dùng "and" nữa.
+C ___ him complain, you'd think nobody else had ever been ill. | To hear | Hearing of | Having heard | For hearing | "To hear him…, you'd think…" là khuôn quen thuộc: nghe anh ta kêu ca thì cứ tưởng. Ba dạng kia không đi với khuôn này.
+C "A wiser man would have kept quiet" implies that the man | spoke when he should not have | was too wise to say anything | did not know what had happened | would like to speak in future | Chủ ngữ "a wiser man" chứa điều kiện: nếu khôn hơn thì đã im lặng. Vậy thực tế ông ấy đã nói.
+C ___ the choice, most people would work from home. | Given | Giving | Gave | To give | "Given the choice" nghĩa là nếu được chọn. Mọi người là đối tượng được trao quyền chọn nên dùng quá khứ phân từ.
+C Touch that wire ___ you'll get a shock. | and | or | unless | so that | Câu mệnh lệnh + and nêu hậu quả: chạm vào là bị giật. "Or" sẽ thành "chạm đi, không thì bị giật", trái nghĩa.
+C "With a little more luck, we'd be rich by now" means that they | are not rich | are rich already | will soon be rich | used to be rich | "With a little more luck" thay cho "if we had had a little more luck", kèm "we'd be": điều trái với hiện tại.
+G ___ you won the lottery. Would you still go to work? (one word, begins with S) | Say / Suppose / Supposing | "Say" và "Suppose" đứng đầu câu nghĩa là "giả sử", theo sau là quá khứ đơn cho tình huống tưởng tượng.
+G ___ (treat) with care, these shoes will last for years. | Treated / If treated / When treated | Đôi giày được giữ gìn nên dùng quá khứ phân từ: "Treated with care" = nếu được giữ gìn cẩn thận.
+O A moment's / thought / would have / told him / the truth. | Chủ ngữ "A moment's thought" mang nghĩa điều kiện: chỉ cần nghĩ một chút là anh ta đã nhận ra sự thật.
+F Another minute / *or* / we would have missed / the last ferry. | and | Khuôn này dùng "and" để nối điều kiện với kết quả. "Or" chỉ hợp khi vế đầu là việc cần làm để tránh hậu quả.

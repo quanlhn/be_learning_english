@@ -1,0 +1,2681 @@
+{
+ "lessons": [
+  {
+   "key": "reading-v4-homestay-email-1",
+   "area": "READING",
+   "level": "B1",
+   "topicKey": "vietnam",
+   "topicTitle": "Việt Nam",
+   "topicPosition": 9,
+   "lessonPosition": 301,
+   "title": "A Weekend in Mai Châu",
+   "objective": "Đọc thư điện tử và tìm thông tin về một chuyến đi.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách đọc",
+      "body": "Đọc lướt một lần để biết ai viết cho ai và vì sao. Sau đó mới tìm chi tiết như giờ, giá, đồ cần mang."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "stilt house",
+      "ipa": null,
+      "meaning": "nhà sàn"
+     },
+     {
+      "term": "mattress",
+      "ipa": null,
+      "meaning": "nệm"
+     },
+     {
+      "term": "valley",
+      "ipa": null,
+      "meaning": "thung lũng"
+     },
+     {
+      "term": "reserve",
+      "ipa": null,
+      "meaning": "đặt trước"
+     },
+     {
+      "term": "path",
+      "ipa": null,
+      "meaning": "lối đi"
+     },
+     {
+      "term": "insect",
+      "ipa": null,
+      "meaning": "côn trùng"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "v4-homestay-email",
+     "title": "A Weekend in Mai Châu",
+     "credit": "Bài đọc do Claude (AI) viết cho ứng dụng",
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why is Linh writing to Sophie?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why is Linh writing to Sophie?",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "To complain about a hotel in the mountains"
+        },
+        {
+         "id": "o2",
+         "text": "To ask Sophie for help with her English"
+        },
+        {
+         "id": "o3",
+         "text": "To invite Sophie to a wedding in Mai Châu"
+        },
+        {
+         "id": "o4",
+         "text": "To give information about a place to visit"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sophie hỏi về Mai Châu nên Linh viết để kể và khuyên. Thư không nói đến đám cưới hay khách sạn.",
+      "example": "You asked about Mai Châu, so here is everything I know.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:1",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What do guests sleep on?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What do guests sleep on?",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "A wooden bed near the window"
+        },
+        {
+         "id": "o2",
+         "text": "A thin mattress on the floor"
+        },
+        {
+         "id": "o3",
+         "text": "A large bed with a curtain"
+        },
+        {
+         "id": "o4",
+         "text": "A chair in the living room"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"There are no beds\": không có giường, khách nằm nệm mỏng trên sàn, có rèm quanh.",
+      "example": "You sleep on a thin mattress on the floor, with a curtain around you.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:2",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "\"I slept like a baby\" means that Linh",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "\"I slept like a baby\" means that Linh",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "woke up many times"
+        },
+        {
+         "id": "o2",
+         "text": "slept next to a baby"
+        },
+        {
+         "id": "o3",
+         "text": "slept very well"
+        },
+        {
+         "id": "o4",
+         "text": "cried during the night"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Từ \"but\" cho thấy trái với bố bị đau lưng, Linh ngủ rất ngon.",
+      "example": "My father complained about his back, but I slept like a baby.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:3",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "Why does Linh tell Sophie to bring a small light?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "Why does Linh tell Sophie to bring a small light?",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Because the bathroom is outside"
+        },
+        {
+         "id": "o2",
+         "text": "Because the bus arrives at night"
+        },
+        {
+         "id": "o3",
+         "text": "Because the house has no windows"
+        },
+        {
+         "id": "o4",
+         "text": "Because the fields have no paths"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room."
+        },
+        {
+         "id": "s2",
+         "text": "There are no beds."
+        },
+        {
+         "id": "s3",
+         "text": "You sleep on a thin mattress on the floor, with a curtain around you."
+        },
+        {
+         "id": "s4",
+         "text": "My father complained about his back, but I slept like a baby."
+        },
+        {
+         "id": "s5",
+         "text": "The bathroom is downstairs and outside, so take a small light for the night."
+        },
+        {
+         "id": "s6",
+         "text": "During the day we rented bicycles and followed the paths between the fields."
+        },
+        {
+         "id": "s7",
+         "text": "It's almost completely flat, so you don't need to be very fit."
+        },
+        {
+         "id": "s8",
+         "text": "Children wave at you and shout \"Hello!\""
+        },
+        {
+         "id": "s9",
+         "text": "In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s5"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Phòng tắm ở dưới và ngoài nhà nên ban đêm cần đèn để đi.",
+      "example": "The bathroom is downstairs and outside, so take a small light for the night.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:4",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why is cycling in the valley easy?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why is cycling in the valley easy?",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The roads are very wide"
+        },
+        {
+         "id": "o2",
+         "text": "The ground is flat"
+        },
+        {
+         "id": "o3",
+         "text": "The trips are short"
+        },
+        {
+         "id": "o4",
+         "text": "The bicycles are new"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đường gần như bằng phẳng nên không cần khỏe lắm vẫn đi được.",
+      "example": "It's almost completely flat, so you don't need to be very fit.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:5",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "Which night does Linh recommend? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "Which night does Linh recommend? (one word)",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh"
+      },
+      "rules": {
+       "acceptedText": [
+        "Sunday",
+        "Sunday night"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Thứ Bảy đông và ồn vì karaoke. Tối Chủ nhật yên hơn và rẻ hơn.",
+      "example": "Sunday night is much quieter and also cheaper.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:6",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What did Linh's sister learn to do?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What did Linh's sister learn to do?",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Make a scarf"
+        },
+        {
+         "id": "o2",
+         "text": "Sing karaoke"
+        },
+        {
+         "id": "o3",
+         "text": "Grow vegetables"
+        },
+        {
+         "id": "o4",
+         "text": "Cook sticky rice"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "The bathroom is downstairs and outside, so take a small light for the night."
+        },
+        {
+         "id": "s2",
+         "text": "During the day we rented bicycles and followed the paths between the fields."
+        },
+        {
+         "id": "s3",
+         "text": "It's almost completely flat, so you don't need to be very fit."
+        },
+        {
+         "id": "s4",
+         "text": "Children wave at you and shout \"Hello!\""
+        },
+        {
+         "id": "s5",
+         "text": "In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden."
+        },
+        {
+         "id": "s6",
+         "text": "After dinner she showed my sister how to weave a scarf."
+        },
+        {
+         "id": "s7",
+         "text": "My sister's scarf is only twenty centimetres long, but she's very proud of it."
+        },
+        {
+         "id": "s8",
+         "text": "Two pieces of advice."
+        },
+        {
+         "id": "s9",
+         "text": "First, don't go on a Saturday if you can choose."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s6"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Weave a scarf\" là dệt khăn. Món ăn là do chủ nhà nấu.",
+      "example": "After dinner she showed my sister how to weave a scarf.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:7",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What must Sophie do before Friday?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What must Sophie do before Friday?",
+       "context": "Hi Sophie,\n\nI'm so glad you're coming to visit! You asked about Mai Châu, so here is everything I know. My family went there last October, and we loved it. It's a green valley about three and a half hours from Hanoi by bus, with rice fields on every side and mountains behind them.\n\nWe stayed in a stilt house. This is a wooden house that stands on tall legs, and guests sleep upstairs in one big room. There are no beds. You sleep on a thin mattress on the floor, with a curtain around you. My father complained about his back, but I slept like a baby. The bathroom is downstairs and outside, so take a small light for the night.\n\nDuring the day we rented bicycles and followed the paths between the fields. It's almost completely flat, so you don't need to be very fit. Children wave at you and shout \"Hello!\" In the evening our host cooked sticky rice, grilled fish and vegetables from her own garden. After dinner she showed my sister how to weave a scarf. My sister's scarf is only twenty centimetres long, but she's very proud of it.\n\nTwo pieces of advice. First, don't go on a Saturday if you can choose. It gets busy and some groups sing karaoke until late. Sunday night is much quieter and also cheaper. Second, bring something for insects, especially after rain.\n\nI can phone the family and reserve two places for us. Just tell me the date before Friday, because they need to buy food.\n\nCan't wait to see you!\n\nLinh",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Buy some food"
+        },
+        {
+         "id": "o2",
+         "text": "Phone the family"
+        },
+        {
+         "id": "o3",
+         "text": "Choose a date"
+        },
+        {
+         "id": "o4",
+         "text": "Pay for two places"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sophie chỉ cần báo ngày. Linh sẽ gọi điện, còn gia đình chủ nhà mua đồ ăn.",
+      "example": "Just tell me the date before Friday, because they need to buy food.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-homestay-email-1:8",
+     "knowledgeTitle": "A Weekend in Mai Châu"
+    }
+   ]
+  },
+  {
+   "key": "reading-v4-grandmother-texts-1",
+   "area": "READING",
+   "level": "B1",
+   "topicKey": "people",
+   "topicTitle": "Con người",
+   "topicPosition": 1,
+   "lessonPosition": 301,
+   "title": "My Grandmother's First Message",
+   "objective": "Đọc câu chuyện gia đình và hiểu cảm xúc của nhân vật.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách đọc",
+      "body": "Với truyện kể, hỏi ba câu: ai, chuyện gì xảy ra, họ cảm thấy thế nào."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "button",
+      "ipa": null,
+      "meaning": "nút bấm"
+     },
+     {
+      "term": "delete",
+      "ipa": null,
+      "meaning": "xóa"
+     },
+     {
+      "term": "sew",
+      "ipa": null,
+      "meaning": "may vá"
+     },
+     {
+      "term": "proud",
+      "ipa": null,
+      "meaning": "tự hào"
+     },
+     {
+      "term": "screen",
+      "ipa": null,
+      "meaning": "màn hình"
+     },
+     {
+      "term": "accident",
+      "ipa": null,
+      "meaning": "sự cố"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "v4-grandmother-texts",
+     "title": "My Grandmother's First Message",
+     "credit": "Bài đọc do Claude (AI) viết cho ứng dụng",
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Where did the grandmother use to keep her phone?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Where did the grandmother use to keep her phone?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "On the kitchen table"
+        },
+        {
+         "id": "o2",
+         "text": "In the pocket of a shirt"
+        },
+        {
+         "id": "o3",
+         "text": "Under her pillow"
+        },
+        {
+         "id": "o4",
+         "text": "In a sock in a drawer"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bà để điện thoại trong chiếc tất, cất trong ngăn kéo vì sợ hỏng.",
+      "example": "She kept it in a drawer, inside a sock, \"so that it doesn't break\".",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:1",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why did the writer want her to learn to send messages?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why did the writer want her to learn to send messages?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "So that they could talk more often"
+        },
+        {
+         "id": "o2",
+         "text": "So that she could buy things online"
+        },
+        {
+         "id": "o3",
+         "text": "So that she could stop calling the police"
+        },
+        {
+         "id": "o4",
+         "text": "So that she could help Bao with homework"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Gọi điện chỉ mỗi Chủ nhật. Nhắn tin thì ngày nào cũng trò chuyện được.",
+      "example": "\"Then we can talk every day.\"",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:2",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What kind of teacher was Bao?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What kind of teacher was Bao?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He forgot to come every day"
+        },
+        {
+         "id": "o2",
+         "text": "He became angry very easily"
+        },
+        {
+         "id": "o3",
+         "text": "He did not let her give up"
+        },
+        {
+         "id": "o4",
+         "text": "He did all the writing for her"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "My little brother Bao, who is ten, said that was not a good excuse."
+        },
+        {
+         "id": "s2",
+         "text": "So Bao became her teacher."
+        },
+        {
+         "id": "s3",
+         "text": "Every afternoon after school they sat at the kitchen table with tea and biscuits."
+        },
+        {
+         "id": "s4",
+         "text": "He was strict."
+        },
+        {
+         "id": "s5",
+         "text": "He made her write the same sentence again and again, and he did not let her say \"I can't\"."
+        },
+        {
+         "id": "s6",
+         "text": "Twice she deleted all her photos by accident."
+        },
+        {
+         "id": "s7",
+         "text": "Once she called the police when she was trying to call the fish seller."
+        },
+        {
+         "id": "s8",
+         "text": "After three weeks my phone made a sound in the middle of a class."
+        },
+        {
+         "id": "s9",
+         "text": "The message had no spaces and no question mark."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s5"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bao nghiêm khắc: bắt viết đi viết lại và không cho bà nói \"không làm được\".",
+      "example": "He made her write the same sentence again and again, and he did not let her say \"I can't\".",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:3",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What mistake did the grandmother make with the fish seller?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What mistake did the grandmother make with the fish seller?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She forgot to pay for the fish"
+        },
+        {
+         "id": "o2",
+         "text": "She sent him a photo by accident"
+        },
+        {
+         "id": "o3",
+         "text": "She ordered too much fish"
+        },
+        {
+         "id": "o4",
+         "text": "She called the wrong number"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bà định gọi người bán cá mà lại gọi nhầm cảnh sát.",
+      "example": "Once she called the police when she was trying to call the fish seller.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:4",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why did the writer go outside after reading the message?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why did the writer go outside after reading the message?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The writer was angry with Bao"
+        },
+        {
+         "id": "o2",
+         "text": "The writer was very moved"
+        },
+        {
+         "id": "o3",
+         "text": "The phone was making too much noise"
+        },
+        {
+         "id": "o4",
+         "text": "The teacher asked the writer to leave"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người viết xúc động, có lẽ sắp khóc, nên không muốn bạn cùng lớp nhìn thấy.",
+      "example": "Then I went outside, because I did not want my classmates to see my face.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:5",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "What did the grandmother's first message ask? (Have you ___ yet?, one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "What did the grandmother's first message ask? (Have you ___ yet?, one word)",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\""
+      },
+      "rules": {
+       "acceptedText": [
+        "eaten"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tin nhắn dính liền là \"Have you eaten yet?\": cháu ăn cơm chưa. Đây là cách hỏi thăm quen thuộc của người Việt.",
+      "example": "It said: \"haveyoueatenyet\".",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:6",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What does she believe the crying face means?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What does she believe the crying face means?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Somebody is very sad"
+        },
+        {
+         "id": "o2",
+         "text": "Somebody has a cold"
+        },
+        {
+         "id": "o3",
+         "text": "Somebody is dancing"
+        },
+        {
+         "id": "o4",
+         "text": "Somebody lost a job"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "The message had no spaces and no question mark."
+        },
+        {
+         "id": "s2",
+         "text": "It said: \"haveyoueatenyet\"."
+        },
+        {
+         "id": "s3",
+         "text": "I read it four times."
+        },
+        {
+         "id": "s4",
+         "text": "Then I went outside, because I did not want my classmates to see my face."
+        },
+        {
+         "id": "s5",
+         "text": "Now she writes to me every day."
+        },
+        {
+         "id": "s6",
+         "text": "She has discovered the little yellow faces, and she uses them in a surprising way."
+        },
+        {
+         "id": "s7",
+         "text": "She thinks the crying face is a person with a cold."
+        },
+        {
+         "id": "s8",
+         "text": "Last week my uncle lost his job, and she sent him a dancing woman to make him feel better."
+        },
+        {
+         "id": "s9",
+         "text": "It worked."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s7"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bà hiểu mặt khóc là người bị cảm. Người viết kể để cho thấy bà dùng biểu tượng rất ngộ nghĩnh.",
+      "example": "She thinks the crying face is a person with a cold.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:7",
+     "knowledgeTitle": "My Grandmother's First Message"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What does her last message show?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What does her last message show?",
+       "context": "My grandmother is seventy-eight. She can sew a shirt without a pattern and cook for twenty people without a recipe, but until last year she was afraid of her mobile phone. She kept it in a drawer, inside a sock, \"so that it doesn't break\".\n\nWhen I moved to another city for university, she was sad. I called her every Sunday, but she wanted to know small things: what I ate, if it was raining, if my room was warm. \"Learn to send messages,\" I told her. \"Then we can talk every day.\" She said she was too old. My little brother Bao, who is ten, said that was not a good excuse.\n\nSo Bao became her teacher. Every afternoon after school they sat at the kitchen table with tea and biscuits. He was strict. He made her write the same sentence again and again, and he did not let her say \"I can't\". Twice she deleted all her photos by accident. Once she called the police when she was trying to call the fish seller.\n\nAfter three weeks my phone made a sound in the middle of a class. The message had no spaces and no question mark. It said: \"haveyoueatenyet\". I read it four times. Then I went outside, because I did not want my classmates to see my face.\n\nNow she writes to me every day. She has discovered the little yellow faces, and she uses them in a surprising way. She thinks the crying face is a person with a cold. Last week my uncle lost his job, and she sent him a dancing woman to make him feel better. It worked.\n\nYesterday I asked her if the phone was still in the sock. \"Of course not,\" she wrote. \"How could I hear you?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She has bought a new phone for herself"
+        },
+        {
+         "id": "o2",
+         "text": "She does not like to receive messages at night"
+        },
+        {
+         "id": "o3",
+         "text": "She wants to be ready when the family writes"
+        },
+        {
+         "id": "o4",
+         "text": "She is still afraid that the phone will break"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bà không cất điện thoại nữa để luôn nghe được tin của cháu. Nỗi sợ ngày trước đã hết.",
+      "example": "\"How could I hear you?\"",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-grandmother-texts-1:8",
+     "knowledgeTitle": "My Grandmother's First Message"
+    }
+   ]
+  },
+  {
+   "key": "reading-v4-leap-years-1",
+   "area": "READING",
+   "level": "B1",
+   "topicKey": "earth-space",
+   "topicTitle": "Trái Đất và vũ trụ",
+   "topicPosition": 5,
+   "lessonPosition": 301,
+   "title": "Why Does February Need an Extra Day?",
+   "objective": "Đọc lời giải thích đơn giản có số liệu.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách đọc",
+      "body": "Gạch chân các con số và ghi cạnh mỗi số nó nói về cái gì. Câu hỏi thường hỏi đúng mối liên hệ đó."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "calendar",
+      "ipa": null,
+      "meaning": "lịch"
+     },
+     {
+      "term": "season",
+      "ipa": null,
+      "meaning": "mùa"
+     },
+     {
+      "term": "divide",
+      "ipa": null,
+      "meaning": "chia"
+     },
+     {
+      "term": "century",
+      "ipa": null,
+      "meaning": "thế kỷ"
+     },
+     {
+      "term": "exact",
+      "ipa": null,
+      "meaning": "chính xác"
+     },
+     {
+      "term": "celebrate",
+      "ipa": null,
+      "meaning": "ăn mừng"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "v4-leap-years",
+     "title": "Why Does February Need an Extra Day?",
+     "credit": "Bài đọc do Claude (AI) viết cho ứng dụng",
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "How often do we usually have a leap year?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "How often do we usually have a leap year?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Every six years"
+        },
+        {
+         "id": "o2",
+         "text": "Every two years"
+        },
+        {
+         "id": "o3",
+         "text": "Every hundred years"
+        },
+        {
+         "id": "o4",
+         "text": "Every four years"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Thông thường cứ bốn năm có một năm nhuận, tháng Hai có 29 ngày.",
+      "example": "But every four years, February has 29 days instead of 28.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:1",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "How long does the Earth's journey around the Sun take?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "How long does the Earth's journey around the Sun take?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "A little more than 365 days"
+        },
+        {
+         "id": "o2",
+         "text": "Exactly 365 days"
+        },
+        {
+         "id": "o3",
+         "text": "A little less than 365 days"
+        },
+        {
+         "id": "o4",
+         "text": "Exactly 366 days"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Khoảng 365 ngày và sáu giờ, tức là hơn 365 ngày một chút. Sáu giờ nhân bốn thành một ngày.",
+      "example": "It takes about 365 days and six hours.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:2",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What would be the problem for farmers without leap years?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What would be the problem for farmers without leap years?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They would have to work in the evening"
+        },
+        {
+         "id": "o2",
+         "text": "They would have less land for their plants"
+        },
+        {
+         "id": "o3",
+         "text": "They could not use dates to plan their work"
+        },
+        {
+         "id": "o4",
+         "text": "They would lose twenty-four days of sun"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "Six hours do not seem important, but they add up."
+        },
+        {
+         "id": "s2",
+         "text": "After four years, they make one whole day."
+        },
+        {
+         "id": "s3",
+         "text": "What would happen if we forgot about them?"
+        },
+        {
+         "id": "s4",
+         "text": "At first, nothing much."
+        },
+        {
+         "id": "s5",
+         "text": "But after a hundred years, the calendar would be wrong by about twenty-four days."
+        },
+        {
+         "id": "s6",
+         "text": "After several centuries, people in the north of the world would celebrate the New Year in the warm sun."
+        },
+        {
+         "id": "s7",
+         "text": "Farmers would not know when to plant, because the dates and the seasons would not agree."
+        },
+        {
+         "id": "s8",
+         "text": "The Romans understood the problem."
+        },
+        {
+         "id": "s9",
+         "text": "More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s7"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngày trên lịch không còn khớp với mùa nên không biết lúc nào gieo trồng.",
+      "example": "Farmers would not know when to plant, because the dates and the seasons would not agree.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:3",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "Who asked experts to repair the Roman calendar? (two words)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "Who asked experts to repair the Roman calendar? (two words)",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age."
+      },
+      "rules": {
+       "acceptedText": [
+        "Julius Caesar",
+        "Caesar"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Caesar nhờ chuyên gia sửa lịch hơn hai nghìn năm trước. Giáo hoàng Gregory sửa lần nữa năm 1582.",
+      "example": "More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:4",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why was Caesar's calendar not perfect?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why was Caesar's calendar not perfect?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The real year is slightly shorter"
+        },
+        {
+         "id": "o2",
+         "text": "The real year is slightly longer"
+        },
+        {
+         "id": "o3",
+         "text": "The Romans forgot about February"
+        },
+        {
+         "id": "o4",
+         "text": "The Romans did not know the seasons"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Năm thật ngắn hơn khoảng mười một phút nên qua nhiều thế kỷ lịch lại lệch mười ngày.",
+      "example": "The real journey is about eleven minutes shorter than 365 days and six hours.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:5",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "What happened in some countries in October 1582?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "What happened in some countries in October 1582?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "People slept for ten days"
+        },
+        {
+         "id": "o2",
+         "text": "The New Year was in October"
+        },
+        {
+         "id": "o3",
+         "text": "The month had ten extra days"
+        },
+        {
+         "id": "o4",
+         "text": "Ten dates did not exist"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "It was a good solution, but not a perfect one."
+        },
+        {
+         "id": "s2",
+         "text": "The real journey is about eleven minutes shorter than 365 days and six hours."
+        },
+        {
+         "id": "s3",
+         "text": "So Caesar's calendar slowly became wrong too."
+        },
+        {
+         "id": "s4",
+         "text": "By the sixteenth century it was ten days behind the Sun."
+        },
+        {
+         "id": "s5",
+         "text": "In 1582 Pope Gregory made two changes."
+        },
+        {
+         "id": "s6",
+         "text": "First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October."
+        },
+        {
+         "id": "s7",
+         "text": "Second, he made a new rule."
+        },
+        {
+         "id": "s8",
+         "text": "Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400."
+        },
+        {
+         "id": "s9",
+         "text": "Today about five million people in the world have their birthday on 29 February."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s6"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau ngày 4 là ngày 15, nên các ngày từ 5 đến 14 bị bỏ khỏi lịch.",
+      "example": "First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:6",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Which of these years was a leap year?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Which of these years was a leap year?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "1800"
+        },
+        {
+         "id": "o2",
+         "text": "2000"
+        },
+        {
+         "id": "o3",
+         "text": "1900"
+        },
+        {
+         "id": "o4",
+         "text": "1700"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Năm tròn trăm chỉ là năm nhuận khi chia hết cho 400. 1700, 1800, 1900 không chia hết.",
+      "example": "Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:7",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why do some people joke that they are \"a quarter of their real age\"?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why do some people joke that they are \"a quarter of their real age\"?",
+       "context": "Most years have 365 days. But every four years, February has 29 days instead of 28. We call this a leap year. Where does the extra day come from?\n\nThe answer is in the sky. A year is the time that the Earth needs to travel once around the Sun. That journey does not take exactly 365 days. It takes about 365 days and six hours. Six hours do not seem important, but they add up. After four years, they make one whole day.\n\nWhat would happen if we forgot about them? At first, nothing much. But after a hundred years, the calendar would be wrong by about twenty-four days. After several centuries, people in the north of the world would celebrate the New Year in the warm sun. Farmers would not know when to plant, because the dates and the seasons would not agree.\n\nThe Romans understood the problem. More than two thousand years ago, Julius Caesar asked experts to repair the calendar, and they added one day every four years. It was a good solution, but not a perfect one. The real journey is about eleven minutes shorter than 365 days and six hours. So Caesar's calendar slowly became wrong too. By the sixteenth century it was ten days behind the Sun.\n\nIn 1582 Pope Gregory made two changes. First, he removed ten days: in some countries, people went to bed on 4 October and woke up on 15 October. Second, he made a new rule. Years like 1700, 1800 and 1900 are not leap years, but 2000 was, because it can be divided by 400.\n\nToday about five million people in the world have their birthday on 29 February. In normal years, some of them celebrate on 28 February and some on 1 March. A few say that they are only a quarter of their real age.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They forget to celebrate every year"
+        },
+        {
+         "id": "o2",
+         "text": "Their exact birthday comes only every four years"
+        },
+        {
+         "id": "o3",
+         "text": "They were born in the year 2000"
+        },
+        {
+         "id": "o4",
+         "text": "They look much younger than their friends"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngày 29 tháng 2 bốn năm mới có một lần, nên người 20 tuổi mới có 5 lần sinh nhật đúng ngày.",
+      "example": "Today about five million people in the world have their birthday on 29 February.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-leap-years-1:8",
+     "knowledgeTitle": "Why Does February Need an Extra Day?"
+    }
+   ]
+  },
+  {
+   "key": "reading-v4-repair-cafe-1",
+   "area": "READING",
+   "level": "B1",
+   "topicKey": "work-design",
+   "topicTitle": "Công việc và thiết kế",
+   "topicPosition": 8,
+   "lessonPosition": 301,
+   "title": "Don't Throw It Away!",
+   "objective": "Đọc bài báo ngắn và hiểu ý kiến của từng người.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách đọc",
+      "body": "Khi bài có nhiều người nói, ghi tên từng người cạnh ý kiến của họ để không nhầm."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "repair",
+      "ipa": null,
+      "meaning": "sửa chữa"
+     },
+     {
+      "term": "toaster",
+      "ipa": null,
+      "meaning": "máy nướng bánh mì"
+     },
+     {
+      "term": "tool",
+      "ipa": null,
+      "meaning": "dụng cụ"
+     },
+     {
+      "term": "screw",
+      "ipa": null,
+      "meaning": "con ốc"
+     },
+     {
+      "term": "needle",
+      "ipa": null,
+      "meaning": "kim khâu"
+     },
+     {
+      "term": "waste",
+      "ipa": null,
+      "meaning": "lãng phí, rác thải"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "v4-repair-cafe",
+     "title": "Don't Throw It Away!",
+     "credit": "Bài đọc do Claude (AI) viết cho ứng dụng",
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What happens at the Repair Café?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What happens at the Repair Café?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "People buy old things at a low price"
+        },
+        {
+         "id": "o2",
+         "text": "People learn to cook with old machines"
+        },
+        {
+         "id": "o3",
+         "text": "People sell the things they have made"
+        },
+        {
+         "id": "o4",
+         "text": "People get help to fix broken things"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Khách mang đồ hỏng tới và cùng tình nguyện viên sửa, tất cả miễn phí.",
+      "example": "Visitors bring something that does not work and sit down with a volunteer who knows how to repair it.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:1",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "Why does Omar want visitors to help him?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "Why does Omar want visitors to help him?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "So that they learn to do it themselves"
+        },
+        {
+         "id": "o2",
+         "text": "So that they pay for the new screws"
+        },
+        {
+         "id": "o3",
+         "text": "So that he does not lose his tools"
+        },
+        {
+         "id": "o4",
+         "text": "So that he can finish work earlier"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "The idea is simple."
+        },
+        {
+         "id": "s2",
+         "text": "Visitors bring something that does not work and sit down with a volunteer who knows how to repair it."
+        },
+        {
+         "id": "s3",
+         "text": "They don't just leave it and go."
+        },
+        {
+         "id": "s4",
+         "text": "They stay and help."
+        },
+        {
+         "id": "s5",
+         "text": "\"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions."
+        },
+        {
+         "id": "s6",
+         "text": "\"If you hold the screws, next time you will try it yourself.\""
+        },
+        {
+         "id": "s7",
+         "text": "The first Repair Café opened in Amsterdam in 2009."
+        },
+        {
+         "id": "s8",
+         "text": "Now there are thousands in many countries."
+        },
+        {
+         "id": "s9",
+         "text": "Ours started three years ago with four people and one box of tools."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s6"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Omar muốn khách cầm ốc, nhìn và học để lần sau tự sửa được.",
+      "example": "\"If you hold the screws, next time you will try it yourself.\"",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:2",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "How has the café changed since it started?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "How has the café changed since it started?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "It is open every Saturday"
+        },
+        {
+         "id": "o2",
+         "text": "It repairs only lamps now"
+        },
+        {
+         "id": "o3",
+         "text": "It has many more volunteers"
+        },
+        {
+         "id": "o4",
+         "text": "It has moved to Amsterdam"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Lúc đầu có bốn người và một hộp dụng cụ, nay có mười lăm tình nguyện viên.",
+      "example": "Today it has fifteen volunteers, and they repair about sixty things every month.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:3",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "About how many of the objects cannot be repaired?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "About how many of the objects cannot be repaired?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "One in three"
+        },
+        {
+         "id": "o2",
+         "text": "One in sixty"
+        },
+        {
+         "id": "o3",
+         "text": "One in two"
+        },
+        {
+         "id": "o4",
+         "text": "One in ten"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Khoảng một phần ba món đồ quá cũ hoặc hỏng quá nặng. Sáu mươi là số món sửa được mỗi tháng.",
+      "example": "About one in three objects is too old or too badly broken.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:4",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why didn't Nadia buy a new bear?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why didn't Nadia buy a new bear?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She has no time to go shopping"
+        },
+        {
+         "id": "o2",
+         "text": "She could not find a shop"
+        },
+        {
+         "id": "o3",
+         "text": "A new one costs too much money"
+        },
+        {
+         "id": "o4",
+         "text": "Her daughter loves the old one"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Gấu mới còn rẻ hơn vé xe buýt. Vấn đề là con gái cô chỉ muốn đúng con gấu này.",
+      "example": "\"But my daughter doesn't want a new bear.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:5",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "Why does Mr Lewis probably come every month?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "Why does Mr Lewis probably come every month?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He wants to sell his radio"
+        },
+        {
+         "id": "o2",
+         "text": "He enjoys the company"
+        },
+        {
+         "id": "o3",
+         "text": "He is learning about radios"
+        },
+        {
+         "id": "o4",
+         "text": "He needs tools for his garden"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "\"A new bear costs less than my bus ticket,\" Nadia told me."
+        },
+        {
+         "id": "s2",
+         "text": "\"But my daughter doesn't want a new bear."
+        },
+        {
+         "id": "s3",
+         "text": "She wants this one.\""
+        },
+        {
+         "id": "s4",
+         "text": "Not everybody comes to save money."
+        },
+        {
+         "id": "s5",
+         "text": "Mr Lewis, who is eighty, brings the same old radio nearly every month."
+        },
+        {
+         "id": "s6",
+         "text": "The volunteers know that there is nothing wrong with it."
+        },
+        {
+         "id": "s7",
+         "text": "They open it, clean it, give him a cup of coffee and ask about his garden."
+        },
+        {
+         "id": "s8",
+         "text": "Before I left, I showed Omar my headphones, which had been silent since May."
+        },
+        {
+         "id": "s9",
+         "text": "He looked at them for a few seconds and turned a small switch on the side."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s7"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đài không hỏng. Ông tới để được trò chuyện và uống cà phê cùng mọi người.",
+      "example": "They open it, clean it, give him a cup of coffee and ask about his garden.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:6",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "What was wrong with the writer's headphones? The ___ was in the wrong position. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "What was wrong with the writer's headphones? The ___ was in the wrong position. (one word)",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind."
+      },
+      "rules": {
+       "acceptedText": [
+        "switch"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tai nghe không hỏng, chỉ cần gạt lại công tắc nhỏ bên hông.",
+      "example": "He looked at them for a few seconds and turned a small switch on the side.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:7",
+     "knowledgeTitle": "Don't Throw It Away!"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "How did the writer feel about the headphones?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "How did the writer feel about the headphones?",
+       "context": "On the first Saturday of every month, the sports hall in our town is full of broken things. There are lamps that don't light, trousers without buttons and a toaster that burns only one side of the bread. This is the Repair Café, and everything is free.\n\nThe idea is simple. Visitors bring something that does not work and sit down with a volunteer who knows how to repair it. They don't just leave it and go. They stay and help. \"If I do it alone, you learn nothing,\" says Omar, who used to repair televisions. \"If you hold the screws, next time you will try it yourself.\"\n\nThe first Repair Café opened in Amsterdam in 2009. Now there are thousands in many countries. Ours started three years ago with four people and one box of tools. Today it has fifteen volunteers, and they repair about sixty things every month. They cannot save everything. About one in three objects is too old or too badly broken.\n\nNadia, a nurse, came with her daughter's favourite bear. It had lost an arm. A retired teacher found a needle, and ten minutes later the bear was well again. \"A new bear costs less than my bus ticket,\" Nadia told me. \"But my daughter doesn't want a new bear. She wants this one.\"\n\nNot everybody comes to save money. Mr Lewis, who is eighty, brings the same old radio nearly every month. The volunteers know that there is nothing wrong with it. They open it, clean it, give him a cup of coffee and ask about his garden.\n\nBefore I left, I showed Omar my headphones, which had been silent since May. He looked at them for a few seconds and turned a small switch on the side. \"Finished,\" he said. \"That was the easiest one today.\" I decided not to put that part in my article. Then I changed my mind.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Bored with the visit"
+        },
+        {
+         "id": "o2",
+         "text": "Very angry with Omar"
+        },
+        {
+         "id": "o3",
+         "text": "A little embarrassed"
+        },
+        {
+         "id": "o4",
+         "text": "Extremely worried"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người viết định giấu chuyện này vì ngượng, sau đó đổi ý và kể ra cho vui.",
+      "example": "I decided not to put that part in my article.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-repair-cafe-1:8",
+     "knowledgeTitle": "Don't Throw It Away!"
+    }
+   ]
+  },
+  {
+   "key": "reading-v4-honey-journey-1",
+   "area": "READING",
+   "level": "B1",
+   "topicKey": "life-health",
+   "topicTitle": "Sự sống và sức khỏe",
+   "topicPosition": 4,
+   "lessonPosition": 301,
+   "title": "How Much Work Is in a Spoon of Honey?",
+   "objective": "Đọc quy trình và nắm thứ tự các bước.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Cách đọc",
+      "body": "Tìm từ chỉ thứ tự: first, then, when, finally. Chúng giúp bạn vẽ lại quy trình."
+     }
+    ],
+    "examples": [],
+    "pitfalls": [],
+    "words": [
+     {
+      "term": "nectar",
+      "ipa": null,
+      "meaning": "mật hoa"
+     },
+     {
+      "term": "hive",
+      "ipa": null,
+      "meaning": "tổ ong"
+     },
+     {
+      "term": "wax",
+      "ipa": null,
+      "meaning": "sáp"
+     },
+     {
+      "term": "wing",
+      "ipa": null,
+      "meaning": "cánh"
+     },
+     {
+      "term": "store",
+      "ipa": null,
+      "meaning": "dự trữ"
+     },
+     {
+      "term": "beekeeper",
+      "ipa": null,
+      "meaning": "người nuôi ong"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "kind": "TEXT",
+     "key": "v4-honey-journey",
+     "title": "How Much Work Is in a Spoon of Honey?",
+     "credit": "Bài đọc do Claude (AI) viết cho ứng dụng",
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What is the main idea of paragraph 1?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What is the main idea of paragraph 1?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Bees live for only a few seconds"
+        },
+        {
+         "id": "o2",
+         "text": "A little honey takes a lot of work"
+        },
+        {
+         "id": "o3",
+         "text": "A teaspoon is too small for honey"
+        },
+        {
+         "id": "o4",
+         "text": "Honey is good for people who drink tea"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Một thìa tan ngay trong trà, nhưng cần cả đời làm việc của khoảng mười hai con ong.",
+      "example": "But for that small spoon, about twelve bees worked for their whole lives.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:1",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "How does the bee carry nectar without eating it?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "How does the bee carry nectar without eating it?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She holds it carefully in her legs"
+        },
+        {
+         "id": "o2",
+         "text": "She keeps it in a room made of wax"
+        },
+        {
+         "id": "o3",
+         "text": "She gives it to another bee outside"
+        },
+        {
+         "id": "o4",
+         "text": "She has a separate stomach for it"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "Put a teaspoon of honey in your tea."
+        },
+        {
+         "id": "s2",
+         "text": "It disappears in a second."
+        },
+        {
+         "id": "s3",
+         "text": "But for that small spoon, about twelve bees worked for their whole lives."
+        },
+        {
+         "id": "s4",
+         "text": "It begins with a flower."
+        },
+        {
+         "id": "s5",
+         "text": "A bee drinks the sweet liquid inside it, which is called nectar."
+        },
+        {
+         "id": "s6",
+         "text": "She carries it home in a special second stomach, so she does not eat it on the way."
+        },
+        {
+         "id": "s7",
+         "text": "One trip can mean visits to more than fifty flowers."
+        },
+        {
+         "id": "s8",
+         "text": "When she is full, she can weigh nearly twice as much as before, and she still has to fly home."
+        },
+        {
+         "id": "s9",
+         "text": "In the hive, she does not put the nectar away herself."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s6"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ong có dạ dày thứ hai dành riêng để chở mật hoa về tổ.",
+      "example": "She carries it home in a special second stomach, so she does not eat it on the way.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:2",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What do bees do first with the nectar in the hive?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What do bees do first with the nectar in the hive?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Pass it from one bee to another"
+        },
+        {
+         "id": "o2",
+         "text": "Dry it with their wings"
+        },
+        {
+         "id": "o3",
+         "text": "Give it to the queen"
+        },
+        {
+         "id": "o4",
+         "text": "Close it with a lid of wax"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ong mang về chuyền miệng cho ong trẻ. Sau đó mới cho vào ô sáp, quạt khô và đậy nắp.",
+      "example": "She passes it to a younger bee, mouth to mouth.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa đầu bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:3",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "Why do the bees move their wings so fast inside the hive?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "Why do the bees move their wings so fast inside the hive?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "To tell the others about flowers"
+        },
+        {
+         "id": "o2",
+         "text": "To keep the young bees cool"
+        },
+        {
+         "id": "o3",
+         "text": "To remove water from the nectar"
+        },
+        {
+         "id": "o4",
+         "text": "To push other insects outside"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Mật còn quá loãng (\"too wet\") nên chúng quạt cho nước bay bớt.",
+      "example": "The warm air dries the liquid until it is thick and golden.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:4",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_TEXT",
+     "title": "What do bees use to close each small room? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Trả lời ngắn bằng thông tin trong bài.",
+       "text": "What do bees use to close each small room? (one word)",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\""
+      },
+      "rules": {
+       "acceptedText": [
+        "wax"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nắp bằng sáp giữ cho mật không hỏng trong nhiều năm.",
+      "example": "Finally, they close each room with a lid of wax.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:5",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_EVIDENCE",
+     "title": "Why do bees need honey?",
+     "definition": {
+      "type": "READING_EVIDENCE",
+      "prompt": {
+       "instruction": "Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.",
+       "text": "Why do bees need honey?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "To give it to the beekeeper"
+        },
+        {
+         "id": "o2",
+         "text": "To help the flowers grow again"
+        },
+        {
+         "id": "o3",
+         "text": "To build more rooms in the hive"
+        },
+        {
+         "id": "o4",
+         "text": "To have food in the cold months"
+        }
+       ],
+       "sentences": [
+        {
+         "id": "s1",
+         "text": "So the bees stand together and move their wings very fast, like hundreds of tiny fans."
+        },
+        {
+         "id": "s2",
+         "text": "The warm air dries the liquid until it is thick and golden."
+        },
+        {
+         "id": "s3",
+         "text": "Finally, they close each room with a lid of wax."
+        },
+        {
+         "id": "s4",
+         "text": "Honey like this can stay good for many years."
+        },
+        {
+         "id": "s5",
+         "text": "Why do bees do all this?"
+        },
+        {
+         "id": "s6",
+         "text": "It is not for us."
+        },
+        {
+         "id": "s7",
+         "text": "There are few flowers in winter, and the family needs food to stay alive and warm."
+        },
+        {
+         "id": "s8",
+         "text": "Bees do not sleep through the winter."
+        },
+        {
+         "id": "s9",
+         "text": "They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [
+        "s7"
+       ],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Mùa đông ít hoa nên mật là thức ăn dự trữ, cho chúng năng lượng để giữ ấm.",
+      "example": "There are few flowers in winter, and the family needs food to stay alive and warm.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:6",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What do bees do in winter?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What do bees do in winter?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They stay together and make heat"
+        },
+        {
+         "id": "o2",
+         "text": "They fly to a warmer country"
+        },
+        {
+         "id": "o3",
+         "text": "They look for new flowers"
+        },
+        {
+         "id": "o4",
+         "text": "They sleep until the spring"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bài nói rõ ong không ngủ đông. Chúng tụ quanh ong chúa và rung mình để tạo nhiệt.",
+      "example": "They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:7",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    },
+    {
+     "templateKey": "READING_CHOICE",
+     "title": "What does the beekeeper mean by the last sentence?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Đọc bài và chọn đáp án đúng.",
+       "text": "What does the beekeeper mean by the last sentence?",
+       "context": "Put a teaspoon of honey in your tea. It disappears in a second. But for that small spoon, about twelve bees worked for their whole lives.\n\nIt begins with a flower. A bee drinks the sweet liquid inside it, which is called nectar. She carries it home in a special second stomach, so she does not eat it on the way. One trip can mean visits to more than fifty flowers. When she is full, she can weigh nearly twice as much as before, and she still has to fly home.\n\nIn the hive, she does not put the nectar away herself. She passes it to a younger bee, mouth to mouth. That bee passes it to another. Each time, the liquid changes a little and loses some water. Then the bees put it into small rooms made of wax.\n\nIt is still not honey, because it is too wet. So the bees stand together and move their wings very fast, like hundreds of tiny fans. The warm air dries the liquid until it is thick and golden. Finally, they close each room with a lid of wax. Honey like this can stay good for many years.\n\nWhy do bees do all this? It is not for us. There are few flowers in winter, and the family needs food to stay alive and warm. Bees do not sleep through the winter. They stay close together around the queen and shake their bodies to make heat, and honey gives them the energy.\n\nGood beekeepers know this. They take only what the bees do not need and leave the rest. \"People say I make honey,\" a beekeeper told me. \"I don't make anything. I have thirty thousand workers, and I am the only one who sits down.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "His workers are often tired and lazy"
+        },
+        {
+         "id": "o2",
+         "text": "The bees do the real work, not him"
+        },
+        {
+         "id": "o3",
+         "text": "He has too many people working for him"
+        },
+        {
+         "id": "o4",
+         "text": "He would like to buy more chairs"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ông nói đùa rằng ba mươi nghìn \"nhân viên\" là ong làm hết, chỉ mình ông được ngồi nghỉ.",
+      "example": "\"I don't make anything.",
+      "transcript": null,
+      "hint": "Tìm lại thông tin ở nửa sau bài đọc."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "reading:reading-v4-honey-journey-1:8",
+     "knowledgeTitle": "How Much Work Is in a Spoon of Honey?"
+    }
+   ]
+  }
+ ]
+}

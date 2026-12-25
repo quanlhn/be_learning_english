@@ -1,0 +1,463 @@
+# v4-pair-bought-boat | B1 | vowels | Âm /ɔː/ và /oʊ/: bought – boat | Phân biệt "o" giữ nguyên và "o" trượt về /ʊ/.
+R /ɔː/ :: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called.
+R /oʊ/ :: Bắt đầu như "ô" rồi khép môi dần thành /ʊ/: low, boat, cold.
+R Chính tả :: al, aw, au, ough thường đọc /ɔː/; oa, ow, o…e thường đọc /oʊ/.
+V I bought a boat. = Tôi đã mua một chiếc thuyền.
+V He called because it was cold. = Anh ấy gọi vì trời lạnh.
+X low /lɔː/ > low /loʊ/ :: Từ "low" phải khép môi ở cuối, nếu không người nghe sẽ hiểu là "law".
+M law | low | lɔː | loʊ | Môi giữ nguyên suốt âm, không khép lại ở cuối.
+M boat | bought | boʊt | bɔːt | Có tiếng trượt về /ʊ/ ngay trước âm /t/.
+M cold | called | koʊld | kɔːld | Nguyên âm bắt đầu như "ô" rồi khép môi trước /ld/.
+M walk | woke | wɔːk | woʊk | Chữ "l" câm, nguyên âm mở và giữ nguyên.
+M coat | caught | koʊt | kɔːt | Môi khép dần trước âm /t/, đúng kiểu của chữ "oa".
+D The hall is dark. | The hole is dark. | The whole is dark. | "Hall" /hɔːl/ là hành lang, sảnh. "Hole" và "whole" đọc giống hệt nhau: /hoʊl/.
+D She saw a ball in the garden. | She saw a bowl in the garden. | She saw a bull in the garden. | "Ball" /bɔːl/ có âm mở; "bowl" /boʊl/ khép môi; "bull" /bʊl/ rất ngắn.
+D I need a new coat. | I need a new cut. | I need a new cart. | "Coat" /koʊt/ có âm trượt. "Cut" /kʌt/ ngắn, còn "cart" /kɑːrt/ có âm /r/.
+
+# v4-pair-pack-back | B1 | consonants | Âm /p/ và /b/ ở đầu từ: pack – back | Bật hơi mạnh ở /p/ để không bị nghe thành /b/.
+R /p/ :: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi.
+R /b/ :: Cũng mím môi nhưng gần như không có hơi, và cổ họng rung sớm.
+R Người Việt hay nhầm :: Tiếng Việt hiếm có "p" đầu từ, nên "pen" hay bị đọc thành "ben".
+V Put the pears in the bag. = Hãy cho lê vào túi.
+V The big pig is in the park. = Con lợn to ở trong công viên.
+X park /bɑːrk/ > park /pɑːrk/ :: Không bật hơi thì người nghe sẽ hiểu là "bark" (chó sủa).
+M pack | back | pæk | bæk | Có luồng hơi bật ra ngay đầu từ, đó là /p/.
+M bear | pear | ber | per | Không có luồng hơi ở đầu và cổ họng rung sớm, nên là /b/.
+M pie | buy | paɪ | baɪ | Tiếng bật hơi ở đầu cho biết đây là /p/.
+M big | pig | bɪɡ | pɪɡ | Đầu từ mềm và không có hơi, nên là /b/.
+M path | bath | pæθ | bæθ | Nghe hơi bật ở đầu; cả hai từ đều kết thúc bằng /θ/.
+D They parked in the street. | They barked in the street. | They backed in the street. | "Parked" /pɑːrkt/ là đỗ xe. "Barked" /bɑːrkt/ là sủa, chỉ khác âm đầu.
+D He lost his bat. | He lost his pat. | He lost his bet. | "Bat" /bæt/ bắt đầu bằng /b/ và có nguyên âm mở rộng /æ/, khác với /e/ trong "bet".
+D Is that a new pill? | Is that a new bill? | Is that a new bell? | "Pill" /pɪl/ (viên thuốc) bật hơi ở đầu, còn "bill" /bɪl/ (hóa đơn) thì không.
+
+# v4-pair-yet-jet | B1 | consonants | Âm /j/ và /dʒ/: yet – jet | Tách âm "y" lướt và âm "j" có tiếng bật.
+R /j/ :: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống "i" nói nhanh: yes, year, use.
+R /dʒ/ :: Đầu lưỡi chạm vòm rồi bật ra, cổ rung: job, jet, juice.
+R Chữ viết :: Chữ "u" đầu từ hay đọc /juː/: use, union. Chữ "g" trước e, i hay đọc /dʒ/: gym, gentle.
+V I haven't seen the jet yet. = Tôi chưa nhìn thấy chiếc máy bay phản lực.
+V Do you use a lot of juice? = Bạn có dùng nhiều nước ép không?
+X yes /dʒes/ > yes /jes/ :: Đầu lưỡi không chạm vòm miệng khi đọc "yes".
+M yet | jet | jet | dʒet | Âm đầu lướt êm, không có tiếng bật.
+M juice | use | dʒuːs | juːs | Có tiếng bật ở đầu, nên là /dʒ/. "Use" ở đây là danh từ, kết thúc bằng /s/.
+M jam | yam | dʒæm | jæm | Đầu lưỡi chạm vòm rồi bật ra: /dʒ/. "Yam" là khoai mỡ.
+M year | jeer | jɪr | dʒɪr | Âm đầu lướt từ vị trí của "i", không bật. "Jeer" là chế nhạo.
+M major | mayor | ˈmeɪdʒər | ˈmeɪər | Ở giữa từ có âm bật /dʒ/. "Mayor" (thị trưởng) không có âm này.
+D She bought some yellow paint. | She bought some jello paint. | She bought some mellow paint. | "Yellow" /ˈjeloʊ/ bắt đầu bằng âm lướt /j/, không có tiếng bật như "jello".
+D He went to jail. | He went to Yale. | He went to Dale. | "Jail" /dʒeɪl/ là nhà tù, còn "Yale" /jeɪl/ là tên một trường đại học. Chỉ một âm đầu mà nghĩa khác hẳn.
+Q union | - | Từ bạn vừa nghe bắt đầu bằng âm nào? | /j/ | /dʒ/ | /ʌ/ | /uː/ | "Union" đọc là /ˈjuːniən/: có âm /j/ trước /uː/ dù không viết chữ y. Vì vậy ta nói "a union", không nói "an union".
+
+# v4-teens-tens | B1 | word-stress | Thirteen hay thirty? Nghe đúng con số | Dựa vào trọng âm và âm cuối để nghe đúng số.
+R Đuôi -teen :: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN.
+R Đuôi -ty :: Nhấn âm đầu, đuôi rất ngắn: THIR-ty.
+R Khi không chắc :: Hỏi lại từng chữ số: "One three or three zero?"
+V The bus leaves in fifteen minutes. = Xe buýt chạy sau mười lăm phút nữa.
+V My uncle is fifty. = Chú tôi năm mươi tuổi.
+X thirteen /ˈθɜːrti/ > thirteen /ˌθɜːrˈtiːn/ :: Bỏ âm /n/ cuối thì người nghe sẽ hiểu là ba mươi.
+M thirteen | thirty | ˌθɜːrˈtiːn | ˈθɜːrti | Đuôi được nhấn, kéo dài và kết thúc bằng /n/.
+M forty | fourteen | ˈfɔːrti | ˌfɔːrˈtiːn | Âm đầu được nhấn, đuôi ngắn và không có /n/.
+M sixteen | sixty | ˌsɪksˈtiːn | ˈsɪksti | Nghe rõ âm /iː/ dài và /n/ ở cuối.
+M eighty | eighteen | ˈeɪti | ˌeɪˈtiːn | Nhấn âm đầu "eigh", đuôi rất ngắn.
+D The ticket costs seventeen dollars. | The ticket costs seventy dollars. | The ticket costs seven dollars. | "Seventeen" có âm /n/ ở cuối và nhấn đuôi "teen". "Seventy" nhấn "sev" và hết ở âm /i/.
+D She lives at number nineteen. | She lives at number ninety. | She lives at number nine. | Cuối câu nghe rõ "teen" có âm dài và /n/, nên là mười chín.
+D The room holds fifty people. | The room holds fifteen people. | The room holds five people. | "Fifty" /ˈfɪfti/ nhấn âm đầu, đuôi ngắn, không có /n/ trước từ "people".
+D The train leaves at four thirty. | The train leaves at four thirteen. | The train leaves at two thirty. | "Thirty" nhấn âm đầu và kết thúc bằng /i/. "Four" bắt đầu bằng /f/, khác hẳn "two".
+
+# v4-letters-ea | B1 | spelling-sound | Chữ "ea" có mấy cách đọc? | Không đoán cách đọc từ chữ viết.
+R Hay gặp nhất :: ea = /iː/: clean, teach, meat.
+R Cũng rất nhiều :: ea = /e/: bread, head, weather, breakfast.
+R Ít nhưng quan trọng :: ea = /eɪ/: great, break, steak. Trước r còn có /ɜːr/ (learn), /er/ (bear), /ɑːr/ (heart).
+V We had bread and meat for lunch. = Chúng tôi ăn bánh mì và thịt vào bữa trưa.
+V What great weather! = Thời tiết tuyệt quá!
+X bread /briːd/ > bread /bred/ :: "Bread" vần với "red", không vần với "need".
+Q steak | - | Từ bạn nghe có vần giống từ nào? | make | speak | check | black | "Steak" đọc là /steɪk/, vần với "make". Đây là một trong ba từ quen thuộc có ea = /eɪ/: great, break, steak.
+Q weather | - | Nguyên âm được nhấn trong từ bạn nghe giống từ nào? | red | read (hiện tại) | rate | rat | "Weather" đọc là /ˈweðər/, âm nhấn là /e/ như "red". Đừng kéo dài thành /iː/.
+Q heart | - | Từ bạn nghe có vần giống từ nào? | start | hurt | heat | shirt | "Heart" đọc là /hɑːrt/, vần với "start". Rất nhiều người đọc nhầm thành "hurt" /hɜːrt/.
+Q dream | - | Nguyên âm trong từ bạn nghe giống từ nào? | seem | them | name | jam | "Dream" đọc là /driːm/ với âm dài /iː/, đúng cách đọc phổ biến nhất của "ea".
+Q bear | - | Từ bạn nghe có vần giống từ nào? | care | dear | beer | car | "Bear" đọc là /ber/, vần với "care". "Dear" và "beer" lại có âm /ɪr/.
+Q learn | - | Từ bạn nghe có vần giống từ nào? | turn | torn | barn | mean | "Learn" đọc là /lɜːrn/, vần với "turn". Chữ "ear" trước phụ âm hay đọc /ɜːr/: early, earth, heard.
+Q breakfast | - | Phần "break" trong từ bạn nghe có nguyên âm giống từ nào? | bread | break | meat | black | "Breakfast" đọc là /ˈbrekfəst/. Đứng một mình "break" là /breɪk/, nhưng trong từ này thành /e/.
+Q great | - | Từ bạn nghe có vần giống từ nào? | late | meet | let | cat | "Great" đọc là /ɡreɪt/, vần với "late". Đây là ngoại lệ, không theo cách đọc /iː/.
+
+# v4-silent-letters | B2 | spelling-sound | Chữ câm: castle, receipt, sword | Nhận ra chữ có viết nhưng không đọc.
+R Chữ b và t :: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm).
+R Chữ w và k :: wr-, kn- đầu từ: write, knee. Ngoài ra còn sword, answer, two.
+R Chữ p, s, l :: receipt, island, half, salmon: phải học thuộc.
+V He climbed up to the castle. = Anh ấy leo lên lâu đài.
+V Keep the receipt, just in case. = Giữ hóa đơn phòng khi cần.
+X island /ˈɪslənd/ > island /ˈaɪlənd/ :: Chữ "s" câm, và chữ "i" đọc là /aɪ/.
+Q castle | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | t | c | s | l | "Castle" đọc là /ˈkæsl/. Trong đuôi -stle, chữ t câm: whistle, wrestle cũng vậy.
+Q receipt | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | p | c | t | r | "Receipt" đọc là /rɪˈsiːt/, chữ p câm. Từ này vần với "seat".
+Q sword | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | w | s | r | d | "Sword" đọc là /sɔːrd/, chữ w câm. Phần cuối vần với "lord".
+Q salmon | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | l | s | m | n | "Salmon" đọc là /ˈsæmən/, chữ l câm. Các từ half, calm, walk cũng có l câm.
+Q doubt | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | b | d | u | t | "Doubt" đọc là /daʊt/, chữ b câm. "Debt" /det/ cũng bỏ chữ b.
+Q muscle | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | c | m | s | l | "Muscle" đọc là /ˈmʌsl/, chữ c câm và từ này nghe giống hệt "mussel" (con trai). Tính từ "muscular" thì lại đọc chữ c.
+Q aisle | - | Từ bạn nghe đọc giống hệt từ nào? | I'll | oil | easel | hassle | "Aisle" (lối đi giữa các hàng ghế) đọc là /aɪl/, chữ s câm, nên nghe giống "I'll" và "isle".
+Q foreign | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | g | f | r | n | "Foreign" đọc là /ˈfɔːrən/, chữ g câm. "Design" và "sign" cũng bỏ chữ g.
+
+# v4-stress-noun-verb-2 | B2 | word-stress | Contract, permit, protest: nghe trọng âm để biết nghĩa | Phân biệt danh từ và động từ viết giống nhau (phần 2).
+R Quy tắc :: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT.
+R Không phải từ nào cũng đổi :: answer, travel, promise, visit luôn nhấn âm đầu dù là danh từ hay động từ.
+R Mẹo nghe :: Âm không nhấn thường yếu đi, có khi chỉ còn /ə/: conTRACT /kənˈtrækt/.
+V You need a permit to fish here. = Bạn cần giấy phép để câu cá ở đây.
+V Metal contracts when it gets cold. = Kim loại co lại khi lạnh.
+X to PERmit > to perMIT :: Khi là động từ (cho phép), trọng âm phải ở âm thứ hai.
+P contract | ˈkɑːntrækt | kənˈtrækt | n | *con-tract | Nhấn âm đầu là danh từ: hợp đồng.
+P permit | ˈpɜːrmɪt | pərˈmɪt | v | per-*mit | Nhấn âm hai là động từ: cho phép.
+P protest | ˈproʊtest | prəˈtest | n | *pro-test | Nhấn âm đầu là danh từ: cuộc biểu tình, sự phản đối.
+P conduct | ˈkɑːndʌkt | kənˈdʌkt | v | con-*duct | Nhấn âm hai là động từ: tiến hành, chỉ huy dàn nhạc.
+P permit | ˈpɜːrmɪt | pərˈmɪt | n | *per-mit | Nhấn âm đầu là danh từ: giấy phép.
+P contract | ˈkɑːntrækt | kənˈtrækt | v | con-*tract | Nhấn âm hai là động từ: co lại, nhiễm bệnh, ký hợp đồng.
+P conduct | ˈkɑːndʌkt | kənˈdʌkt | n | *con-duct | Nhấn âm đầu là danh từ: cách cư xử.
+P protest | ˈproʊtest | prəˈtest | v | pro-*test | Nhấn âm hai là động từ: phản đối, biểu tình.
+
+# v4-use-house-excuse | B2 | final-sounds | Danh từ kết thúc bằng /s/, động từ bằng /z/ | Nghe âm cuối để biết use, house, excuse là từ loại nào.
+R Quy tắc :: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/.
+R Nguyên âm :: Trước /z/ nguyên âm nghe dài hơn, trước /s/ ngắn hơn.
+R Cặp khác chữ viết :: advice /s/ (danh từ) – advise /z/ (động từ); belief – believe; proof – prove.
+V It's no use. I can't use this phone. = Vô ích thôi. Tôi không dùng được cái điện thoại này.
+V There's no excuse for that. = Không có lý do nào biện minh cho việc đó.
+X to use /juːs/ > to use /juːz/ :: Động từ "use" có âm cuối /z/, cổ họng rung.
+P use | juːs | juːz | n | /juːs/ | Âm cuối /s/ nên là danh từ: sự sử dụng, công dụng.
+P house | haʊs | haʊz | v | /haʊz/ | Âm cuối /z/ nên là động từ: cho ở, chứa.
+P excuse | ɪkˈskjuːs | ɪkˈskjuːz | n | /ɪkˈskjuːs/ | Âm cuối /s/ nên là danh từ: lý do, cớ.
+P close | kloʊs | kloʊz | a | /kloʊs/ | Âm cuối /s/ nên là tính từ: gần, thân thiết.
+P use | juːs | juːz | v | /juːz/ | Âm cuối /z/ nên là động từ: dùng.
+P house | haʊs | haʊz | n | /haʊs/ | Âm cuối /s/ nên là danh từ: ngôi nhà. Số nhiều "houses" lại đọc là /ˈhaʊzɪz/.
+P close | kloʊs | kloʊz | v | /kloʊz/ | Âm cuối /z/ nên là động từ: đóng.
+P excuse | ɪkˈskjuːs | ɪkˈskjuːz | v | /ɪkˈskjuːz/ | Âm cuối /z/ nên là động từ: tha lỗi, như trong "Excuse me".
+
+# v4-letters-ough | B2 | spelling-sound | Bốn chữ "ough" và sáu cách đọc | Nhớ nhóm từ có ough theo vần.
+R Vần với "go" và "too" :: though, although, dough = /oʊ/; through = /uː/.
+R Vần với "off" và "stuff" :: cough = /ɔːf/; tough, rough, enough = /ʌf/.
+R Vần với "caught" và "now" :: bought, thought = /ɔːt/; drought = /aʊt/, bough = /aʊ/.
+V Though it was tough, we got through it. = Dù khó khăn, chúng tôi đã vượt qua.
+V I thought I had bought enough. = Tôi tưởng đã mua đủ.
+X though /θruː/ > though /ðoʊ/ :: "Though" không có chữ r và bắt đầu bằng âm /ð/.
+Q through | - | Từ bạn nghe có vần giống từ nào? | blue | go | now | stuff | "Through" đọc là /θruː/, vần với "blue". Nó đồng âm với "threw", quá khứ của "throw".
+Q although | - | Âm cuối của từ bạn nghe giống từ nào? | snow | shoe | cow | off | "Although" đọc là /ɔːlˈðoʊ/, kết thúc như "snow". Bỏ "al" thì còn "though", cách đọc giữ nguyên.
+Q tough | - | Từ bạn nghe có vần giống từ nào? | stuff | off | so | two | "Tough" đọc là /tʌf/, gh đọc là /f/. "Rough" và "enough" cùng nhóm này.
+Q cough | - | Từ bạn nghe có vần giống từ nào? | off | cuff | cow | go | "Cough" đọc là /kɔːf/, vần với "off". Nguyên âm khác với "tough" dù cùng kết thúc bằng /f/.
+Q drought | - | Từ bạn nghe có vần giống từ nào? | shout | short | boot | boat | "Drought" (hạn hán) đọc là /draʊt/, vần với "shout". Nhiều người đọc nhầm theo "bought".
+Q dough | - | Từ bạn nghe đọc giống hệt từ nào? | doe | do | dove | duff | "Dough" (bột nhào) đọc là /doʊ/, đồng âm với "doe" (con hươu cái).
+Q thought | - | Từ bạn nghe có vần giống từ nào? | taught | out | coat | shut | "Thought" đọc là /θɔːt/, vần với "taught". Nhóm này còn có bought, brought, fought.
+Q thorough | - | Từ bạn nghe có mấy âm tiết? | 2 | 1 | 3 | 4 | "Thorough" (kỹ lưỡng) đọc là /ˈθɜːroʊ/, hai âm tiết. Đừng nhầm với "through" /θruː/ chỉ có một.
+
+# v4-letters-ch | B2 | spelling-sound | Chữ "ch" đọc /tʃ/, /k/ hay /ʃ/? | Đoán cách đọc "ch" theo gốc từ.
+R Từ Anh quen thuộc :: ch = /tʃ/: cheese, teacher, branch.
+R Từ gốc Hy Lạp :: ch = /k/: chemistry, stomach, technology, school. Hay gặp trong khoa học và y học.
+R Từ gốc Pháp :: ch = /ʃ/: chef, machine, brochure, parachute.
+V The chef studied chemistry. = Người đầu bếp đã học hóa học.
+V Read the brochure about the architect. = Hãy đọc tờ giới thiệu về kiến trúc sư đó.
+X architect /ˈɑːrtʃɪtekt/ > architect /ˈɑːrkɪtekt/ :: "Architect" gốc Hy Lạp nên "ch" đọc là /k/.
+Q stomach | - | Chữ "ch" trong từ bạn nghe đọc là gì? | /k/ | /tʃ/ | /ʃ/ | /h/ | "Stomach" đọc là /ˈstʌmək/, gốc Hy Lạp nên "ch" là /k/. Danh từ "stomach ache" có hai âm /k/ như vậy.
+Q brochure | - | Chữ "ch" trong từ bạn nghe đọc là gì? | /ʃ/ | /k/ | /tʃ/ | /s/ | "Brochure" đọc là /broʊˈʃʊr/, từ gốc Pháp nên "ch" là /ʃ/ như trong "shoe".
+Q chaos | - | Chữ "ch" trong từ bạn nghe đọc là gì? | /k/ | /ʃ/ | /tʃ/ | /s/ | "Chaos" đọc là /ˈkeɪɑːs/, gốc Hy Lạp. Từ này có hai âm tiết, đừng đọc thành "chao".
+Q orchard | - | Chữ "ch" trong từ bạn nghe đọc là gì? | /tʃ/ | /k/ | /ʃ/ | /dʒ/ | "Orchard" (vườn cây ăn quả) đọc là /ˈɔːrtʃərd/. Đây là từ gốc Anh nên đọc /tʃ/, khác với "orchestra" có /k/.
+Q parachute | - | Chữ "ch" trong từ bạn nghe đọc là gì? | /ʃ/ | /tʃ/ | /k/ | /s/ | "Parachute" đọc là /ˈperəʃuːt/, từ gốc Pháp nên "ch" là /ʃ/. Phần cuối nghe giống "shoot".
+Q character | - | Chữ "ch" trong từ bạn nghe đọc là gì? | /k/ | /tʃ/ | /ʃ/ | /ɡ/ | "Character" đọc là /ˈkerəktər/, gốc Hy Lạp nên "ch" là /k/.
+Q chef | - | Từ bạn nghe bắt đầu giống từ nào? | shop | chop | cop | top | "Chef" đọc là /ʃef/, bắt đầu như "shop". "Chief" /tʃiːf/ là từ khác, nghĩa là người đứng đầu.
+Q architecture | - | Chữ "ch" và chữ "t" sau cùng trong từ bạn nghe lần lượt đọc là gì? | /k/ và /tʃ/ | /tʃ/ và /t/ | /ʃ/ và /tʃ/ | /k/ và /t/ | "Architecture" đọc là /ˈɑːrkɪtektʃər/: "ch" là /k/, còn "t" trong đuôi -ture là /tʃ/.
+
+# v4-hear-the-grammar | B2 | final-sounds | Nghe đuôi từ để biết thì và số nhiều | Bắt được -s, -ed và 'll trong câu nói liền.
+R Đuôi nhỏ, nghĩa lớn :: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/.
+R Đuôi dính vào từ sau :: Đuôi hay nối sang nguyên âm sau: "walked in" nghe như "walk tin".
+R Dùng ngữ cảnh :: Nếu không nghe rõ, hãy tìm từ chỉ thời gian ở gần đó.
+V She worked in a bank. = Cô ấy từng làm ở ngân hàng.
+V My friends live nearby. = Các bạn tôi sống gần đây.
+X He work here. > He works here. :: Bỏ đuôi -s là lỗi nói phổ biến nhất của người Việt ở thì hiện tại.
+D They walked in the park. | They walk in the park. | They'll walk in the park. | Âm /t/ của "walked" /wɔːkt/ nối sang "in". Không có /l/ sau "they" nên không phải tương lai.
+D We miss our teacher. | We missed our teacher. | We'll miss our teacher. | Sau "miss" /mɪs/ không có âm /t/, nên là hiện tại. "Missed" đọc là /mɪst/.
+D She'll open a café. | She opened a café. | She opens a café. | Có âm /l/ ngay sau "she" và "open" không có đuôi, nên là tương lai.
+D My brothers live in Hanoi. | My brother lives in Hanoi. | My brother lived in Hanoi. | Âm /z/ nằm ở "brothers", còn "live" không có đuôi. Vậy là nhiều người anh em, thì hiện tại.
+D The shops closed early. | The shop closes early. | The shop closed early. | "Shops" có /s/ và "closed" có /d/: nhiều cửa hàng, việc đã xảy ra.
+D He plays with the kids. | He played with the kids. | He played with the kid. | "Plays" có /z/ nên là hiện tại, "kids" cũng có /z/ nên là nhiều đứa trẻ.
+D I'd ask a doctor. | I asked a doctor. | I'll ask a doctor. | Âm /d/ nằm ngay sau "I" và "ask" không có đuôi: I'd = I would, một lời khuyên.
+D Her cousins helped us. | Her cousin helps us. | Her cousins help us. | "Cousins" có /z/ và "helped" /helpt/ có /t/: nhiều người, thì quá khứ.
+
+# v4-ate-adjective-verb | C1 | word-stress | Đuôi -ate: tính từ /ət/, động từ /eɪt/ | Nghe đuôi -ate để biết từ loại.
+R Động từ :: -ate đọc rõ /eɪt/: to separate, to moderate, to graduate.
+R Tính từ và danh từ :: -ate yếu đi thành /ət/: a separate room, a moderate climate, a graduate.
+R Trọng âm chính không đổi :: Chỉ âm cuối thay đổi, nên phải nghe thật kỹ âm tiết cuối.
+V They live in separate houses. = Họ sống ở những ngôi nhà riêng.
+V It is hard to separate fact from rumour. = Thật khó tách sự thật khỏi tin đồn.
+X a separate /ˈsepəreɪt/ room > a separate /ˈseprət/ room :: Khi là tính từ, đuôi -ate chỉ đọc nhẹ /ət/.
+P separate | ˈseprət | ˈsepəreɪt | a | /ˈseprət/ | Đuôi yếu /ət/ nên là tính từ: riêng biệt.
+P graduate | ˈɡrædʒuət | ˈɡrædʒueɪt | v | /ˈɡrædʒueɪt/ | Đuôi rõ /eɪt/ nên là động từ: tốt nghiệp.
+P moderate | ˈmɑːdərət | ˈmɑːdəreɪt | a | /ˈmɑːdərət/ | Đuôi yếu /ət/ nên là tính từ: vừa phải.
+P deliberate | dɪˈlɪbərət | dɪˈlɪbəreɪt | v | /dɪˈlɪbəreɪt/ | Đuôi rõ /eɪt/ nên là động từ: cân nhắc kỹ.
+P separate | ˈseprət | ˈsepəreɪt | v | /ˈsepəreɪt/ | Đuôi rõ /eɪt/ nên là động từ: tách ra.
+P graduate | ˈɡrædʒuət | ˈɡrædʒueɪt | n | /ˈɡrædʒuət/ | Đuôi yếu /ət/ nên là danh từ: người đã tốt nghiệp.
+P deliberate | dɪˈlɪbərət | dɪˈlɪbəreɪt | a | /dɪˈlɪbərət/ | Đuôi yếu /ət/ nên là tính từ: cố ý.
+P moderate | ˈmɑːdərət | ˈmɑːdəreɪt | v | /ˈmɑːdəreɪt/ | Đuôi rõ /eɪt/ nên là động từ: điều tiết, dẫn dắt cuộc thảo luận.
+
+# v4-heteronyms | C1 | spelling-sound | Một chữ viết, hai cách đọc: lead, wind, tear | Nối đúng cách đọc với nghĩa.
+R Hai từ khác nhau :: lead /liːd/ (dẫn dắt) và lead /led/ (chì) chỉ tình cờ viết giống nhau.
+R Hiện tại và quá khứ :: read /riːd/ và read /red/ là hai dạng của cùng một động từ.
+R Cách xử lý :: Đọc lướt cả câu trước khi đọc to, vì nghĩa quyết định cách đọc.
+V The wind tore the flag. = Gió xé rách lá cờ.
+V Please wind the clock. = Làm ơn lên dây đồng hồ.
+X a tear /ter/ in her eye > a tear /tɪr/ in her eye :: Nước mắt đọc là /tɪr/. Đọc /ter/ thì thành vết rách.
+Q lead | led | Bạn nghe "lead" đọc như vậy thì nghĩa là gì? | chì (kim loại) | dẫn dắt | sợi dây dắt chó | vị trí đứng đầu | Đọc /led/ thì "lead" là kim loại chì, vần với "red". Các nghĩa liên quan đến dẫn dắt đều đọc /liːd/.
+Q wind | waɪnd | Bạn nghe "wind" đọc như vậy thì nghĩa là gì? | quấn, lên dây cót | gió | hơi thở | tin đồn | Đọc /waɪnd/ là động từ "quấn, uốn lượn", quá khứ là "wound". Gió đọc là /wɪnd/.
+Q tear | ter | Bạn nghe "tear" đọc như vậy thì nghĩa là gì? | xé, vết rách | giọt nước mắt | tầng, hàng | trà | Đọc /ter/ là xé hoặc vết rách, vần với "bear". Nước mắt là /tɪr/, vần với "dear".
+Q minute | maɪˈnuːt | Bạn nghe "minute" đọc như vậy thì nghĩa là gì? | cực nhỏ | phút | biên bản họp | khoảnh khắc | Tính từ /maɪˈnuːt/ nhấn âm hai, nghĩa là cực nhỏ. Danh từ "phút" là /ˈmɪnɪt/.
+Q bow | baʊ | Bạn nghe "bow" đọc như vậy thì nghĩa là gì? | cúi chào | cái nơ | cây cung | cây vĩ đàn | Đọc /baʊ/ là cúi chào hoặc mũi tàu. Nơ, cung và vĩ đàn đều đọc /boʊ/.
+Q wound | wuːnd | Bạn nghe "wound" đọc như vậy thì nghĩa là gì? | vết thương | đã quấn, đã lên dây | âm thanh | mặt đất | Đọc /wuːnd/ là vết thương. Quá khứ của "wind" (quấn) viết giống hệt nhưng đọc là /waʊnd/.
+Q row | raʊ | Bạn nghe "row" đọc như vậy thì nghĩa là gì? | trận cãi nhau | hàng ghế | chèo thuyền | con đường | Đọc /raʊ/ (chủ yếu ở Anh) là trận cãi vã ồn ào, vần với "now". Hàng ghế và chèo thuyền đọc là /roʊ/.
+Q sewer | ˈsuːər | Bạn nghe "sewer" đọc như vậy thì nghĩa là gì? | cống ngầm | người may vá | người gieo hạt | nước xốt | Đọc /ˈsuːər/ là cống thoát nước. Người may vá cũng viết "sewer" nhưng đọc /ˈsoʊər/.
+
+# v4-stress-ive | C1 | word-stress | Từ có đuôi -ive và -ative | Đặt trọng âm đúng trong từ dài có đuôi -ive.
+R -ive sau -s hoặc phụ âm :: Nhấn ngay trước đuôi: ex-PEN-sive, com-pre-HEN-sive, ef-FEC-tive.
+R -itive :: Thường nhấn âm ngay trước -itive: com-PET-i-tive, re-PET-i-tive.
+R -ative :: Hay giữ trọng âm của từ gốc: IN-no-vate → IN-no-va-tive; ad-MIN-is-ter → ad-MIN-is-tra-tive.
+V The course is comprehensive but expensive. = Khóa học toàn diện nhưng đắt.
+V He took the initiative. = Anh ấy đã chủ động đi trước.
+X com-pe-TI-tive > com-PET-i-tive :: Trọng âm không rơi vào "ti", dù từ gốc là "compete".
+S comprehensive | com-pre-*hen-sive | ˌkɑːmprɪˈhensɪv | Đuôi -sive nhấn ngay âm trước nó là "hen".
+S competitive | com-*pet-i-tive | kəmˈpetətɪv | Đuôi -itive nhấn âm "pet" ngay trước nó, nguyên âm là /e/.
+S initiative | i-*ni-tia-tive | ɪˈnɪʃətɪv | Nhấn âm hai. Phần "tia" chỉ đọc nhẹ là /ʃə/.
+S administrative | ad-*min-is-tra-tive | ədˈmɪnɪstreɪtɪv | Giữ trọng âm của "administer": nhấn "min".
+S innovative | *in-no-va-tive | ˈɪnəveɪtɪv | Giữ trọng âm của "innovate": nhấn âm đầu.
+S repetitive | re-*pet-i-tive | rɪˈpetətɪv | Nhấn "pet" như "competitive", dù danh từ "repetition" nhấn "ti".
+S persuasive | per-*sua-sive | pərˈsweɪsɪv | Đuôi -sive nhấn ngay âm trước nó là "sua", đọc /sweɪ/.
+S imperative | im-*per-a-tive | ɪmˈperətɪv | Nhấn âm hai. Từ này không có từ gốc ngắn hơn nên cần nhớ riêng.
+
+# v4-stress-shift-family | C1 | word-stress | Origin, original, originality: trọng âm chạy theo đuôi | Nghe sự thay đổi trọng âm trong một họ từ.
+R Đuôi trung tính :: -ment, -ness, -ly, -er không làm đổi trọng âm.
+R Đuôi kéo trọng âm :: -al (từ dài), -ity, -ian, -ous kéo trọng âm về gần cuối: IN-dus-try → in-DUS-tri-al.
+R Nguyên âm đổi theo :: Âm hết được nhấn thì yếu thành /ə/: MA-jor /eɪ/, ma-JOR-i-ty /mə/.
+V The original painting is in Hue. = Bức tranh gốc ở Huế.
+V He has a strong personality. = Anh ấy có cá tính mạnh.
+X o-RI-gin > O-ri-gin :: Danh từ "origin" nhấn âm đầu, chỉ tính từ "original" mới nhấn âm hai.
+S original | o-*rig-i-nal | əˈrɪdʒənl | Đuôi -al kéo trọng âm từ "o" sang "rig". Danh từ "origin" nhấn âm đầu.
+S originality | o-rig-i-*nal-i-ty | əˌrɪdʒəˈnæləti | Đuôi -ity kéo trọng âm chính tới "nal", ngay trước đuôi.
+S industrial | in-*dus-tri-al | ɪnˈdʌstriəl | "Industry" nhấn "in", còn "industrial" nhấn "dus".
+S personality | per-so-*nal-i-ty | ˌpɜːrsəˈnæləti | "Personal" nhấn âm đầu; thêm -ity thì trọng âm chính chuyển sang "nal".
+S majority | ma-*jor-i-ty | məˈdʒɔːrəti | "Major" nhấn âm đầu; khi thêm -ity, âm đầu yếu thành /mə/.
+S mechanism | *mech-a-ni-sm | ˈmekənɪzəm | Danh từ đuôi -ism giữ trọng âm ở âm đầu. "Mechanical" thì nhấn "chan".
+S courageous | cou-*ra-geous | kəˈreɪdʒəs | "Courage" nhấn âm đầu, "courageous" nhấn âm hai với nguyên âm /eɪ/.
+S mathematician | math-e-ma-*ti-cian | ˌmæθəməˈtɪʃn | Đuôi -ician luôn nhấn ngay trước "cian". "Mathematics" thì nhấn "mat".
+
+# v4-stress-long-prefix | C1 | word-stress | Tiền tố có hai âm tiết: over-, under-, inter- | Tách tiền tố để tìm trọng âm chính.
+R Động từ và tính từ :: Tiền tố chỉ mang trọng âm phụ, trọng âm chính nằm ở từ gốc: o-ver-COME, un-der-ES-ti-mate.
+R Danh từ ghép :: Danh từ có over-, under- lại hay nhấn tiền tố: an O-ver-coat, the UN-der-ground.
+R Hai tiền tố ngắn :: mis-un-der-STAND: trọng âm vẫn ở phần gốc.
+V Do not underestimate her. = Đừng đánh giá thấp cô ấy.
+V The cost was overwhelming. = Chi phí lớn đến choáng ngợp.
+X UN-der-es-ti-mate > un-der-ES-ti-mate :: Trọng âm chính ở động từ gốc "estimate", không ở tiền tố.
+S underestimate | un-der-*es-ti-mate | ˌʌndərˈestɪmeɪt | Từ gốc "estimate" nhấn "es", thêm tiền tố thì không đổi. | ipa
+S overwhelming | o-ver-*whelm-ing | ˌoʊvərˈwelmɪŋ | Trọng âm chính ở "whelm", tiền tố "over" chỉ mang trọng âm phụ.
+S interaction | in-ter-*ac-tion | ˌɪntərˈækʃn | Đuôi -tion nhấn ngay trước nó là "ac"; "inter" mang trọng âm phụ.
+S overcoat | *o-ver-coat | ˈoʊvərkoʊt | Đây là danh từ ghép (áo khoác dài) nên nhấn phần đầu "o".
+S misunderstanding | mis-un-der-*stand-ing | ˌmɪsʌndərˈstændɪŋ | Trọng âm chính vẫn ở gốc "stand" dù có hai tiền tố.
+S supernatural | su-per-*nat-u-ral | ˌsuːpərˈnætʃrəl | Từ gốc "natural" nhấn "nat"; "super" mang trọng âm phụ.
+S underground | *un-der-ground | ˈʌndərɡraʊnd | Khi là tính từ đứng trước danh từ hoặc danh từ chỉ tàu điện ngầm thì nhấn "un".
+S counterproductive | coun-ter-pro-*duc-tive | ˌkaʊntərprəˈdʌktɪv | Trọng âm chính ở "duc" như trong "productive"; "counter" mang trọng âm phụ.
+
+# v4-final-clusters-2 | C1 | final-sounds | Asks, texts, next: cụm phụ âm cuối dày | Nghe từng phụ âm trong cụm ba âm.
+R Đừng bỏ âm giữa :: "Facts" có /kts/, "asks" có /sks/. Lưỡi đi qua từng vị trí thật nhanh.
+R Âm cuối mang ngữ pháp :: Chữ -s và -ed ở cuối cho biết số nhiều hoặc thì, nên bỏ đi là mất nghĩa.
+R Luyện chậm trước :: Nói "ask – s", rồi rút ngắn khoảng nghỉ cho tới khi thành "asks".
+V She asks good questions. = Cô ấy đặt câu hỏi hay.
+V The next text is short. = Bài tiếp theo ngắn.
+X She ask me every day. > She asks me every day. :: Phải nghe được /s/ cuối trong cụm /sks/.
+M asks | ask | æsks | æsk | Sau /k/ còn một âm /s/ nữa.
+M guest | guess | ɡest | ɡes | Có tiếng bật /t/ sau /s/. "Guest" là khách, "guess" là đoán.
+M mix | mixed | mɪks | mɪkst | Dừng lại ở /s/, không có /t/ phía sau.
+M facts | fact | fækts | fækt | Kết thúc bằng tiếng xì /s/ sau /t/, nên là số nhiều.
+M risk | risks | rɪsk | rɪsks | Dừng ở /k/, không có /s/ phía sau.
+D Have you seen the text? | Have you seen the test? | Have you seen the tech? | "Text" /tekst/ có đủ /k/, /s/, /t/. "Test" /test/ thiếu âm /k/, còn "tech" /tek/ dừng ở /k/.
+D He tasted the soup. | He tastes the soup. | He tests the soup. | "Tasted" /ˈteɪstɪd/ có thêm một âm tiết /ɪd/. "Tastes" chỉ có một âm tiết.
+D She lifts heavy boxes. | She lift heavy boxes. | She lifted heavy boxes. | "Lifts" /lɪfts/ kết thúc bằng /ts/. "Lifted" có thêm âm tiết /ɪd/.
+
+# v4-zh-sound | C1 | consonants | Âm /ʒ/ hiếm gặp: measure, genre, beige | Phân biệt /ʒ/ với /ʃ/, /dʒ/ và /z/.
+R Cách đọc /ʒ/ :: Đặt miệng như /ʃ/ (shhh) rồi thêm rung ở cổ họng.
+R Ở đâu có /ʒ/ :: -sure (measure, leisure), -sion sau nguyên âm (decision), từ gốc Pháp (genre, beige).
+R Không phải lúc nào -sure, -sion cũng là /ʒ/ :: pressure, mission, tension đọc /ʃ/.
+V We measured the garage. = Chúng tôi đo ga-ra.
+V It was an unusual decision. = Đó là một quyết định khác thường.
+X measure /ˈmezə/ > measure /ˈmeʒər/ :: Đọc /z/ là chưa đủ, phải lùi lưỡi và tròn môi như khi đọc "sh".
+Q leisure | - | Phụ âm ở giữa từ bạn nghe là âm nào? | /ʒ/ | /ʃ/ | /z/ | /dʒ/ | "Leisure" đọc là /ˈliːʒər/ (Mỹ) hoặc /ˈleʒə/ (Anh). Âm giữa là /ʒ/ có rung.
+Q pressure | - | Phụ âm ở giữa từ bạn nghe là âm nào? | /ʃ/ | /ʒ/ | /s/ | /z/ | "Pressure" đọc là /ˈpreʃər/. Chữ "ss" cho âm không rung /ʃ/, khác với "measure".
+Q explosion | - | Phụ âm đầu của âm tiết cuối trong từ bạn nghe là âm nào? | /ʒ/ | /ʃ/ | /z/ | /tʃ/ | "Explosion" đọc là /ɪkˈsploʊʒn/. Sau nguyên âm, -sion thường đọc /ʒn/.
+Q tension | - | Phụ âm đầu của âm tiết cuối trong từ bạn nghe là âm nào? | /ʃ/ | /ʒ/ | /z/ | /dʒ/ | "Tension" đọc là /ˈtenʃn/. Sau phụ âm /n/, -sion đọc không rung là /ʃn/.
+Q beige | - | Âm cuối của từ bạn nghe là âm nào? | /ʒ/ | /dʒ/ | /ɡ/ | /ʃ/ | "Beige" đọc là /beɪʒ/, từ gốc Pháp nên không có tiếng bật /d/ ở đầu âm cuối.
+Q genre | ˈʒɑːnrə | Từ bạn nghe bắt đầu bằng âm nào? | /ʒ/ | /dʒ/ | /ɡ/ | /j/ | "Genre" đọc là /ˈʒɑːnrə/, từ gốc Pháp. Nhiều người đọc nhầm thành /dʒ/ như "general".
+Q casual | - | Phụ âm ở giữa từ bạn nghe là âm nào? | /ʒ/ | /z/ | /s/ | /ʃ/ | "Casual" đọc là /ˈkæʒuəl/, cùng kiểu với "usual" và "visual".
+Q version | - | Phụ âm đầu của âm tiết cuối trong từ bạn nghe là âm nào? | /ʒ/ | /ʃ/ | /z/ | /tʃ/ | "Version" đọc là /ˈvɜːrʒn/ trong giọng Mỹ. Giọng Anh hay đọc /ˈvɜːʃn/, nên bạn có thể gặp cả hai.
+
+# v4-stress-c2-abstract | C2 | word-stress | Từ học thuật hiếm: ubiquitous, paradigm, anachronism | Tìm trọng âm trong từ dài ít gặp.
+R Đuôi -ous, -ism và -y :: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy.
+R Đuôi -ic :: Vẫn nhấn ngay trước đuôi: id-i-o-syn-CRAT-ic.
+R Chữ câm và chữ lạ :: paradigm bỏ g, nhưng "paradigmatic" lại đọc g.
+V Smartphones are ubiquitous. = Điện thoại thông minh có mặt khắp nơi.
+V His habits are idiosyncratic. = Thói quen của ông ấy rất riêng.
+X u-bi-QUI-tous > u-BIQ-ui-tous :: Trọng âm ở "biq", và âm này đọc ngắn /bɪk/.
+S ubiquitous | u-*biq-ui-tous | juːˈbɪkwɪtəs | Nhấn âm hai, âm thứ ba từ cuối. Từ này bắt đầu bằng âm /j/.
+S paradigm | *par-a-digm | ˈpærədaɪm | Nhấn âm đầu. Chữ g câm và phần cuối vần với "time".
+S anachronism | a-*nach-ro-ni-sm | əˈnækrənɪzəm | Nhấn âm hai; "ch" đọc là /k/ vì gốc Hy Lạp.
+S idiosyncratic | id-i-o-syn-*crat-ic | ˌɪdioʊsɪnˈkrætɪk | Đuôi -ic kéo trọng âm chính tới "crat", ngay trước nó.
+S juxtaposition | jux-ta-po-*si-tion | ˌdʒʌkstəpəˈzɪʃn | Đuôi -tion nhấn ngay trước nó là "si", đọc /zɪ/.
+S superfluous | su-*per-flu-ous | suːˈpɜːrfluəs | Nhấn "per", không nhấn "su" như nhiều người đoán từ "super".
+S magnanimous | mag-*nan-i-mous | mæɡˈnænɪməs | Nhấn âm thứ ba từ cuối. Danh từ "magnanimity" chuyển trọng âm sang "nim".
+S epistemology | e-pis-te-*mol-o-gy | ɪˌpɪstəˈmɑːlədʒi | Đuôi -ology luôn nhấn "ol" ở ngay đầu đuôi.
+
+# v4-french-final-letters | C2 | spelling-sound | Debris, rapport, coup: chữ cuối không đọc | Đọc đúng từ gốc Pháp trong văn viết trang trọng.
+R Phụ âm cuối câm :: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris.
+R Đuôi -et, -é :: Đọc là /eɪ/: ballet, buffet, cliché, gourmet.
+R Số nhiều đặc biệt :: corps viết giống nhau: số ít /kɔːr/, số nhiều /kɔːrz/.
+V She has a good rapport with her students. = Cô ấy có quan hệ rất hợp với học trò.
+V The coup failed within hours. = Cuộc đảo chính thất bại sau vài giờ.
+X debris /ˈdebrɪs/ > debris /dəˈbriː/ :: Chữ s cuối câm và trọng âm ở âm hai (Mỹ).
+Q rapport | ræˈpɔːr | Từ bạn nghe kết thúc giống từ nào? | four | sport | part | rope | "Rapport" đọc là /ræˈpɔːr/, chữ t cuối câm, nên vần với "four".
+Q debris | - | Từ bạn nghe có vần giống từ nào? | free | kiss | freeze | dries | "Debris" đọc là /dəˈbriː/, chữ s cuối câm. Từ này không đếm được: some debris.
+Q coup | - | Từ bạn nghe có vần giống từ nào? | too | soup | cup | cow | "Coup" đọc là /kuː/, chữ p câm, khác với "soup" /suːp/ dù viết gần giống.
+Q gourmet | - | Âm cuối của từ bạn nghe giống từ nào? | day | met | me | mat | "Gourmet" đọc là /ˈɡʊrmeɪ/ hoặc /ɡʊrˈmeɪ/, đuôi -et là /eɪ/ và chữ t câm.
+Q depot | - | Âm cuối của từ bạn nghe giống từ nào? | go | got | two | put | "Depot" (kho, bến xe) đọc là /ˈdiːpoʊ/, chữ t câm. Nhiều người đọc nhầm thành "deep-ot".
+Q corps | kɔːr | Từ bạn nghe đọc giống hệt từ nào? | core | corpse | cops | cores | "Corps" (quân đoàn, đoàn) đọc là /kɔːr/, bỏ cả p và s. "Corpse" /kɔːrps/ lại là thi thể, nên đọc nhầm rất tai hại.
+Q rendezvous | ˈrɑːndeɪvuː | Từ bạn nghe có mấy âm tiết và kết thúc giống từ nào? | 3, như "you" | 4, như "us" | 3, như "house" | 2, như "vows" | "Rendezvous" đọc là /ˈrɑːndeɪvuː/, ba âm tiết. Chữ z và s đều câm.
+Q bourgeois | - | Âm giữa của từ bạn nghe, viết là "ge", đọc là gì? | /ʒ/ | /dʒ/ | /ɡ/ | /z/ | "Bourgeois" đọc là /bʊrˈʒwɑː/, "ge" là /ʒ/ và chữ s cuối câm. Danh từ "bourgeoisie" lại kết thúc bằng /ziː/.
+
+# v4-greek-first-letters | C2 | spelling-sound | Pseudo-, pneu-, mne-, rh-: chữ đầu câm | Đọc đúng những cụm phụ âm gốc Hy Lạp.
+R Chữ đầu câm :: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/.
+R rh và x :: rh đọc /r/: rhetoric, rhythm. x đầu từ đọc /z/: xenophobia, xylophone.
+R Ở giữa từ thì đọc lại :: "Amnesia" đọc cả m và n vì hai chữ thuộc hai âm tiết khác nhau.
+V Mark Twain was a pseudonym. = Mark Twain là một bút danh.
+V He was admitted with pneumonia. = Ông nhập viện vì viêm phổi.
+X psychology /psaɪˈkɑːlədʒi/ > psychology /saɪˈkɑːlədʒi/ :: Chữ p đầu từ câm hoàn toàn.
+Q pseudonym | - | Từ bạn nghe bắt đầu bằng âm nào? | /s/ | /p/ | /z/ | /ʃ/ | "Pseudonym" đọc là /ˈsuːdənɪm/, chữ p câm. Nghĩa là bút danh, tên giả.
+Q pneumatic | - | Từ bạn nghe bắt đầu bằng âm nào? | /n/ | /p/ | /m/ | /f/ | "Pneumatic" (chạy bằng khí nén) đọc là /nuːˈmætɪk/, chữ p câm như trong "pneumonia".
+Q mnemonic | - | Từ bạn nghe bắt đầu bằng âm nào? | /n/ | /m/ | /e/ | /j/ | "Mnemonic" (mẹo ghi nhớ) đọc là /nɪˈmɑːnɪk/, chữ m đầu câm. Trọng âm rơi vào âm hai.
+Q xenophobia | - | Từ bạn nghe bắt đầu bằng âm nào? | /z/ | /ks/ | /s/ | /ɡz/ | "Xenophobia" (sự bài ngoại) đọc là /ˌzenəˈfoʊbiə/. Chữ x đứng đầu từ đọc là /z/.
+Q amnesia | - | Trong từ bạn nghe, chữ "mn" đọc thế nào? | cả /m/ và /n/ | chỉ /m/ | chỉ /n/ | không đọc chữ nào | "Amnesia" (chứng mất trí nhớ) đọc là /æmˈniːʒə/: /m/ kết thúc âm một, /n/ mở đầu âm hai.
+Q rhetoric | - | Từ bạn nghe nhấn vào âm tiết nào? | âm 1 | âm 2 | âm 3 | âm 4 | "Rhetoric" đọc là /ˈretərɪk/, nhấn âm đầu dù có đuôi -ic. Tính từ "rhetorical" thì nhấn "tor".
+Q column | - | Chữ nào trong từ bạn nghe KHÔNG được đọc? | n | l | m | c | "Column" đọc là /ˈkɑːləm/, chữ n cuối câm. Trong "columnist" chữ n lại được đọc.
+Q solemn | - | Âm cuối của từ bạn nghe là âm nào? | /m/ | /n/ | /mn/ | /ŋ/ | "Solemn" (trang nghiêm) đọc là /ˈsɑːləm/, chữ n câm. Danh từ "solemnity" đọc lại cả hai âm.
+
+# v4-spelling-traps-c2 | C2 | spelling-sound | Indict, segue, awry: viết một đằng đọc một nẻo | Sửa những lỗi đọc mà cả người giỏi cũng mắc.
+R Vì sao :: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo.
+R Cách học :: Tra phiên âm mỗi khi gặp từ mới trong sách, trước khi dùng nó để nói.
+R Ghi bằng vần :: Ghi cạnh từ một từ vần với nó: indict – invite, quay – key.
+V He was indicted for fraud. = Ông ta bị truy tố vì lừa đảo.
+V Our plans went awry. = Kế hoạch của chúng tôi bị đổ bể.
+X awry /ˈɔːri/ > awry /əˈraɪ/ :: Từ này gồm a + wry, vần với "a try".
+Q indict | - | Từ bạn nghe có vần giống từ nào? | invite | predict | insist | direct | "Indict" (truy tố) đọc là /ɪnˈdaɪt/, chữ c câm, vần với "invite", không vần với "predict".
+Q awry | - | Từ bạn nghe có vần giống từ nào? | July | sorry | story | array | "Awry" (lệch, hỏng) đọc là /əˈraɪ/, nhấn âm hai, vần với "July".
+Q segue | - | Từ bạn nghe có mấy âm tiết? | 2 | 1 | 3 | 4 | "Segue" (chuyển ý mượt mà) đọc là /ˈseɡweɪ/, hai âm tiết, không đọc giống "league" một âm tiết.
+Q quay | - | Từ bạn nghe đọc giống hệt từ nào? | key | way | kay | choir | "Quay" (bến tàu) đọc là /kiː/, giống hệt "key". Chữ viết đến từ tiếng Pháp.
+Q colonel | - | Từ bạn nghe đọc giống hệt từ nào? | kernel | colonial | canal | corner | "Colonel" (đại tá) đọc là /ˈkɜːrnl/, giống "kernel" (hạt nhân). Chữ l đầu không được đọc là /l/.
+Q choir | - | Từ bạn nghe có vần giống từ nào? | fire | door | chair | her | "Choir" (dàn hợp xướng) đọc là /ˈkwaɪər/, vần với "fire". Không có âm /tʃ/ ở đầu.
+Q subtle | - | Từ bạn nghe có vần giống từ nào? | shuttle | bubble | subtitle | stable | "Subtle" (tinh tế) đọc là /ˈsʌtl/, chữ b câm, vần với "shuttle".
+Q epoch | - | Âm cuối của từ bạn nghe là âm nào? | /k/ | /tʃ/ | /ʃ/ | /p/ | "Epoch" (kỷ nguyên) đọc là /ˈepək/, gốc Hy Lạp nên "ch" là /k/, giống như "epic".
+
+# v4-stress-part-of-speech-c2 | C2 | word-stress | Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa | Nghe trọng âm để chọn đúng nghĩa của từ viết giống nhau.
+R Danh từ nhấn đầu :: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào).
+R Tính từ, động từ nhấn sau :: con-TENT (hài lòng), in-VAL-id (không hợp lệ), en-TRANCE (mê hoặc).
+R Attribute :: Danh từ AT-tri-bute (thuộc tính), động từ at-TRIB-ute (quy cho).
+V The content of the letter left her content. = Nội dung bức thư khiến cô hài lòng.
+V Critics attribute the play to Marlowe. = Các nhà phê bình cho rằng vở kịch là của Marlowe.
+X an IN-va-lid password > an in-VAL-id password :: Nghĩa "không hợp lệ" nhấn âm hai.
+Q content | ˈkɑːntent | Bạn nghe "content" đọc như vậy thì nghĩa là gì? | nội dung | hài lòng | cuộc thi | lục địa | Nhấn âm đầu /ˈkɑːntent/ là danh từ "nội dung". Nghĩa "hài lòng" là tính từ, nhấn âm hai.
+P attribute | ˈætrɪbjuːt | əˈtrɪbjuːt | v | at-*trib-ute | Nhấn âm hai là động từ: quy cho, cho là của.
+Q invalid | ˈɪnvəlɪd | Bạn nghe "invalid" đọc như vậy thì nghĩa là gì? | người ốm yếu lâu năm | không hợp lệ | rất quý giá | thung lũng | Nhấn âm đầu /ˈɪnvəlɪd/ là danh từ cũ chỉ người ốm yếu lâu năm, ngày nay nên tránh dùng. Nghĩa "không hợp lệ" nhấn âm hai.
+P entrance | ˈentrəns | ɪnˈtræns | v | en-*trance | Nhấn âm hai là động từ: mê hoặc, làm say đắm.
+P attribute | ˈætrɪbjuːt | əˈtrɪbjuːt | n | *at-tri-bute | Nhấn âm đầu là danh từ: thuộc tính, phẩm chất.
+P entrance | ˈentrəns | ɪnˈtræns | n | *en-trance | Nhấn âm đầu là danh từ: lối vào.
+Q content | kənˈtent | Bạn nghe "content" đọc như vậy thì câu nào hợp nghĩa? | She is content with her life. | The content is out of date. | The video content is free. | Check the content first. | Nhấn âm hai /kənˈtent/ là tính từ "hài lòng". Ba câu kia cần danh từ "nội dung", nhấn âm đầu.
+Q invalid | ɪnˈvælɪd | Bạn nghe "invalid" đọc như vậy thì nghĩa là gì? | không hợp lệ | người ốm yếu | vô giá | tàng hình | Nhấn âm hai /ɪnˈvælɪd/ là tính từ "không hợp lệ", thường nói về vé, mật khẩu, lập luận.
+
+# v4-stress-able | C2 | word-stress | Comparable, admirable, irreparable: -able khác động từ gốc | Nhớ những từ có -able chuyển trọng âm lên đầu.
+R Quy tắc chung :: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble.
+R Nhóm đặc biệt :: Một số từ chuyển trọng âm lên trước: com-PARE → COM-pa-ra-ble, ad-MIRE → AD-mi-ra-ble, pre-FER → PREF-er-a-ble.
+R Nghĩa cũng lệch :: Comparable = tương đương, không chỉ là "có thể so sánh".
+V The two towns are comparable in size. = Hai thị trấn có diện tích tương đương.
+V It would be preferable to wait. = Chờ thì tốt hơn.
+X com-PAR-a-ble > COM-pa-ra-ble :: Dạng chuẩn trong từ điển nhấn âm đầu, khác với động từ "compare".
+S comparable | *com-pa-ra-ble | ˈkɑːmpərəbl | Trọng âm lên âm đầu, khác với động từ "compare" nhấn âm hai.
+S admirable | *ad-mi-ra-ble | ˈædmərəbl | Động từ "admire" nhấn âm hai, còn tính từ nhấn âm đầu.
+S preferable | *pref-er-a-ble | ˈprefərəbl | Động từ "prefer" nhấn âm hai, còn tính từ nhấn "pref".
+S irreparable | ir-*rep-a-ra-ble | ɪˈrepərəbl | Động từ "repair" nhấn âm hai, nhưng ở đây nhấn "rep" với nguyên âm ngắn /e/.
+S reliable | re-*li-a-ble | rɪˈlaɪəbl | Từ này theo quy tắc chung: giữ trọng âm của "rely".
+S reputable | *rep-u-ta-ble | ˈrepjətəbl | Danh từ "repute" nhấn âm hai, tính từ "reputable" (có uy tín) nhấn âm đầu.
+S negligible | *neg-li-gi-ble | ˈneɡlɪdʒəbl | Đuôi -ible. Nhấn âm đầu dù danh từ "neglect" nhấn âm hai.
+S indispensable | in-dis-*pen-sa-ble | ˌɪndɪˈspensəbl | Giữ trọng âm ở "pen"; tiền tố "in" chỉ mang trọng âm phụ.
+
+# v4-near-twins-c2 | C2 | vowels | Moral – morale, eminent – imminent: cặp từ suýt giống nhau | Nghe khác biệt nhỏ giữa những từ dễ lẫn khi viết và nói.
+R Khác trọng âm :: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự).
+R Khác một âm :: eminent /e/ (lỗi lạc) – imminent /ɪ/ (sắp xảy ra); corps /kɔːr/ – corpse /kɔːrps/.
+R Dùng nghĩa để kiểm tra :: Sau khi nghe, thử thay cả hai từ vào câu xem câu nào có lý.
+V The team's morale was high. = Tinh thần của đội rất cao.
+V A storm is imminent. = Một cơn bão sắp ập đến.
+X the personal department > the personnel department :: Bộ phận nhân sự là "personnel", nhấn âm cuối.
+M morale | moral | məˈræl | ˈmɔːrəl | Nhấn âm hai: tinh thần của một nhóm. "Moral" là thuộc về đạo đức.
+M imminent | eminent | ˈɪmɪnənt | ˈemɪnənt | Âm đầu ngắn /ɪ/: sắp xảy ra. "Eminent" là lỗi lạc.
+M humane | human | hjuːˈmeɪn | ˈhjuːmən | Nhấn âm hai với /eɪ/: nhân đạo. "Human" là con người.
+M precede | proceed | prɪˈsiːd | proʊˈsiːd | Âm đầu là /prɪ/: đi trước. "Proceed" là tiếp tục tiến hành.
+M conscience | conscious | ˈkɑːnʃəns | ˈkɑːnʃəs | Có /n/ trước /s/ cuối: lương tâm. "Conscious" là tỉnh táo, có ý thức.
+M ingenuous | ingenious | ɪnˈdʒenjuəs | ɪnˈdʒiːniəs | Âm nhấn là /e/ ngắn: ngây thơ, thật thà. "Ingenious" (tài tình) có /iː/ dài.
+D She works in personnel. | She works in person. | She works in personal. | "Personnel" /ˌpɜːrsəˈnel/ nhấn âm cuối, nghĩa là bộ phận nhân sự.
+D They found a corpse. | They found a corps. | They found a cop. | "Corpse" /kɔːrps/ (thi thể) có đủ /p/ và /s/ ở cuối. "Corps" chỉ đọc /kɔːr/.
+
+# v4-letters-x | C1 | spelling-sound | Chữ "x" có năm cách đọc: exit, exam, luxury | Chọn đúng /ks/, /ɡz/, /kʃ/ hay /z/ khi gặp chữ x.
+R /ɡz/ :: "Ex-" không mang trọng âm và đứng trước nguyên âm: exam, exist, exaggerate.
+R /ks/ :: "Ex-" mang trọng âm hoặc đứng trước phụ âm: execute, expert, explain. Cuối từ cũng là /ks/: fix.
+R /kʃ/ và /z/ :: Trước -ious, -ury thường là /kʃ/: anxious, luxury. Đầu từ là /z/: xylophone.
+V The exam starts at nine. = Bài thi bắt đầu lúc chín giờ.
+V He plays the xylophone. = Anh ấy chơi đàn phiến gỗ.
+X exam /ɪkˈsæm/ > exam /ɪɡˈzæm/ :: Người Việt hay đọc mọi chữ x thành /s/ hoặc /ks/.
+Q exist | - | Chữ "x" trong từ bạn nghe đọc là gì? | /ɡz/ | /ks/ | /z/ | /kʃ/ | "Exist" đọc là /ɪɡˈzɪst/. Trọng âm nằm sau "ex-" và tiếp theo là nguyên âm nên x là /ɡz/.
+Q execute | - | Chữ "x" trong từ bạn nghe đọc là gì? | /ks/ | /ɡz/ | /z/ | /kʃ/ | "Execute" đọc là /ˈeksɪkjuːt/. Trọng âm ở ngay "ex-" nên x là /ks/.
+Q executive | - | Chữ "x" trong từ bạn nghe đọc là gì? | /ɡz/ | /ks/ | /kʃ/ | /z/ | "Executive" đọc là /ɪɡˈzekjətɪv/. Trọng âm chạy sang âm hai nên x đổi thành /ɡz/, khác "execute".
+Q anxious | - | Chữ "x" trong từ bạn nghe đọc là gì? | /kʃ/ | /ks/ | /ɡz/ | /z/ | "Anxious" đọc là /ˈæŋkʃəs/. Trước "-ious", chữ x thành /kʃ/, giống "ct" trong "action".
+Q anxiety | - | Chữ "x" trong từ bạn nghe đọc là gì? | /z/ | /kʃ/ | /ks/ | /ɡ/ | "Anxiety" đọc là /æŋˈzaɪəti/. Cùng họ với "anxious" nhưng x ở đây chỉ là /z/ sau /ŋ/.
+Q xylophone | - | Âm đầu của từ bạn nghe là âm nào? | /z/ | /s/ | /ks/ | /ʃ/ | "Xylophone" đọc là /ˈzaɪləfoʊn/. Chữ x đứng đầu từ gốc Hy Lạp đọc là /z/.
+Q exhibition | - | Phần đầu "exh" của từ bạn nghe đọc là gì? | /eks/ | /ɪɡz/ | /eksh/ | /ɪɡʒ/ | "Exhibition" đọc là /ˌeksɪˈbɪʃn/, chữ h câm. Động từ "exhibit" thì đọc là /ɪɡˈzɪbɪt/.
+Q luxury | - | Giữa từ bạn nghe có âm nào? | /kʃ/ | /ks/ | /ɡz/ | /tʃ/ | "Luxury" đọc là /ˈlʌkʃəri/. Tính từ "luxurious" trong giọng Mỹ thường chuyển thành /ɡʒ/.
+
+# v4-vanishing-syllables | C1 | word-stress | Âm tiết biến mất: vegetable, business, Wednesday | Đếm đúng số âm tiết thật sự được đọc.
+R Âm yếu bị nuốt :: Trong từ dài, nguyên âm yếu đứng sau âm nhấn hay biến mất: EV-(e)ry, FAM-(i)ly, BUS-(i)ness.
+R Cách nhớ :: Gạch chữ bị nuốt khi ghi từ mới: veg(e)table, int(e)resting, choc(o)late.
+R Đừng thêm âm :: Có từ người học lại thêm âm không có: "athlete" chỉ có hai âm tiết, "mischievous" có ba.
+V We had a different teacher on Wednesday. = Hôm thứ Tư chúng tôi có một giáo viên khác.
+V The restaurant was comfortable. = Nhà hàng rất dễ chịu.
+X com-for-ta-ble (nhấn "ta") > COMF-ta-ble (nhấn âm đầu) :: "Comfortable" nhấn âm đầu, các âm sau rất nhẹ.
+Q vegetable | - | Từ bạn nghe có mấy âm tiết? | 3 | 4 | 2 | 5 | "Vegetable" đọc là /ˈvedʒtəbl/, ba âm tiết. Chữ e thứ hai bị nuốt nên không đọc "ve-ge-ta-ble".
+Q business | - | Từ bạn nghe có mấy âm tiết? | 2 | 3 | 1 | 4 | "Business" đọc là /ˈbɪznəs/, hai âm tiết. Chữ i không đọc.
+Q Wednesday | - | Từ bạn nghe có mấy âm tiết? | 2 | 3 | 4 | 1 | "Wednesday" đọc là /ˈwenzdeɪ/, hai âm tiết. Chữ d đầu tiên và chữ e sau n đều câm.
+Q temperature | - | Từ bạn nghe có mấy âm tiết? | 3 | 4 | 5 | 2 | Người đọc nói /ˈtemprətʃər/, ba âm tiết. Cách đọc bốn âm tiết cũng có trong từ điển nhưng ít gặp khi nói tự nhiên.
+Q athlete | - | Từ bạn nghe có mấy âm tiết? | 2 | 3 | 4 | 1 | "Athlete" đọc là /ˈæθliːt/, hai âm tiết. Đừng chèn thêm âm thành "a-tha-lete".
+Q mischievous | - | Từ bạn nghe có mấy âm tiết? | 3 | 4 | 2 | 5 | "Mischievous" đọc là /ˈmɪstʃɪvəs/, ba âm tiết, nhấn âm đầu. Nhiều người bản ngữ cũng đọc nhầm thành bốn.
+Q laboratory | - | Người đọc nói từ này với mấy âm tiết? | 4 | 5 | 3 | 6 | Giọng Mỹ đọc /ˈlæbrətɔːri/, bốn âm tiết, nuốt chữ o đầu. Giọng Anh nhấn âm hai: /ləˈbɒrətri/.
+Q restaurant | - | Người đọc nói từ này với mấy âm tiết? | 2 | 3 | 4 | 1 | Người đọc nói /ˈrestrɑːnt/, hai âm tiết. Cách đọc ba âm tiết /ˈrestərɑːnt/ cũng đúng và rất phổ biến.
+
+# v4-learned-plurals | C2 | spelling-sound | Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp | Đọc đúng đuôi số nhiều ít gặp trong văn bản học thuật.
+R -is → -es :: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/.
+R -us → -i :: Thường đọc là /aɪ/: alumnus → alumni /əˈlʌmnaɪ/, stimulus → stimuli /ˈstɪmjəlaɪ/.
+R -a → -ae :: Thường đọc là /iː/: larva → larvae /ˈlɑːrviː/.
+V The data support both hypotheses. = Dữ liệu ủng hộ cả hai giả thuyết.
+V The larvae hatch in spring. = Ấu trùng nở vào mùa xuân.
+X two crisis > two crises :: "Crisis" là số ít. Số nhiều đổi cả chữ viết lẫn cách đọc.
+Q crises | - | Âm cuối của từ bạn nghe là gì? | /siːz/ | /sɪs/ | /sɪz/ | /saɪz/ | Bạn nghe "crises" /ˈkraɪsiːz/, số nhiều. Số ít "crisis" kết thúc bằng /sɪs/.
+Q alumni | - | Từ bạn nghe kết thúc bằng vần của từ nào? | sky | knee | day | now | "Alumni" (cựu sinh viên) đọc là /əˈlʌmnaɪ/, đuôi -i đọc là /aɪ/, vần với "sky".
+Q larvae | - | Từ bạn nghe kết thúc bằng vần của từ nào? | see | sky | say | saw | "Larvae" (ấu trùng) thường đọc là /ˈlɑːrviː/, đuôi -ae đọc là /iː/, vần với "see".
+Q bases | ˈbeɪsɪz | Bạn nghe "bases" đọc như vậy thì đó là số nhiều của từ nào? | base | basis | basin | bass | Đuôi /ɪz/ là số nhiều thường của "base" (căn cứ). Số nhiều của "basis" đọc là /ˈbeɪsiːz/.
+Q bases | ˈbeɪsiːz | Bạn nghe "bases" đọc như vậy thì câu nào hợp nghĩa? | The two theories have different bases. | The army has two bases near here. | He ran round all four bases. | The lamps have heavy metal bases. | Đuôi /iːz/ là số nhiều của "basis" (cơ sở lý luận). Ba câu kia là số nhiều của "base".
+Q analyses | ˈænəlaɪzɪz | Bạn nghe "analyses" đọc như vậy thì đó là loại từ nào? | động từ | danh từ số nhiều | danh từ số ít | tính từ | Nhấn âm đầu, có /aɪ/: động từ "analyse" thêm -s. Danh từ số nhiều đọc là /əˈnæləsiːz/.
+Q hypotheses | - | Đuôi của từ bạn nghe đọc là gì? | /siːz/ | /sɪs/ | /sɪz/ | /θiːz/ | Bạn nghe "hypotheses" /haɪˈpɑːθəsiːz/, số nhiều. Số ít là "hypothesis" với đuôi /sɪs/.
+Q fungi | ˈfʌndʒaɪ | Giữa từ bạn nghe có phụ âm nào sau /n/? | /dʒ/ | /tʃ/ | /k/ | /ʒ/ | Ở đây "fungi" đọc là /ˈfʌndʒaɪ/. Từ điển còn ghi /ˈfʌŋɡaɪ/ với /ɡ/. Số ít "fungus" luôn có /ɡ/.
+
+# v4-place-names | C2 | spelling-sound | Thames, Leicester, Arkansas: địa danh đánh lừa người đọc | Đọc đúng những địa danh có cách đọc khác xa chữ viết.
+R Tên nước Anh :: "-cester" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. "-burgh" đọc là /bərə/: Edinburgh.
+R Tên nước Mỹ gốc Pháp :: Chữ cuối hay câm: Illinois /ˌɪləˈnɔɪ/, Arkansas /ˈɑːrkənsɔː/, Des Moines /dəˈmɔɪn/.
+R Cách học :: Nghe tên trên bản đồ hoặc bản tin trước khi nói. Người bản xứ cũng phải học thuộc từng tên.
+V The Thames runs through London. = Sông Thames chảy qua London.
+V She studied in Edinburgh. = Cô ấy từng học ở Edinburgh.
+X Thames /θeɪmz/ > Thames /temz/ :: "Th" ở đây đọc là /t/ và nguyên âm là /e/.
+Q Thames | - | Từ bạn nghe có vần giống từ nào? | gems | games | teams | times | "Thames" đọc là /temz/, vần với "gems". Chữ h câm và nguyên âm là /e/ ngắn.
+Q Leicester | - | Tên bạn nghe có mấy âm tiết? | 2 | 3 | 4 | 1 | "Leicester" đọc là /ˈlestər/, hai âm tiết, giống tên "Lester". Phần "ice" không được đọc.
+Q Edinburgh | - | Âm cuối của tên bạn nghe giống âm cuối của từ nào? | sofa | iceberg | go | rough | "Edinburgh" kết thúc bằng /ə/ như "sofa": /ˈednbərə/. "-burgh" ở Scotland không đọc như "berg".
+Q Arkansas | - | Phần cuối "-sas" của tên bạn nghe đọc giống từ nào? | saw | sass | says | sash | "Arkansas" đọc là /ˈɑːrkənsɔː/, phần cuối giống "saw". Bang "Kansas" thì đọc chữ s cuối: /ˈkænzəs/.
+Q Illinois | - | Tên bạn nghe có vần giống từ nào? | boy | noise | voice | news | "Illinois" đọc là /ˌɪləˈnɔɪ/, vần với "boy". Chữ s cuối câm vì tên đi qua tiếng Pháp.
+Q Worcester | - | Âm tiết đầu của tên bạn nghe có nguyên âm giống từ nào? | wood | word | wore | wow | "Worcester" đọc là /ˈwʊstər/, chữ r đầu không đọc, nguyên âm là /ʊ/ như "wood".
+Q Versailles | - | Tên bạn nghe có vần giống từ nào? | sky | sails | sell | ale | "Versailles" đọc là /vərˈsaɪ/, vần với "sky". Cụm "-lles" câm như trong tiếng Pháp.
+Q Des Moines | - | Trong tên bạn nghe có đọc chữ "s" nào không? | không chữ nào | chỉ chữ đầu | chỉ chữ sau | cả hai chữ | "Des Moines" (thủ phủ bang Iowa) đọc là /dəˈmɔɪn/. Cả hai chữ s đều câm, theo gốc tiếng Pháp.

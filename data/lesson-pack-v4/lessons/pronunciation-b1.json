@@ -1,0 +1,2582 @@
+{
+ "lessons": [
+  {
+   "key": "pronunciation-v4-pair-bought-boat",
+   "area": "PRONUNCIATION",
+   "level": "B1",
+   "topicKey": "vowels",
+   "topicTitle": "Phân biệt nguyên âm",
+   "topicPosition": 1,
+   "lessonPosition": 301,
+   "title": "Âm /ɔː/ và /oʊ/: bought – boat",
+   "objective": "Phân biệt \"o\" giữ nguyên và \"o\" trượt về /ʊ/.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "/ɔː/",
+      "body": "Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     {
+      "title": "/oʊ/",
+      "body": "Bắt đầu như \"ô\" rồi khép môi dần thành /ʊ/: low, boat, cold."
+     },
+     {
+      "title": "Chính tả",
+      "body": "al, aw, au, ough thường đọc /ɔː/; oa, ow, o…e thường đọc /oʊ/."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I bought a boat.",
+      "vietnamese": "Tôi đã mua một chiếc thuyền."
+     },
+     {
+      "english": "He called because it was cold.",
+      "vietnamese": "Anh ấy gọi vì trời lạnh."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "low /lɔː/",
+      "right": "low /loʊ/",
+      "reason": "Từ \"low\" phải khép môi ở cuối, nếu không người nghe sẽ hiểu là \"law\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "law",
+     "title": "law",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "low",
+     "title": "low",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "boat",
+     "title": "boat",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bought",
+     "title": "bought",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "cold",
+     "title": "cold",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "called",
+     "title": "called",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "walk",
+     "title": "walk",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "woke",
+     "title": "woke",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "coat",
+     "title": "coat",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "caught",
+     "title": "caught",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? law / low",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? law / low",
+       "options": [
+        {
+         "id": "o1",
+         "text": "low"
+        },
+        {
+         "id": "o2",
+         "text": "law"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"law\" /lɔː/, không phải \"low\" /loʊ/. Môi giữ nguyên suốt âm, không khép lại ở cuối.",
+      "example": "law",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-958ecaa70c35f7b17572.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? boat / bought",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? boat / bought",
+       "options": [
+        {
+         "id": "o1",
+         "text": "bought"
+        },
+        {
+         "id": "o2",
+         "text": "boat"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"boat\" /boʊt/, không phải \"bought\" /bɔːt/. Có tiếng trượt về /ʊ/ ngay trước âm /t/.",
+      "example": "boat",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-a0506cea10e49cd858c1.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? called / cold",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? called / cold",
+       "options": [
+        {
+         "id": "o1",
+         "text": "called"
+        },
+        {
+         "id": "o2",
+         "text": "cold"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"cold\" /koʊld/, không phải \"called\" /kɔːld/. Nguyên âm bắt đầu như \"ô\" rồi khép môi trước /ld/.",
+      "example": "cold",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-763a3b69125ba4bed811.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? walk / woke",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? walk / woke",
+       "options": [
+        {
+         "id": "o1",
+         "text": "woke"
+        },
+        {
+         "id": "o2",
+         "text": "walk"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"walk\" /wɔːk/, không phải \"woke\" /woʊk/. Chữ \"l\" câm, nguyên âm mở và giữ nguyên.",
+      "example": "walk",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-56d9a3e9b7e04885881e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? caught / coat",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? caught / coat",
+       "options": [
+        {
+         "id": "o1",
+         "text": "coat"
+        },
+        {
+         "id": "o2",
+         "text": "caught"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"coat\" /koʊt/, không phải \"caught\" /kɔːt/. Môi khép dần trước âm /t/, đúng kiểu của chữ \"oa\".",
+      "example": "coat",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-19d0ac8eb7c4bc187764.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "The hall is dark.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The whole is dark."
+        },
+        {
+         "id": "o2",
+         "text": "The hall is dark."
+        },
+        {
+         "id": "o3",
+         "text": "The hole is dark."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"The hall is dark.\" \"Hall\" /hɔːl/ là hành lang, sảnh. \"Hole\" và \"whole\" đọc giống hệt nhau: /hoʊl/.",
+      "example": "The hall is dark.",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-02f1797500367a31a910.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She saw a ball in the garden.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She saw a bull in the garden."
+        },
+        {
+         "id": "o2",
+         "text": "She saw a bowl in the garden."
+        },
+        {
+         "id": "o3",
+         "text": "She saw a ball in the garden."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She saw a ball in the garden.\" \"Ball\" /bɔːl/ có âm mở; \"bowl\" /boʊl/ khép môi; \"bull\" /bʊl/ rất ngắn.",
+      "example": "She saw a ball in the garden.",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-70273e057972d05b5470.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I need a new coat.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I need a new coat."
+        },
+        {
+         "id": "o2",
+         "text": "I need a new cut."
+        },
+        {
+         "id": "o3",
+         "text": "I need a new cart."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I need a new coat.\" \"Coat\" /koʊt/ có âm trượt. \"Cut\" /kʌt/ ngắn, còn \"cart\" /kɑːrt/ có âm /r/.",
+      "example": "I need a new coat.",
+      "transcript": null,
+      "hint": "/ɔː/: Môi tròn, hàm mở, giữ nguyên một vị trí từ đầu đến cuối: law, bought, called."
+     },
+     "segments": [],
+     "audio": "tts-66c49af72e22a342b83a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-bought-boat",
+     "knowledgeTitle": "Âm /ɔː/ và /oʊ/: bought – boat"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-pair-pack-back",
+   "area": "PRONUNCIATION",
+   "level": "B1",
+   "topicKey": "consonants",
+   "topicTitle": "Phân biệt phụ âm",
+   "topicPosition": 2,
+   "lessonPosition": 301,
+   "title": "Âm /p/ và /b/ ở đầu từ: pack – back",
+   "objective": "Bật hơi mạnh ở /p/ để không bị nghe thành /b/.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "/p/",
+      "body": "Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     {
+      "title": "/b/",
+      "body": "Cũng mím môi nhưng gần như không có hơi, và cổ họng rung sớm."
+     },
+     {
+      "title": "Người Việt hay nhầm",
+      "body": "Tiếng Việt hiếm có \"p\" đầu từ, nên \"pen\" hay bị đọc thành \"ben\"."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Put the pears in the bag.",
+      "vietnamese": "Hãy cho lê vào túi."
+     },
+     {
+      "english": "The big pig is in the park.",
+      "vietnamese": "Con lợn to ở trong công viên."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "park /bɑːrk/",
+      "right": "park /pɑːrk/",
+      "reason": "Không bật hơi thì người nghe sẽ hiểu là \"bark\" (chó sủa)."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "pack",
+     "title": "pack",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "back",
+     "title": "back",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bear",
+     "title": "bear",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "pear",
+     "title": "pear",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "pie",
+     "title": "pie",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "buy",
+     "title": "buy",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "big",
+     "title": "big",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "pig",
+     "title": "pig",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "path",
+     "title": "path",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bath",
+     "title": "bath",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? back / pack",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? back / pack",
+       "options": [
+        {
+         "id": "o1",
+         "text": "back"
+        },
+        {
+         "id": "o2",
+         "text": "pack"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"pack\" /pæk/, không phải \"back\" /bæk/. Có luồng hơi bật ra ngay đầu từ, đó là /p/.",
+      "example": "pack",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-feed6c7bdd55d9f6cd7e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? bear / pear",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? bear / pear",
+       "options": [
+        {
+         "id": "o1",
+         "text": "pear"
+        },
+        {
+         "id": "o2",
+         "text": "bear"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"bear\" /ber/, không phải \"pear\" /per/. Không có luồng hơi ở đầu và cổ họng rung sớm, nên là /b/.",
+      "example": "bear",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-819a3a6a6a7c7b1e0d4e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? buy / pie",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? buy / pie",
+       "options": [
+        {
+         "id": "o1",
+         "text": "pie"
+        },
+        {
+         "id": "o2",
+         "text": "buy"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"pie\" /paɪ/, không phải \"buy\" /baɪ/. Tiếng bật hơi ở đầu cho biết đây là /p/.",
+      "example": "pie",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-2e6a2148a12ccd7e8307.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? big / pig",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? big / pig",
+       "options": [
+        {
+         "id": "o1",
+         "text": "pig"
+        },
+        {
+         "id": "o2",
+         "text": "big"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"big\" /bɪɡ/, không phải \"pig\" /pɪɡ/. Đầu từ mềm và không có hơi, nên là /b/.",
+      "example": "big",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-08a3d2dac137da1e092f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? bath / path",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? bath / path",
+       "options": [
+        {
+         "id": "o1",
+         "text": "path"
+        },
+        {
+         "id": "o2",
+         "text": "bath"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"path\" /pæθ/, không phải \"bath\" /bæθ/. Nghe hơi bật ở đầu; cả hai từ đều kết thúc bằng /θ/.",
+      "example": "path",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-d8bc75b562be8d05cffc.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "They parked in the street.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They backed in the street."
+        },
+        {
+         "id": "o2",
+         "text": "They parked in the street."
+        },
+        {
+         "id": "o3",
+         "text": "They barked in the street."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"They parked in the street.\" \"Parked\" /pɑːrkt/ là đỗ xe. \"Barked\" /bɑːrkt/ là sủa, chỉ khác âm đầu.",
+      "example": "They parked in the street.",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-2641ac7127c4f0a12381.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "He lost his bat.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He lost his pat."
+        },
+        {
+         "id": "o2",
+         "text": "He lost his bat."
+        },
+        {
+         "id": "o3",
+         "text": "He lost his bet."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"He lost his bat.\" \"Bat\" /bæt/ bắt đầu bằng /b/ và có nguyên âm mở rộng /æ/, khác với /e/ trong \"bet\".",
+      "example": "He lost his bat.",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-c6b44bdf04f4d18032c5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Is that a new pill?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Is that a new pill?"
+        },
+        {
+         "id": "o2",
+         "text": "Is that a new bell?"
+        },
+        {
+         "id": "o3",
+         "text": "Is that a new bill?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Is that a new pill?\" \"Pill\" /pɪl/ (viên thuốc) bật hơi ở đầu, còn \"bill\" /bɪl/ (hóa đơn) thì không.",
+      "example": "Is that a new pill?",
+      "transcript": null,
+      "hint": "/p/: Mím môi rồi bật một luồng hơi mạnh, cổ họng không rung. Đặt tay trước miệng sẽ thấy hơi."
+     },
+     "segments": [],
+     "audio": "tts-4bbccf13de6d85d71194.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-pack-back",
+     "knowledgeTitle": "Âm /p/ và /b/ ở đầu từ: pack – back"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-pair-yet-jet",
+   "area": "PRONUNCIATION",
+   "level": "B1",
+   "topicKey": "consonants",
+   "topicTitle": "Phân biệt phụ âm",
+   "topicPosition": 2,
+   "lessonPosition": 302,
+   "title": "Âm /j/ và /dʒ/: yet – jet",
+   "objective": "Tách âm \"y\" lướt và âm \"j\" có tiếng bật.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "/j/",
+      "body": "Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     {
+      "title": "/dʒ/",
+      "body": "Đầu lưỡi chạm vòm rồi bật ra, cổ rung: job, jet, juice."
+     },
+     {
+      "title": "Chữ viết",
+      "body": "Chữ \"u\" đầu từ hay đọc /juː/: use, union. Chữ \"g\" trước e, i hay đọc /dʒ/: gym, gentle."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I haven't seen the jet yet.",
+      "vietnamese": "Tôi chưa nhìn thấy chiếc máy bay phản lực."
+     },
+     {
+      "english": "Do you use a lot of juice?",
+      "vietnamese": "Bạn có dùng nhiều nước ép không?"
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "yes /dʒes/",
+      "right": "yes /jes/",
+      "reason": "Đầu lưỡi không chạm vòm miệng khi đọc \"yes\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "yet",
+     "title": "yet",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "jet",
+     "title": "jet",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "juice",
+     "title": "juice",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "use",
+     "title": "use",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "jam",
+     "title": "jam",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "yam",
+     "title": "yam",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "year",
+     "title": "year",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "jeer",
+     "title": "jeer",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "major",
+     "title": "major",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "mayor",
+     "title": "mayor",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "union",
+     "title": "union",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? jet / yet",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? jet / yet",
+       "options": [
+        {
+         "id": "o1",
+         "text": "yet"
+        },
+        {
+         "id": "o2",
+         "text": "jet"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"yet\" /jet/, không phải \"jet\" /dʒet/. Âm đầu lướt êm, không có tiếng bật.",
+      "example": "yet",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-d7bc19ba3e17f7b6f383.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? juice / use",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? juice / use",
+       "options": [
+        {
+         "id": "o1",
+         "text": "juice"
+        },
+        {
+         "id": "o2",
+         "text": "use"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"juice\" /dʒuːs/, không phải \"use\" /juːs/. Có tiếng bật ở đầu, nên là /dʒ/. \"Use\" ở đây là danh từ, kết thúc bằng /s/.",
+      "example": "juice",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-497e68a3dfea36794951.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? jam / yam",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? jam / yam",
+       "options": [
+        {
+         "id": "o1",
+         "text": "jam"
+        },
+        {
+         "id": "o2",
+         "text": "yam"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"jam\" /dʒæm/, không phải \"yam\" /jæm/. Đầu lưỡi chạm vòm rồi bật ra: /dʒ/. \"Yam\" là khoai mỡ.",
+      "example": "jam",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-c6aa64af5deb28f348e1.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? jeer / year",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? jeer / year",
+       "options": [
+        {
+         "id": "o1",
+         "text": "jeer"
+        },
+        {
+         "id": "o2",
+         "text": "year"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"year\" /jɪr/, không phải \"jeer\" /dʒɪr/. Âm đầu lướt từ vị trí của \"i\", không bật. \"Jeer\" là chế nhạo.",
+      "example": "year",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-4961e4005d577a82dd5e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? major / mayor",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? major / mayor",
+       "options": [
+        {
+         "id": "o1",
+         "text": "mayor"
+        },
+        {
+         "id": "o2",
+         "text": "major"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"major\" /ˈmeɪdʒər/, không phải \"mayor\" /ˈmeɪər/. Ở giữa từ có âm bật /dʒ/. \"Mayor\" (thị trưởng) không có âm này.",
+      "example": "major",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-f3da69735cabca6942ed.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She bought some yellow paint.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She bought some mellow paint."
+        },
+        {
+         "id": "o2",
+         "text": "She bought some jello paint."
+        },
+        {
+         "id": "o3",
+         "text": "She bought some yellow paint."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She bought some yellow paint.\" \"Yellow\" /ˈjeloʊ/ bắt đầu bằng âm lướt /j/, không có tiếng bật như \"jello\".",
+      "example": "She bought some yellow paint.",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-b9b95af23cc8c5115c51.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "He went to jail.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He went to jail."
+        },
+        {
+         "id": "o2",
+         "text": "He went to Yale."
+        },
+        {
+         "id": "o3",
+         "text": "He went to Dale."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"He went to jail.\" \"Jail\" /dʒeɪl/ là nhà tù, còn \"Yale\" /jeɪl/ là tên một trường đại học. Chỉ một âm đầu mà nghĩa khác hẳn.",
+      "example": "He went to jail.",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-cf0fef9f1732ddfbecf7.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn vừa nghe bắt đầu bằng âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn vừa nghe bắt đầu bằng âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/j/"
+        },
+        {
+         "id": "o2",
+         "text": "/dʒ/"
+        },
+        {
+         "id": "o3",
+         "text": "/ʌ/"
+        },
+        {
+         "id": "o4",
+         "text": "/uː/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Union\" đọc là /ˈjuːniən/: có âm /j/ trước /uː/ dù không viết chữ y. Vì vậy ta nói \"a union\", không nói \"an union\".",
+      "example": "union",
+      "transcript": null,
+      "hint": "/j/: Lưỡi nâng gần vòm miệng, hơi đi qua êm, giống \"i\" nói nhanh: yes, year, use."
+     },
+     "segments": [],
+     "audio": "tts-47c7b99b03d7464c051a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-pair-yet-jet",
+     "knowledgeTitle": "Âm /j/ và /dʒ/: yet – jet"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-teens-tens",
+   "area": "PRONUNCIATION",
+   "level": "B1",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 301,
+   "title": "Thirteen hay thirty? Nghe đúng con số",
+   "objective": "Dựa vào trọng âm và âm cuối để nghe đúng số.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Đuôi -teen",
+      "body": "Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     {
+      "title": "Đuôi -ty",
+      "body": "Nhấn âm đầu, đuôi rất ngắn: THIR-ty."
+     },
+     {
+      "title": "Khi không chắc",
+      "body": "Hỏi lại từng chữ số: \"One three or three zero?\""
+     }
+    ],
+    "examples": [
+     {
+      "english": "The bus leaves in fifteen minutes.",
+      "vietnamese": "Xe buýt chạy sau mười lăm phút nữa."
+     },
+     {
+      "english": "My uncle is fifty.",
+      "vietnamese": "Chú tôi năm mươi tuổi."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "thirteen /ˈθɜːrti/",
+      "right": "thirteen /ˌθɜːrˈtiːn/",
+      "reason": "Bỏ âm /n/ cuối thì người nghe sẽ hiểu là ba mươi."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "thirteen",
+     "title": "thirteen",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "thirty",
+     "title": "thirty",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "forty",
+     "title": "forty",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "fourteen",
+     "title": "fourteen",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "sixteen",
+     "title": "sixteen",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "sixty",
+     "title": "sixty",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "eighty",
+     "title": "eighty",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "eighteen",
+     "title": "eighteen",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? thirteen / thirty",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? thirteen / thirty",
+       "options": [
+        {
+         "id": "o1",
+         "text": "thirteen"
+        },
+        {
+         "id": "o2",
+         "text": "thirty"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"thirteen\" /ˌθɜːrˈtiːn/, không phải \"thirty\" /ˈθɜːrti/. Đuôi được nhấn, kéo dài và kết thúc bằng /n/.",
+      "example": "thirteen",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-3c447a3a74a3b5b59368.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? forty / fourteen",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? forty / fourteen",
+       "options": [
+        {
+         "id": "o1",
+         "text": "fourteen"
+        },
+        {
+         "id": "o2",
+         "text": "forty"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"forty\" /ˈfɔːrti/, không phải \"fourteen\" /ˌfɔːrˈtiːn/. Âm đầu được nhấn, đuôi ngắn và không có /n/.",
+      "example": "forty",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-0effe1ac97ebfef0732f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? sixteen / sixty",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? sixteen / sixty",
+       "options": [
+        {
+         "id": "o1",
+         "text": "sixty"
+        },
+        {
+         "id": "o2",
+         "text": "sixteen"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"sixteen\" /ˌsɪksˈtiːn/, không phải \"sixty\" /ˈsɪksti/. Nghe rõ âm /iː/ dài và /n/ ở cuối.",
+      "example": "sixteen",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-bda711bd342957d1d2c4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? eighteen / eighty",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? eighteen / eighty",
+       "options": [
+        {
+         "id": "o1",
+         "text": "eighteen"
+        },
+        {
+         "id": "o2",
+         "text": "eighty"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"eighty\" /ˈeɪti/, không phải \"eighteen\" /ˌeɪˈtiːn/. Nhấn âm đầu \"eigh\", đuôi rất ngắn.",
+      "example": "eighty",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-34de3ea85811839af063.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "The ticket costs seventeen dollars.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The ticket costs seven dollars."
+        },
+        {
+         "id": "o2",
+         "text": "The ticket costs seventy dollars."
+        },
+        {
+         "id": "o3",
+         "text": "The ticket costs seventeen dollars."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"The ticket costs seventeen dollars.\" \"Seventeen\" có âm /n/ ở cuối và nhấn đuôi \"teen\". \"Seventy\" nhấn \"sev\" và hết ở âm /i/.",
+      "example": "The ticket costs seventeen dollars.",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-fcbde7f6f2529801d67b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She lives at number nineteen.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She lives at number nine."
+        },
+        {
+         "id": "o2",
+         "text": "She lives at number nineteen."
+        },
+        {
+         "id": "o3",
+         "text": "She lives at number ninety."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She lives at number nineteen.\" Cuối câu nghe rõ \"teen\" có âm dài và /n/, nên là mười chín.",
+      "example": "She lives at number nineteen.",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-72313b85084e12b52af3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "The room holds fifty people.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The room holds five people."
+        },
+        {
+         "id": "o2",
+         "text": "The room holds fifty people."
+        },
+        {
+         "id": "o3",
+         "text": "The room holds fifteen people."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"The room holds fifty people.\" \"Fifty\" /ˈfɪfti/ nhấn âm đầu, đuôi ngắn, không có /n/ trước từ \"people\".",
+      "example": "The room holds fifty people.",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-3c5edba2fc75a0e1969b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "The train leaves at four thirty.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The train leaves at four thirty."
+        },
+        {
+         "id": "o2",
+         "text": "The train leaves at two thirty."
+        },
+        {
+         "id": "o3",
+         "text": "The train leaves at four thirteen."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"The train leaves at four thirty.\" \"Thirty\" nhấn âm đầu và kết thúc bằng /i/. \"Four\" bắt đầu bằng /f/, khác hẳn \"two\".",
+      "example": "The train leaves at four thirty.",
+      "transcript": null,
+      "hint": "Đuôi -teen: Nhấn vào đuôi, kéo dài và có /n/ ở cuối: thir-TEEN."
+     },
+     "segments": [],
+     "audio": "tts-2a31fd5a8a8461a2fd84.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-teens-tens",
+     "knowledgeTitle": "Thirteen hay thirty? Nghe đúng con số"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-letters-ea",
+   "area": "PRONUNCIATION",
+   "level": "B1",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 301,
+   "title": "Chữ \"ea\" có mấy cách đọc?",
+   "objective": "Không đoán cách đọc từ chữ viết.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Hay gặp nhất",
+      "body": "ea = /iː/: clean, teach, meat."
+     },
+     {
+      "title": "Cũng rất nhiều",
+      "body": "ea = /e/: bread, head, weather, breakfast."
+     },
+     {
+      "title": "Ít nhưng quan trọng",
+      "body": "ea = /eɪ/: great, break, steak. Trước r còn có /ɜːr/ (learn), /er/ (bear), /ɑːr/ (heart)."
+     }
+    ],
+    "examples": [
+     {
+      "english": "We had bread and meat for lunch.",
+      "vietnamese": "Chúng tôi ăn bánh mì và thịt vào bữa trưa."
+     },
+     {
+      "english": "What great weather!",
+      "vietnamese": "Thời tiết tuyệt quá!"
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "bread /briːd/",
+      "right": "bread /bred/",
+      "reason": "\"Bread\" vần với \"red\", không vần với \"need\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "steak",
+     "title": "steak",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "weather",
+     "title": "weather",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "heart",
+     "title": "heart",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "dream",
+     "title": "dream",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bear",
+     "title": "bear",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "learn",
+     "title": "learn",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "breakfast",
+     "title": "breakfast",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "great",
+     "title": "great",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "check"
+        },
+        {
+         "id": "o2",
+         "text": "speak"
+        },
+        {
+         "id": "o3",
+         "text": "make"
+        },
+        {
+         "id": "o4",
+         "text": "black"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Steak\" đọc là /steɪk/, vần với \"make\". Đây là một trong ba từ quen thuộc có ea = /eɪ/: great, break, steak.",
+      "example": "steak",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-0117c537238907d8d35c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Nguyên âm được nhấn trong từ bạn nghe giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Nguyên âm được nhấn trong từ bạn nghe giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "rat"
+        },
+        {
+         "id": "o2",
+         "text": "red"
+        },
+        {
+         "id": "o3",
+         "text": "read (hiện tại)"
+        },
+        {
+         "id": "o4",
+         "text": "rate"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Weather\" đọc là /ˈweðər/, âm nhấn là /e/ như \"red\". Đừng kéo dài thành /iː/.",
+      "example": "weather",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-ae095ea6e8c074e819d9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "hurt"
+        },
+        {
+         "id": "o2",
+         "text": "heat"
+        },
+        {
+         "id": "o3",
+         "text": "shirt"
+        },
+        {
+         "id": "o4",
+         "text": "start"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Heart\" đọc là /hɑːrt/, vần với \"start\". Rất nhiều người đọc nhầm thành \"hurt\" /hɜːrt/.",
+      "example": "heart",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-a75155eeca1dcc11148b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Nguyên âm trong từ bạn nghe giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Nguyên âm trong từ bạn nghe giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "seem"
+        },
+        {
+         "id": "o2",
+         "text": "name"
+        },
+        {
+         "id": "o3",
+         "text": "them"
+        },
+        {
+         "id": "o4",
+         "text": "jam"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Dream\" đọc là /driːm/ với âm dài /iː/, đúng cách đọc phổ biến nhất của \"ea\".",
+      "example": "dream",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-141cd122f63d36b5243a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "car"
+        },
+        {
+         "id": "o2",
+         "text": "care"
+        },
+        {
+         "id": "o3",
+         "text": "dear"
+        },
+        {
+         "id": "o4",
+         "text": "beer"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Bear\" đọc là /ber/, vần với \"care\". \"Dear\" và \"beer\" lại có âm /ɪr/.",
+      "example": "bear",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-06b7f78776674457262c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "torn"
+        },
+        {
+         "id": "o2",
+         "text": "mean"
+        },
+        {
+         "id": "o3",
+         "text": "barn"
+        },
+        {
+         "id": "o4",
+         "text": "turn"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Learn\" đọc là /lɜːrn/, vần với \"turn\". Chữ \"ear\" trước phụ âm hay đọc /ɜːr/: early, earth, heard.",
+      "example": "learn",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-46d19f0893f55694b423.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Phần \"break\" trong từ bạn nghe có nguyên âm giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Phần \"break\" trong từ bạn nghe có nguyên âm giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "black"
+        },
+        {
+         "id": "o2",
+         "text": "meat"
+        },
+        {
+         "id": "o3",
+         "text": "bread"
+        },
+        {
+         "id": "o4",
+         "text": "break"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Breakfast\" đọc là /ˈbrekfəst/. Đứng một mình \"break\" là /breɪk/, nhưng trong từ này thành /e/.",
+      "example": "breakfast",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-829da3272009e9a439dd.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "meet"
+        },
+        {
+         "id": "o2",
+         "text": "late"
+        },
+        {
+         "id": "o3",
+         "text": "let"
+        },
+        {
+         "id": "o4",
+         "text": "cat"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Great\" đọc là /ɡreɪt/, vần với \"late\". Đây là ngoại lệ, không theo cách đọc /iː/.",
+      "example": "great",
+      "transcript": null,
+      "hint": "Hay gặp nhất: ea = /iː/: clean, teach, meat."
+     },
+     "segments": [],
+     "audio": "tts-13a0745669b812963c81.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ea",
+     "knowledgeTitle": "Chữ \"ea\" có mấy cách đọc?"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-shadow-directions",
+   "area": "PRONUNCIATION",
+   "level": "B1",
+   "topicKey": "shadowing",
+   "topicTitle": "Nhại theo mẫu",
+   "topicPosition": 6,
+   "lessonPosition": 301,
+   "title": "Nhại theo mẫu: hỏi đường và đi lại",
+   "objective": "Nói câu ngắn rõ âm cuối để người khác hiểu ngay.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Từ khóa trước",
+      "body": "Nhấn vào nơi chốn và hướng đi: LEFT, STATION, SECOND. Các từ còn lại đọc nhẹ."
+     },
+     {
+      "title": "Âm cuối",
+      "body": "Giữ rõ âm cuối ở \"street\", \"left\", \"next\": đây là chỗ người nghe cần để không đi nhầm."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Which bus goes to the airport?",
+      "vietnamese": "Xe buýt nào đi sân bay?"
+     }
+    ],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Sorry, is this the right way to the station? Yes, keep going until you see a bridge. Then take the second street on the left.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Sorry, is this the right way to the station? Yes, keep going until you see a bridge. Then take the second street on the left."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Sorry, is this the right way to the station? Yes, keep going until you see a bridge. Then take the second street on the left.",
+      "hint": "Từ khóa trước: Nhấn vào nơi chốn và hướng đi: LEFT, STATION, SECOND. Các từ còn lại đọc nhẹ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3870,
+       "text": "Sorry, is this the right way to the station?",
+       "focusNote": "Lên giọng nhẹ ở cuối; nhấn \"RIGHT\" và \"STAtion\"."
+      },
+      {
+       "startMs": 4570,
+       "endMs": 8395,
+       "text": "Yes, keep going until you see a bridge.",
+       "focusNote": "\"Keep going\" đọc liền; nhấn \"BRIDGE\" và giữ âm cuối /dʒ/."
+      },
+      {
+       "startMs": 9095,
+       "endMs": 12175,
+       "text": "Then take the second street on the left.",
+       "focusNote": "Nhấn \"SECond\" và \"LEFT\", bật nhẹ /t/ cuối."
+      }
+     ],
+     "audio": "tts-d3eda02e9c7da30cb05d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-directions",
+     "knowledgeTitle": "Nhại theo mẫu: hỏi đường và đi lại"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "How long does it take on foot? About ten minutes, if you walk fast. It's quicker to take the number six bus.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "How long does it take on foot? About ten minutes, if you walk fast. It's quicker to take the number six bus."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "How long does it take on foot? About ten minutes, if you walk fast. It's quicker to take the number six bus.",
+      "hint": "Từ khóa trước: Nhấn vào nơi chốn và hướng đi: LEFT, STATION, SECOND. Các từ còn lại đọc nhẹ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 2740,
+       "text": "How long does it take on foot?",
+       "focusNote": "\"Does it\" nối thành \"də-zɪt\"; nhấn \"LONG\" và \"FOOT\"."
+      },
+      {
+       "startMs": 3440,
+       "endMs": 7090,
+       "text": "About ten minutes, if you walk fast.",
+       "focusNote": "Nhấn \"TEN\"; ngắt nhẹ trước \"if\"."
+      },
+      {
+       "startMs": 7790,
+       "endMs": 11040,
+       "text": "It's quicker to take the number six bus.",
+       "focusNote": "Nhấn \"QUICKer\" và \"SIX\"; giữ âm /ks/ ở \"six\"."
+      }
+     ],
+     "audio": "tts-59a1911285e9b4098176.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-directions",
+     "knowledgeTitle": "Nhại theo mẫu: hỏi đường và đi lại"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Does this bus stop near the market? No, you need the one across the road. Get off when you see the big clock.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Does this bus stop near the market? No, you need the one across the road. Get off when you see the big clock."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Does this bus stop near the market? No, you need the one across the road. Get off when you see the big clock.",
+      "hint": "Từ khóa trước: Nhấn vào nơi chốn và hướng đi: LEFT, STATION, SECOND. Các từ còn lại đọc nhẹ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 2870,
+       "text": "Does this bus stop near the market?",
+       "focusNote": "\"Bus stop\" ở đây là chủ ngữ + động từ, nên \"stop\" cũng được nhấn."
+      },
+      {
+       "startMs": 3570,
+       "endMs": 6950,
+       "text": "No, you need the one across the road.",
+       "focusNote": "Nhấn \"aCROSS\"; \"need the\" đọc liền."
+      },
+      {
+       "startMs": 7650,
+       "endMs": 10525,
+       "text": "Get off when you see the big clock.",
+       "focusNote": "\"Get off\" nối thành \"ge-tof\"; nhấn \"BIG CLOCK\"."
+      }
+     ],
+     "audio": "tts-8f711d4990b4f2c9cee3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-directions",
+     "knowledgeTitle": "Nhại theo mẫu: hỏi đường và đi lại"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Two tickets to the city centre, please. Do you want a single or a return? A return, please. What time is the last train?",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Two tickets to the city centre, please. Do you want a single or a return? A return, please. What time is the last train?"
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Two tickets to the city centre, please. Do you want a single or a return? A return, please. What time is the last train?",
+      "hint": "Từ khóa trước: Nhấn vào nơi chốn và hướng đi: LEFT, STATION, SECOND. Các từ còn lại đọc nhẹ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3735,
+       "text": "Two tickets to the city centre, please.",
+       "focusNote": "Nhấn \"TWO\"; giữ âm /ts/ ở \"tickets\"."
+      },
+      {
+       "startMs": 4435,
+       "endMs": 7375,
+       "text": "Do you want a single or a return?",
+       "focusNote": "Lên giọng ở \"single\", hạ giọng ở \"return\"."
+      },
+      {
+       "startMs": 8075,
+       "endMs": 13370,
+       "text": "A return, please. What time is the last train?",
+       "focusNote": "Nhấn \"LAST TRAIN\"; giữ đủ /st/ trước /tr/."
+      }
+     ],
+     "audio": "tts-6f61a6816286f7dbfb00.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-directions",
+     "knowledgeTitle": "Nhại theo mẫu: hỏi đường và đi lại"
+    }
+   ]
+  }
+ ]
+}

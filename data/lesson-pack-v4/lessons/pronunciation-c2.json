@@ -1,0 +1,4687 @@
+{
+ "lessons": [
+  {
+   "key": "pronunciation-v4-stress-c2-abstract",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 301,
+   "title": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism",
+   "objective": "Tìm trọng âm trong từ dài ít gặp.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Đuôi -ous, -ism và -y",
+      "body": "Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     {
+      "title": "Đuôi -ic",
+      "body": "Vẫn nhấn ngay trước đuôi: id-i-o-syn-CRAT-ic."
+     },
+     {
+      "title": "Chữ câm và chữ lạ",
+      "body": "paradigm bỏ g, nhưng \"paradigmatic\" lại đọc g."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Smartphones are ubiquitous.",
+      "vietnamese": "Điện thoại thông minh có mặt khắp nơi."
+     },
+     {
+      "english": "His habits are idiosyncratic.",
+      "vietnamese": "Thói quen của ông ấy rất riêng."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "u-bi-QUI-tous",
+      "right": "u-BIQ-ui-tous",
+      "reason": "Trọng âm ở \"biq\", và âm này đọc ngắn /bɪk/."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "ubiquitous",
+     "title": "ubiquitous",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "paradigm",
+     "title": "paradigm",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "anachronism",
+     "title": "anachronism",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "idiosyncratic",
+     "title": "idiosyncratic",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "juxtaposition",
+     "title": "juxtaposition",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "superfluous",
+     "title": "superfluous",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "magnanimous",
+     "title": "magnanimous",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "epistemology",
+     "title": "epistemology",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"ubiquitous\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"ubiquitous\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "u-ˈBIQ-ui-tous"
+        },
+        {
+         "id": "o2",
+         "text": "ˈU-biq-ui-tous"
+        },
+        {
+         "id": "o3",
+         "text": "u-biq-ui-ˈTOUS"
+        },
+        {
+         "id": "o4",
+         "text": "u-biq-ˈUI-tous"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"ubiquitous\" đọc là /juːˈbɪkwɪtəs/. Nhấn âm hai, âm thứ ba từ cuối. Từ này bắt đầu bằng âm /j/.",
+      "example": "ubiquitous",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-5a40108208ddf47edf86.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"paradigm\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"paradigm\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "par-a-ˈDIGM"
+        },
+        {
+         "id": "o2",
+         "text": "par-ˈA-digm"
+        },
+        {
+         "id": "o3",
+         "text": "ˈPAR-a-digm"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"paradigm\" đọc là /ˈpærədaɪm/. Nhấn âm đầu. Chữ g câm và phần cuối vần với \"time\".",
+      "example": "paradigm",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-172a9caac99b1224551e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"anachronism\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"anachronism\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a-nach-ˈRO-ni-sm"
+        },
+        {
+         "id": "o2",
+         "text": "a-nach-ro-ni-ˈSM"
+        },
+        {
+         "id": "o3",
+         "text": "a-ˈNACH-ro-ni-sm"
+        },
+        {
+         "id": "o4",
+         "text": "ˈA-nach-ro-ni-sm"
+        },
+        {
+         "id": "o5",
+         "text": "a-nach-ro-ˈNI-sm"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"anachronism\" đọc là /əˈnækrənɪzəm/. Nhấn âm hai; \"ch\" đọc là /k/ vì gốc Hy Lạp.",
+      "example": "anachronism",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-a9cd157e49e15bed02aa.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"idiosyncratic\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"idiosyncratic\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "id-i-o-syn-ˈCRAT-ic"
+        },
+        {
+         "id": "o2",
+         "text": "id-i-o-ˈSYN-crat-ic"
+        },
+        {
+         "id": "o3",
+         "text": "ˈID-i-o-syn-crat-ic"
+        },
+        {
+         "id": "o4",
+         "text": "id-i-ˈO-syn-crat-ic"
+        },
+        {
+         "id": "o5",
+         "text": "id-ˈI-o-syn-crat-ic"
+        },
+        {
+         "id": "o6",
+         "text": "id-i-o-syn-crat-ˈIC"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"idiosyncratic\" đọc là /ˌɪdioʊsɪnˈkrætɪk/. Đuôi -ic kéo trọng âm chính tới \"crat\", ngay trước nó.",
+      "example": "idiosyncratic",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-16d9285f06c78157780b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"juxtaposition\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"juxtaposition\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "jux-ta-po-si-ˈTION"
+        },
+        {
+         "id": "o2",
+         "text": "jux-ˈTA-po-si-tion"
+        },
+        {
+         "id": "o3",
+         "text": "jux-ta-ˈPO-si-tion"
+        },
+        {
+         "id": "o4",
+         "text": "ˈJUX-ta-po-si-tion"
+        },
+        {
+         "id": "o5",
+         "text": "jux-ta-po-ˈSI-tion"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o5"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"juxtaposition\" đọc là /ˌdʒʌkstəpəˈzɪʃn/. Đuôi -tion nhấn ngay trước nó là \"si\", đọc /zɪ/.",
+      "example": "juxtaposition",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-b31f478592bdcf18ba18.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"superfluous\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"superfluous\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈSU-per-flu-ous"
+        },
+        {
+         "id": "o2",
+         "text": "su-ˈPER-flu-ous"
+        },
+        {
+         "id": "o3",
+         "text": "su-per-flu-ˈOUS"
+        },
+        {
+         "id": "o4",
+         "text": "su-per-ˈFLU-ous"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"superfluous\" đọc là /suːˈpɜːrfluəs/. Nhấn \"per\", không nhấn \"su\" như nhiều người đoán từ \"super\".",
+      "example": "superfluous",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-503879159748ea88d80c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"magnanimous\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"magnanimous\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ˈMAG-nan-i-mous"
+        },
+        {
+         "id": "o2",
+         "text": "mag-nan-ˈI-mous"
+        },
+        {
+         "id": "o3",
+         "text": "mag-nan-i-ˈMOUS"
+        },
+        {
+         "id": "o4",
+         "text": "mag-ˈNAN-i-mous"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"magnanimous\" đọc là /mæɡˈnænɪməs/. Nhấn âm thứ ba từ cuối. Danh từ \"magnanimity\" chuyển trọng âm sang \"nim\".",
+      "example": "magnanimous",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-2daf989dfb75e34b915b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"epistemology\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"epistemology\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "e-ˈPIS-te-mol-o-gy"
+        },
+        {
+         "id": "o2",
+         "text": "ˈE-pis-te-mol-o-gy"
+        },
+        {
+         "id": "o3",
+         "text": "e-pis-ˈTE-mol-o-gy"
+        },
+        {
+         "id": "o4",
+         "text": "e-pis-te-mol-o-ˈGY"
+        },
+        {
+         "id": "o5",
+         "text": "e-pis-te-ˈMOL-o-gy"
+        },
+        {
+         "id": "o6",
+         "text": "e-pis-te-mol-ˈO-gy"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o5"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"epistemology\" đọc là /ɪˌpɪstəˈmɑːlədʒi/. Đuôi -ology luôn nhấn \"ol\" ở ngay đầu đuôi.",
+      "example": "epistemology",
+      "transcript": null,
+      "hint": "Đuôi -ous, -ism và -y: Từ dài hay nhấn âm thứ ba từ cuối: u-BIQ-ui-tous, su-PER-flu-ous, e-pis-te-MOL-o-gy."
+     },
+     "segments": [],
+     "audio": "tts-839614145214829c16fb.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-c2-abstract",
+     "knowledgeTitle": "Từ học thuật hiếm: ubiquitous, paradigm, anachronism"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-french-final-letters",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 301,
+   "title": "Debris, rapport, coup: chữ cuối không đọc",
+   "objective": "Đọc đúng từ gốc Pháp trong văn viết trang trọng.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Phụ âm cuối câm",
+      "body": "Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     {
+      "title": "Đuôi -et, -é",
+      "body": "Đọc là /eɪ/: ballet, buffet, cliché, gourmet."
+     },
+     {
+      "title": "Số nhiều đặc biệt",
+      "body": "corps viết giống nhau: số ít /kɔːr/, số nhiều /kɔːrz/."
+     }
+    ],
+    "examples": [
+     {
+      "english": "She has a good rapport with her students.",
+      "vietnamese": "Cô ấy có quan hệ rất hợp với học trò."
+     },
+     {
+      "english": "The coup failed within hours.",
+      "vietnamese": "Cuộc đảo chính thất bại sau vài giờ."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "debris /ˈdebrɪs/",
+      "right": "debris /dəˈbriː/",
+      "reason": "Chữ s cuối câm và trọng âm ở âm hai (Mỹ)."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "rapport",
+     "title": "rapport",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "debris",
+     "title": "debris",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "coup",
+     "title": "coup",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "gourmet",
+     "title": "gourmet",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "depot",
+     "title": "depot",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "corps",
+     "title": "corps",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "rendezvous",
+     "title": "rendezvous",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bourgeois",
+     "title": "bourgeois",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe kết thúc giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe kết thúc giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "sport"
+        },
+        {
+         "id": "o2",
+         "text": "rope"
+        },
+        {
+         "id": "o3",
+         "text": "four"
+        },
+        {
+         "id": "o4",
+         "text": "part"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Rapport\" đọc là /ræˈpɔːr/, chữ t cuối câm, nên vần với \"four\".",
+      "example": "rapport",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-760a10259ac5cb517c34.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "free"
+        },
+        {
+         "id": "o2",
+         "text": "dries"
+        },
+        {
+         "id": "o3",
+         "text": "kiss"
+        },
+        {
+         "id": "o4",
+         "text": "freeze"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Debris\" đọc là /dəˈbriː/, chữ s cuối câm. Từ này không đếm được: some debris.",
+      "example": "debris",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-4782985225c70a379795.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "soup"
+        },
+        {
+         "id": "o2",
+         "text": "cup"
+        },
+        {
+         "id": "o3",
+         "text": "cow"
+        },
+        {
+         "id": "o4",
+         "text": "too"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Coup\" đọc là /kuː/, chữ p câm, khác với \"soup\" /suːp/ dù viết gần giống.",
+      "example": "coup",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-fb69b16cdc18c37375b5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của từ bạn nghe giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của từ bạn nghe giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "me"
+        },
+        {
+         "id": "o2",
+         "text": "day"
+        },
+        {
+         "id": "o3",
+         "text": "met"
+        },
+        {
+         "id": "o4",
+         "text": "mat"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Gourmet\" đọc là /ˈɡʊrmeɪ/ hoặc /ɡʊrˈmeɪ/, đuôi -et là /eɪ/ và chữ t câm.",
+      "example": "gourmet",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-602ec8934a5f6f6e2942.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của từ bạn nghe giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của từ bạn nghe giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "two"
+        },
+        {
+         "id": "o2",
+         "text": "put"
+        },
+        {
+         "id": "o3",
+         "text": "go"
+        },
+        {
+         "id": "o4",
+         "text": "got"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Depot\" (kho, bến xe) đọc là /ˈdiːpoʊ/, chữ t câm. Nhiều người đọc nhầm thành \"deep-ot\".",
+      "example": "depot",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-5a92972e05624078a171.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe đọc giống hệt từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe đọc giống hệt từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cores"
+        },
+        {
+         "id": "o2",
+         "text": "cops"
+        },
+        {
+         "id": "o3",
+         "text": "corpse"
+        },
+        {
+         "id": "o4",
+         "text": "core"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Corps\" (quân đoàn, đoàn) đọc là /kɔːr/, bỏ cả p và s. \"Corpse\" /kɔːrps/ lại là thi thể, nên đọc nhầm rất tai hại.",
+      "example": "corps",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-03aa638ab374fcd05c4e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có mấy âm tiết và kết thúc giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có mấy âm tiết và kết thúc giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "3, như \"you\""
+        },
+        {
+         "id": "o2",
+         "text": "2, như \"vows\""
+        },
+        {
+         "id": "o3",
+         "text": "3, như \"house\""
+        },
+        {
+         "id": "o4",
+         "text": "4, như \"us\""
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Rendezvous\" đọc là /ˈrɑːndeɪvuː/, ba âm tiết. Chữ z và s đều câm.",
+      "example": "rendezvous",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-fe5daf6b9b20a109fbba.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm giữa của từ bạn nghe, viết là \"ge\", đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm giữa của từ bạn nghe, viết là \"ge\", đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/dʒ/"
+        },
+        {
+         "id": "o2",
+         "text": "/ɡ/"
+        },
+        {
+         "id": "o3",
+         "text": "/ʒ/"
+        },
+        {
+         "id": "o4",
+         "text": "/z/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Bourgeois\" đọc là /bʊrˈʒwɑː/, \"ge\" là /ʒ/ và chữ s cuối câm. Danh từ \"bourgeoisie\" lại kết thúc bằng /ziː/.",
+      "example": "bourgeois",
+      "transcript": null,
+      "hint": "Phụ âm cuối câm: Nhiều từ gốc Pháp bỏ phụ âm cuối: debut, ballet, rapport, coup, debris."
+     },
+     "segments": [],
+     "audio": "tts-07418ecae14fe47f4797.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-french-final-letters",
+     "knowledgeTitle": "Debris, rapport, coup: chữ cuối không đọc"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-greek-first-letters",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 302,
+   "title": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm",
+   "objective": "Đọc đúng những cụm phụ âm gốc Hy Lạp.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Chữ đầu câm",
+      "body": "ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     {
+      "title": "rh và x",
+      "body": "rh đọc /r/: rhetoric, rhythm. x đầu từ đọc /z/: xenophobia, xylophone."
+     },
+     {
+      "title": "Ở giữa từ thì đọc lại",
+      "body": "\"Amnesia\" đọc cả m và n vì hai chữ thuộc hai âm tiết khác nhau."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Mark Twain was a pseudonym.",
+      "vietnamese": "Mark Twain là một bút danh."
+     },
+     {
+      "english": "He was admitted with pneumonia.",
+      "vietnamese": "Ông nhập viện vì viêm phổi."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "psychology /psaɪˈkɑːlədʒi/",
+      "right": "psychology /saɪˈkɑːlədʒi/",
+      "reason": "Chữ p đầu từ câm hoàn toàn."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "pseudonym",
+     "title": "pseudonym",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "pneumatic",
+     "title": "pneumatic",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "mnemonic",
+     "title": "mnemonic",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "xenophobia",
+     "title": "xenophobia",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "amnesia",
+     "title": "amnesia",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "rhetoric",
+     "title": "rhetoric",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "column",
+     "title": "column",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "solemn",
+     "title": "solemn",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe bắt đầu bằng âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe bắt đầu bằng âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o2",
+         "text": "/s/"
+        },
+        {
+         "id": "o3",
+         "text": "/z/"
+        },
+        {
+         "id": "o4",
+         "text": "/p/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Pseudonym\" đọc là /ˈsuːdənɪm/, chữ p câm. Nghĩa là bút danh, tên giả.",
+      "example": "pseudonym",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-895215c86c7c01060925.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe bắt đầu bằng âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe bắt đầu bằng âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/m/"
+        },
+        {
+         "id": "o2",
+         "text": "/n/"
+        },
+        {
+         "id": "o3",
+         "text": "/p/"
+        },
+        {
+         "id": "o4",
+         "text": "/f/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Pneumatic\" (chạy bằng khí nén) đọc là /nuːˈmætɪk/, chữ p câm như trong \"pneumonia\".",
+      "example": "pneumatic",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-f999b33a3771d84c3c78.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe bắt đầu bằng âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe bắt đầu bằng âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/e/"
+        },
+        {
+         "id": "o2",
+         "text": "/m/"
+        },
+        {
+         "id": "o3",
+         "text": "/n/"
+        },
+        {
+         "id": "o4",
+         "text": "/j/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Mnemonic\" (mẹo ghi nhớ) đọc là /nɪˈmɑːnɪk/, chữ m đầu câm. Trọng âm rơi vào âm hai.",
+      "example": "mnemonic",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-9b38fb63da0d7d83285c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe bắt đầu bằng âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe bắt đầu bằng âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/s/"
+        },
+        {
+         "id": "o2",
+         "text": "/ɡz/"
+        },
+        {
+         "id": "o3",
+         "text": "/ks/"
+        },
+        {
+         "id": "o4",
+         "text": "/z/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Xenophobia\" (sự bài ngoại) đọc là /ˌzenəˈfoʊbiə/. Chữ x đứng đầu từ đọc là /z/.",
+      "example": "xenophobia",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-6e3b21dba53e464adabf.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trong từ bạn nghe, chữ \"mn\" đọc thế nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Trong từ bạn nghe, chữ \"mn\" đọc thế nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cả /m/ và /n/"
+        },
+        {
+         "id": "o2",
+         "text": "không đọc chữ nào"
+        },
+        {
+         "id": "o3",
+         "text": "chỉ /m/"
+        },
+        {
+         "id": "o4",
+         "text": "chỉ /n/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Amnesia\" (chứng mất trí nhớ) đọc là /æmˈniːʒə/: /m/ kết thúc âm một, /n/ mở đầu âm hai.",
+      "example": "amnesia",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-e8cd90835ce13fb31d12.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe nhấn vào âm tiết nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe nhấn vào âm tiết nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "âm 1"
+        },
+        {
+         "id": "o2",
+         "text": "âm 4"
+        },
+        {
+         "id": "o3",
+         "text": "âm 2"
+        },
+        {
+         "id": "o4",
+         "text": "âm 3"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Rhetoric\" đọc là /ˈretərɪk/, nhấn âm đầu dù có đuôi -ic. Tính từ \"rhetorical\" thì nhấn \"tor\".",
+      "example": "rhetoric",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-eb9eab83d5fffeb5bbd3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "m"
+        },
+        {
+         "id": "o2",
+         "text": "l"
+        },
+        {
+         "id": "o3",
+         "text": "n"
+        },
+        {
+         "id": "o4",
+         "text": "c"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Column\" đọc là /ˈkɑːləm/, chữ n cuối câm. Trong \"columnist\" chữ n lại được đọc.",
+      "example": "column",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-e1f8016725f5678a2663.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của từ bạn nghe là âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của từ bạn nghe là âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/mn/"
+        },
+        {
+         "id": "o2",
+         "text": "/m/"
+        },
+        {
+         "id": "o3",
+         "text": "/ŋ/"
+        },
+        {
+         "id": "o4",
+         "text": "/n/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Solemn\" (trang nghiêm) đọc là /ˈsɑːləm/, chữ n câm. Danh từ \"solemnity\" đọc lại cả hai âm.",
+      "example": "solemn",
+      "transcript": null,
+      "hint": "Chữ đầu câm: ps-, pn-, mn- bỏ chữ đầu: psychology /s/, pneumonia /n/, mnemonic /n/."
+     },
+     "segments": [],
+     "audio": "tts-73658af48ca94ca8c423.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-greek-first-letters",
+     "knowledgeTitle": "Pseudo-, pneu-, mne-, rh-: chữ đầu câm"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-spelling-traps-c2",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 303,
+   "title": "Indict, segue, awry: viết một đằng đọc một nẻo",
+   "objective": "Sửa những lỗi đọc mà cả người giỏi cũng mắc.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Vì sao",
+      "body": "Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     {
+      "title": "Cách học",
+      "body": "Tra phiên âm mỗi khi gặp từ mới trong sách, trước khi dùng nó để nói."
+     },
+     {
+      "title": "Ghi bằng vần",
+      "body": "Ghi cạnh từ một từ vần với nó: indict – invite, quay – key."
+     }
+    ],
+    "examples": [
+     {
+      "english": "He was indicted for fraud.",
+      "vietnamese": "Ông ta bị truy tố vì lừa đảo."
+     },
+     {
+      "english": "Our plans went awry.",
+      "vietnamese": "Kế hoạch của chúng tôi bị đổ bể."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "awry /ˈɔːri/",
+      "right": "awry /əˈraɪ/",
+      "reason": "Từ này gồm a + wry, vần với \"a try\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "indict",
+     "title": "indict",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "awry",
+     "title": "awry",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "segue",
+     "title": "segue",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "quay",
+     "title": "quay",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "colonel",
+     "title": "colonel",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "choir",
+     "title": "choir",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "subtle",
+     "title": "subtle",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "epoch",
+     "title": "epoch",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "predict"
+        },
+        {
+         "id": "o2",
+         "text": "insist"
+        },
+        {
+         "id": "o3",
+         "text": "direct"
+        },
+        {
+         "id": "o4",
+         "text": "invite"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Indict\" (truy tố) đọc là /ɪnˈdaɪt/, chữ c câm, vần với \"invite\", không vần với \"predict\".",
+      "example": "indict",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-a3df8b74b9ea190e5fbe.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "July"
+        },
+        {
+         "id": "o2",
+         "text": "array"
+        },
+        {
+         "id": "o3",
+         "text": "story"
+        },
+        {
+         "id": "o4",
+         "text": "sorry"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Awry\" (lệch, hỏng) đọc là /əˈraɪ/, nhấn âm hai, vần với \"July\".",
+      "example": "awry",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-3cc3cdccfe6e03b4aea4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có mấy âm tiết?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có mấy âm tiết?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "4"
+        },
+        {
+         "id": "o2",
+         "text": "2"
+        },
+        {
+         "id": "o3",
+         "text": "3"
+        },
+        {
+         "id": "o4",
+         "text": "1"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Segue\" (chuyển ý mượt mà) đọc là /ˈseɡweɪ/, hai âm tiết, không đọc giống \"league\" một âm tiết.",
+      "example": "segue",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-bd06edb9222de25dfcaa.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe đọc giống hệt từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe đọc giống hệt từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "way"
+        },
+        {
+         "id": "o2",
+         "text": "choir"
+        },
+        {
+         "id": "o3",
+         "text": "key"
+        },
+        {
+         "id": "o4",
+         "text": "kay"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Quay\" (bến tàu) đọc là /kiː/, giống hệt \"key\". Chữ viết đến từ tiếng Pháp.",
+      "example": "quay",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-c692d7719e6e1a040f8d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe đọc giống hệt từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe đọc giống hệt từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "colonial"
+        },
+        {
+         "id": "o2",
+         "text": "corner"
+        },
+        {
+         "id": "o3",
+         "text": "canal"
+        },
+        {
+         "id": "o4",
+         "text": "kernel"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Colonel\" (đại tá) đọc là /ˈkɜːrnl/, giống \"kernel\" (hạt nhân). Chữ l đầu không được đọc là /l/.",
+      "example": "colonel",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-0af949dfb2c4b17f7de6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "her"
+        },
+        {
+         "id": "o2",
+         "text": "fire"
+        },
+        {
+         "id": "o3",
+         "text": "door"
+        },
+        {
+         "id": "o4",
+         "text": "chair"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Choir\" (dàn hợp xướng) đọc là /ˈkwaɪər/, vần với \"fire\". Không có âm /tʃ/ ở đầu.",
+      "example": "choir",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-0c9e283f1f01e97d928a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "bubble"
+        },
+        {
+         "id": "o2",
+         "text": "stable"
+        },
+        {
+         "id": "o3",
+         "text": "shuttle"
+        },
+        {
+         "id": "o4",
+         "text": "subtitle"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Subtle\" (tinh tế) đọc là /ˈsʌtl/, chữ b câm, vần với \"shuttle\".",
+      "example": "subtle",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-910583a4869ab4b66780.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của từ bạn nghe là âm nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của từ bạn nghe là âm nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/p/"
+        },
+        {
+         "id": "o2",
+         "text": "/tʃ/"
+        },
+        {
+         "id": "o3",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o4",
+         "text": "/k/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Epoch\" (kỷ nguyên) đọc là /ˈepək/, gốc Hy Lạp nên \"ch\" là /k/, giống như \"epic\".",
+      "example": "epoch",
+      "transcript": null,
+      "hint": "Vì sao: Chữ viết của các từ này được sửa theo tiếng Latinh hoặc mượn nguyên từ tiếng khác, còn cách đọc thì không đổi theo."
+     },
+     "segments": [],
+     "audio": "tts-4a4b73d0b11a79b82c4c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-spelling-traps-c2",
+     "knowledgeTitle": "Indict, segue, awry: viết một đằng đọc một nẻo"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-stress-part-of-speech-c2",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 302,
+   "title": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa",
+   "objective": "Nghe trọng âm để chọn đúng nghĩa của từ viết giống nhau.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Danh từ nhấn đầu",
+      "body": "CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     {
+      "title": "Tính từ, động từ nhấn sau",
+      "body": "con-TENT (hài lòng), in-VAL-id (không hợp lệ), en-TRANCE (mê hoặc)."
+     },
+     {
+      "title": "Attribute",
+      "body": "Danh từ AT-tri-bute (thuộc tính), động từ at-TRIB-ute (quy cho)."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The content of the letter left her content.",
+      "vietnamese": "Nội dung bức thư khiến cô hài lòng."
+     },
+     {
+      "english": "Critics attribute the play to Marlowe.",
+      "vietnamese": "Các nhà phê bình cho rằng vở kịch là của Marlowe."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "an IN-va-lid password",
+      "right": "an in-VAL-id password",
+      "reason": "Nghĩa \"không hợp lệ\" nhấn âm hai."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "content",
+     "title": "content",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "attribute",
+     "title": "attribute",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "invalid",
+     "title": "invalid",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "entrance",
+     "title": "entrance",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"content\" đọc như vậy thì nghĩa là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"content\" đọc như vậy thì nghĩa là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "nội dung"
+        },
+        {
+         "id": "o2",
+         "text": "cuộc thi"
+        },
+        {
+         "id": "o3",
+         "text": "hài lòng"
+        },
+        {
+         "id": "o4",
+         "text": "lục địa"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nhấn âm đầu /ˈkɑːntent/ là danh từ \"nội dung\". Nghĩa \"hài lòng\" là tính từ, nhấn âm hai.",
+      "example": "content",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-525fb6b91208fee415a4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"attribute\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"attribute\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: at-ˈTRIB-ute"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈAT-tri-bute"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /əˈtrɪbjuːt/. Nhấn âm hai là động từ: quy cho, cho là của.",
+      "example": "attribute",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-40ed269f617b89062f91.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"invalid\" đọc như vậy thì nghĩa là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"invalid\" đọc như vậy thì nghĩa là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "rất quý giá"
+        },
+        {
+         "id": "o2",
+         "text": "thung lũng"
+        },
+        {
+         "id": "o3",
+         "text": "người ốm yếu lâu năm"
+        },
+        {
+         "id": "o4",
+         "text": "không hợp lệ"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nhấn âm đầu /ˈɪnvəlɪd/ là danh từ cũ chỉ người ốm yếu lâu năm, ngày nay nên tránh dùng. Nghĩa \"không hợp lệ\" nhấn âm hai.",
+      "example": "invalid",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-eb55e9989f0b2770fe30.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"entrance\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"entrance\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈEN-trance"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: en-ˈTRANCE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ɪnˈtræns/. Nhấn âm hai là động từ: mê hoặc, làm say đắm.",
+      "example": "entrance",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-799e4d5063f3f4a82ee0.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"attribute\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"attribute\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: at-ˈTRIB-ute"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈAT-tri-bute"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈætrɪbjuːt/. Nhấn âm đầu là danh từ: thuộc tính, phẩm chất.",
+      "example": "attribute",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-672f880bc11a888d4ea6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"entrance\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"entrance\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: en-ˈTRANCE"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈEN-trance"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈentrəns/. Nhấn âm đầu là danh từ: lối vào.",
+      "example": "entrance",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-8bd446b0f56e879d3261.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"content\" đọc như vậy thì câu nào hợp nghĩa?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"content\" đọc như vậy thì câu nào hợp nghĩa?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She is content with her life."
+        },
+        {
+         "id": "o2",
+         "text": "The content is out of date."
+        },
+        {
+         "id": "o3",
+         "text": "The video content is free."
+        },
+        {
+         "id": "o4",
+         "text": "Check the content first."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nhấn âm hai /kənˈtent/ là tính từ \"hài lòng\". Ba câu kia cần danh từ \"nội dung\", nhấn âm đầu.",
+      "example": "content",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-1a8b550fd83f57e33811.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"invalid\" đọc như vậy thì nghĩa là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"invalid\" đọc như vậy thì nghĩa là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "tàng hình"
+        },
+        {
+         "id": "o2",
+         "text": "không hợp lệ"
+        },
+        {
+         "id": "o3",
+         "text": "vô giá"
+        },
+        {
+         "id": "o4",
+         "text": "người ốm yếu"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nhấn âm hai /ɪnˈvælɪd/ là tính từ \"không hợp lệ\", thường nói về vé, mật khẩu, lập luận.",
+      "example": "invalid",
+      "transcript": null,
+      "hint": "Danh từ nhấn đầu: CON-tent (nội dung), IN-va-lid (người tàn tật, từ cũ), EN-trance (lối vào)."
+     },
+     "segments": [],
+     "audio": "tts-8ee6ed21792e6f1b8c0e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-part-of-speech-c2",
+     "knowledgeTitle": "Content, invalid, attribute, entrance: đổi trọng âm, đổi nghĩa"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-stress-able",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 303,
+   "title": "Comparable, admirable, irreparable: -able khác động từ gốc",
+   "objective": "Nhớ những từ có -able chuyển trọng âm lên đầu.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc chung",
+      "body": "Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     {
+      "title": "Nhóm đặc biệt",
+      "body": "Một số từ chuyển trọng âm lên trước: com-PARE → COM-pa-ra-ble, ad-MIRE → AD-mi-ra-ble, pre-FER → PREF-er-a-ble."
+     },
+     {
+      "title": "Nghĩa cũng lệch",
+      "body": "Comparable = tương đương, không chỉ là \"có thể so sánh\"."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The two towns are comparable in size.",
+      "vietnamese": "Hai thị trấn có diện tích tương đương."
+     },
+     {
+      "english": "It would be preferable to wait.",
+      "vietnamese": "Chờ thì tốt hơn."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "com-PAR-a-ble",
+      "right": "COM-pa-ra-ble",
+      "reason": "Dạng chuẩn trong từ điển nhấn âm đầu, khác với động từ \"compare\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "comparable",
+     "title": "comparable",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "admirable",
+     "title": "admirable",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "preferable",
+     "title": "preferable",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "irreparable",
+     "title": "irreparable",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "reliable",
+     "title": "reliable",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "reputable",
+     "title": "reputable",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "negligible",
+     "title": "negligible",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "indispensable",
+     "title": "indispensable",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"comparable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"comparable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "com-ˈPA-ra-ble"
+        },
+        {
+         "id": "o2",
+         "text": "com-pa-ˈRA-ble"
+        },
+        {
+         "id": "o3",
+         "text": "com-pa-ra-ˈBLE"
+        },
+        {
+         "id": "o4",
+         "text": "ˈCOM-pa-ra-ble"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"comparable\" đọc là /ˈkɑːmpərəbl/. Trọng âm lên âm đầu, khác với động từ \"compare\" nhấn âm hai.",
+      "example": "comparable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-bb93d956788ae2ef35fb.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"admirable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"admirable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ad-ˈMI-ra-ble"
+        },
+        {
+         "id": "o2",
+         "text": "ad-mi-ˈRA-ble"
+        },
+        {
+         "id": "o3",
+         "text": "ˈAD-mi-ra-ble"
+        },
+        {
+         "id": "o4",
+         "text": "ad-mi-ra-ˈBLE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"admirable\" đọc là /ˈædmərəbl/. Động từ \"admire\" nhấn âm hai, còn tính từ nhấn âm đầu.",
+      "example": "admirable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-768441e517997060d931.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"preferable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"preferable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "pref-er-ˈA-ble"
+        },
+        {
+         "id": "o2",
+         "text": "ˈPREF-er-a-ble"
+        },
+        {
+         "id": "o3",
+         "text": "pref-er-a-ˈBLE"
+        },
+        {
+         "id": "o4",
+         "text": "pref-ˈER-a-ble"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"preferable\" đọc là /ˈprefərəbl/. Động từ \"prefer\" nhấn âm hai, còn tính từ nhấn \"pref\".",
+      "example": "preferable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-485b9cb108a2b5c92d7c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"irreparable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"irreparable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ir-ˈREP-a-ra-ble"
+        },
+        {
+         "id": "o2",
+         "text": "ir-rep-a-ˈRA-ble"
+        },
+        {
+         "id": "o3",
+         "text": "ˈIR-rep-a-ra-ble"
+        },
+        {
+         "id": "o4",
+         "text": "ir-rep-ˈA-ra-ble"
+        },
+        {
+         "id": "o5",
+         "text": "ir-rep-a-ra-ˈBLE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"irreparable\" đọc là /ɪˈrepərəbl/. Động từ \"repair\" nhấn âm hai, nhưng ở đây nhấn \"rep\" với nguyên âm ngắn /e/.",
+      "example": "irreparable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-2df86dcb4bd7e826f01d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"reliable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"reliable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "re-ˈLI-a-ble"
+        },
+        {
+         "id": "o2",
+         "text": "re-li-ˈA-ble"
+        },
+        {
+         "id": "o3",
+         "text": "re-li-a-ˈBLE"
+        },
+        {
+         "id": "o4",
+         "text": "ˈRE-li-a-ble"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"reliable\" đọc là /rɪˈlaɪəbl/. Từ này theo quy tắc chung: giữ trọng âm của \"rely\".",
+      "example": "reliable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-386866526b49fb5045f3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"reputable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"reputable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "rep-u-ta-ˈBLE"
+        },
+        {
+         "id": "o2",
+         "text": "rep-ˈU-ta-ble"
+        },
+        {
+         "id": "o3",
+         "text": "rep-u-ˈTA-ble"
+        },
+        {
+         "id": "o4",
+         "text": "ˈREP-u-ta-ble"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"reputable\" đọc là /ˈrepjətəbl/. Danh từ \"repute\" nhấn âm hai, tính từ \"reputable\" (có uy tín) nhấn âm đầu.",
+      "example": "reputable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-8613e65d6f155c21aa23.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"negligible\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"negligible\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "neg-li-ˈGI-ble"
+        },
+        {
+         "id": "o2",
+         "text": "neg-li-gi-ˈBLE"
+        },
+        {
+         "id": "o3",
+         "text": "ˈNEG-li-gi-ble"
+        },
+        {
+         "id": "o4",
+         "text": "neg-ˈLI-gi-ble"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"negligible\" đọc là /ˈneɡlɪdʒəbl/. Đuôi -ible. Nhấn âm đầu dù danh từ \"neglect\" nhấn âm hai.",
+      "example": "negligible",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-6eacfc6a77276e78506f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trọng âm chính của từ \"indispensable\" rơi vào đâu?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn cách đặt trọng âm chính.",
+       "text": "Trọng âm chính của từ \"indispensable\" rơi vào đâu?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "in-dis-pen-ˈSA-ble"
+        },
+        {
+         "id": "o2",
+         "text": "ˈIN-dis-pen-sa-ble"
+        },
+        {
+         "id": "o3",
+         "text": "in-ˈDIS-pen-sa-ble"
+        },
+        {
+         "id": "o4",
+         "text": "in-dis-ˈPEN-sa-ble"
+        },
+        {
+         "id": "o5",
+         "text": "in-dis-pen-sa-ˈBLE"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"indispensable\" đọc là /ˌɪndɪˈspensəbl/. Giữ trọng âm ở \"pen\"; tiền tố \"in\" chỉ mang trọng âm phụ.",
+      "example": "indispensable",
+      "transcript": null,
+      "hint": "Quy tắc chung: Phần lớn từ có -able giữ trọng âm của động từ: en-JOY-a-ble, re-LY → re-LI-a-ble."
+     },
+     "segments": [],
+     "audio": "tts-5208950c021ce0229bd3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-able",
+     "knowledgeTitle": "Comparable, admirable, irreparable: -able khác động từ gốc"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-near-twins-c2",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "vowels",
+   "topicTitle": "Phân biệt nguyên âm",
+   "topicPosition": 1,
+   "lessonPosition": 301,
+   "title": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau",
+   "objective": "Nghe khác biệt nhỏ giữa những từ dễ lẫn khi viết và nói.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Khác trọng âm",
+      "body": "MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     {
+      "title": "Khác một âm",
+      "body": "eminent /e/ (lỗi lạc) – imminent /ɪ/ (sắp xảy ra); corps /kɔːr/ – corpse /kɔːrps/."
+     },
+     {
+      "title": "Dùng nghĩa để kiểm tra",
+      "body": "Sau khi nghe, thử thay cả hai từ vào câu xem câu nào có lý."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The team's morale was high.",
+      "vietnamese": "Tinh thần của đội rất cao."
+     },
+     {
+      "english": "A storm is imminent.",
+      "vietnamese": "Một cơn bão sắp ập đến."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "the personal department",
+      "right": "the personnel department",
+      "reason": "Bộ phận nhân sự là \"personnel\", nhấn âm cuối."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "morale",
+     "title": "morale",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "moral",
+     "title": "moral",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "imminent",
+     "title": "imminent",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "eminent",
+     "title": "eminent",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "humane",
+     "title": "humane",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "human",
+     "title": "human",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "precede",
+     "title": "precede",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "proceed",
+     "title": "proceed",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "conscience",
+     "title": "conscience",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "conscious",
+     "title": "conscious",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "ingenuous",
+     "title": "ingenuous",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "ingenious",
+     "title": "ingenious",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? moral / morale",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? moral / morale",
+       "options": [
+        {
+         "id": "o1",
+         "text": "morale"
+        },
+        {
+         "id": "o2",
+         "text": "moral"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"morale\" /məˈræl/, không phải \"moral\" /ˈmɔːrəl/. Nhấn âm hai: tinh thần của một nhóm. \"Moral\" là thuộc về đạo đức.",
+      "example": "morale",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-fe2fd6fe1bbee3241ce4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? eminent / imminent",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? eminent / imminent",
+       "options": [
+        {
+         "id": "o1",
+         "text": "imminent"
+        },
+        {
+         "id": "o2",
+         "text": "eminent"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"imminent\" /ˈɪmɪnənt/, không phải \"eminent\" /ˈemɪnənt/. Âm đầu ngắn /ɪ/: sắp xảy ra. \"Eminent\" là lỗi lạc.",
+      "example": "imminent",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-e9c253867bd3f36e28f9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? human / humane",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? human / humane",
+       "options": [
+        {
+         "id": "o1",
+         "text": "humane"
+        },
+        {
+         "id": "o2",
+         "text": "human"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"humane\" /hjuːˈmeɪn/, không phải \"human\" /ˈhjuːmən/. Nhấn âm hai với /eɪ/: nhân đạo. \"Human\" là con người.",
+      "example": "humane",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-84b85484d2b9a161f763.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? precede / proceed",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? precede / proceed",
+       "options": [
+        {
+         "id": "o1",
+         "text": "proceed"
+        },
+        {
+         "id": "o2",
+         "text": "precede"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"precede\" /prɪˈsiːd/, không phải \"proceed\" /proʊˈsiːd/. Âm đầu là /prɪ/: đi trước. \"Proceed\" là tiếp tục tiến hành.",
+      "example": "precede",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-610c6162fd843cf5cf96.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? conscience / conscious",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? conscience / conscious",
+       "options": [
+        {
+         "id": "o1",
+         "text": "conscious"
+        },
+        {
+         "id": "o2",
+         "text": "conscience"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"conscience\" /ˈkɑːnʃəns/, không phải \"conscious\" /ˈkɑːnʃəs/. Có /n/ trước /s/ cuối: lương tâm. \"Conscious\" là tỉnh táo, có ý thức.",
+      "example": "conscience",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-ae309879107d86c0e3c8.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe thấy từ nào? ingenious / ingenuous",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn từ bạn nghe thấy.",
+       "text": "Bạn nghe thấy từ nào? ingenious / ingenuous",
+       "options": [
+        {
+         "id": "o1",
+         "text": "ingenious"
+        },
+        {
+         "id": "o2",
+         "text": "ingenuous"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"ingenuous\" /ɪnˈdʒenjuəs/, không phải \"ingenious\" /ɪnˈdʒiːniəs/. Âm nhấn là /e/ ngắn: ngây thơ, thật thà. \"Ingenious\" (tài tình) có /iː/ dài.",
+      "example": "ingenuous",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-e882dd8b650c08c87010.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She works in personnel.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She works in personnel."
+        },
+        {
+         "id": "o2",
+         "text": "She works in person."
+        },
+        {
+         "id": "o3",
+         "text": "She works in personal."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She works in personnel.\" \"Personnel\" /ˌpɜːrsəˈnel/ nhấn âm cuối, nghĩa là bộ phận nhân sự.",
+      "example": "She works in personnel.",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-b59e0b8a6983699eb25b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "They found a corpse.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They found a cop."
+        },
+        {
+         "id": "o2",
+         "text": "They found a corpse."
+        },
+        {
+         "id": "o3",
+         "text": "They found a corps."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"They found a corpse.\" \"Corpse\" /kɔːrps/ (thi thể) có đủ /p/ và /s/ ở cuối. \"Corps\" chỉ đọc /kɔːr/.",
+      "example": "They found a corpse.",
+      "transcript": null,
+      "hint": "Khác trọng âm: MOR-al (đạo đức) – mo-RALE (tinh thần); PER-son-al (cá nhân) – per-son-NEL (nhân sự)."
+     },
+     "segments": [],
+     "audio": "tts-872e8b5505eb1d4d70bc.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-near-twins-c2",
+     "knowledgeTitle": "Moral – morale, eminent – imminent: cặp từ suýt giống nhau"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-learned-plurals",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 304,
+   "title": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp",
+   "objective": "Đọc đúng đuôi số nhiều ít gặp trong văn bản học thuật.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "-is → -es",
+      "body": "Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     {
+      "title": "-us → -i",
+      "body": "Thường đọc là /aɪ/: alumnus → alumni /əˈlʌmnaɪ/, stimulus → stimuli /ˈstɪmjəlaɪ/."
+     },
+     {
+      "title": "-a → -ae",
+      "body": "Thường đọc là /iː/: larva → larvae /ˈlɑːrviː/."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The data support both hypotheses.",
+      "vietnamese": "Dữ liệu ủng hộ cả hai giả thuyết."
+     },
+     {
+      "english": "The larvae hatch in spring.",
+      "vietnamese": "Ấu trùng nở vào mùa xuân."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "two crisis",
+      "right": "two crises",
+      "reason": "\"Crisis\" là số ít. Số nhiều đổi cả chữ viết lẫn cách đọc."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "crises",
+     "title": "crises",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "alumni",
+     "title": "alumni",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "larvae",
+     "title": "larvae",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "bases",
+     "title": "bases",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "analyses",
+     "title": "analyses",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "hypotheses",
+     "title": "hypotheses",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "fungi",
+     "title": "fungi",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của từ bạn nghe là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của từ bạn nghe là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/sɪz/"
+        },
+        {
+         "id": "o2",
+         "text": "/siːz/"
+        },
+        {
+         "id": "o3",
+         "text": "/sɪs/"
+        },
+        {
+         "id": "o4",
+         "text": "/saɪz/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"crises\" /ˈkraɪsiːz/, số nhiều. Số ít \"crisis\" kết thúc bằng /sɪs/.",
+      "example": "crises",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-63223043e877b5accf62.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe kết thúc bằng vần của từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe kết thúc bằng vần của từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "day"
+        },
+        {
+         "id": "o2",
+         "text": "knee"
+        },
+        {
+         "id": "o3",
+         "text": "now"
+        },
+        {
+         "id": "o4",
+         "text": "sky"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Alumni\" (cựu sinh viên) đọc là /əˈlʌmnaɪ/, đuôi -i đọc là /aɪ/, vần với \"sky\".",
+      "example": "alumni",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-4b1c71a359e323759971.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe kết thúc bằng vần của từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe kết thúc bằng vần của từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "see"
+        },
+        {
+         "id": "o2",
+         "text": "say"
+        },
+        {
+         "id": "o3",
+         "text": "saw"
+        },
+        {
+         "id": "o4",
+         "text": "sky"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Larvae\" (ấu trùng) thường đọc là /ˈlɑːrviː/, đuôi -ae đọc là /iː/, vần với \"see\".",
+      "example": "larvae",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-29cca3d1bbb434f5a5ba.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"bases\" đọc như vậy thì đó là số nhiều của từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"bases\" đọc như vậy thì đó là số nhiều của từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "basis"
+        },
+        {
+         "id": "o2",
+         "text": "basin"
+        },
+        {
+         "id": "o3",
+         "text": "bass"
+        },
+        {
+         "id": "o4",
+         "text": "base"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đuôi /ɪz/ là số nhiều thường của \"base\" (căn cứ). Số nhiều của \"basis\" đọc là /ˈbeɪsiːz/.",
+      "example": "bases",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-59ad60007bac72381711.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"bases\" đọc như vậy thì câu nào hợp nghĩa?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"bases\" đọc như vậy thì câu nào hợp nghĩa?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The army has two bases near here."
+        },
+        {
+         "id": "o2",
+         "text": "The two theories have different bases."
+        },
+        {
+         "id": "o3",
+         "text": "The lamps have heavy metal bases."
+        },
+        {
+         "id": "o4",
+         "text": "He ran round all four bases."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đuôi /iːz/ là số nhiều của \"basis\" (cơ sở lý luận). Ba câu kia là số nhiều của \"base\".",
+      "example": "bases",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-3fc9fd30247baf815667.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"analyses\" đọc như vậy thì đó là loại từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Bạn nghe \"analyses\" đọc như vậy thì đó là loại từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "tính từ"
+        },
+        {
+         "id": "o2",
+         "text": "danh từ số nhiều"
+        },
+        {
+         "id": "o3",
+         "text": "động từ"
+        },
+        {
+         "id": "o4",
+         "text": "danh từ số ít"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nhấn âm đầu, có /aɪ/: động từ \"analyse\" thêm -s. Danh từ số nhiều đọc là /əˈnæləsiːz/.",
+      "example": "analyses",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-e0a0774f6765b036e93e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Đuôi của từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Đuôi của từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/siːz/"
+        },
+        {
+         "id": "o2",
+         "text": "/sɪz/"
+        },
+        {
+         "id": "o3",
+         "text": "/θiːz/"
+        },
+        {
+         "id": "o4",
+         "text": "/sɪs/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe \"hypotheses\" /haɪˈpɑːθəsiːz/, số nhiều. Số ít là \"hypothesis\" với đuôi /sɪs/.",
+      "example": "hypotheses",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-a05f1d772987ff24c104.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Giữa từ bạn nghe có phụ âm nào sau /n/?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Giữa từ bạn nghe có phụ âm nào sau /n/?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/dʒ/"
+        },
+        {
+         "id": "o2",
+         "text": "/tʃ/"
+        },
+        {
+         "id": "o3",
+         "text": "/k/"
+        },
+        {
+         "id": "o4",
+         "text": "/ʒ/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ở đây \"fungi\" đọc là /ˈfʌndʒaɪ/. Từ điển còn ghi /ˈfʌŋɡaɪ/ với /ɡ/. Số ít \"fungus\" luôn có /ɡ/.",
+      "example": "fungi",
+      "transcript": null,
+      "hint": "-is → -es: Đuôi -es ở nhóm này đọc là /iːz/: crisis /ˈkraɪsɪs/ → crises /ˈkraɪsiːz/."
+     },
+     "segments": [],
+     "audio": "tts-798e3dc6b0ebfb14d118.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-learned-plurals",
+     "knowledgeTitle": "Crises, alumni, larvae: số nhiều gốc Latinh và Hy Lạp"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-place-names",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 305,
+   "title": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc",
+   "objective": "Đọc đúng những địa danh có cách đọc khác xa chữ viết.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Tên nước Anh",
+      "body": "\"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     {
+      "title": "Tên nước Mỹ gốc Pháp",
+      "body": "Chữ cuối hay câm: Illinois /ˌɪləˈnɔɪ/, Arkansas /ˈɑːrkənsɔː/, Des Moines /dəˈmɔɪn/."
+     },
+     {
+      "title": "Cách học",
+      "body": "Nghe tên trên bản đồ hoặc bản tin trước khi nói. Người bản xứ cũng phải học thuộc từng tên."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The Thames runs through London.",
+      "vietnamese": "Sông Thames chảy qua London."
+     },
+     {
+      "english": "She studied in Edinburgh.",
+      "vietnamese": "Cô ấy từng học ở Edinburgh."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Thames /θeɪmz/",
+      "right": "Thames /temz/",
+      "reason": "\"Th\" ở đây đọc là /t/ và nguyên âm là /e/."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "thames",
+     "title": "Thames",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "leicester",
+     "title": "Leicester",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "edinburgh",
+     "title": "Edinburgh",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "arkansas",
+     "title": "Arkansas",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "illinois",
+     "title": "Illinois",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "worcester",
+     "title": "Worcester",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "versailles",
+     "title": "Versailles",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "times"
+        },
+        {
+         "id": "o2",
+         "text": "gems"
+        },
+        {
+         "id": "o3",
+         "text": "teams"
+        },
+        {
+         "id": "o4",
+         "text": "games"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Thames\" đọc là /temz/, vần với \"gems\". Chữ h câm và nguyên âm là /e/ ngắn.",
+      "example": "Thames",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-5e9449bf4fe11dcfce9e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Tên bạn nghe có mấy âm tiết?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Tên bạn nghe có mấy âm tiết?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "4"
+        },
+        {
+         "id": "o2",
+         "text": "3"
+        },
+        {
+         "id": "o3",
+         "text": "1"
+        },
+        {
+         "id": "o4",
+         "text": "2"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Leicester\" đọc là /ˈlestər/, hai âm tiết, giống tên \"Lester\". Phần \"ice\" không được đọc.",
+      "example": "Leicester",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-1dd2c048dcc989eccbda.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của tên bạn nghe giống âm cuối của từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của tên bạn nghe giống âm cuối của từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "rough"
+        },
+        {
+         "id": "o2",
+         "text": "iceberg"
+        },
+        {
+         "id": "o3",
+         "text": "sofa"
+        },
+        {
+         "id": "o4",
+         "text": "go"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Edinburgh\" kết thúc bằng /ə/ như \"sofa\": /ˈednbərə/. \"-burgh\" ở Scotland không đọc như \"berg\".",
+      "example": "Edinburgh",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-ef134d6ac3f94da51891.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Phần cuối \"-sas\" của tên bạn nghe đọc giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Phần cuối \"-sas\" của tên bạn nghe đọc giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "sash"
+        },
+        {
+         "id": "o2",
+         "text": "says"
+        },
+        {
+         "id": "o3",
+         "text": "sass"
+        },
+        {
+         "id": "o4",
+         "text": "saw"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Arkansas\" đọc là /ˈɑːrkənsɔː/, phần cuối giống \"saw\". Bang \"Kansas\" thì đọc chữ s cuối: /ˈkænzəs/.",
+      "example": "Arkansas",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-3e037bc525ea7e7d5861.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Tên bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Tên bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "news"
+        },
+        {
+         "id": "o2",
+         "text": "boy"
+        },
+        {
+         "id": "o3",
+         "text": "noise"
+        },
+        {
+         "id": "o4",
+         "text": "voice"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Illinois\" đọc là /ˌɪləˈnɔɪ/, vần với \"boy\". Chữ s cuối câm vì tên đi qua tiếng Pháp.",
+      "example": "Illinois",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-b4f78217d502be5b0b25.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm tiết đầu của tên bạn nghe có nguyên âm giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm tiết đầu của tên bạn nghe có nguyên âm giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "wood"
+        },
+        {
+         "id": "o2",
+         "text": "wow"
+        },
+        {
+         "id": "o3",
+         "text": "wore"
+        },
+        {
+         "id": "o4",
+         "text": "word"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Worcester\" đọc là /ˈwʊstər/, chữ r đầu không đọc, nguyên âm là /ʊ/ như \"wood\".",
+      "example": "Worcester",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-62f6d0745ede83d451de.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Tên bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Tên bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "sails"
+        },
+        {
+         "id": "o2",
+         "text": "sell"
+        },
+        {
+         "id": "o3",
+         "text": "sky"
+        },
+        {
+         "id": "o4",
+         "text": "ale"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Versailles\" đọc là /vərˈsaɪ/, vần với \"sky\". Cụm \"-lles\" câm như trong tiếng Pháp.",
+      "example": "Versailles",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-628ca9ea4ec7a27e344d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Trong tên bạn nghe có đọc chữ \"s\" nào không?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Trong tên bạn nghe có đọc chữ \"s\" nào không?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "chỉ chữ sau"
+        },
+        {
+         "id": "o2",
+         "text": "cả hai chữ"
+        },
+        {
+         "id": "o3",
+         "text": "chỉ chữ đầu"
+        },
+        {
+         "id": "o4",
+         "text": "không chữ nào"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Des Moines\" (thủ phủ bang Iowa) đọc là /dəˈmɔɪn/. Cả hai chữ s đều câm, theo gốc tiếng Pháp.",
+      "example": "Des Moines",
+      "transcript": null,
+      "hint": "Tên nước Anh: \"-cester\" thường rút còn /stər/: Leicester /ˈlestər/, Gloucester /ˈɡlɑːstər/. \"-burgh\" đọc là /bərə/: Edinburgh."
+     },
+     "segments": [],
+     "audio": "tts-7e05d4be30e18cb0c941.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-place-names",
+     "knowledgeTitle": "Thames, Leicester, Arkansas: địa danh đánh lừa người đọc"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-shadow-persuasion",
+   "area": "PRONUNCIATION",
+   "level": "C2",
+   "topicKey": "shadowing",
+   "topicTitle": "Nhại theo mẫu",
+   "topicPosition": 6,
+   "lessonPosition": 301,
+   "title": "Nhại theo mẫu: diễn thuyết và tu từ",
+   "objective": "Dùng nhịp ba, lặp cấu trúc và khoảng lặng để thuyết phục.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Nhịp ba",
+      "body": "Ba vế cùng cấu trúc, vế thứ ba chậm và nặng nhất."
+     },
+     {
+      "title": "Khoảng lặng",
+      "body": "Dừng ngay trước từ quan trọng, không phải sau nó."
+     },
+     {
+      "title": "Phép lặp đầu câu",
+      "body": "Mỗi lần lặp nâng giọng cao hơn một chút, rồi hạ hẳn ở câu cuối."
+     }
+    ],
+    "examples": [
+     {
+      "english": "We came, we listened, and we learned.",
+      "vietnamese": "Chúng tôi đã đến, đã lắng nghe và đã học hỏi."
+     }
+    ],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "A library is not a luxury, nor is it a relic. It is a promise made by one generation to the next. Break that promise, and we shall all be poorer for i",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "A library is not a luxury, nor is it a relic. It is a promise made by one generation to the next. Break that promise, and we shall all be poorer for it."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "A library is not a luxury, nor is it a relic. It is a promise made by one generation to the next. Break that promise, and we shall all be poorer for it.",
+      "hint": "Nhịp ba: Ba vế cùng cấu trúc, vế thứ ba chậm và nặng nhất."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4370,
+       "text": "A library is not a luxury, nor is it a relic.",
+       "focusNote": "Hai vế phủ định cân nhau; nhấn \"LUXury\" và \"RELic\"."
+      },
+      {
+       "startMs": 5070,
+       "endMs": 9040,
+       "text": "It is a promise made by one generation to the next.",
+       "focusNote": "Nhấn \"PROMise\"; chậm lại ở \"to the NEXT\"."
+      },
+      {
+       "startMs": 9740,
+       "endMs": 14000,
+       "text": "Break that promise, and we shall all be poorer for it.",
+       "focusNote": "Nghỉ sau \"promise\"; nhấn \"ALL\" và \"POORer\"."
+      }
+     ],
+     "audio": "tts-a58df78667f2b2ecaf16.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-persuasion",
+     "knowledgeTitle": "Nhại theo mẫu: diễn thuyết và tu từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "We were told that the task was impossible. We were told that the money would never be found. And yet, here we stand, with the doors wide open.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "We were told that the task was impossible. We were told that the money would never be found. And yet, here we stand, with the doors wide open."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "We were told that the task was impossible. We were told that the money would never be found. And yet, here we stand, with the doors wide open.",
+      "hint": "Nhịp ba: Ba vế cùng cấu trúc, vế thứ ba chậm và nặng nhất."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3380,
+       "text": "We were told that the task was impossible.",
+       "focusNote": "\"Were told that\" lướt nhanh; nhấn \"imPOSsible\"."
+      },
+      {
+       "startMs": 4080,
+       "endMs": 7540,
+       "text": "We were told that the money would never be found.",
+       "focusNote": "Lặp cùng nhịp, nâng giọng hơn câu trước."
+      },
+      {
+       "startMs": 8240,
+       "endMs": 13050,
+       "text": "And yet, here we stand, with the doors wide open.",
+       "focusNote": "Nghỉ sau \"And yet\" và sau \"stand\"; nhấn \"WIDE Open\"."
+      }
+     ],
+     "audio": "tts-9c3bc934eab81ddf54f8.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-persuasion",
+     "knowledgeTitle": "Nhại theo mẫu: diễn thuyết và tu từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Some will argue that caution is a virtue, and so it is. But caution without courage is merely delay. What we need now is not patience, but resolve.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Some will argue that caution is a virtue, and so it is. But caution without courage is merely delay. What we need now is not patience, but resolve."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Some will argue that caution is a virtue, and so it is. But caution without courage is merely delay. What we need now is not patience, but resolve.",
+      "hint": "Nhịp ba: Ba vế cùng cấu trúc, vế thứ ba chậm và nặng nhất."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4650,
+       "text": "Some will argue that caution is a virtue, and so it is.",
+       "focusNote": "Nhấn \"CAUtion\"; \"and so it is\" hạ giọng nhượng bộ."
+      },
+      {
+       "startMs": 5350,
+       "endMs": 8660,
+       "text": "But caution without courage is merely delay.",
+       "focusNote": "Nhấn \"COUrage\" và \"deLAY\"; \"merely\" đọc nhẹ."
+      },
+      {
+       "startMs": 9360,
+       "endMs": 13380,
+       "text": "What we need now is not patience, but resolve.",
+       "focusNote": "Dừng ngắn trước \"reSOLVE\", từ quan trọng nhất."
+      }
+     ],
+     "audio": "tts-fc9b9feaf417f0b4243e.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-persuasion",
+     "knowledgeTitle": "Nhại theo mẫu: diễn thuyết và tu từ"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Let us be judged not by what we feared to lose. Let us be judged by what we dared to build. The choice, as ever, is ours.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Let us be judged not by what we feared to lose. Let us be judged by what we dared to build. The choice, as ever, is ours."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Let us be judged not by what we feared to lose. Let us be judged by what we dared to build. The choice, as ever, is ours.",
+      "hint": "Nhịp ba: Ba vế cùng cấu trúc, vế thứ ba chậm và nặng nhất."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3755,
+       "text": "Let us be judged not by what we feared to lose.",
+       "focusNote": "Nhấn \"FEARED\" và \"LOSE\" (/luːz/, âm cuối /z/)."
+      },
+      {
+       "startMs": 4455,
+       "endMs": 7875,
+       "text": "Let us be judged by what we dared to build.",
+       "focusNote": "Nhấn \"DARED\" và \"BUILD\" cho cân với câu trước."
+      },
+      {
+       "startMs": 8575,
+       "endMs": 12380,
+       "text": "The choice, as ever, is ours.",
+       "focusNote": "Nghỉ ở hai dấu phẩy; hạ giọng dứt khoát ở \"OURS\"."
+      }
+     ],
+     "audio": "tts-60e5b62ffb9842fc2455.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-persuasion",
+     "knowledgeTitle": "Nhại theo mẫu: diễn thuyết và tu từ"
+    }
+   ]
+  }
+ ]
+}

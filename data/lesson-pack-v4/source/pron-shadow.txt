@@ -1,0 +1,36 @@
+# v4-shadow-directions | B1 | shadowing | Nhại theo mẫu: hỏi đường và đi lại | Nói câu ngắn rõ âm cuối để người khác hiểu ngay.
+R Từ khóa trước :: Nhấn vào nơi chốn và hướng đi: LEFT, STATION, SECOND. Các từ còn lại đọc nhẹ.
+R Âm cuối :: Giữ rõ âm cuối ở "street", "left", "next": đây là chỗ người nghe cần để không đi nhầm.
+V Which bus goes to the airport? = Xe buýt nào đi sân bay?
+H Sorry, is this the right way to the station? | Lên giọng nhẹ ở cuối; nhấn "RIGHT" và "STAtion". ;; Yes, keep going until you see a bridge. | "Keep going" đọc liền; nhấn "BRIDGE" và giữ âm cuối /dʒ/. ;; Then take the second street on the left. | Nhấn "SECond" và "LEFT", bật nhẹ /t/ cuối.
+H How long does it take on foot? | "Does it" nối thành "də-zɪt"; nhấn "LONG" và "FOOT". ;; About ten minutes, if you walk fast. | Nhấn "TEN"; ngắt nhẹ trước "if". ;; It's quicker to take the number six bus. | Nhấn "QUICKer" và "SIX"; giữ âm /ks/ ở "six".
+H Does this bus stop near the market? | "Bus stop" ở đây là chủ ngữ + động từ, nên "stop" cũng được nhấn. ;; No, you need the one across the road. | Nhấn "aCROSS"; "need the" đọc liền. ;; Get off when you see the big clock. | "Get off" nối thành "ge-tof"; nhấn "BIG CLOCK".
+H Two tickets to the city centre, please. | Nhấn "TWO"; giữ âm /ts/ ở "tickets". ;; Do you want a single or a return? | Lên giọng ở "single", hạ giọng ở "return". ;; A return, please. What time is the last train? | Nhấn "LAST TRAIN"; giữ đủ /st/ trước /tr/.
+
+# v4-shadow-phone | B2 | shadowing | Nhại theo mẫu: gọi điện và giải quyết sự cố | Giữ giọng lịch sự khi khiếu nại và đề nghị.
+R Lịch sự bằng ngữ điệu :: "Could you", "I was wondering" nói nhẹ và hơi lên giọng, không gằn từng từ.
+R Thông tin quan trọng :: Số, ngày và tên riêng thì nói chậm lại, tách từng phần.
+V I'm calling about my order. = Tôi gọi về đơn hàng của tôi.
+H Hello, I'm calling about an order I placed last week. | Nhấn "ORder" và "LAST WEEK"; "placed" kết thúc bằng /t/. ;; It was supposed to arrive on Monday. | "Supposed to" đọc liền là /səˈpoʊstə/; nhấn "MONday". ;; I still haven't received anything. | Nhấn "STILL" để thể hiện sự sốt ruột mà vẫn lịch sự.
+H Could you give me your order number, please? | "Could you" đọc liền; lên giọng nhẹ ở cuối. ;; Yes, it's four seven, double two, nine. | Ngắt sau mỗi nhóm số. ;; Thank you. Let me check that for you. | Nhấn "CHECK"; "for you" đọc yếu.
+H I'm afraid the parcel was sent to the wrong address. | Ngắt nhẹ sau "afraid"; nhấn "WRONG". ;; I was wondering if you could send it again. | "Wondering if" nối âm; nhấn "SEND" và "aGAIN". ;; Of course. It should reach you by Thursday. | Nhấn "THURSday", chú ý âm /θ/ ở đầu.
+H I appreciate your help with this. | Nhấn "apPREciate" và "HELP". ;; Would you mind sending me an email to confirm? | "Would you" đọc liền; nhấn "Email" và "conFIRM". ;; Not at all. You'll have it within the hour. | "Not at all" nối thành "no-ta-tall"; chữ h trong "hour" câm.
+
+# v4-shadow-lecture | C1 | shadowing | Nhại theo mẫu: mở đầu một bài thuyết trình | Chia câu dài thành cụm và báo trước cấu trúc bài nói.
+R Cụm hơi :: Mỗi cụm có một từ nhấn mạnh nhất, thường là từ nội dung cuối cùng.
+R Từ báo hiệu :: First, more importantly, to sum up: nói chậm hơn, rồi nghỉ một nhịp.
+V Let me begin with a question. = Cho phép tôi bắt đầu bằng một câu hỏi.
+H Today I'd like to challenge a common assumption. | Nhấn "CHALlenge" và "asSUMPtion"; giữ /d/ ở "I'd". ;; We tend to think that memory works like a camera. | "Tend to" lướt nhanh; nhấn "CAmera". ;; In reality, it works more like a storyteller. | Ngắt sau "reality"; nhấn "STOryteller" để tạo tương phản.
+H My talk is divided into three parts. | "Divided" kết thúc bằng /ɪd/; nhấn "THREE". ;; First, I'll explain how memories are formed. | Nghỉ sau "First"; nhấn "FORMED". ;; Then I'll show why they change over time. | Nhấn "WHY" và "CHANGE".
+H Consider what happens when two people witness an accident. | Nhấn "TWO", "WITness", "ACcident". ;; Both are honest, and both are certain. | Lặp cùng một nhịp ở hai vế; chữ h trong "honest" câm. ;; Yet their accounts may differ in every detail. | Nghỉ sau "Yet"; nhấn "DIFfer" và "EVery".
+H So what does this mean in practice? | Hạ giọng ở cuối vì đây là câu hỏi có từ hỏi. ;; It means that confidence is not the same as accuracy. | Nhấn tương phản "CONfidence" và "ACcuracy". ;; And that is a lesson worth remembering. | Chậm lại ở "WORTH reMEMbering" rồi dừng hẳn.
+
+# v4-shadow-persuasion | C2 | shadowing | Nhại theo mẫu: diễn thuyết và tu từ | Dùng nhịp ba, lặp cấu trúc và khoảng lặng để thuyết phục.
+R Nhịp ba :: Ba vế cùng cấu trúc, vế thứ ba chậm và nặng nhất.
+R Khoảng lặng :: Dừng ngay trước từ quan trọng, không phải sau nó.
+R Phép lặp đầu câu :: Mỗi lần lặp nâng giọng cao hơn một chút, rồi hạ hẳn ở câu cuối.
+V We came, we listened, and we learned. = Chúng tôi đã đến, đã lắng nghe và đã học hỏi.
+H A library is not a luxury, nor is it a relic. | Hai vế phủ định cân nhau; nhấn "LUXury" và "RELic". ;; It is a promise made by one generation to the next. | Nhấn "PROMise"; chậm lại ở "to the NEXT". ;; Break that promise, and we shall all be poorer for it. | Nghỉ sau "promise"; nhấn "ALL" và "POORer".
+H We were told that the task was impossible. | "Were told that" lướt nhanh; nhấn "imPOSsible". ;; We were told that the money would never be found. | Lặp cùng nhịp, nâng giọng hơn câu trước. ;; And yet, here we stand, with the doors wide open. | Nghỉ sau "And yet" và sau "stand"; nhấn "WIDE Open".
+H Some will argue that caution is a virtue, and so it is. | Nhấn "CAUtion"; "and so it is" hạ giọng nhượng bộ. ;; But caution without courage is merely delay. | Nhấn "COUrage" và "deLAY"; "merely" đọc nhẹ. ;; What we need now is not patience, but resolve. | Dừng ngắn trước "reSOLVE", từ quan trọng nhất.
+H Let us be judged not by what we feared to lose. | Nhấn "FEARED" và "LOSE" (/luːz/, âm cuối /z/). ;; Let us be judged by what we dared to build. | Nhấn "DARED" và "BUILD" cho cân với câu trước. ;; The choice, as ever, is ours. | Nghỉ ở hai dấu phẩy; hạ giọng dứt khoát ở "OURS".

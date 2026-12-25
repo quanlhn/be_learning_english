@@ -1,0 +1,106 @@
+# v4-passive-continuous-modal | B2 | passive | Bị động tiếp diễn và bị động với modal | Nói về việc đang được làm hoặc phải được làm.
+R Bị động tiếp diễn :: am/is/are being + V3: The road is being repaired. Quá khứ: was/were being + V3.
+R Bị động với modal :: can/must/should + be + V3: The form must be signed.
+R Bị động hoàn thành :: has/have been + V3: The match has been cancelled.
+V Our kitchen is being painted this week. = Tuần này bếp nhà tôi đang được sơn.
+V Medicines should be kept out of reach of children. = Thuốc nên được để xa tầm tay trẻ em.
+X The house is building. > The house is being built. :: Ngôi nhà không tự xây nên cần bị động: is being + V3.
+C You can't use the lift at the moment. It ___. | is being repaired | is repairing | repairs | has repaired | Thang máy đang được sửa ngay lúc này: is being + V3. "Is repairing" nghĩa là thang máy đang đi sửa thứ khác.
+C All library books must ___ by the end of June. | be returned | return | be returning | been returned | Sau "must" là "be + V3" vì sách được trả lại. Sách không tự trả nên "must return" sai.
+C When we arrived, the injured man ___ into an ambulance. | was being carried | was carrying | is being carried | has been carried | Việc đang diễn ra lúc chúng tôi đến nên dùng quá khứ tiếp diễn bị động. "Was carrying" nghĩa là chính ông ấy đang bê thứ gì đó.
+C Don't touch that wall. It ___ just been painted. | has | is | was | had to | "Has just been painted": vừa được sơn xong. Có "just been" nên cần trợ động từ "has".
+G The concert has been ___ because of the storm. (cancel) | cancelled / canceled | "Has been + V3" là bị động hoàn thành. Viết một hay hai chữ l đều được, theo kiểu Mỹ hoặc Anh.
+G This jacket can't be ___ in a machine. (wash) | washed | Modal + be + V3: áo không thể được giặt bằng máy. Dùng V3 vì áo là vật chịu tác động.
+G A new school is ___ built near my house at the moment. (one word) | being | "At the moment" cho biết việc đang diễn ra nên dùng bị động tiếp diễn: is being + V3.
+O The old cinema / is / being / turned into / a library | "Is being + V3": rạp cũ đang được biến thành thư viện. "Turn into" là biến thành.
+O Children / must / be / accompanied / by an adult | Modal + be + V3 + by + người làm. Câu này hay gặp trên bảng thông báo.
+F A new bridge / *is building* / across the river / this year. | is being built | Cây cầu được xây chứ không tự xây nên dùng "is being built".
+
+# v4-both-either-neither | B2 | nouns | Both, either, neither, each, every | Nói về hai người, hai vật hoặc từng cái một.
+R Hai đối tượng :: both = cả hai (số nhiều); either = một trong hai (số ít); neither = không cái nào trong hai (số ít).
+R Có hay không có of :: both of the books, either of them, neither of us. Không có the/đại từ thì bỏ of: neither book.
+R Each, every :: Luôn đi với danh từ số ít: every student has. Each of + danh từ số nhiều: each of the students.
+V Neither answer is correct. = Cả hai câu trả lời đều sai.
+V You can park on either side of the street. = Bạn có thể đỗ xe ở bên nào của đường cũng được.
+X Both of them doesn't like coffee. > Neither of them likes coffee. :: Phủ định cả hai thì dùng "neither", không dùng "both" với "not".
+C I tried two keys, but ___ of them opened the door. | neither | both | either | none | Có hai chìa và chữ "but" báo là không mở được nên dùng "neither". "None" dùng cho từ ba vật trở lên.
+C "Tea or coffee?" "___. I really don't mind." | Either | Neither | Both | Every | "I don't mind" nghĩa là sao cũng được, nên chọn "either": một trong hai, cái nào cũng được.
+C ___ student in the class has a different opinion. | Every | All | Both | Most | Danh từ "student" số ít và động từ "has" nên chỉ "every" hợp. "All", "both", "most" đi với danh từ số nhiều.
+C My parents ___ work at the hospital. | both | either | neither | each of | "Both" có thể đứng giữa chủ ngữ và động từ. "Neither" cần viết là "neither of my parents works".
+C There are trees on ___ side of the avenue. | either | both | all | two | Danh từ "side" số ít nên dùng "either side", nghĩa là cả hai bên. Dùng "both" thì phải là "both sides".
+G ___ of the two films is worth seeing. They are terrible. (one word) | neither | Hai phim đều dở nên không phim nào đáng xem: "neither of the two films is".
+G Each of the players ___ a different number. (wear) | wears / is wearing | Chủ ngữ là "each" (từng cầu thủ một) nên động từ chia số ít "wears", dù "players" là số nhiều.
+O Neither / of my brothers / can / swim | "Neither of + danh từ số nhiều" đã mang nghĩa phủ định nên động từ ở dạng khẳng định "can".
+O Every / seat / in the theatre / was / taken | "Every seat" là số ít nên dùng "was". Nghĩa là không còn ghế trống nào.
+F I have two sisters. / *Both of them doesn't eat* / meat, / but they love fish. | neither of them eats / neither of them eat | "Neither of them eats" nghĩa là cả hai đều không ăn. Tiếng Anh không dùng "both" với động từ phủ định cho nghĩa này.
+
+# v4-in-case-unless | B2 | conditionals | In case, unless, as long as, even if | Chọn đúng từ nối chỉ điều kiện và sự đề phòng.
+R In case :: Làm trước để đề phòng: Take an umbrella in case it rains. Khác với if: nếu xảy ra thì mới làm.
+R Unless :: = if not: I'll go unless it rains. Động từ sau unless ở dạng khẳng định.
+R As long as, even if :: As long as = miễn là. Even if = cho dù.
+V I'll write it down in case I forget. = Tôi sẽ ghi lại phòng khi quên.
+V You can stay as long as you keep quiet. = Bạn được ở lại miễn là giữ yên lặng.
+X Take a coat in case it will be cold. > Take a coat in case it is cold. :: Sau "in case" dùng hiện tại đơn cho tương lai, giống như sau "if".
+C I always carry a spare battery ___ my phone dies. | in case | if | unless | as long as | Mang pin từ trước để đề phòng nên dùng "in case". Dùng "if" thì có nghĩa là điện thoại tắt rồi mới mang.
+C You won't pass ___ you start revising now. | unless | if | in case | as long as | "Unless" nghĩa là trừ khi: không ôn từ bây giờ thì không đỗ. Dùng "if" thì câu thành vô lý.
+C You can borrow my bike ___ you bring it back by six. | as long as | unless | even if | in case | Đây là điều kiện để được mượn: miễn là trả trước sáu giờ. "Unless" sẽ mang nghĩa ngược lại.
+C I'm going to finish this race ___ I have to walk the last mile. | even if | unless | in case | as long as | "Even if" nghĩa là cho dù phải đi bộ dặm cuối thì vẫn về đích. Nó nêu tình huống khó mà quyết tâm vẫn giữ.
+G Unless you ___ up, we'll miss the start of the film. (hurry) | hurry | Sau "unless" dùng hiện tại đơn dạng khẳng định vì từ này đã có nghĩa phủ định.
+G I've bought some extra food in case Tom ___ hungry. (be) | is / gets | "In case + hiện tại đơn" để nói về tương lai. Không dùng "will be" sau "in case".
+G You can go out as ___ as you're home by ten. (one word) | long | "As long as" nghĩa là miễn là. Ở đây nó không nói về độ dài.
+O Don't call me / unless / it / is / an emergency | "Unless it is" nghĩa là trừ khi đó là việc khẩn cấp. Mệnh đề chính đứng trước.
+O Write down / the address / in case / your phone / stops working | Ghi địa chỉ trước để đề phòng điện thoại hỏng: "in case + hiện tại đơn".
+F I won't go / to the party / *unless you don't come* / with me. | unless you come / if you don't come | "Unless" đã có nghĩa "nếu không" nên thêm "don't" sẽ thành hai lần phủ định.
+
+# v4-phrasal-verb-order | B2 | verb-forms | Turn it off hay turn off it? Trật tự trong cụm động từ | Đặt tân ngữ đúng chỗ trong phrasal verb.
+R Tách được :: turn off the light = turn the light off. Nếu là đại từ thì bắt buộc ở giữa: turn it off.
+R Không tách được :: look after, run into, get over, look for: She looks after them, không nói "looks them after".
+R Ba từ :: look forward to, put up with, run out of: không tách, tân ngữ đứng cuối.
+V Your shoes are dirty. Take them off. = Giày bạn bẩn. Cởi ra đi.
+V I ran into an old friend yesterday. = Hôm qua tôi tình cờ gặp một người bạn cũ.
+X Please pick up it. > Please pick it up. :: "Pick up" tách được, và đại từ "it" phải đứng giữa động từ và "up".
+C The music is too loud. Can you ___? | turn it down | turn down it | it turn down | turn down | "Turn down" tách được và tân ngữ là đại từ nên "it" phải đứng ở giữa.
+C My aunt ___ when my parents are away. | looks after us | looks us after | looks after we | looks for us after | "Look after" (chăm sóc) không tách được nên tân ngữ đứng sau "after" và ở dạng "us".
+C I found some old letters, but I didn't ___. | throw them away | throw away them | them throw away | throw away they | "Throw away" tách được; đại từ "them" bắt buộc đứng giữa "throw" và "away".
+C We've ___ milk. Could you buy some? | run out of | run of out | run it out of | out run | "Run out of" là cụm ba từ nghĩa là hết, không tách và tân ngữ đứng cuối.
+G Here's the form. Please fill it ___ and sign at the bottom. (one word) | in / out | "Fill in" và "fill out" đều nghĩa là điền vào mẫu. Đại từ "it" đứng giữa.
+G I'm looking forward ___ meeting your family. (one word) | to | "Look forward to" có "to" là giới từ nên sau nó là V-ing: meeting.
+G I can't put up ___ this noise any longer. (one word) | with | "Put up with" nghĩa là chịu đựng. Đây là cụm ba từ, tân ngữ đứng sau "with".
+O The dress / was lovely, / so / she / tried / it / on | "Try on" (mặc thử) tách được. Đại từ "it" bắt buộc đứng giữa "tried" và "on".
+O It / took him / a year / to get over / the accident | "Get over" (vượt qua) không tách được nên "the accident" đứng sau "over".
+F I don't know this word. / I'll / *look up it* / in the dictionary. | look it up | "Look up" (tra cứu) tách được, và đại từ "it" phải đứng giữa: look it up.
+
+# v4-first-time-its-been | B2 | tenses | This is the first time, It's been years since | Dùng đúng thì trong các mẫu câu về lần đầu và khoảng thời gian.
+R This is the first time :: + hiện tại hoàn thành: This is the first time I've flown. Kể quá khứ: It was the first time I had flown.
+R It's… since :: It's (been) two years since we met. Sau since là quá khứ đơn.
+R The last time :: The last time I saw him was in May = I haven't seen him since May.
+V This is the second time you've asked me that. = Đây là lần thứ hai bạn hỏi tôi câu đó.
+V It's been ages since we had a holiday. = Lâu lắm rồi chúng tôi chưa đi nghỉ.
+X This is the first time I see snow. > This is the first time I have seen snow. :: Tiếng Việt không đổi thì, nhưng tiếng Anh dùng hiện tại hoàn thành sau mẫu này.
+C This is the best meal I ___ this year. | have had | had had | am having | have | Sau "the best… I" ở hiện tại dùng hiện tại hoàn thành, vì so với mọi bữa từ trước đến nay.
+C It was the first time she ___ on stage, and her hands were shaking. | had sung | has sung | sings | is singing | "It was the first time" ở quá khứ nên mệnh đề sau lùi thành quá khứ hoàn thành.
+C It's three years since we ___ to this town. | moved | have moved | move | had been moving | Sau "since" là mốc thời gian trong quá khứ nên dùng quá khứ đơn.
+C "The last time I ate meat was in 2019." This means | I haven't eaten meat since 2019 | I didn't eat meat in 2019 | I started eating meat in 2019 | I have eaten meat for years | Lần cuối ăn thịt là năm 2019, tức là từ đó đến nay không ăn nữa.
+G Is this the first time you ___ tried Vietnamese coffee? (one word) | have | "This is the first time + hiện tại hoàn thành", ở dạng câu hỏi vẫn giữ "you have tried".
+G It has ___ a long time since I laughed so much. (be) | been | "It has been + khoảng thời gian + since": đã lâu rồi kể từ khi. V3 của "be" là "been".
+O That / was / the last time / we / spoke | "The last time + quá khứ đơn": đó là lần cuối chúng tôi nói chuyện. Không dùng hiện tại hoàn thành ở đây.
+O How long / is it / since / you / had a haircut? | Câu hỏi "How long is it since…" hỏi khoảng thời gian kể từ một việc; sau "since" là quá khứ đơn.
+F This is / the third time / the machine / *breaks down* / this week. | has broken down | Sau "this is the third time" phải dùng hiện tại hoàn thành vì tính cả những lần trước.
+
+# v4-as-like-as-if | B2 | linkers | As, like, as if, such as | Phân biệt "như", "với tư cách là" và "cứ như thể".
+R As + nghề, vai trò :: She works as a nurse = cô ấy là y tá. Like a nurse = giống y tá nhưng không phải.
+R Like + danh từ, as + mệnh đề :: He swims like a fish. Do as I say. Thân mật có thể nói "like I say".
+R As if, as though :: = cứ như thể. Điều không thật có thể lùi thì: He talks as if he owned the place.
+V Leave everything as you found it. = Hãy để mọi thứ như lúc bạn thấy.
+V Fruits such as mangoes and papayas grow here. = Các loại quả như xoài và đu đủ mọc ở đây.
+X He works like a teacher at our school. > He works as a teacher at our school. :: Nói nghề thật thì dùng "as". "Like a teacher" nghĩa là làm việc giống giáo viên.
+C Before university, she spent a year working ___ a waitress. | as | like | such as | as if | Bồi bàn là công việc thật của cô ấy nên dùng "as". "Like" chỉ sự giống nhau.
+C It looks ___ it's going to rain. | as if | as | such as | like as | "Look as if + mệnh đề": trông có vẻ như. "As" một mình không dùng sau "look" theo nghĩa này.
+C Your sister looks just ___ you. | like | as | as if | such as | So sánh giống với một người (danh từ, đại từ) thì dùng "like". "As" cần một mệnh đề phía sau.
+C Exactly ___ I expected, nobody had read the email. | as | like as | such as | as if | "As I expected" nghĩa là đúng như tôi dự đoán: "as + chủ ngữ + động từ". "As if" nghĩa là cứ như thể nên không hợp.
+C He spends money as if he ___ a millionaire. In fact, he has debts. | were | is being | has been | will be | Điều này không có thật nên sau "as if" lùi về "were". Câu sau xác nhận anh ta đang nợ.
+G Green vegetables, ___ as spinach and broccoli, contain iron. (one word) | such | "Such as" dùng để đưa ví dụ. Sau đó là danh từ, không có động từ.
+G He used his coat ___ a pillow. (one word) | as | Áo khoác đóng vai trò cái gối nên dùng "as": use something as something.
+O She / talks / to her cat / as if / it could understand | "As if + mệnh đề" nêu điều tưởng tượng: cứ như thể con mèo hiểu được.
+O Please / do / exactly / as / the doctor says | "As + chủ ngữ + động từ": làm đúng như bác sĩ dặn. "Exactly" đứng trước "as" để nhấn mạnh.
+F *Like a parent* / of two children, / I know / how expensive / shoes are. | as a parent / being a parent | Người nói thật sự là phụ huynh nên dùng "as". "Like a parent" nghĩa là chỉ giống phụ huynh.

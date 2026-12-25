@@ -14,11 +14,12 @@ TOPICS = {
                 'conditionals:Câu điều kiện và điều ước', 'clauses-linkers:Mệnh đề, tường thuật và từ nối', 'emphasis:Đảo ngữ và nhấn mạnh',
                 'academic-writing:Văn viết học thuật'],
     'PRONUNCIATION': ['vowels:Phân biệt nguyên âm', 'consonants:Phân biệt phụ âm', 'final-sounds:Âm cuối', 'word-stress:Trọng âm từ',
-                      'connected-speech:Nối âm và rút gọn', 'shadowing:Nhại theo mẫu'],
+                      'connected-speech:Nối âm và rút gọn', 'shadowing:Nhại theo mẫu', 'spelling-sound:Chữ viết và cách đọc'],
     'READING': ['people:Con người', 'places:Địa điểm', 'culture-science:Văn hóa và khoa học', 'life-health:Sự sống và sức khỏe',
-                'earth-space:Trái Đất và vũ trụ', 'classics:Văn bản kinh điển'],
+                'earth-space:Trái Đất và vũ trụ', 'classics:Văn bản kinh điển', 'mind-society:Tâm lý và xã hội', 'work-design:Công việc và thiết kế',
+                'vietnam:Việt Nam'],
     'LISTENING': ['life-culture:Đời sống và văn hóa', 'word-use:Cách dùng từ và ngữ pháp', 'idioms:Thành ngữ', 'history:Lịch sử',
-                  'nature-science:Thiên nhiên và khoa học'],
+                  'nature-science:Thiên nhiên và khoa học', 'work-study:Công việc và học tập', 'mind-society:Tâm lý và xã hội'],
     'VOCABULARY': ['food:Ăn uống', 'home-city:Nhà cửa và đô thị', 'health:Sức khỏe', 'leisure:Sở thích và giải trí', 'work-money:Công việc và tiền bạc',
                    'shopping-clothes:Mua sắm và trang phục', 'education-language:Giáo dục và ngôn ngữ', 'technology-media:Công nghệ và truyền thông',
                    'nature-environment:Thiên nhiên và môi trường', 'people-relationships:Con người và quan hệ', 'society-culture:Xã hội và văn hóa',
@@ -37,7 +38,7 @@ GROUPS = {
 ABBREVIATIONS = re.compile(r'(?:\b(?:Mr|Mrs|Ms|Dr|St|Jr|vs|etc|No|e\.g|i\.e|p\.m|a\.m|c\.p)|\b[A-Z])\.$')
 errors = []
 # Later packs shuffle the options in the file itself and list their lessons after those of earlier packs.
-shuffled, first_position = False, 0
+shuffled, first_position, version = False, 0, 1
 
 
 def fields(text): return [part.strip() for part in text.split(' | ')]
@@ -227,11 +228,12 @@ def pronunciation(lesson, speech):
             shapes = ['-'.join('ˈ' + part.upper() if i == j else part.lower() for j, part in enumerate(syllables)) for i in range(len(syllables))]
             shapes.insert(0, shapes.pop(right)); words.append(f[0])
             items.append(choice('PRONUNCIATION_CHOICE', 'Nghe và chọn cách đặt trọng âm chính.', f'Trọng âm chính của từ "{f[0]}" rơi vào đâu?', shapes,
-                                f'"{f[0]}" đọc là /{f[2]}/. {f[3]}', where, example=f[0], audio=speech.word(f[0], voice), **common))
+                                f'"{f[0]}" đọc là /{f[2]}/. {f[3]}', where, example=f[0],
+                                audio=speech.word(f[0], voice, f[2] if f[4:] == ['ipa'] else None), **common))  # "ipa" when the voice misreads the word
         elif kind == 'P':
-            label = {'n': 'Danh từ', 'v': 'Động từ'}; other = 'v' if f[3] == 'n' else 'n'
+            label = {'n': 'Danh từ', 'v': 'Động từ', 'a': 'Tính từ'}; other = next(name for name in pairs[f[0]] if name != f[3])
             values = [f'{label[f[3]]}: {pairs[f[0]][f[3]]}', f'{label[other]}: {pairs[f[0]][other]}']
-            ipa = f[1] if f[3] == 'n' else f[2]; words.append(f[0])
+            ipa = f[2] if f[3] == 'v' else f[1]; words.append(f[0])
             items.append(choice('PRONUNCIATION_CHOICE', 'Nghe trọng âm để đoán từ loại.', f'Bạn nghe "{f[0]}" ở dạng nào?', values,
                                 f'Bạn nghe /{ipa}/. {f[5]}', where, example=f[0], audio=speech.word(f[0], voice, ipa), **common))
         elif kind == 'M':
@@ -247,6 +249,11 @@ def pronunciation(lesson, speech):
             labels.remove(f[1]); words.append(f[0])
             items.append(choice('PRONUNCIATION_CHOICE', 'Nghe và chọn cách đọc của đuôi từ.', f'Đuôi của "{f[0]}" đọc là gì?', [f[1]] + labels,
                                 f'"{f[0]}" đọc là /{f[2]}/. {f[3]}', where, example=f[0], audio=speech.word(f[0], voice), **common))
+        elif kind == 'Q':  # free question about one recording: spoken text, IPA or -, question, right answer, wrong answers, explanation
+            if len(f) < 6: errors.append(f'{where}: {len(f)} fields'); continue
+            if ' ' not in f[0]: words.append(f[0])
+            items.append(choice('PRONUNCIATION_CHOICE', 'Nghe và chọn đáp án đúng.', f[2], f[3:-1], f[-1], where, example=f[0],
+                                audio=speech.word(f[0], voice, None if f[1] == '-' else f[1]), **common))
         elif kind == 'H':
             lines = [fields(part) for part in body.split(' ;; ')]
             audio, spans = speech.passage([line[0] for line in lines], voice)
@@ -263,9 +270,32 @@ def pronunciation(lesson, speech):
 def stressed(text): return '-'.join('ˈ' + part[1:].upper() if part.startswith('*') else part for part in text.split('-'))
 
 
-def comprehension(lesson, area, assets, counters):
+SPOKEN = {'Đông Sơn': 'Dong Son', 'phở': 'fuh'}  # Vietnamese words the English voices spell out or misread; learners still see the real spelling
+
+
+def original(lesson, area, speech):
+    """A text or script written for this pack: P rows are its paragraphs or turns, a Y row gives each speaker a voice."""
+    slug, level, topic, title, objective = lesson['head']
+    paragraphs = [body for kind, body, _ in lesson['rows'] if kind == 'P']
+    item = {'title': title, 'url': None, 'credit': 'Bài đọc do Claude (AI) viết cho ứng dụng', 'duration': 0, 'file': None}
+    if area == 'LISTENING':
+        voices = dict(entry.split(' = ') for entry in next(body for kind, body, _ in lesson['rows'] if kind == 'Y').split(' ; '))
+        spoken, readers = [], []
+        for paragraph in paragraphs:
+            name, colon, words = paragraph.partition(': ')
+            if colon and name in voices: spoken.append(words); readers.append(voices[name])
+            else: spoken.append(paragraph); readers.append(next(iter(voices.values())))
+        for word, sound in SPOKEN.items(): spoken = [text.replace(word, sound) for text in spoken]
+        item['credit'] = f"Kịch bản do Claude (AI) viết; giọng đọc tổng hợp Microsoft {', '.join(sorted(set(readers)))}"
+        item['file'], spans = speech.passage(spoken, readers); item['duration'] = spans[-1][1]
+    return f'v{version}-{slug}', level, topic, title, objective, item, paragraphs
+
+
+def comprehension(lesson, area, assets, counters, speech):
     head = lesson['head']
-    if area == 'READING':
+    if any(kind == 'P' for kind, _, _ in lesson['rows']):
+        source, level, topic, title, objective, item, paragraphs = original(lesson, area, speech)
+    elif area == 'READING':
         source, span, level, topic, title, objective = head
         item = assets[source]; body = [p.strip() for p in item['text'].splitlines() if p.strip()]
         chosen = []
@@ -279,7 +309,7 @@ def comprehension(lesson, area, assets, counters):
     key = f"{area.lower()}-{re.sub('[^a-z0-9]+', '-', source.lower()).strip('-')}-{counters[source]}"
     text = '\n\n'.join(paragraphs); items = []
     for kind, body, where in lesson['rows']:
-        if kind == 'K': continue
+        if kind in 'KPYRVX': continue
         f = fields(body); expected = {'C': 7, 'E': 7, 'T': 4, 'L': 4}[kind]
         if len(f) != expected: errors.append(f'{where}: {len(f)} fields, expected {expected}'); continue
         index, evidence = locate(paragraphs, f[-2], where)
@@ -289,7 +319,7 @@ def comprehension(lesson, area, assets, counters):
             extra['hint'] = 'Tìm lại thông tin ở nửa đầu bài đọc.' if index < len(paragraphs) / 2 else 'Tìm lại thông tin ở nửa sau bài đọc.'
         else:
             position = straight(text).lower().find(straight(evidence).lower()) / max(1, len(text))
-            extra['transcript'] = text; extra['audio'] = f'{source}.wav'; extra['credit'] = item['credit']; extra['locale'] = None
+            extra['transcript'] = text; extra['audio'] = item.get('file') or f'{source}.wav'; extra['credit'] = item['credit']; extra['locale'] = None
             extra['hint'] = f"Nghe lại phần {'đầu' if position < .34 else 'giữa' if position < .67 else 'cuối'} của bài."
         if kind == 'C':
             items.append(choice(f'{area}_CHOICE', 'Đọc bài và chọn đáp án đúng.' if area == 'READING' else 'Nghe và chọn đáp án đúng.', f[0], f[1:5], f[6], where, **extra))
@@ -298,9 +328,11 @@ def comprehension(lesson, area, assets, counters):
             at = around.index(evidence) if evidence in around else 0
             if evidence not in around: errors.append(f'{where}: evidence spans several sentences')
             first = max(0, min(at - 4 - seeded(body).randrange(3), len(around) - 9)); window = around[first:first + 9]
-            marks = parts(window, 's')
+            marks = parts(window, 's'); values = f[1:5]
+            if len({value.lower() for value in values}) != len(values): errors.append(f'{where}: repeated option')
+            if shuffled: seeded(f[0] + '|' + f[1]).shuffle(values)
             items.append(question('READING_EVIDENCE', 'READING_EVIDENCE', 'Chọn đáp án, rồi chọn câu trong bài chứng minh đáp án đó.', f[0],
-                                  rules(option='o1', evidence=[m['id'] for m in marks if m['text'] == evidence]), f[6], options=parts(f[1:5], 'o'), sentences=marks, **extra))
+                                  rules(option=f'o{values.index(f[1]) + 1}', evidence=[m['id'] for m in marks if m['text'] == evidence]), f[6], options=parts(values, 'o'), sentences=marks, **extra))
         elif kind == 'T':
             items.append(question('READING_TEXT', 'TEXT_INPUT', 'Trả lời ngắn bằng thông tin trong bài.', f[0], rules(answers(f[1], where, f[0])), f[3], **extra))
         else:
@@ -311,8 +343,21 @@ def comprehension(lesson, area, assets, counters):
     return finish(area, key, level, topic, title, objective, max(5, minutes), theory(lesson['rows']), [source_row], items)
 
 
-positions = collections.Counter()
+unused_places = collections.defaultdict(list)
 
+def spread(key, group, items):
+    """Gives the right answers of a lesson all four places in turn; chance alone leaves short lessons lopsided."""
+    draw, places = seeded(key), unused_places[group]
+    for item in items:
+        options, rule = item['definition']['prompt'].get('options') or [], item['definition']['rules'] or {}
+        if len(options) != 4 or not rule.get('correctOptionIds'): continue
+        if not places: places.extend(draw.sample(range(4), 4))
+        right = next(part['text'] for part in options if part['id'] == rule['correctOptionIds'][0])
+        values = [part['text'] for part in options if part['text'] != right]; values.insert(places.pop(), right)
+        item['definition']['prompt']['options'] = parts(values, 'o'); rule['correctOptionIds'] = [f'o{values.index(right) + 1}']
+
+
+positions = collections.Counter()
 
 def finish(area, key, level, topic, title, objective, minutes, card, sources, items, shared=None):
     names = [entry.split(':', 1) for entry in TOPICS[area]]
@@ -321,6 +366,7 @@ def finish(area, key, level, topic, title, objective, minutes, card, sources, it
     if order is None: errors.append(f'{key}: unknown topic {topic}'); order = 0
     positions[area, level, topic] += 1
     prefix = area.lower()
+    if version > 3: spread(key, (area, level), items)
     for number, item in enumerate(items, 1):
         item['knowledgeKey'] = f'{prefix}:{key}' if shared else f'{prefix}:{key}:{number}'
         item['knowledgeTitle'] = (shared or title)[:200]
@@ -342,6 +388,8 @@ class Speech:
     def __init__(self, pack): self.audio, self.cache, self.jobs, self.joined = pack / 'audio', pack / 'tts-cache', {}, []; self.cache.mkdir(exist_ok=True)
 
     def clip(self, text, voice, ipa=None):
+        # The voices read a plain "e" as /eɪ/ and need "ɛ" for the vowel in "bed"; v1 keeps its published recordings.
+        if ipa and shuffled: ipa = re.sub('e(?!ɪ)', 'ɛ', ipa).replace('uə', 'ʊə')
         name = hashlib.sha256(f'{voice}|{text}|{ipa}'.encode()).hexdigest()[:20] + '.wav'
         self.jobs[name] = {'file': str(self.cache / name), 'voice': voice, 'text': text, 'ipa': ipa}
         return name
@@ -350,7 +398,7 @@ class Speech:
         name = self.clip(text, voice, ipa); target = 'tts-' + name; self.joined.append((target, [name])); return target
 
     def passage(self, lines, voice):
-        names = [self.clip(line, voice) for line in lines]
+        names = [self.clip(line, reader) for line, reader in zip(lines, [voice] * len(lines) if isinstance(voice, str) else voice)]
         target = 'tts-' + hashlib.sha256('|'.join(names).encode()).hexdigest()[:20] + '.wav'
         self.joined.append((target, names)); self.run()
         spans, at = [], 0
@@ -386,7 +434,7 @@ def load(directory, kind):
 
 
 def main():
-    global shuffled, first_position
+    global shuffled, first_position, version
     parser = argparse.ArgumentParser(); parser.add_argument('--assets', required=True, type=Path); parser.add_argument('--pack', type=Path, default=ROOT / 'data/lesson-pack-v1')
     options = parser.parse_args(); pack = options.pack.resolve()
     version = int(re.search(r'-v(\d+)$', pack.name).group(1)); shuffled = version > 1; first_position = 100 * (version - 1)
@@ -404,7 +452,7 @@ def main():
             if skill == 'grammar': built = grammar(lesson)
             elif skill == 'pron': built = pronunciation(lesson, speech)
             elif skill == 'vocab': built = vocabulary(lesson)
-            else: built = comprehension(lesson, AREAS[skill], {**sounds, **texts} if skill == 'reading' else sounds, counters)
+            else: built = comprehension(lesson, AREAS[skill], {**sounds, **texts} if skill == 'reading' else sounds, counters, speech)
             lessons[AREAS[skill]].append(built)
     speech.write()
     used = collections.defaultdict(list)
@@ -421,7 +469,8 @@ def main():
     errors.extend(f'{key}: duplicate lesson key' for key, count in collections.Counter(keys).items() if count > 1)
     if errors: print('\n'.join(errors)); sys.exit(f'{len(errors)} problem(s); nothing to import.')
     for lesson in lessons['LISTENING']:
-        for source in lesson['sources']: shutil.copyfile(sounds[source['key']]['audio'], pack / 'audio' / f"{source['key']}.wav")
+        for source in lesson['sources']:
+            if source['key'] in sounds: shutil.copyfile(sounds[source['key']]['audio'], pack / 'audio' / f"{source['key']}.wav")
     rows = [{'kind': kind, 'key': key, 'title': entries[0][2]['title'], 'pack': pack.name, 'lessons': ' '.join(sorted({entry[1]['key'] for entry in entries}))}
             for (kind, key), entries in sorted(used.items())]
     kept = [] if not register.exists() else [row for row in csv.DictReader(open(register, encoding='utf-8-sig', newline='')) if row['pack'] != pack.name]

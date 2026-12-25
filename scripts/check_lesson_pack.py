@@ -17,6 +17,8 @@ TEMPLATES = {'VOCAB_EN_VI': ('VOCABULARY', 'SINGLE_CHOICE'), 'VOCAB_VI_EN': ('VO
              'LISTENING_CHOICE': ('LISTENING', 'SINGLE_CHOICE'), 'LISTENING_CLOZE': ('LISTENING', 'TEXT_INPUT')}
 VIETNAMESE = re.compile('[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]', re.I)
 MAX_LONGEST, MIN_POSITION, MAX_POSITION, NEAR = .40, .15, .35, .80
+LENGTHS = {'READING': {'B1': (170, 320), 'B2': (250, 420), 'C1': (320, 560), 'C2': (380, 700)},
+           'LISTENING': {'B1': (130, 300), 'B2': (180, 380), 'C1': (230, 480), 'C2': (280, 600)}}
 MAX_COPIED, RUN = .60, 5  # a run of five words or more that makes up 60% of the sentence
 errors, warnings = [], []
 
@@ -155,11 +157,17 @@ def main():
         if lesson['level'] not in ('B1', 'B2', 'C1', 'C2') or not re.fullmatch('[a-z0-9-]{1,80}', lesson['topicKey']): errors.append(f'{where}: invalid level or topic')
         if not 0 < len(lesson['title']) <= 160 or not lesson['objective']: errors.append(f'{where}: title or objective')
         if not 4 <= len(lesson['questions']) <= 12: errors.append(f"{where}: {len(lesson['questions'])} questions, expected 4 to 12")
-        if not theory['points'] or not theory['examples']: errors.append(f'{where}: theory card is incomplete')
+        texts = lesson['area'] in ('READING', 'LISTENING')  # these cards hold a strategy and key words instead of example sentences
+        if not theory['points'] or (len(theory['words'] or []) < 5 if texts else not theory['examples']): errors.append(f'{where}: theory card is incomplete')
         if lesson['area'] == 'VOCABULARY' and len(theory['words']) != 8: errors.append(f"{where}: {len(theory['words'])} words, expected 8")
         asked = {stem(question) for question in lesson['questions']} | {normal(question['definition'].get('example') or '') for question in lesson['questions']}
         for example in theory_sentences(lesson):
             if normal(example['english']) in asked: errors.append(f"{where}: theory shows the answer of a question: {example['english']}")
+        passage = next((question['definition']['prompt'].get('context') or question['definition'].get('transcript') for question in lesson['questions']), None) if texts else None
+        if passage and re.search(r'-v\d+-', where):  # written for the pack, so its length and layout are ours to decide
+            size, blocks = len(passage.split()), passage.count('\n\n') + 1; low, high = LENGTHS[lesson['area']][lesson['level']]
+            if not low <= size <= high: errors.append(f'{where}: {size} words, expected {low} to {high}')
+            if blocks < 3: errors.append(f'{where}: the text needs at least three paragraphs')
     for lesson, question, number in pairs: check(lesson, question, number)
 
     # Duplicates inside the pack and against earlier packs.
@@ -199,7 +207,7 @@ def main():
     print('Types', dict(collections.Counter(question['definition']['type'] for _, question, _ in pairs)))
     groups = collections.defaultdict(list)
     for lesson, question, _ in pairs:
-        if question['definition']['type'] == 'SINGLE_CHOICE' and len(question['definition']['prompt']['options']) == 4:
+        if question['definition']['type'] in ('SINGLE_CHOICE', 'READING_EVIDENCE') and len(question['definition']['prompt']['options']) == 4:
             groups['all'].append(question); groups[lesson['area']].append(question); groups[f"{lesson['area']} {lesson['level']}"].append(question); groups[question['templateKey']].append(question)
     print('Multiple choice with four options: how often the right one is strictly longest / strictly shortest, then its position A B C D')
     for name, questions in groups.items():

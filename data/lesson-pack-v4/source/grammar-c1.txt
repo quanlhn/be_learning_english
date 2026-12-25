@@ -1,0 +1,143 @@
+# v4-be-due-bound-about | C1 | tenses | Be due to, be bound to, be about to, be on the verge of | Nói về tương lai kèm mức độ chắc chắn và thời điểm.
+R Be due to :: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday.
+R Be bound to, be likely to, be unlikely to :: Bound = chắc chắn sẽ; likely = có khả năng; unlikely = khó có khả năng.
+R Be about to, on the verge of :: About to + động từ = sắp ngay. On the verge/brink of + V-ing hoặc danh từ = bên bờ vực.
+V The new line is due to open in March. = Tuyến mới dự kiến mở vào tháng Ba.
+V With that attitude, he is bound to fail. = Với thái độ đó, chắc chắn anh ta sẽ thất bại.
+X I am about to going out. > I am about to go out. :: "About to" đi với động từ nguyên mẫu, không đi với V-ing.
+C The results are ___ to be announced at noon on Friday; the date was fixed last month. | due | bound | about | verge | Có giờ và ngày định trước nên dùng "due to". "Bound to" nói về sự chắc chắn theo suy đoán, "about to" không đi với thời điểm xa.
+C If you drive that fast on ice, you are ___ to have an accident sooner or later. | bound | due | about | unlikely | Đây là dự đoán chắc chắn dựa trên lý lẽ nên dùng "bound to". "Due to" cần một lịch trình, mà tai nạn thì không có lịch.
+C Hold on to your hat! The boat is ___ to leave. | about | verge | bound | unlikely | "About to" chỉ việc xảy ra ngay lập tức, hợp với lời nhắc giữ mũ. "Verge" cần cấu trúc "on the verge of".
+C After three years without rain, the farm was on the verge of ___. | closing | close | to close | closed | "Of" là giới từ nên sau nó là danh từ hoặc V-ing. "To close" chỉ dùng sau "about".
+C "The minister is unlikely to resign." This means he | will probably stay | has decided to stay | will certainly leave | wants to leave | "Unlikely to" là khó có khả năng, tức là có lẽ ông sẽ ở lại. Câu không nói ông đã quyết định.
+G I was just ___ to call you when you rang. (one word) | about / going | "Was about to" nghĩa là vừa định làm thì có việc xen vào. "Was going to" cũng chấp nhận được.
+G The library book is ___ back tomorrow. (one word) | due | "Due back" nghĩa là đến hạn phải trả lại. "Due" ở đây là tính từ đi thẳng với thời gian.
+O The two companies / are / on the verge of / signing / an agreement | "On the verge of" đi với V-ing. Câu nghĩa là hai công ty sắp ký thỏa thuận.
+O There / are / bound / to be / some delays | "There + be + bound to be": chắc chắn sẽ có vài sự chậm trễ. "Bound to" giữ "be" ở nguyên mẫu.
+F The plane / is due / *landing* / in ten minutes. | to land | "Be due" đi với "to + động từ nguyên mẫu" khi nói về việc đã có lịch.
+
+# v4-perfect-infinitive | C1 | verb-forms | To have done, having done: dạng hoàn thành của động từ | Chỉ ra việc xảy ra trước động từ chính.
+R To have + V3 :: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói.
+R Having + V3 sau giới từ :: He was accused of having lied. Có thể dùng "of lying"; dạng having nhấn mạnh việc đã xong.
+R Was to have, would like to have :: The show was to have started at eight = đáng ra đã bắt đầu lúc tám giờ nhưng không.
+V The Vikings are believed to have reached America. = Người ta tin rằng người Viking đã đến châu Mỹ.
+V I regret not having learned the piano. = Tôi tiếc là đã không học đàn piano.
+X He seems to forgot my name. > He seems to have forgotten my name. :: Sau "seem to" không chia quá khứ đơn; muốn chỉ việc đã xảy ra thì dùng "have + V3".
+C She appears ___ the building before the alarm went off. | to have left | to leave | leaving | that she left | Việc rời đi xảy ra trước nên dùng nguyên mẫu hoàn thành. "To leave" chỉ cùng lúc hoặc sau, không hợp với "before the alarm went off".
+C He denied ___ the documents to a journalist the previous week. | having passed | to have passed | have passed | to passing | "Deny" đi với V-ing, dạng hoàn thành "having passed" cho thấy việc xảy ra trước đó. "Deny" không đi với "to".
+C The painting is thought ___ during the war. | to have been stolen | to be stealing | to have stolen | having been stolen | Bức tranh là vật bị lấy nên cần bị động, và việc đã xảy ra nên cần dạng hoàn thành: to have been stolen.
+C "The minister was to have opened the bridge on Monday." What happened? | He did not open it as planned | He opened it on Monday | He will open it next Monday | He refused to build it | "Was to have + V3" nói về kế hoạch đã không thành hiện thực. Câu không cho biết lý do.
+C I would love ___ your grandmother; she sounds like a remarkable woman. | to have met | having met | to had met | meeting to | "Would love to have met" là tiếc vì đã không có dịp gặp. "Would love" đi với "to", không đi với V-ing.
+G He is said to have ___ three novels before he was twenty. (write) | written | "Is said to have + V3": người ta kể rằng việc viết đã hoàn thành trước đó. V3 của "write" là "written".
+G She was proud of ___ finished the course while working full time. (one word) | having | Sau giới từ "of" cần V-ing; "having finished" cho biết việc học đã xong.
+O The letter / seems / to have been / opened / by mistake | Bị động hoàn thành sau "seems": to have been + V3. Lá thư có vẻ đã bị mở nhầm.
+O I / am sorry / to have / kept / you waiting | "Sorry to have kept" xin lỗi về việc đã xảy ra trước lúc nói. "Keep someone waiting" là bắt ai chờ.
+F The climbers / are believed / *to lose* / their way / last night. | to have lost | "Last night" cho biết việc đã xảy ra trước lúc nói nên dùng "to have lost", không dùng nguyên mẫu đơn.
+
+# v4-relative-prepositions | C1 | clauses | In which, to whom, most of which: mệnh đề quan hệ trang trọng | Dùng giới từ và từ chỉ lượng trước which, whom.
+R Giới từ + which/whom :: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ.
+R Từ chỉ lượng + of which/whom :: She has two sons, both of whom are doctors. Nối hai câu mà không cần "and".
+R The way in which :: Dùng the way in which hoặc the way, không dùng "the way how".
+V The room in which we met was freezing. = Căn phòng nơi chúng tôi gặp nhau lạnh cóng.
+V He owns many books, few of which he has read. = Ông có nhiều sách, trong đó rất ít cuốn ông đã đọc.
+X I have three cousins, all of them live abroad. > I have three cousins, all of whom live abroad. :: Hai mệnh đề chỉ nối bằng dấu phẩy thì cần từ nối; "whom" vừa thay người vừa nối câu.
+C The scientist with ___ she shared the prize lives in Osaka. | whom | who | that | which | Ngay sau giới từ "with", chỉ người thì dùng "whom". "Who" và "that" không đứng sau giới từ.
+C The museum has 4,000 coins, most of ___ have never been displayed. | which | them | whom | that | "Coins" là vật nên dùng "which". Dùng "them" thì hai câu chỉ nối bằng dấu phẩy, là lỗi phổ biến.
+C The speed ___ the ice is melting has surprised everyone. | at which | in which | which | with that | Danh từ "speed" đi với giới từ "at" (at a high speed) nên thành "at which". Bỏ giới từ là sai nghĩa.
+C She described the way ___ the bees communicate. | in which | how | which | by that | "The way in which" là dạng trang trọng đầy đủ. Tiếng Anh không ghép "the way" với "how".
+C He interviewed twenty nurses, ___ had worked nights for years. | several of whom | several of them | whom several | several who | Cần từ nối hai mệnh đề và chỉ người: "several of whom". "Several of them" cần thêm "and" hoặc dấu chấm phẩy.
+G The people for ___ the houses were built never moved in. (one word) | whom | Sau giới từ "for" và thay cho người nên dùng "whom". Không dùng "who" hay "that" ở vị trí này.
+G There were two exits, neither of ___ was marked. (one word) | which | "Exits" là vật nên dùng "neither of which". "Them" sẽ thiếu từ nối giữa hai mệnh đề.
+O This is / the evidence / on which / the theory / is based | "Be based on" nên giới từ "on" được đưa lên trước "which". Sau đó là chủ ngữ và động từ theo trật tự thường.
+O We met / six students, / none of whom / spoke / Spanish | "None of whom" nối hai mệnh đề: không ai trong số họ nói tiếng Tây Ban Nha.
+F The colleague / *with who* / I share an office / is retiring. | with whom | Ngay sau giới từ phải là "whom". "Who" chỉ dùng được khi giới từ nằm ở cuối: the colleague who I share an office with.
+
+# v4-need-not-have | C1 | modals | Needn't have done, didn't need to do và các dạng quá khứ của modal | Phân biệt việc đã làm mà thừa và việc không cần làm.
+R Needn't have + V3 :: You needn't have cooked = bạn đã nấu nhưng không cần thiết.
+R Didn't need to + động từ :: I didn't need to cook = không cần nấu, và thường là đã không nấu.
+R Should have, might have :: You should have told me = trách vì không nói. You might have told me! = trách, giọng bực hơn.
+V We needn't have hurried; the bus was late. = Chúng tôi đã không cần vội; xe buýt đến muộn.
+V I didn't need to pay, so I kept my wallet closed. = Tôi không phải trả tiền nên không mở ví.
+X You mustn't have brought food; there was plenty. > You needn't have brought food; there was plenty. :: "Mustn't" là cấm. Nói việc đã làm mà thừa thì dùng "needn't have".
+C You ___ all those plants this morning. It rained all night, so they had plenty of water. | needn't have watered | must have watered | should have watered | couldn't have watered | Người kia đã tưới cây nhưng việc đó thừa vì trời mưa, nên dùng "needn't have + V3". "Should have watered" lại nghĩa là đáng ra phải tưới.
+C It was a public holiday, so I ___ early. I slept until ten. | didn't need to get up | needn't have got up | shouldn't have got up | mustn't get up | Người nói ngủ tới mười giờ, tức là không dậy sớm. "Needn't have got up" sẽ có nghĩa là đã dậy sớm mà thừa.
+C You ___ me you were vegetarian! I've just cooked a steak for you. | might have told | must have told | needn't have told | can have told | "Might have told" ở đây là lời trách: đáng lẽ phải nói chứ. "Must have told" là suy đoán, trái với tình huống.
+C "He needn't have worn a suit." What do we know? | He wore a suit | He did not wear a suit | He refused to wear a suit | He was told to wear a suit | "Needn't have + V3" luôn cho biết việc đã xảy ra: anh ấy có mặc vét, nhưng không cần.
+C Someone ___ part of the report by mistake; two pages are missing. | may have deleted | may delete | needn't delete | should delete | Hai trang đã mất nên đây là suy đoán về việc trong quá khứ: "may have + V3". "Should delete" sẽ thành lời khuyên nên xóa.
+G You ___ have bought milk; we already have three bottles. (need: negative) | needn't / need not | Đã mua sữa rồi nhưng không cần thiết: "needn't have bought". Dùng "didn't need to" thì sau đó phải là "buy".
+G I should have ___ to your advice; now it's too late. (listen) | listened | "Should have + V3" diễn đạt sự hối tiếc vì đã không làm. V3 của "listen" là "listened".
+O We / needn't / have / booked / a table | "Needn't have + V3": đã đặt bàn nhưng hóa ra không cần. Từ phủ định gắn với "need", rồi mới đến "have".
+O She / didn't / need / to show / her passport | "Didn't need to + động từ nguyên mẫu": không phải trình hộ chiếu. Ở đây "need" là động từ thường nên cần "didn't".
+F The museum was free, / so we / *didn't need bring* / any cash. | didn't need to bring / did not need to bring / needn't have brought | Khi "need" là động từ thường (didn't need), sau nó phải có "to". "Needn't have brought" cũng đúng nếu đã lỡ mang tiền.
+
+# v4-articles-advanced | C1 | nouns | Mạo từ nâng cao: the tiger, the poor, an anger that… | Dùng mạo từ với nghĩa khái quát, tính từ và danh từ trừu tượng.
+R Nói chung về cả loài hoặc phát minh :: The tiger is in danger = Tigers are in danger. The wheel changed history.
+R The + tính từ :: the poor, the elderly, the unemployed = cả nhóm người, động từ chia số nhiều.
+R Danh từ trừu tượng :: Life is short (nói chung), the life of a sailor (có giới hạn), a quiet life (một kiểu).
+V The rich get richer. = Người giàu ngày càng giàu.
+V She has a deep knowledge of law. = Cô ấy có kiến thức sâu về luật.
+X The happiness is more important than the money. > Happiness is more important than money. :: Danh từ trừu tượng và không đếm được nói chung thì không dùng "the".
+C ___ is a skill that can be learned. | Patience | The patience | A patience | Patiences | Nói về sự kiên nhẫn nói chung nên không dùng mạo từ. "The patience" cần phần giới hạn, ví dụ "the patience of a saint".
+C ___ of the early explorers is hard to imagine today. | The courage | Courage | A courage | Courages | Có cụm "of the early explorers" giới hạn nghĩa nên cần "the": lòng can đảm của chính những người đó.
+C The homeless ___ often invisible to people who hurry past. | are | is | was | has | "The + tính từ" chỉ cả nhóm người nên động từ chia số nhiều. Muốn nói một người thì dùng "a homeless person".
+C ___ was invented long before the telephone. | The telescope | Telescope | A telescope | Some telescope | Nói về một phát minh như một loại thì dùng "the + danh từ số ít". Danh từ đếm được số ít không đứng một mình.
+C He spoke with ___ that surprised us all. | a calmness | calmness | the calmness | calmnesses | Danh từ trừu tượng có mệnh đề mô tả đi kèm và nghĩa là "một kiểu bình tĩnh" thì dùng "a". Đây là lần nhắc đầu tiên nên không dùng "the".
+G The government promised more help for ___ unemployed. (one word) | the | "The unemployed" chỉ tất cả người thất nghiệp. Thiếu "the" thì "unemployed" chỉ là tính từ đứng một mình.
+G She has ___ good knowledge of Vietnamese history. (one word) | a | "Knowledge" không đếm được nhưng khi có tính từ và "of…" thì đi với "a": a good knowledge of.
+O The blue whale / is / the largest animal / on / Earth | "The + danh từ số ít" chỉ cả loài. "Earth" viết hoa là tên hành tinh nên ở đây không cần "the".
+O The young / often / see / the world / differently | "The young" nghĩa là người trẻ nói chung, là danh từ số nhiều nên động từ là "see" không thêm -s.
+F In rural areas, / *the poor has* / less access / to hospitals. | the poor have | "The poor" là cả nhóm người nghèo nên đi với động từ số nhiều "have".
+
+# v4-comma-splice | C1 | academic-writing | Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm | Sửa lỗi nối hai câu chỉ bằng dấu phẩy.
+R Lỗi nối bằng dấu phẩy :: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so.
+R However, therefore :: Đây là trạng từ, không phải liên từ: The test failed; however, we learned a lot.
+R Dấu hai chấm :: Đứng sau một câu trọn vẹn để giới thiệu danh sách hoặc lời giải thích.
+V The road was closed; therefore, we took the train. = Đường bị đóng, vì vậy chúng tôi đi tàu.
+V She wanted one thing: silence. = Cô ấy muốn một điều: sự yên tĩnh.
+X I was tired, I went to bed. > I was tired, so I went to bed. :: Tiếng Việt cho phép nối bằng dấu phẩy, tiếng Anh cần liên từ hoặc dấu câu mạnh hơn.
+C The experiment lasted two years___ the results were disappointing. Which punctuation is correct? | ; | , | : and | no mark | Hai vế đều là câu trọn vẹn nên dùng dấu chấm phẩy. Chỉ có dấu phẩy thì mắc lỗi nối câu.
+C Which sentence uses "however" correctly? | The flight was late; however, we caught our train. | The flight was late, however, we caught our train. | The flight was late however we caught our train. | The flight was late, however we caught, our train. | "However" là trạng từ nên không nối được hai câu. Trước nó cần dấu chấm hoặc chấm phẩy, sau nó là dấu phẩy.
+C Which sentence uses the colon or semicolon correctly? | We need three things: a map, water and a torch. | We need: a map, water and a torch. | We need three things; a map, water and a torch. | We need three things, a map; water and a torch. | Dấu hai chấm đứng sau một câu trọn vẹn để mở danh sách. "We need:" chưa phải câu trọn vẹn vì thiếu tân ngữ.
+C Which sentence has a comma splice? | It was dark, we could not see the path. | It was dark, so we could not see the path. | Because it was dark, we could not see the path. | It was dark; we could not see the path. | Câu này nối hai mệnh đề độc lập chỉ bằng dấu phẩy. Ba câu còn lại có "so", "because" hoặc dấu chấm phẩy.
+C Prices rose sharply, ___ sales did not fall. | but | however | therefore | moreover | Sau dấu phẩy cần một liên từ để nối hai câu. "However" cùng nghĩa nhưng là trạng từ nên cần dấu chấm phẩy đứng trước.
+G The town has no station; ___, most visitors arrive by bus. (one word, showing result) | therefore / consequently / accordingly / hence / thus | Sau dấu chấm phẩy là trạng từ chỉ kết quả, theo sau có dấu phẩy. "So" là liên từ và không có dấu phẩy phía sau.
+G He apologised, ___ she refused to listen. (one word, showing contrast) | but / yet / though / although | Sau dấu phẩy cần liên từ chỉ sự tương phản: "but" hoặc "yet"; "though" và "although" cũng đúng. "However" không đứng ở vị trí này được.
+O The theory / is elegant; / however, / it has never / been tested | Dấu chấm phẩy kết thúc câu thứ nhất, "however," mở câu thứ hai, rồi đến chủ ngữ và động từ.
+O She had / only one / fear: / losing / her memory | Dấu hai chấm đứng sau câu trọn vẹn để nói rõ nỗi sợ đó là gì. Phần giải thích là V-ing.
+F The bridge is old, / *therefore* / it must be inspected / every year. | so / and therefore / and so / and thus | Trước chỗ này chỉ có dấu phẩy nên cần một liên từ: "so" hoặc "and therefore".
+
+# v4-parallelism | C1 | academic-writing | Cấu trúc song song trong danh sách và cặp từ nối | Giữ các vế cùng một dạng ngữ pháp.
+R Danh sách :: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết "reading, writing and to speak".
+R Cặp từ nối :: both…and, either…or, not only…but also, rather than: hai phần sau mỗi từ phải cùng dạng.
+R So sánh :: Living in a city is not the same as living in a village: so sánh V-ing với V-ing.
+V The job requires patience, honesty and energy. = Công việc cần sự kiên nhẫn, trung thực và năng lượng.
+V He is respected not for his money but for his kindness. = Ông được kính trọng không phải vì tiền mà vì lòng tốt.
+X She likes to swim, to run and cycling. > She likes swimming, running and cycling. :: Ba hoạt động trong cùng danh sách phải cùng dạng V-ing hoặc cùng dạng "to + động từ".
+C The course teaches students to think clearly, write simply and ___. | speak confidently | speaking confidently | confident speech | they speak confidently | Hai mục trước là động từ nguyên mẫu "think", "write" nên mục thứ ba cũng phải là "speak".
+C The film is both beautifully shot and ___. | cleverly written | a clever script | it is clever writing | writes cleverly | Sau "both" là trạng từ + V3 (beautifully shot) nên sau "and" cũng là trạng từ + V3.
+C I would rather walk to work than ___ in traffic for an hour. | sit | sitting | to sitting | I sit | "Would rather + động từ nguyên mẫu + than + động từ nguyên mẫu": walk song song với sit.
+C Travelling alone is cheaper than ___ in a group. | travelling | to travel | you travel | travel | Vế đầu là V-ing làm chủ ngữ nên vế sau "than" cũng dùng V-ing.
+C She was praised not only for her voice but also ___. | for her courage | her courage | she was brave | being brave | Sau "not only" là cụm "for + danh từ" nên sau "but also" phải lặp lại "for + danh từ".
+G He spends his weekends painting, cooking and ___ his bike. (repair) | repairing | Ba hoạt động đi sau "spends his weekends" đều ở dạng V-ing để song song.
+G You can either pay now or ___ until the end of the month. (wait) | wait | Sau "either" là động từ nguyên mẫu "pay" nên sau "or" cũng là nguyên mẫu "wait".
+O The new manager / is / honest, patient / and / easy to talk to | Ba phần mô tả đều là tính từ hoặc cụm tính từ nên song song với nhau sau "is".
+O To forgive / is / harder / than / to forget | Hai vế so sánh cùng ở dạng "to + động từ": to forgive và to forget.
+F The doctor told him / to eat less salt, / to sleep more / and *that he should walk* / every day. | to walk / walk | Hai lời khuyên trước ở dạng "to + động từ" nên lời khuyên thứ ba cũng phải là "to walk".
+
+# v4-verb-object-preposition | C1 | verb-forms | Accuse of, prevent from, credit with: động từ + người + giới từ | Chọn đúng giới từ và dạng V-ing sau tân ngữ.
+R Of, from, for, with, on, into :: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into.
+R Sau giới từ là V-ing :: They accused him of cheating, không viết "accused him to cheat".
+R Bị động giữ giới từ :: He was accused of cheating. She was credited with saving the school.
+V Nothing will discourage her from trying again. = Không gì có thể làm cô nản lòng mà thôi thử lại.
+V They talked me into joining the choir. = Họ thuyết phục tôi tham gia dàn hợp xướng.
+X They blamed me about the delay. > They blamed me for the delay. :: "Blame" đi với "for" khi nêu lý do, không dùng "about".
+C The police suspect him ___ money from the charity. | of stealing | to steal | for stealing | with stealing | "Suspect somebody of + V-ing" là nghi ai làm gì. "For" đi với "arrest" hoặc "blame", không đi với "suspect".
+C She is credited ___ the first vaccine against the disease. | with developing | for develop | of developing | to develop | "Credit somebody with" nghĩa là ghi nhận công của ai. Bị động vẫn giữ giới từ "with".
+C Heavy snow prevented the team ___ the summit. | from reaching | to reach | of reaching | for reaching | "Prevent somebody from + V-ing". Lỗi hay gặp là dùng "to + động từ" theo cách nghĩ "ngăn để không".
+C They congratulated us ___ the final. | on reaching | for reach | with reaching | to reach | "Congratulate somebody on + V-ing hoặc danh từ". Giới từ "on" khác với tiếng Việt "chúc mừng vì".
+C My brother talked me ___ the car; I'm so glad I kept it. | out of selling | into selling | from selling | to sell | "Talk somebody out of" là thuyết phục ai đừng làm. Người nói vẫn giữ xe nên không thể là "into".
+G The report criticises the company ___ ignoring safety rules. (one word) | for | "Criticise somebody for + V-ing": chỉ trích ai vì đã làm gì. Cùng nhóm với "blame… for".
+G Don't let one bad grade discourage you from ___. (continue) | continuing | "Discourage somebody from" có giới từ "from" nên động từ sau nó ở dạng V-ing.
+O The neighbours / accused / the boys / of / breaking the window | "Accuse + người + of + V-ing". Người bị buộc tội đứng ngay sau động từ.
+O High prices / are / discouraging / young people / from buying homes | "Discourage + người + from + V-ing". Giới từ "from" đi cùng với việc mà họ không làm nữa.
+F The teacher / suspected two students / *for copying* / their essays. | of copying | "Suspect" luôn đi với "of", không đi với "for".

@@ -1,0 +1,3227 @@
+{
+ "lessons": [
+  {
+   "key": "grammar-v4-so-do-i",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 301,
+   "title": "So do I, neither do I: đồng tình ngắn gọn",
+   "objective": "Nói \"tôi cũng vậy\" và \"tôi cũng không\".",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Câu khẳng định",
+      "body": "So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     {
+      "title": "Câu phủ định",
+      "body": "Neither + trợ động từ + I: \"I can't swim.\" \"Neither can I.\" Không thêm not."
+     },
+     {
+      "title": "Cách nói đơn giản",
+      "body": "Me too dùng cho câu khẳng định, me neither cho câu phủ định."
+     }
+    ],
+    "examples": [
+     {
+      "english": "\"I'm tired.\" \"So am I.\"",
+      "vietnamese": "\"Tôi mệt.\" \"Tôi cũng vậy.\""
+     },
+     {
+      "english": "\"I didn't see him.\" \"Neither did I.\"",
+      "vietnamese": "\"Tôi không thấy anh ấy.\" \"Tôi cũng không.\""
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "\"I don't smoke.\" \"Me too.\"",
+      "right": "\"I don't smoke.\" \"Me neither.\"",
+      "reason": "Câu trước là phủ định nên phải dùng \"me neither\" hoặc \"neither do I\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"I love spicy food.\" \"So ___ I.\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"I love spicy food.\" \"So ___ I.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "love"
+        },
+        {
+         "id": "o2",
+         "text": "am"
+        },
+        {
+         "id": "o3",
+         "text": "have"
+        },
+        {
+         "id": "o4",
+         "text": "do"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu trước dùng động từ thường ở hiện tại đơn \"love\" nên mượn trợ động từ \"do\".",
+      "example": "\"I love spicy food.\" \"So do I.\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"I've never been to Japan.\" \"___ have I.\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"I've never been to Japan.\" \"___ have I.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Too"
+        },
+        {
+         "id": "o2",
+         "text": "Either"
+        },
+        {
+         "id": "o3",
+         "text": "Neither"
+        },
+        {
+         "id": "o4",
+         "text": "So"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Never\" làm câu trước mang nghĩa phủ định nên dùng \"neither\". \"So have I\" chỉ dùng khi câu trước khẳng định.",
+      "example": "\"I've never been to Japan.\" \"Neither have I.\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"I was late this morning.\" \"So ___ I. The traffic was terrible.\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"I was late this morning.\" \"So ___ I. The traffic was terrible.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "was"
+        },
+        {
+         "id": "o2",
+         "text": "did"
+        },
+        {
+         "id": "o3",
+         "text": "am"
+        },
+        {
+         "id": "o4",
+         "text": "were"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu trước dùng \"was\" nên nhắc lại \"was\". Với \"I\" thì không dùng \"were\".",
+      "example": "\"I was late this morning.\" \"So was I. The traffic was terrible.\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"I can't play the guitar.\" \"___\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"I can't play the guitar.\" \"___\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Me too."
+        },
+        {
+         "id": "o2",
+         "text": "Neither can I."
+        },
+        {
+         "id": "o3",
+         "text": "So can I."
+        },
+        {
+         "id": "o4",
+         "text": "Neither I can."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu trước phủ định nên dùng \"neither\", và phải đảo \"can\" lên trước \"I\".",
+      "example": "\"I can't play the guitar.\" \"Neither can I.\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"Lan passed the exam.\" \"So ___ her brother.\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"Lan passed the exam.\" \"So ___ her brother.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "does"
+        },
+        {
+         "id": "o2",
+         "text": "was"
+        },
+        {
+         "id": "o3",
+         "text": "did"
+        },
+        {
+         "id": "o4",
+         "text": "passed"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Passed\" là quá khứ đơn nên mượn trợ động từ \"did\". Chủ ngữ mới là \"her brother\".",
+      "example": "\"Lan passed the exam.\" \"So did her brother.\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "\"I'm not hungry.\" \"Neither ___ I.\" (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "\"I'm not hungry.\" \"Neither ___ I.\" (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "am"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu trước dùng \"I'm\" (am) nên câu trả lời là \"neither am I\". Không thêm \"not\" vì \"neither\" đã phủ định.",
+      "example": "\"I'm not hungry.\" \"Neither am I.\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "\"We went to the beach.\" \"So ___ we! Which one?\" (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "\"We went to the beach.\" \"So ___ we! Which one?\" (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "did"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Went\" là quá khứ đơn của động từ thường nên dùng trợ động từ \"did\".",
+      "example": "\"We went to the beach.\" \"So did we! Which one?\"",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Neither does my best friend.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "does"
+        },
+        {
+         "id": "t2",
+         "text": "Neither"
+        },
+        {
+         "id": "t3",
+         "text": "my best friend"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Neither does my best friend."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t1",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Neither + trợ động từ + chủ ngữ\". \"Does\" đứng trước chủ ngữ \"my best friend\".",
+      "example": "Neither does my best friend.",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "My sister plays tennis, and so do I.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "so"
+        },
+        {
+         "id": "t2",
+         "text": "do I"
+        },
+        {
+         "id": "t3",
+         "text": "My sister"
+        },
+        {
+         "id": "t4",
+         "text": "and"
+        },
+        {
+         "id": "t5",
+         "text": "plays tennis,"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "My sister plays tennis, and so do I."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t5",
+         "t4",
+         "t1",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"And so do I\" nghĩa là tôi cũng thế. Chủ ngữ mới là \"I\" nên dùng \"do\", không dùng \"does\".",
+      "example": "My sister plays tennis, and so do I.",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "\"I don't like horror films.\" So do I. I prefer comedies.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "\"I don't like horror films.\" So do I. I prefer comedies.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "\"I don't like horror films.\""
+        },
+        {
+         "id": "e2",
+         "text": "So do I."
+        },
+        {
+         "id": "e3",
+         "text": "I prefer comedies."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "neither do I",
+        "me neither",
+        "nor do I",
+        "I don't either"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người thứ nhất nói câu phủ định nên muốn đồng tình phải dùng \"neither do I\".",
+      "example": "\"I don't like horror films.\" neither do I I prefer comedies.",
+      "transcript": null,
+      "hint": "Câu khẳng định: So + trợ động từ + I: \"I like jazz.\" \"So do I.\" Trợ động từ theo thì của câu trước."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-so-do-i",
+     "knowledgeTitle": "So do I, neither do I: đồng tình ngắn gọn"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-subject-object-questions",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 302,
+   "title": "Who called you? hay Who did you call?",
+   "objective": "Đặt câu hỏi khi who, what là chủ ngữ hoặc tân ngữ.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Hỏi về chủ ngữ",
+      "body": "Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     {
+      "title": "Hỏi về tân ngữ",
+      "body": "Who/What + do/does/did + chủ ngữ + động từ: Who did you see?"
+     },
+     {
+      "title": "Giới từ ở cuối",
+      "body": "Who are you waiting for? What are you talking about?"
+     }
+    ],
+    "examples": [
+     {
+      "english": "Who told you that?",
+      "vietnamese": "Ai nói với bạn điều đó?"
+     },
+     {
+      "english": "What did she say?",
+      "vietnamese": "Cô ấy đã nói gì?"
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "Who did break the window?",
+      "right": "Who broke the window?",
+      "reason": "\"Who\" là chủ ngữ (người làm vỡ) nên không cần \"did\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ this beautiful picture?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ this beautiful picture?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Who did paint"
+        },
+        {
+         "id": "o2",
+         "text": "Who painted"
+        },
+        {
+         "id": "o3",
+         "text": "Who was paint"
+        },
+        {
+         "id": "o4",
+         "text": "Who does paint"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Who\" là người vẽ, tức là chủ ngữ, nên động từ đứng ngay sau và không cần \"did\".",
+      "example": "Who painted this beautiful picture?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "What ___ last night? I heard a loud noise.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "What ___ last night? I heard a loud noise.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "does happen"
+        },
+        {
+         "id": "o2",
+         "text": "was happen"
+        },
+        {
+         "id": "o3",
+         "text": "did happen"
+        },
+        {
+         "id": "o4",
+         "text": "happened"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"What\" là chủ ngữ của \"happen\" nên dùng thẳng quá khứ đơn \"happened\".",
+      "example": "What happened last night? I heard a loud noise.",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"I met someone famous today!\" \"Really? Who ___?\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"I met someone famous today!\" \"Really? Who ___?\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "did you meet"
+        },
+        {
+         "id": "o2",
+         "text": "you met"
+        },
+        {
+         "id": "o3",
+         "text": "met you"
+        },
+        {
+         "id": "o4",
+         "text": "did meet you"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người hỏi muốn biết bạn gặp ai, \"who\" là tân ngữ nên cần \"did you meet\". \"Who met you\" hỏi ai đã gặp bạn.",
+      "example": "\"I met someone famous today!\" \"Really? Who did you meet?\"",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "How many people ___ to your party?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "How many people ___ to your party?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "came"
+        },
+        {
+         "id": "o2",
+         "text": "did come"
+        },
+        {
+         "id": "o3",
+         "text": "did they come"
+        },
+        {
+         "id": "o4",
+         "text": "do came"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"How many people\" là chủ ngữ của \"come\" nên không dùng \"did\".",
+      "example": "How many people came to your party?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Who ___? You look worried.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Who ___? You look worried.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "do you waiting for"
+        },
+        {
+         "id": "o2",
+         "text": "are you waiting for"
+        },
+        {
+         "id": "o3",
+         "text": "you are waiting for"
+        },
+        {
+         "id": "o4",
+         "text": "are waiting you"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Who\" là tân ngữ của \"wait for\", nên đảo \"are you\" và giữ giới từ \"for\" ở cuối.",
+      "example": "Who are you waiting for? You look worried.",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Who ___ next door to you? (live: hiện tại)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Who ___ next door to you? (live: hiện tại)"
+      },
+      "rules": {
+       "acceptedText": [
+        "lives"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Who\" làm chủ ngữ được coi là số ít, nên động từ hiện tại đơn thêm -s.",
+      "example": "Who lives next door to you?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "What ___ you buy at the market yesterday? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "What ___ you buy at the market yesterday? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "did"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hỏi về vật được mua (tân ngữ) trong quá khứ nên cần trợ động từ \"did\".",
+      "example": "What did you buy at the market yesterday?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Who wants the last piece of cake?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "the last piece"
+        },
+        {
+         "id": "t2",
+         "text": "wants"
+        },
+        {
+         "id": "t3",
+         "text": "Who"
+        },
+        {
+         "id": "t4",
+         "text": "of cake?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Who wants the last piece of cake?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t2",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Who\" là chủ ngữ nên động từ \"wants\" đứng ngay sau. Không cần \"does\".",
+      "example": "Who wants the last piece of cake?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "What are you looking at?",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "are"
+        },
+        {
+         "id": "t2",
+         "text": "What"
+        },
+        {
+         "id": "t3",
+         "text": "looking"
+        },
+        {
+         "id": "t4",
+         "text": "you"
+        },
+        {
+         "id": "t5",
+         "text": "at?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "What are you looking at?"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t1",
+         "t4",
+         "t3",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hỏi về tân ngữ của \"look at\": \"what\" đứng đầu, giới từ \"at\" nằm ở cuối câu.",
+      "example": "What are you looking at?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "Who does teach your class on Mondays this year?",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "Who does teach your class on Mondays this year?",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "Who does teach"
+        },
+        {
+         "id": "e2",
+         "text": "your class"
+        },
+        {
+         "id": "e3",
+         "text": "on Mondays"
+        },
+        {
+         "id": "e4",
+         "text": "this year?"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "who teaches"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e1",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Who\" là người dạy, tức là chủ ngữ, nên dùng thẳng \"teaches\" và bỏ \"does\".",
+      "example": "Who teaches your class on Mondays this year?",
+      "transcript": null,
+      "hint": "Hỏi về chủ ngữ: Who/What + động từ, không dùng do: Who lives here? What happened?"
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-subject-object-questions",
+     "knowledgeTitle": "Who called you? hay Who did you call?"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-for-since-yet-already",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "tenses",
+   "topicTitle": "Thì của động từ",
+   "topicPosition": 1,
+   "lessonPosition": 301,
+   "title": "For, since, just, already, yet",
+   "objective": "Đặt đúng từ chỉ thời gian với hiện tại hoàn thành.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "For và since",
+      "body": "for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     {
+      "title": "Just, already",
+      "body": "Đứng giữa have và V3: I've just eaten. She's already left."
+     },
+     {
+      "title": "Yet",
+      "body": "Đứng cuối câu hỏi hoặc câu phủ định: Have you finished yet? Not yet."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I've known her since primary school.",
+      "vietnamese": "Tôi quen cô ấy từ hồi tiểu học."
+     },
+     {
+      "english": "We haven't had lunch yet.",
+      "vietnamese": "Chúng tôi chưa ăn trưa."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I live here since 2018.",
+      "right": "I have lived here since 2018.",
+      "reason": "Việc bắt đầu trong quá khứ và còn tiếp tục thì dùng hiện tại hoàn thành."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "They have been married ___ twenty years.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "They have been married ___ twenty years.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "from"
+        },
+        {
+         "id": "o2",
+         "text": "during"
+        },
+        {
+         "id": "o3",
+         "text": "since"
+        },
+        {
+         "id": "o4",
+         "text": "for"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Twenty years\" là khoảng thời gian nên dùng \"for\". \"Since\" cần một mốc như \"2004\".",
+      "example": "They have been married for twenty years.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My father has worked here ___ I was born.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My father has worked here ___ I was born.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "until"
+        },
+        {
+         "id": "o2",
+         "text": "when"
+        },
+        {
+         "id": "o3",
+         "text": "since"
+        },
+        {
+         "id": "o4",
+         "text": "for"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"I was born\" là mốc bắt đầu nên dùng \"since\". \"For\" chỉ đi với độ dài thời gian.",
+      "example": "My father has worked here since I was born.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"Do you want to see this film?\" \"No, thanks. I've ___ seen it twice.\"",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"Do you want to see this film?\" \"No, thanks. I've ___ seen it twice.\"",
+       "options": [
+        {
+         "id": "o1",
+         "text": "since"
+        },
+        {
+         "id": "o2",
+         "text": "yet"
+        },
+        {
+         "id": "o3",
+         "text": "already"
+        },
+        {
+         "id": "o4",
+         "text": "ever"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Already\" nghĩa là đã… rồi và đứng giữa \"have\" và V3. \"Yet\" thường đứng cuối câu.",
+      "example": "\"Do you want to see this film?\" \"No, thanks. I've already seen it twice.\"",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Is dinner ready ___? I'm starving!",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Is dinner ready ___? I'm starving!",
+       "options": [
+        {
+         "id": "o1",
+         "text": "since"
+        },
+        {
+         "id": "o2",
+         "text": "already been"
+        },
+        {
+         "id": "o3",
+         "text": "just"
+        },
+        {
+         "id": "o4",
+         "text": "yet"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trong câu hỏi \"đã… chưa\", dùng \"yet\" ở cuối câu.",
+      "example": "Is dinner ready yet? I'm starving!",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She isn't here. She has ___ gone out, about two minutes ago.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She isn't here. She has ___ gone out, about two minutes ago.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "yet"
+        },
+        {
+         "id": "o2",
+         "text": "just"
+        },
+        {
+         "id": "o3",
+         "text": "since"
+        },
+        {
+         "id": "o4",
+         "text": "for"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"About two minutes ago\" cho biết việc vừa xảy ra nên dùng \"just\".",
+      "example": "She isn't here. She has just gone out, about two minutes ago.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I haven't seen Minh ___ last weekend. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I haven't seen Minh ___ last weekend. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "since"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Last weekend\" là mốc thời gian nên dùng \"since\": từ cuối tuần trước đến giờ.",
+      "example": "I haven't seen Minh since last weekend.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "How long ___ you had this phone? (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "How long ___ you had this phone? (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "have"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hỏi về khoảng thời gian kéo dài đến nay thì dùng hiện tại hoàn thành: how long have you had.",
+      "example": "How long have you had this phone?",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The bus has already left the station.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "already left"
+        },
+        {
+         "id": "t2",
+         "text": "The bus"
+        },
+        {
+         "id": "t3",
+         "text": "has"
+        },
+        {
+         "id": "t4",
+         "text": "the station"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The bus has already left the station."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t3",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Already\" đứng sau trợ động từ \"has\" và ngay trước V3 \"left\". Tân ngữ đứng cuối câu.",
+      "example": "The bus has already left the station.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "They haven't painted the kitchen yet.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "the kitchen"
+        },
+        {
+         "id": "t2",
+         "text": "haven't"
+        },
+        {
+         "id": "t3",
+         "text": "painted"
+        },
+        {
+         "id": "t4",
+         "text": "yet"
+        },
+        {
+         "id": "t5",
+         "text": "They"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "They haven't painted the kitchen yet."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t5",
+         "t2",
+         "t3",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Yet\" thường đứng cuối câu phủ định, nghĩa là chưa: họ chưa sơn bếp.",
+      "example": "They haven't painted the kitchen yet.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "I know him for ten years and we still work together.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "I know him for ten years and we still work together.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "I"
+        },
+        {
+         "id": "e2",
+         "text": "know"
+        },
+        {
+         "id": "e3",
+         "text": "him"
+        },
+        {
+         "id": "e4",
+         "text": "for ten years"
+        },
+        {
+         "id": "e5",
+         "text": "and we still"
+        },
+        {
+         "id": "e6",
+         "text": "work together."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "have known",
+        "'ve known"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Quen nhau từ mười năm trước và vẫn còn quen nên dùng hiện tại hoàn thành \"have known\".",
+      "example": "I have known him for ten years and we still work together.",
+      "transcript": null,
+      "hint": "For và since: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday)."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-for-since-yet-already",
+     "knowledgeTitle": "For, since, just, already, yet"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-want-make-let-someone",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 301,
+   "title": "Want me to go, make me go, let me go",
+   "objective": "Dùng đúng dạng động từ sau người.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Có to",
+      "body": "want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     {
+      "title": "Không có to",
+      "body": "make, let + người + động từ nguyên mẫu: My parents let me drive."
+     },
+     {
+      "title": "Phủ định",
+      "body": "ask/tell + người + not to + động từ: He told us not to worry."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I want you to be happy.",
+      "vietnamese": "Tôi muốn bạn hạnh phúc."
+     },
+     {
+      "english": "This song makes me smile.",
+      "vietnamese": "Bài hát này làm tôi mỉm cười."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I want that you help me.",
+      "right": "I want you to help me.",
+      "reason": "Tiếng Anh không dùng \"want that\". Mẫu đúng là want + người + to + động từ."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My mother wants me ___ a doctor.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My mother wants me ___ a doctor.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "to become"
+        },
+        {
+         "id": "o2",
+         "text": "become"
+        },
+        {
+         "id": "o3",
+         "text": "becoming"
+        },
+        {
+         "id": "o4",
+         "text": "that I become"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Want + người + to + động từ\". Không dùng \"that\" sau \"want\".",
+      "example": "My mother wants me to become a doctor.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The film was so sad that it made everybody ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The film was so sad that it made everybody ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cried"
+        },
+        {
+         "id": "o2",
+         "text": "crying"
+        },
+        {
+         "id": "o3",
+         "text": "to cry"
+        },
+        {
+         "id": "o4",
+         "text": "cry"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Make + người + động từ nguyên mẫu không to\".",
+      "example": "The film was so sad that it made everybody cry.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Her boss doesn't let her ___ early on Fridays.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Her boss doesn't let her ___ early on Fridays.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "leaving"
+        },
+        {
+         "id": "o2",
+         "text": "left"
+        },
+        {
+         "id": "o3",
+         "text": "leave"
+        },
+        {
+         "id": "o4",
+         "text": "to leave"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Let + người + động từ nguyên mẫu\". Cùng nghĩa là \"allow her to leave\", khi đó mới có \"to\".",
+      "example": "Her boss doesn't let her leave early on Fridays.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The teacher told us ___ our phones in class.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The teacher told us ___ our phones in class.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "not use"
+        },
+        {
+         "id": "o2",
+         "text": "not to use"
+        },
+        {
+         "id": "o3",
+         "text": "to not using"
+        },
+        {
+         "id": "o4",
+         "text": "don't use"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Phủ định sau \"tell + người\" là \"not to + động từ\". \"Don't use\" chỉ dùng khi trích lời nói trực tiếp.",
+      "example": "The teacher told us not to use our phones in class.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Would you like me ___ the window?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Would you like me ___ the window?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "to open"
+        },
+        {
+         "id": "o2",
+         "text": "that I open"
+        },
+        {
+         "id": "o3",
+         "text": "open"
+        },
+        {
+         "id": "o4",
+         "text": "opening"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Would like + người + to + động từ\": bạn có muốn tôi mở cửa sổ không?",
+      "example": "Would you like me to open the window?",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Please let me ___ if you need anything. (know)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Please let me ___ if you need anything. (know)"
+      },
+      "rules": {
+       "acceptedText": [
+        "know"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Let me know\" nghĩa là hãy cho tôi biết. Sau \"let me\" không có \"to\".",
+      "example": "Please let me know if you need anything.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Visitors are not allowed ___ take photos. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Visitors are not allowed ___ take photos. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "to"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Be allowed to + động từ\": được phép làm gì. Dạng này luôn có \"to\".",
+      "example": "Visitors are not allowed to take photos.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "She asked her neighbour to water the plants.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "asked"
+        },
+        {
+         "id": "t2",
+         "text": "the plants"
+        },
+        {
+         "id": "t3",
+         "text": "her neighbour"
+        },
+        {
+         "id": "t4",
+         "text": "She"
+        },
+        {
+         "id": "t5",
+         "text": "to water"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "She asked her neighbour to water the plants."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t1",
+         "t3",
+         "t5",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Ask + người + to + động từ\": nhờ ai làm gì. Người được nhờ đứng ngay sau \"asked\".",
+      "example": "She asked her neighbour to water the plants.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "His jokes always make me laugh.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "His jokes"
+        },
+        {
+         "id": "t2",
+         "text": "laugh"
+        },
+        {
+         "id": "t3",
+         "text": "make"
+        },
+        {
+         "id": "t4",
+         "text": "me"
+        },
+        {
+         "id": "t5",
+         "text": "always"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "His jokes always make me laugh."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t5",
+         "t3",
+         "t4",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Make + me + laugh\" không có \"to\". Trạng từ \"always\" đứng trước động từ chính.",
+      "example": "His jokes always make me laugh.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "My parents made me to clean my room every Saturday.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "My parents made me to clean my room every Saturday.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "My parents"
+        },
+        {
+         "id": "e2",
+         "text": "made me"
+        },
+        {
+         "id": "e3",
+         "text": "to clean"
+        },
+        {
+         "id": "e4",
+         "text": "my room"
+        },
+        {
+         "id": "e5",
+         "text": "every Saturday."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "clean"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"make + người\" là động từ nguyên mẫu không \"to\".",
+      "example": "My parents made me clean my room every Saturday.",
+      "transcript": null,
+      "hint": "Có to: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-want-make-let-someone",
+     "knowledgeTitle": "Want me to go, make me go, let me go"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-possessives",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 301,
+   "title": "My, mine, Lan's, of: nói về sở hữu",
+   "objective": "Chọn đúng cách nói cái gì của ai.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Trước danh từ và đứng một mình",
+      "body": "my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     {
+      "title": "'s và s'",
+      "body": "my friend's house (một bạn), my friends' house (nhiều bạn), the children's room."
+     },
+     {
+      "title": "A friend of mine",
+      "body": "Nói \"một người bạn của tôi\": a friend of mine, không nói \"a friend of me\"."
+     }
+    ],
+    "examples": [
+     {
+      "english": "That umbrella isn't yours, it's hers.",
+      "vietnamese": "Cái ô đó không phải của bạn, của cô ấy."
+     },
+     {
+      "english": "My parents' room is upstairs.",
+      "vietnamese": "Phòng của bố mẹ tôi ở trên lầu."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "This is the car of Nam.",
+      "right": "This is Nam's car.",
+      "reason": "Với người, tiếng Anh thường dùng 's đứng trước danh từ, không dùng \"of\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Is this your pen or ___?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Is this your pen or ___?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "me"
+        },
+        {
+         "id": "o2",
+         "text": "my"
+        },
+        {
+         "id": "o3",
+         "text": "mine"
+        },
+        {
+         "id": "o4",
+         "text": "my's"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Không có danh từ phía sau nên dùng đại từ sở hữu \"mine\" (= my pen).",
+      "example": "Is this your pen or mine?",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The dog is wagging ___ tail.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The dog is wagging ___ tail.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "it's"
+        },
+        {
+         "id": "o2",
+         "text": "its"
+        },
+        {
+         "id": "o3",
+         "text": "his's"
+        },
+        {
+         "id": "o4",
+         "text": "it"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Its\" là của nó. \"It's\" là viết tắt của \"it is\" nên không hợp ở đây.",
+      "example": "The dog is wagging its tail.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "These are the ___ bicycles. They belong to Tim and Joe.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "These are the ___ bicycles. They belong to Tim and Joe.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "boys'"
+        },
+        {
+         "id": "o2",
+         "text": "boy"
+        },
+        {
+         "id": "o3",
+         "text": "boys"
+        },
+        {
+         "id": "o4",
+         "text": "boy's"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Có hai cậu bé nên thêm dấu phẩy trên sau chữ s: boys'. \"Boy's\" chỉ của một cậu.",
+      "example": "These are the boys' bicycles. They belong to Tim and Joe.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Yesterday I met an old friend of ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Yesterday I met an old friend of ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "she"
+        },
+        {
+         "id": "o2",
+         "text": "her"
+        },
+        {
+         "id": "o3",
+         "text": "her's"
+        },
+        {
+         "id": "o4",
+         "text": "hers"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Mẫu \"a friend of + đại từ sở hữu\": a friend of hers. Đại từ sở hữu không bao giờ có dấu phẩy trên.",
+      "example": "Yesterday I met an old friend of hers.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I can't remember the ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I can't remember the ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "name of the street"
+        },
+        {
+         "id": "o2",
+         "text": "street name's"
+        },
+        {
+         "id": "o3",
+         "text": "street of the name"
+        },
+        {
+         "id": "o4",
+         "text": "name's street"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Với đồ vật và nơi chốn thường dùng \"of\": the name of the street.",
+      "example": "I can't remember the name of the street.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Our flat is small, but ___ is even smaller. (they)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Our flat is small, but ___ is even smaller. (they)"
+      },
+      "rules": {
+       "acceptedText": [
+        "theirs"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Không có danh từ \"flat\" ở vế sau nên dùng \"theirs\" (= their flat).",
+      "example": "Our flat is small, but theirs is even smaller.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Where are the ___ toys? (children)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Where are the ___ toys? (children)"
+      },
+      "rules": {
+       "acceptedText": [
+        "children's"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Children\" là số nhiều không có -s nên thêm 's: children's.",
+      "example": "Where are the children's toys?",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "Tom is a cousin of mine.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "of"
+        },
+        {
+         "id": "t2",
+         "text": "is"
+        },
+        {
+         "id": "t3",
+         "text": "a cousin"
+        },
+        {
+         "id": "t4",
+         "text": "Tom"
+        },
+        {
+         "id": "t5",
+         "text": "mine"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "Tom is a cousin of mine."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t2",
+         "t3",
+         "t1",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"A cousin of mine\" nghĩa là một người anh em họ của tôi. Sau \"of\" dùng \"mine\", không dùng \"me\".",
+      "example": "Tom is a cousin of mine.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "My sister's wedding is next month.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "is"
+        },
+        {
+         "id": "t2",
+         "text": "sister's"
+        },
+        {
+         "id": "t3",
+         "text": "wedding"
+        },
+        {
+         "id": "t4",
+         "text": "My"
+        },
+        {
+         "id": "t5",
+         "text": "next month"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "My sister's wedding is next month."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t2",
+         "t3",
+         "t1",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"'s\" gắn vào người sở hữu, rồi đến danh từ: my sister's wedding.",
+      "example": "My sister's wedding is next month.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "Their garden is bigger than our and it gets more sun.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "Their garden is bigger than our and it gets more sun.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "Their garden"
+        },
+        {
+         "id": "e2",
+         "text": "is bigger"
+        },
+        {
+         "id": "e3",
+         "text": "than"
+        },
+        {
+         "id": "e4",
+         "text": "our"
+        },
+        {
+         "id": "e5",
+         "text": "and it gets more sun."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "ours",
+        "our garden"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e4",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Không có danh từ theo sau nên phải dùng \"ours\", hoặc nhắc lại danh từ: our garden.",
+      "example": "Their garden is bigger than ours and it gets more sun.",
+      "transcript": null,
+      "hint": "Trước danh từ và đứng một mình: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-possessives",
+     "knowledgeTitle": "My, mine, Lan's, of: nói về sở hữu"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-adjective-adverb",
+   "area": "GRAMMAR",
+   "level": "B1",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 302,
+   "title": "Tính từ hay trạng từ: good, well, hard, hardly",
+   "objective": "Mô tả vật, hành động và cảm giác.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Trạng từ tả hành động",
+      "body": "She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     {
+      "title": "Sau be, look, feel, taste, smell",
+      "body": "Dùng tính từ: The soup tastes good, không nói \"tastes well\"."
+     },
+     {
+      "title": "Từ đặc biệt",
+      "body": "good → well; fast, hard, late giữ nguyên. Hardly = hầu như không, lately = gần đây."
+     }
+    ],
+    "examples": [
+     {
+      "english": "You look tired today.",
+      "vietnamese": "Hôm nay trông bạn mệt."
+     },
+     {
+      "english": "He runs fast, but he gets tired quickly.",
+      "vietnamese": "Anh ấy chạy nhanh nhưng chóng mệt."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "She sings beautiful.",
+      "right": "She sings beautifully.",
+      "reason": "Từ này tả cách hát (động từ) nên phải là trạng từ đuôi -ly."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My grandfather speaks French very ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My grandfather speaks French very ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "good"
+        },
+        {
+         "id": "o2",
+         "text": "goodly"
+        },
+        {
+         "id": "o3",
+         "text": "nice"
+        },
+        {
+         "id": "o4",
+         "text": "well"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tả cách nói (động từ \"speaks\") nên cần trạng từ. Trạng từ của \"good\" là \"well\".",
+      "example": "My grandfather speaks French very well.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "These flowers smell ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "These flowers smell ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "wonderfully"
+        },
+        {
+         "id": "o2",
+         "text": "nicely"
+        },
+        {
+         "id": "o3",
+         "text": "wonderful"
+        },
+        {
+         "id": "o4",
+         "text": "well"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"smell\" theo nghĩa có mùi thì dùng tính từ, vì nó tả hoa chứ không tả hành động ngửi.",
+      "example": "These flowers smell wonderful.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Please close the door ___. The baby is asleep.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Please close the door ___. The baby is asleep.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "quietness"
+        },
+        {
+         "id": "o2",
+         "text": "quietly"
+        },
+        {
+         "id": "o3",
+         "text": "quiet"
+        },
+        {
+         "id": "o4",
+         "text": "more quiet"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tả cách đóng cửa nên dùng trạng từ \"quietly\".",
+      "example": "Please close the door quietly. The baby is asleep.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I was so tired that I could ___ keep my eyes open.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I was so tired that I could ___ keep my eyes open.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "hardest"
+        },
+        {
+         "id": "o2",
+         "text": "harder"
+        },
+        {
+         "id": "o3",
+         "text": "hard"
+        },
+        {
+         "id": "o4",
+         "text": "hardly"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Hardly\" nghĩa là hầu như không, hợp với việc quá mệt. \"Hard\" nghĩa là chăm chỉ hoặc mạnh.",
+      "example": "I was so tired that I could hardly keep my eyes open.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She worked ___ all year and got the best mark.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She worked ___ all year and got the best mark.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "hard"
+        },
+        {
+         "id": "o2",
+         "text": "hardness"
+        },
+        {
+         "id": "o3",
+         "text": "harder than"
+        },
+        {
+         "id": "o4",
+         "text": "hardly"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trạng từ của \"hard\" vẫn là \"hard\": làm việc chăm. \"Hardly\" sẽ có nghĩa là hầu như không làm.",
+      "example": "She worked hard all year and got the best mark.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "He's a ___ driver. He has never had an accident. (careful)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "He's a ___ driver. He has never had an accident. (careful)"
+      },
+      "rules": {
+       "acceptedText": [
+        "careful"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đứng trước danh từ \"driver\" nên dùng tính từ, không thêm -ly.",
+      "example": "He's a careful driver. He has never had an accident.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "She answered all the questions ___. (easy)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "She answered all the questions ___. (easy)"
+      },
+      "rules": {
+       "acceptedText": [
+        "easily"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Tả cách trả lời nên dùng trạng từ. \"Easy\" đổi y thành i rồi thêm -ly.",
+      "example": "She answered all the questions easily.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The new teacher explains everything very clearly.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "everything"
+        },
+        {
+         "id": "t2",
+         "text": "clearly"
+        },
+        {
+         "id": "t3",
+         "text": "very"
+        },
+        {
+         "id": "t4",
+         "text": "explains"
+        },
+        {
+         "id": "t5",
+         "text": "The new teacher"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The new teacher explains everything very clearly."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t5",
+         "t4",
+         "t1",
+         "t3",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trạng từ chỉ cách thức \"clearly\" đứng sau tân ngữ \"everything\". \"Very\" đứng ngay trước trạng từ.",
+      "example": "The new teacher explains everything very clearly.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "This cake looks strange but tastes delicious.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "looks"
+        },
+        {
+         "id": "t2",
+         "text": "tastes delicious"
+        },
+        {
+         "id": "t3",
+         "text": "strange"
+        },
+        {
+         "id": "t4",
+         "text": "This cake"
+        },
+        {
+         "id": "t5",
+         "text": "but"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "This cake looks strange but tastes delicious."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t1",
+         "t3",
+         "t5",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"looks\" và \"tastes\" đều dùng tính từ: strange, delicious.",
+      "example": "This cake looks strange but tastes delicious.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "He opened the letter slow and began to read.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "He opened the letter slow and began to read.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "He opened"
+        },
+        {
+         "id": "e2",
+         "text": "the letter"
+        },
+        {
+         "id": "e3",
+         "text": "slow"
+        },
+        {
+         "id": "e4",
+         "text": "and began"
+        },
+        {
+         "id": "e5",
+         "text": "to read."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "slowly"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Từ này tả cách mở thư nên cần trạng từ \"slowly\".",
+      "example": "He opened the letter slowly and began to read.",
+      "transcript": null,
+      "hint": "Trạng từ tả hành động: She drives carefully. Tính từ tả danh từ: She is a careful driver."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-adjective-adverb",
+     "knowledgeTitle": "Tính từ hay trạng từ: good, well, hard, hardly"
+    }
+   ]
+  }
+ ]
+}

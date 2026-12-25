@@ -1,0 +1,2966 @@
+{
+ "lessons": [
+  {
+   "key": "pronunciation-v4-silent-letters",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 301,
+   "title": "Chữ câm: castle, receipt, sword",
+   "objective": "Nhận ra chữ có viết nhưng không đọc.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Chữ b và t",
+      "body": "mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     {
+      "title": "Chữ w và k",
+      "body": "wr-, kn- đầu từ: write, knee. Ngoài ra còn sword, answer, two."
+     },
+     {
+      "title": "Chữ p, s, l",
+      "body": "receipt, island, half, salmon: phải học thuộc."
+     }
+    ],
+    "examples": [
+     {
+      "english": "He climbed up to the castle.",
+      "vietnamese": "Anh ấy leo lên lâu đài."
+     },
+     {
+      "english": "Keep the receipt, just in case.",
+      "vietnamese": "Giữ hóa đơn phòng khi cần."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "island /ˈɪslənd/",
+      "right": "island /ˈaɪlənd/",
+      "reason": "Chữ \"s\" câm, và chữ \"i\" đọc là /aɪ/."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "castle",
+     "title": "castle",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "receipt",
+     "title": "receipt",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "sword",
+     "title": "sword",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "salmon",
+     "title": "salmon",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "doubt",
+     "title": "doubt",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "muscle",
+     "title": "muscle",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "aisle",
+     "title": "aisle",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "foreign",
+     "title": "foreign",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "t"
+        },
+        {
+         "id": "o2",
+         "text": "s"
+        },
+        {
+         "id": "o3",
+         "text": "l"
+        },
+        {
+         "id": "o4",
+         "text": "c"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Castle\" đọc là /ˈkæsl/. Trong đuôi -stle, chữ t câm: whistle, wrestle cũng vậy.",
+      "example": "castle",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-d7edf1501e9b3f91084c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "t"
+        },
+        {
+         "id": "o2",
+         "text": "r"
+        },
+        {
+         "id": "o3",
+         "text": "p"
+        },
+        {
+         "id": "o4",
+         "text": "c"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Receipt\" đọc là /rɪˈsiːt/, chữ p câm. Từ này vần với \"seat\".",
+      "example": "receipt",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-d3471fa2483161eaca68.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "d"
+        },
+        {
+         "id": "o2",
+         "text": "w"
+        },
+        {
+         "id": "o3",
+         "text": "s"
+        },
+        {
+         "id": "o4",
+         "text": "r"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Sword\" đọc là /sɔːrd/, chữ w câm. Phần cuối vần với \"lord\".",
+      "example": "sword",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-2ac36956c7bd432ca588.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "s"
+        },
+        {
+         "id": "o2",
+         "text": "n"
+        },
+        {
+         "id": "o3",
+         "text": "m"
+        },
+        {
+         "id": "o4",
+         "text": "l"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Salmon\" đọc là /ˈsæmən/, chữ l câm. Các từ half, calm, walk cũng có l câm.",
+      "example": "salmon",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-9d3e4cffb45f1dbb4756.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "d"
+        },
+        {
+         "id": "o2",
+         "text": "t"
+        },
+        {
+         "id": "o3",
+         "text": "b"
+        },
+        {
+         "id": "o4",
+         "text": "u"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Doubt\" đọc là /daʊt/, chữ b câm. \"Debt\" /det/ cũng bỏ chữ b.",
+      "example": "doubt",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-4ee55ee22dd64fc0cbdc.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "l"
+        },
+        {
+         "id": "o2",
+         "text": "c"
+        },
+        {
+         "id": "o3",
+         "text": "m"
+        },
+        {
+         "id": "o4",
+         "text": "s"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Muscle\" đọc là /ˈmʌsl/, chữ c câm và từ này nghe giống hệt \"mussel\" (con trai). Tính từ \"muscular\" thì lại đọc chữ c.",
+      "example": "muscle",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-bc8316c7d9baa74248a6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe đọc giống hệt từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe đọc giống hệt từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "oil"
+        },
+        {
+         "id": "o2",
+         "text": "hassle"
+        },
+        {
+         "id": "o3",
+         "text": "easel"
+        },
+        {
+         "id": "o4",
+         "text": "I'll"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Aisle\" (lối đi giữa các hàng ghế) đọc là /aɪl/, chữ s câm, nên nghe giống \"I'll\" và \"isle\".",
+      "example": "aisle",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-dbf5fafd26bf2a962f0a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ nào trong từ bạn nghe KHÔNG được đọc?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "g"
+        },
+        {
+         "id": "o2",
+         "text": "f"
+        },
+        {
+         "id": "o3",
+         "text": "r"
+        },
+        {
+         "id": "o4",
+         "text": "n"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Foreign\" đọc là /ˈfɔːrən/, chữ g câm. \"Design\" và \"sign\" cũng bỏ chữ g.",
+      "example": "foreign",
+      "transcript": null,
+      "hint": "Chữ b và t: mb cuối từ: climb, thumb (b câm). st + le/en: castle, listen (t câm)."
+     },
+     "segments": [],
+     "audio": "tts-8c22ddf43452967ecccf.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-silent-letters",
+     "knowledgeTitle": "Chữ câm: castle, receipt, sword"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-stress-noun-verb-2",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "word-stress",
+   "topicTitle": "Trọng âm từ",
+   "topicPosition": 4,
+   "lessonPosition": 301,
+   "title": "Contract, permit, protest: nghe trọng âm để biết nghĩa",
+   "objective": "Phân biệt danh từ và động từ viết giống nhau (phần 2).",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     {
+      "title": "Không phải từ nào cũng đổi",
+      "body": "answer, travel, promise, visit luôn nhấn âm đầu dù là danh từ hay động từ."
+     },
+     {
+      "title": "Mẹo nghe",
+      "body": "Âm không nhấn thường yếu đi, có khi chỉ còn /ə/: conTRACT /kənˈtrækt/."
+     }
+    ],
+    "examples": [
+     {
+      "english": "You need a permit to fish here.",
+      "vietnamese": "Bạn cần giấy phép để câu cá ở đây."
+     },
+     {
+      "english": "Metal contracts when it gets cold.",
+      "vietnamese": "Kim loại co lại khi lạnh."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "to PERmit",
+      "right": "to perMIT",
+      "reason": "Khi là động từ (cho phép), trọng âm phải ở âm thứ hai."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "contract",
+     "title": "contract",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "permit",
+     "title": "permit",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "protest",
+     "title": "protest",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "conduct",
+     "title": "conduct",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"contract\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"contract\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: con-ˈTRACT"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈCON-tract"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈkɑːntrækt/. Nhấn âm đầu là danh từ: hợp đồng.",
+      "example": "contract",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-6f36e9a8ad76a4a34acf.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"permit\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"permit\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: per-ˈMIT"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈPER-mit"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /pərˈmɪt/. Nhấn âm hai là động từ: cho phép.",
+      "example": "permit",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-92fa8893557e4d8a689c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"protest\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"protest\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈPRO-test"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: pro-ˈTEST"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈproʊtest/. Nhấn âm đầu là danh từ: cuộc biểu tình, sự phản đối.",
+      "example": "protest",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-030d77027e68bb48cf32.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"conduct\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"conduct\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈCON-duct"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: con-ˈDUCT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /kənˈdʌkt/. Nhấn âm hai là động từ: tiến hành, chỉ huy dàn nhạc.",
+      "example": "conduct",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-da064fa34b787f9ce97b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"permit\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"permit\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: ˈPER-mit"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: per-ˈMIT"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈpɜːrmɪt/. Nhấn âm đầu là danh từ: giấy phép.",
+      "example": "permit",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-ff3e38e288cebd006ac6.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"contract\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"contract\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: con-ˈTRACT"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈCON-tract"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /kənˈtrækt/. Nhấn âm hai là động từ: co lại, nhiễm bệnh, ký hợp đồng.",
+      "example": "contract",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-e3922500f1fc31eaf14a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"conduct\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"conduct\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: con-ˈDUCT"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈCON-duct"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ˈkɑːndʌkt/. Nhấn âm đầu là danh từ: cách cư xử.",
+      "example": "conduct",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-d2d57881f44cdb1a7a72.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"protest\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"protest\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: pro-ˈTEST"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: ˈPRO-test"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /prəˈtest/. Nhấn âm hai là động từ: phản đối, biểu tình.",
+      "example": "protest",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ nhấn âm đầu, động từ nhấn âm hai: a PERmit, to perMIT."
+     },
+     "segments": [],
+     "audio": "tts-299070e340b5c823aead.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-stress-noun-verb-2",
+     "knowledgeTitle": "Contract, permit, protest: nghe trọng âm để biết nghĩa"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-use-house-excuse",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "final-sounds",
+   "topicTitle": "Âm cuối",
+   "topicPosition": 3,
+   "lessonPosition": 301,
+   "title": "Danh từ kết thúc bằng /s/, động từ bằng /z/",
+   "objective": "Nghe âm cuối để biết use, house, excuse là từ loại nào.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Quy tắc",
+      "body": "Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     {
+      "title": "Nguyên âm",
+      "body": "Trước /z/ nguyên âm nghe dài hơn, trước /s/ ngắn hơn."
+     },
+     {
+      "title": "Cặp khác chữ viết",
+      "body": "advice /s/ (danh từ) – advise /z/ (động từ); belief – believe; proof – prove."
+     }
+    ],
+    "examples": [
+     {
+      "english": "It's no use. I can't use this phone.",
+      "vietnamese": "Vô ích thôi. Tôi không dùng được cái điện thoại này."
+     },
+     {
+      "english": "There's no excuse for that.",
+      "vietnamese": "Không có lý do nào biện minh cho việc đó."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "to use /juːs/",
+      "right": "to use /juːz/",
+      "reason": "Động từ \"use\" có âm cuối /z/, cổ họng rung."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "use",
+     "title": "use",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "house",
+     "title": "house",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "excuse",
+     "title": "excuse",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "close",
+     "title": "close",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"use\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"use\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: /juːs/"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: /juːz/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /juːs/. Âm cuối /s/ nên là danh từ: sự sử dụng, công dụng.",
+      "example": "use",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-abe41811cecd9cef2841.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"house\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"house\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: /haʊs/"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: /haʊz/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /haʊz/. Âm cuối /z/ nên là động từ: cho ở, chứa.",
+      "example": "house",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-a005d93ae47d2537c5f4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"excuse\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"excuse\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: /ɪkˈskjuːz/"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: /ɪkˈskjuːs/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ɪkˈskjuːs/. Âm cuối /s/ nên là danh từ: lý do, cớ.",
+      "example": "excuse",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-ac1bb974445a85c26d09.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"close\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"close\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: /kloʊz/"
+        },
+        {
+         "id": "o2",
+         "text": "Tính từ: /kloʊs/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /kloʊs/. Âm cuối /s/ nên là tính từ: gần, thân thiết.",
+      "example": "close",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-32dae9e8b150f273a81a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"use\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"use\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: /juːz/"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: /juːs/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /juːz/. Âm cuối /z/ nên là động từ: dùng.",
+      "example": "use",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-f8ec110ed09a5e0156aa.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"house\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"house\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: /haʊz/"
+        },
+        {
+         "id": "o2",
+         "text": "Danh từ: /haʊs/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /haʊs/. Âm cuối /s/ nên là danh từ: ngôi nhà. Số nhiều \"houses\" lại đọc là /ˈhaʊzɪz/.",
+      "example": "house",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-9c813b9b32402e58fe42.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"close\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"close\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Động từ: /kloʊz/"
+        },
+        {
+         "id": "o2",
+         "text": "Tính từ: /kloʊs/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /kloʊz/. Âm cuối /z/ nên là động từ: đóng.",
+      "example": "close",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-f7d390ac998d2c570e10.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Bạn nghe \"excuse\" ở dạng nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe trọng âm để đoán từ loại.",
+       "text": "Bạn nghe \"excuse\" ở dạng nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Danh từ: /ɪkˈskjuːs/"
+        },
+        {
+         "id": "o2",
+         "text": "Động từ: /ɪkˈskjuːz/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bạn nghe /ɪkˈskjuːz/. Âm cuối /z/ nên là động từ: tha lỗi, như trong \"Excuse me\".",
+      "example": "excuse",
+      "transcript": null,
+      "hint": "Quy tắc: Danh từ hoặc tính từ kết thúc bằng /s/, động từ kết thúc bằng /z/: use /juːs/ – use /juːz/."
+     },
+     "segments": [],
+     "audio": "tts-dbbb476558046604606a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-use-house-excuse",
+     "knowledgeTitle": "Danh từ kết thúc bằng /s/, động từ bằng /z/"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-letters-ough",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 302,
+   "title": "Bốn chữ \"ough\" và sáu cách đọc",
+   "objective": "Nhớ nhóm từ có ough theo vần.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Vần với \"go\" và \"too\"",
+      "body": "though, although, dough = /oʊ/; through = /uː/."
+     },
+     {
+      "title": "Vần với \"off\" và \"stuff\"",
+      "body": "cough = /ɔːf/; tough, rough, enough = /ʌf/."
+     },
+     {
+      "title": "Vần với \"caught\" và \"now\"",
+      "body": "bought, thought = /ɔːt/; drought = /aʊt/, bough = /aʊ/."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Though it was tough, we got through it.",
+      "vietnamese": "Dù khó khăn, chúng tôi đã vượt qua."
+     },
+     {
+      "english": "I thought I had bought enough.",
+      "vietnamese": "Tôi tưởng đã mua đủ."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "though /θruː/",
+      "right": "though /ðoʊ/",
+      "reason": "\"Though\" không có chữ r và bắt đầu bằng âm /ð/."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "through",
+     "title": "through",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "although",
+     "title": "although",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "tough",
+     "title": "tough",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "cough",
+     "title": "cough",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "drought",
+     "title": "drought",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "dough",
+     "title": "dough",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "thought",
+     "title": "thought",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "thorough",
+     "title": "thorough",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "blue"
+        },
+        {
+         "id": "o2",
+         "text": "go"
+        },
+        {
+         "id": "o3",
+         "text": "stuff"
+        },
+        {
+         "id": "o4",
+         "text": "now"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Through\" đọc là /θruː/, vần với \"blue\". Nó đồng âm với \"threw\", quá khứ của \"throw\".",
+      "example": "through",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-a878b3b6c37ff4e3d7b7.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Âm cuối của từ bạn nghe giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Âm cuối của từ bạn nghe giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cow"
+        },
+        {
+         "id": "o2",
+         "text": "snow"
+        },
+        {
+         "id": "o3",
+         "text": "shoe"
+        },
+        {
+         "id": "o4",
+         "text": "off"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Although\" đọc là /ɔːlˈðoʊ/, kết thúc như \"snow\". Bỏ \"al\" thì còn \"though\", cách đọc giữ nguyên.",
+      "example": "although",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-85675fb7fe756e568a1b.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "two"
+        },
+        {
+         "id": "o2",
+         "text": "off"
+        },
+        {
+         "id": "o3",
+         "text": "so"
+        },
+        {
+         "id": "o4",
+         "text": "stuff"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Tough\" đọc là /tʌf/, gh đọc là /f/. \"Rough\" và \"enough\" cùng nhóm này.",
+      "example": "tough",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-d3eedb13835683e130d4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "cuff"
+        },
+        {
+         "id": "o2",
+         "text": "cow"
+        },
+        {
+         "id": "o3",
+         "text": "off"
+        },
+        {
+         "id": "o4",
+         "text": "go"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Cough\" đọc là /kɔːf/, vần với \"off\". Nguyên âm khác với \"tough\" dù cùng kết thúc bằng /f/.",
+      "example": "cough",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-59366940460c572725f2.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "boat"
+        },
+        {
+         "id": "o2",
+         "text": "shout"
+        },
+        {
+         "id": "o3",
+         "text": "boot"
+        },
+        {
+         "id": "o4",
+         "text": "short"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Drought\" (hạn hán) đọc là /draʊt/, vần với \"shout\". Nhiều người đọc nhầm theo \"bought\".",
+      "example": "drought",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-51c00c3f801d48020993.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe đọc giống hệt từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe đọc giống hệt từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "doe"
+        },
+        {
+         "id": "o2",
+         "text": "do"
+        },
+        {
+         "id": "o3",
+         "text": "dove"
+        },
+        {
+         "id": "o4",
+         "text": "duff"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Dough\" (bột nhào) đọc là /doʊ/, đồng âm với \"doe\" (con hươu cái).",
+      "example": "dough",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-1b028603960de609b1b9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có vần giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có vần giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "shut"
+        },
+        {
+         "id": "o2",
+         "text": "coat"
+        },
+        {
+         "id": "o3",
+         "text": "taught"
+        },
+        {
+         "id": "o4",
+         "text": "out"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Thought\" đọc là /θɔːt/, vần với \"taught\". Nhóm này còn có bought, brought, fought.",
+      "example": "thought",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-81ccec5a53e90620647f.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe có mấy âm tiết?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe có mấy âm tiết?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "4"
+        },
+        {
+         "id": "o2",
+         "text": "3"
+        },
+        {
+         "id": "o3",
+         "text": "1"
+        },
+        {
+         "id": "o4",
+         "text": "2"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Thorough\" (kỹ lưỡng) đọc là /ˈθɜːroʊ/, hai âm tiết. Đừng nhầm với \"through\" /θruː/ chỉ có một.",
+      "example": "thorough",
+      "transcript": null,
+      "hint": "Vần với \"go\" và \"too\": though, although, dough = /oʊ/; through = /uː/."
+     },
+     "segments": [],
+     "audio": "tts-b298a5f92396858fc10d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ough",
+     "knowledgeTitle": "Bốn chữ \"ough\" và sáu cách đọc"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-letters-ch",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "spelling-sound",
+   "topicTitle": "Chữ viết và cách đọc",
+   "topicPosition": 7,
+   "lessonPosition": 303,
+   "title": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?",
+   "objective": "Đoán cách đọc \"ch\" theo gốc từ.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Từ Anh quen thuộc",
+      "body": "ch = /tʃ/: cheese, teacher, branch."
+     },
+     {
+      "title": "Từ gốc Hy Lạp",
+      "body": "ch = /k/: chemistry, stomach, technology, school. Hay gặp trong khoa học và y học."
+     },
+     {
+      "title": "Từ gốc Pháp",
+      "body": "ch = /ʃ/: chef, machine, brochure, parachute."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The chef studied chemistry.",
+      "vietnamese": "Người đầu bếp đã học hóa học."
+     },
+     {
+      "english": "Read the brochure about the architect.",
+      "vietnamese": "Hãy đọc tờ giới thiệu về kiến trúc sư đó."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "architect /ˈɑːrtʃɪtekt/",
+      "right": "architect /ˈɑːrkɪtekt/",
+      "reason": "\"Architect\" gốc Hy Lạp nên \"ch\" đọc là /k/."
+     }
+    ],
+    "words": []
+   },
+   "sources": [
+    {
+     "kind": "WORD",
+     "key": "stomach",
+     "title": "stomach",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "brochure",
+     "title": "brochure",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "chaos",
+     "title": "chaos",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "orchard",
+     "title": "orchard",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "parachute",
+     "title": "parachute",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "character",
+     "title": "character",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "chef",
+     "title": "chef",
+     "credit": null,
+     "url": null
+    },
+    {
+     "kind": "WORD",
+     "key": "architecture",
+     "title": "architecture",
+     "credit": null,
+     "url": null
+    }
+   ],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o2",
+         "text": "/k/"
+        },
+        {
+         "id": "o3",
+         "text": "/h/"
+        },
+        {
+         "id": "o4",
+         "text": "/tʃ/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Stomach\" đọc là /ˈstʌmək/, gốc Hy Lạp nên \"ch\" là /k/. Danh từ \"stomach ache\" có hai âm /k/ như vậy.",
+      "example": "stomach",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-6c647a139e1f667b214d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o2",
+         "text": "/tʃ/"
+        },
+        {
+         "id": "o3",
+         "text": "/s/"
+        },
+        {
+         "id": "o4",
+         "text": "/k/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Brochure\" đọc là /broʊˈʃʊr/, từ gốc Pháp nên \"ch\" là /ʃ/ như trong \"shoe\".",
+      "example": "brochure",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-339ba52e9ab2cd622e5d.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/tʃ/"
+        },
+        {
+         "id": "o2",
+         "text": "/s/"
+        },
+        {
+         "id": "o3",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o4",
+         "text": "/k/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Chaos\" đọc là /ˈkeɪɑːs/, gốc Hy Lạp. Từ này có hai âm tiết, đừng đọc thành \"chao\".",
+      "example": "chaos",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-af3bf39a4925be78b6bc.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/dʒ/"
+        },
+        {
+         "id": "o2",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o3",
+         "text": "/tʃ/"
+        },
+        {
+         "id": "o4",
+         "text": "/k/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Orchard\" (vườn cây ăn quả) đọc là /ˈɔːrtʃərd/. Đây là từ gốc Anh nên đọc /tʃ/, khác với \"orchestra\" có /k/.",
+      "example": "orchard",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-e4737671d00a4f46ebd3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/k/"
+        },
+        {
+         "id": "o2",
+         "text": "/s/"
+        },
+        {
+         "id": "o3",
+         "text": "/tʃ/"
+        },
+        {
+         "id": "o4",
+         "text": "/ʃ/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Parachute\" đọc là /ˈperəʃuːt/, từ gốc Pháp nên \"ch\" là /ʃ/. Phần cuối nghe giống \"shoot\".",
+      "example": "parachute",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-040ff00d63d020a9c3c5.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" trong từ bạn nghe đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/k/"
+        },
+        {
+         "id": "o2",
+         "text": "/ʃ/"
+        },
+        {
+         "id": "o3",
+         "text": "/ɡ/"
+        },
+        {
+         "id": "o4",
+         "text": "/tʃ/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Character\" đọc là /ˈkerəktər/, gốc Hy Lạp nên \"ch\" là /k/.",
+      "example": "character",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-00512ecdded1780daba3.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Từ bạn nghe bắt đầu giống từ nào?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Từ bạn nghe bắt đầu giống từ nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "top"
+        },
+        {
+         "id": "o2",
+         "text": "shop"
+        },
+        {
+         "id": "o3",
+         "text": "chop"
+        },
+        {
+         "id": "o4",
+         "text": "cop"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Chef\" đọc là /ʃef/, bắt đầu như \"shop\". \"Chief\" /tʃiːf/ là từ khác, nghĩa là người đứng đầu.",
+      "example": "chef",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-ef98d5d07de23f6cf9d0.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Chữ \"ch\" và chữ \"t\" sau cùng trong từ bạn nghe lần lượt đọc là gì?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe và chọn đáp án đúng.",
+       "text": "Chữ \"ch\" và chữ \"t\" sau cùng trong từ bạn nghe lần lượt đọc là gì?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "/ʃ/ và /tʃ/"
+        },
+        {
+         "id": "o2",
+         "text": "/k/ và /t/"
+        },
+        {
+         "id": "o3",
+         "text": "/k/ và /tʃ/"
+        },
+        {
+         "id": "o4",
+         "text": "/tʃ/ và /t/"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Architecture\" đọc là /ˈɑːrkɪtektʃər/: \"ch\" là /k/, còn \"t\" trong đuôi -ture là /tʃ/.",
+      "example": "architecture",
+      "transcript": null,
+      "hint": "Từ Anh quen thuộc: ch = /tʃ/: cheese, teacher, branch."
+     },
+     "segments": [],
+     "audio": "tts-b8daf513405ee1291f41.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-letters-ch",
+     "knowledgeTitle": "Chữ \"ch\" đọc /tʃ/, /k/ hay /ʃ/?"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-hear-the-grammar",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "final-sounds",
+   "topicTitle": "Âm cuối",
+   "topicPosition": 3,
+   "lessonPosition": 302,
+   "title": "Nghe đuôi từ để biết thì và số nhiều",
+   "objective": "Bắt được -s, -ed và 'll trong câu nói liền.",
+   "estimatedMinutes": 6,
+   "theory": {
+    "points": [
+     {
+      "title": "Đuôi nhỏ, nghĩa lớn",
+      "body": "They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     {
+      "title": "Đuôi dính vào từ sau",
+      "body": "Đuôi hay nối sang nguyên âm sau: \"walked in\" nghe như \"walk tin\"."
+     },
+     {
+      "title": "Dùng ngữ cảnh",
+      "body": "Nếu không nghe rõ, hãy tìm từ chỉ thời gian ở gần đó."
+     }
+    ],
+    "examples": [
+     {
+      "english": "She worked in a bank.",
+      "vietnamese": "Cô ấy từng làm ở ngân hàng."
+     },
+     {
+      "english": "My friends live nearby.",
+      "vietnamese": "Các bạn tôi sống gần đây."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "He work here.",
+      "right": "He works here.",
+      "reason": "Bỏ đuôi -s là lỗi nói phổ biến nhất của người Việt ở thì hiện tại."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "They walked in the park.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "They walk in the park."
+        },
+        {
+         "id": "o2",
+         "text": "They walked in the park."
+        },
+        {
+         "id": "o3",
+         "text": "They'll walk in the park."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"They walked in the park.\" Âm /t/ của \"walked\" /wɔːkt/ nối sang \"in\". Không có /l/ sau \"they\" nên không phải tương lai.",
+      "example": "They walked in the park.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-53069ae80e8e2c5b6550.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "We miss our teacher.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "We miss our teacher."
+        },
+        {
+         "id": "o2",
+         "text": "We missed our teacher."
+        },
+        {
+         "id": "o3",
+         "text": "We'll miss our teacher."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"We miss our teacher.\" Sau \"miss\" /mɪs/ không có âm /t/, nên là hiện tại. \"Missed\" đọc là /mɪst/.",
+      "example": "We miss our teacher.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-8ff48a99e6361dcb88d4.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "She'll open a café.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "She opened a café."
+        },
+        {
+         "id": "o2",
+         "text": "She'll open a café."
+        },
+        {
+         "id": "o3",
+         "text": "She opens a café."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"She'll open a café.\" Có âm /l/ ngay sau \"she\" và \"open\" không có đuôi, nên là tương lai.",
+      "example": "She'll open a café.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-cfbc4b517c9eb19d86a2.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "My brothers live in Hanoi.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "My brother lives in Hanoi."
+        },
+        {
+         "id": "o2",
+         "text": "My brother lived in Hanoi."
+        },
+        {
+         "id": "o3",
+         "text": "My brothers live in Hanoi."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"My brothers live in Hanoi.\" Âm /z/ nằm ở \"brothers\", còn \"live\" không có đuôi. Vậy là nhiều người anh em, thì hiện tại.",
+      "example": "My brothers live in Hanoi.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-234bc87b4b59cc4da962.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "The shops closed early.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The shop closes early."
+        },
+        {
+         "id": "o2",
+         "text": "The shops closed early."
+        },
+        {
+         "id": "o3",
+         "text": "The shop closed early."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"The shops closed early.\" \"Shops\" có /s/ và \"closed\" có /d/: nhiều cửa hàng, việc đã xảy ra.",
+      "example": "The shops closed early.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-2aba4c90faa00a8c10ff.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "He plays with the kids.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He played with the kid."
+        },
+        {
+         "id": "o2",
+         "text": "He plays with the kids."
+        },
+        {
+         "id": "o3",
+         "text": "He played with the kids."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"He plays with the kids.\" \"Plays\" có /z/ nên là hiện tại, \"kids\" cũng có /z/ nên là nhiều đứa trẻ.",
+      "example": "He plays with the kids.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-8b3bbc0188983e2efda9.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "I'd ask a doctor.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "I'll ask a doctor."
+        },
+        {
+         "id": "o2",
+         "text": "I asked a doctor."
+        },
+        {
+         "id": "o3",
+         "text": "I'd ask a doctor."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"I'd ask a doctor.\" Âm /d/ nằm ngay sau \"I\" và \"ask\" không có đuôi: I'd = I would, một lời khuyên.",
+      "example": "I'd ask a doctor.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-d415fc2f861303ad3982.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    },
+    {
+     "templateKey": "PRONUNCIATION_CHOICE",
+     "title": "Her cousins helped us.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Nghe cả câu và chọn câu bạn nghe thấy.",
+       "text": "Bạn nghe thấy câu nào?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Her cousins helped us."
+        },
+        {
+         "id": "o2",
+         "text": "Her cousins help us."
+        },
+        {
+         "id": "o3",
+         "text": "Her cousin helps us."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người đọc nói: \"Her cousins helped us.\" \"Cousins\" có /z/ và \"helped\" /helpt/ có /t/: nhiều người, thì quá khứ.",
+      "example": "Her cousins helped us.",
+      "transcript": null,
+      "hint": "Đuôi nhỏ, nghĩa lớn: They walk (thói quen) và They walked (đã xong) chỉ khác một âm /t/."
+     },
+     "segments": [],
+     "audio": "tts-d642cd71207e292b948a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": null,
+     "knowledgeKey": "pronunciation:v4-hear-the-grammar",
+     "knowledgeTitle": "Nghe đuôi từ để biết thì và số nhiều"
+    }
+   ]
+  },
+  {
+   "key": "pronunciation-v4-shadow-phone",
+   "area": "PRONUNCIATION",
+   "level": "B2",
+   "topicKey": "shadowing",
+   "topicTitle": "Nhại theo mẫu",
+   "topicPosition": 6,
+   "lessonPosition": 301,
+   "title": "Nhại theo mẫu: gọi điện và giải quyết sự cố",
+   "objective": "Giữ giọng lịch sự khi khiếu nại và đề nghị.",
+   "estimatedMinutes": 8,
+   "theory": {
+    "points": [
+     {
+      "title": "Lịch sự bằng ngữ điệu",
+      "body": "\"Could you\", \"I was wondering\" nói nhẹ và hơi lên giọng, không gằn từng từ."
+     },
+     {
+      "title": "Thông tin quan trọng",
+      "body": "Số, ngày và tên riêng thì nói chậm lại, tách từng phần."
+     }
+    ],
+    "examples": [
+     {
+      "english": "I'm calling about my order.",
+      "vietnamese": "Tôi gọi về đơn hàng của tôi."
+     }
+    ],
+    "pitfalls": [],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Hello, I'm calling about an order I placed last week. It was supposed to arrive on Monday. I still haven't received anything.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Hello, I'm calling about an order I placed last week. It was supposed to arrive on Monday. I still haven't received anything."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Hello, I'm calling about an order I placed last week. It was supposed to arrive on Monday. I still haven't received anything.",
+      "hint": "Lịch sự bằng ngữ điệu: \"Could you\", \"I was wondering\" nói nhẹ và hơi lên giọng, không gằn từng từ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 4565,
+       "text": "Hello, I'm calling about an order I placed last week.",
+       "focusNote": "Nhấn \"ORder\" và \"LAST WEEK\"; \"placed\" kết thúc bằng /t/."
+      },
+      {
+       "startMs": 5265,
+       "endMs": 8215,
+       "text": "It was supposed to arrive on Monday.",
+       "focusNote": "\"Supposed to\" đọc liền là /səˈpoʊstə/; nhấn \"MONday\"."
+      },
+      {
+       "startMs": 8915,
+       "endMs": 11680,
+       "text": "I still haven't received anything.",
+       "focusNote": "Nhấn \"STILL\" để thể hiện sự sốt ruột mà vẫn lịch sự."
+      }
+     ],
+     "audio": "tts-054eb0aa0eb0a61a8772.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-phone",
+     "knowledgeTitle": "Nhại theo mẫu: gọi điện và giải quyết sự cố"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "Could you give me your order number, please? Yes, it's four seven, double two, nine. Thank you. Let me check that for you.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "Could you give me your order number, please? Yes, it's four seven, double two, nine. Thank you. Let me check that for you."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "Could you give me your order number, please? Yes, it's four seven, double two, nine. Thank you. Let me check that for you.",
+      "hint": "Lịch sự bằng ngữ điệu: \"Could you\", \"I was wondering\" nói nhẹ và hơi lên giọng, không gằn từng từ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3630,
+       "text": "Could you give me your order number, please?",
+       "focusNote": "\"Could you\" đọc liền; lên giọng nhẹ ở cuối."
+      },
+      {
+       "startMs": 4330,
+       "endMs": 9150,
+       "text": "Yes, it's four seven, double two, nine.",
+       "focusNote": "Ngắt sau mỗi nhóm số."
+      },
+      {
+       "startMs": 9850,
+       "endMs": 13700,
+       "text": "Thank you. Let me check that for you.",
+       "focusNote": "Nhấn \"CHECK\"; \"for you\" đọc yếu."
+      }
+     ],
+     "audio": "tts-286ecc102c1d1b6257b1.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-phone",
+     "knowledgeTitle": "Nhại theo mẫu: gọi điện và giải quyết sự cố"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "I'm afraid the parcel was sent to the wrong address. I was wondering if you could send it again. Of course. It should reach you by Thursday.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "I'm afraid the parcel was sent to the wrong address. I was wondering if you could send it again. Of course. It should reach you by Thursday."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "I'm afraid the parcel was sent to the wrong address. I was wondering if you could send it again. Of course. It should reach you by Thursday.",
+      "hint": "Lịch sự bằng ngữ điệu: \"Could you\", \"I was wondering\" nói nhẹ và hơi lên giọng, không gằn từng từ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 3725,
+       "text": "I'm afraid the parcel was sent to the wrong address.",
+       "focusNote": "Ngắt nhẹ sau \"afraid\"; nhấn \"WRONG\"."
+      },
+      {
+       "startMs": 4425,
+       "endMs": 7540,
+       "text": "I was wondering if you could send it again.",
+       "focusNote": "\"Wondering if\" nối âm; nhấn \"SEND\" và \"aGAIN\"."
+      },
+      {
+       "startMs": 8240,
+       "endMs": 12495,
+       "text": "Of course. It should reach you by Thursday.",
+       "focusNote": "Nhấn \"THURSday\", chú ý âm /θ/ ở đầu."
+      }
+     ],
+     "audio": "tts-f7f67c9c3914d0ba287a.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft Zira",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-phone",
+     "knowledgeTitle": "Nhại theo mẫu: gọi điện và giải quyết sự cố"
+    },
+    {
+     "templateKey": "PRONUNCIATION_SHADOWING",
+     "title": "I appreciate your help with this. Would you mind sending me an email to confirm? Not at all. You'll have it within the hour.",
+     "definition": {
+      "type": "SELF_RECORDING",
+      "prompt": {
+       "instruction": "Nghe từng câu, nhại theo rồi ghi âm để tự so sánh.",
+       "text": "I appreciate your help with this. Would you mind sending me an email to confirm? Not at all. You'll have it within the hour."
+      },
+      "rules": null,
+      "explanation": "Hoạt động tự đánh giá: so sánh nhịp, trọng âm và âm cuối của bạn với bản mẫu.",
+      "example": null,
+      "transcript": "I appreciate your help with this. Would you mind sending me an email to confirm? Not at all. You'll have it within the hour.",
+      "hint": "Lịch sự bằng ngữ điệu: \"Could you\", \"I was wondering\" nói nhẹ và hơi lên giọng, không gằn từng từ."
+     },
+     "segments": [
+      {
+       "startMs": 0,
+       "endMs": 2965,
+       "text": "I appreciate your help with this.",
+       "focusNote": "Nhấn \"apPREciate\" và \"HELP\"."
+      },
+      {
+       "startMs": 3665,
+       "endMs": 7250,
+       "text": "Would you mind sending me an email to confirm?",
+       "focusNote": "\"Would you\" đọc liền; nhấn \"Email\" và \"conFIRM\"."
+      },
+      {
+       "startMs": 7950,
+       "endMs": 12115,
+       "text": "Not at all. You'll have it within the hour.",
+       "focusNote": "\"Not at all\" nối thành \"no-ta-tall\"; chữ h trong \"hour\" câm."
+      }
+     ],
+     "audio": "tts-db0bfedcf0d859756a8c.wav",
+     "audioCredit": "Giọng đọc tổng hợp Microsoft David",
+     "locale": "en-US",
+     "knowledgeKey": "pronunciation:v4-shadow-phone",
+     "knowledgeTitle": "Nhại theo mẫu: gọi điện và giải quyết sự cố"
+    }
+   ]
+  }
+ ]
+}

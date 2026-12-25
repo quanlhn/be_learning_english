@@ -1,0 +1,136 @@
+# rules-of-the-flat | B2 | daily-life | The Rules of the Flat | Nghe hội thoại giữa người thuê nhà và nắm các thỏa thuận.
+R Nghe thỏa thuận :: "Fair enough", "deal", "I can live with that" đều là đồng ý. Ghi lại điều vừa được nói ngay trước đó.
+R Lời từ chối nhẹ :: "I'd rather you didn't" lịch sự nhưng nghĩa là không.
+K rent = tiền thuê ; bill = hóa đơn ; share = chia sẻ ; washing-up = việc rửa bát ; alarm = báo thức ; plant = cây cảnh
+Y Nora = Zira ; Sam = David
+P Nora: So this would be your room. It's the smaller one, I'm afraid, but it gets the sun in the morning.
+P Sam: It's lovely. And the rent is four hundred and fifty, is that right?
+P Nora: Four hundred and fifty, plus half the bills. They usually come to about sixty each, a bit more in winter.
+P Sam: That's fine. Can I ask why the last person left?
+P Nora: You can. She moved to Berlin for a job. We're still friends, if that's what you're wondering. But I should warn you, I do have a few rules.
+P Sam: Go on.
+P Nora: The washing-up gets done before bed. Not in the morning, not "after this episode". I had a flatmate once who grew something in a saucepan.
+P Sam: Fair enough. I actually like washing up. It's drying that I can't stand.
+P Nora: Then we'll get on very well, because I'm the opposite. What time do you get up?
+P Sam: Ah. That may be a problem. I work at the fish market, so my alarm goes off at ten to four.
+P Nora: In the morning?
+P Sam: I'm very quiet. I leave my clothes in the bathroom the night before, and I don't have breakfast until I get there. But I go to bed at about eight, so I'd be grateful if there weren't any loud parties in the week.
+P Nora: I'm a nurse. I haven't been to a loud party since 2019. What about guests?
+P Sam: My mother comes twice a year, and she cleans everything.
+P Nora: She can stay as long as she likes. What about pets?
+P Sam: No pets. I've got eleven plants, though.
+P Nora: Eleven! Well, you've seen the window. As long as I can still open it, bring them all.
+P Sam: So, is that a yes?
+P Nora: It's a yes, on one condition. You work at a fish market. Please tell me you have a shower there.
+P Sam: Every day, before I come home. Everyone asks that.
+C How much will Sam pay for bills in a normal month? | About sixty pounds | About thirty pounds | About four hundred pounds | About a hundred and twenty pounds | They usually come to about sixty each | "Sixty each" là mỗi người sáu mươi, đã chia đôi rồi. Tiền thuê nhà là khoản riêng.
+C Why does Nora mention the saucepan? | To explain why she has a strict rule | To show that she is a good cook | To offer Sam something for dinner | To complain about Sam's habits | I had a flatmate once who grew something in a saucepan. | Người ở cùng trước đây để nồi bẩn đến mức mọc mốc, nên cô yêu cầu rửa bát trước khi ngủ.
+C Why will they "get on very well" about the washing-up? | He likes washing and she likes drying | They both enjoy washing the dishes | They both prefer to use a machine | He likes drying and she likes washing | It's drying that I can't stand. | Sam thích rửa, ghét lau khô. Nora nói "I'm the opposite" nên hai người chia việc vừa khéo.
+L My alarm goes off at ten to ___. | four / 4 | my alarm goes off at ten to four | "Ten to four" là 3 giờ 50 sáng. Đừng nhầm với "ten past four".
+C What does Sam ask for? | No noisy parties on working days | A larger space for his clothes | Breakfast at an early hour | Permission to invite his friends | I'd be grateful if there weren't any loud parties in the week | Anh ngủ từ tám giờ tối nên xin đừng tiệc tùng ồn ào trong tuần. Cách xin rất lịch sự.
+C What does Nora think about a visit from Sam's mother? | She would be very welcome | She should stay in a hotel | She should come only at weekends | She would take up too much room | She can stay as long as she likes. | Mẹ Sam dọn sạch mọi thứ nên Nora đùa rằng ở bao lâu cũng được.
+L Bring all the plants, as long as I can still open the ___. | window | Well, you've seen the window. As long as I can still open it | "It" chỉ cái cửa sổ vừa nhắc. Điều kiện là cây không chắn mất cửa sổ.
+C What is Nora's final condition? | Sam must not come home smelling of fish | Sam must bring fresh fish from the market | Sam must change to a job with better hours | Sam must clean the bathroom every single day | Please tell me you have a shower there. | Cô lo mùi cá, nên hỏi anh có tắm ở chợ trước khi về không. Anh nói ai cũng hỏi thế.
+
+# celery-and-bones | B2 | work-study | The Sound of Breaking Bones Is Celery | Nghe phỏng vấn nghề nghiệp lạ và nắm ví dụ minh họa.
+R Ví dụ :: Mỗi âm thanh trong phim đi với một đồ vật bất ngờ. Ghi theo cặp: âm thanh = đồ vật.
+R Lý do :: Nghe câu trả lời cho "Why not just record the real thing?" để nắm ý chính.
+K footstep = bước chân ; celery = cần tây ; leather = da thuộc ; studio = phòng thu ; microphone = micrô ; convincing = thuyết phục, giống thật
+Y Host = David ; Maya = Zira
+P Host: Maya, you've worked on more than sixty films, and nobody has ever seen you in one. What do you do?
+P Maya: I'm what's called a Foley artist. When you watch a film, a lot of the small sounds were not recorded with the picture. Footsteps, a coat, a cup on a table. I make them afterwards in a studio, while I watch the screen.
+P Host: Why not just record the real thing?
+P Maya: Well, on a film set the microphones are pointing at the actors' mouths. And the real thing is often disappointing. Real rain sounds like a bad radio. A real punch hardly makes any noise at all.
+P Host: So what do you use for a punch?
+P Maya: A thick telephone book, or a piece of meat, if it's before lunch. For broken bones we use celery. You twist it slowly, close to the microphone. My children refuse to eat it now.
+P Host: And horses? Is it really coconut shells?
+P Maya: It really is, for a hard road. For grass, I hit a bag of sand. And walking on snow is my favourite: you squeeze a leather bag full of corn flour. It's perfect. It's better than snow.
+P Host: What's the hardest sound to make?
+P Maya: People always expect me to say an explosion, but the hardest is one person walking across a room. You have to walk like that person. Is she tired? Is she angry? Has she just told a lie? I've got about ninety pairs of shoes, and only four of them are mine.
+P Host: Won't computers do all this soon?
+P Maya: They already do some of it, and they're good at it. If you need a door, there are ten thousand doors on my laptop. But a director once asked me for a door that sounded sorry. I spent a whole afternoon on that door.
+P Host: And did you find it?
+P Maya: I closed it twice. The first time wasn't quite enough. That was the sorry part.
+C When does Maya make her sounds? | After the film has been recorded | Before the actors arrive at the set | While the actors are speaking | When the film is shown in cinemas | I make them afterwards in a studio, while I watch the screen. | Cô làm sau khi quay, vừa nhìn màn hình vừa tạo tiếng trong phòng thu.
+C Why are real sounds often not used? | They do not sound interesting or real enough | They are too dangerous for actors to make | They cost more than sounds from a studio | They are protected by the actors' contracts | And the real thing is often disappointing. | Mưa thật nghe như đài rè, cú đấm thật gần như không có tiếng. Tiếng thật nghe lại không "thật".
+L For broken bones we use ___. | celery | For broken bones we use celery. | Cần tây giòn, vặn chậm sát micrô nghe như xương gãy. Con cô vì thế không chịu ăn cần tây nữa.
+C What does Maya use for walking on snow? | A leather bag filled with corn flour | A bag of sand that she hits with her hands | Two halves of a coconut shell | A thick old telephone book | you squeeze a leather bag full of corn flour | Bóp túi da đựng bột ngô cho tiếng lạo xạo. Túi cát là cho ngựa chạy trên cỏ.
+C Why is one person walking the hardest sound? | It has to express the person's feelings | It has to be louder than the music | It takes ninety people to record it | It needs a very large empty room | Is she tired? Is she angry? Has she just told a lie? | Bước chân phải cho thấy tâm trạng nhân vật, nên khó hơn cả tiếng nổ.
+C What does the number of shoes tell us? | She needs different shoes for her work | She spends too much money on clothes | She sells shoes when there is no work | She has worked with ninety actors | I've got about ninety pairs of shoes, and only four of them are mine. | Khoảng chín mươi đôi là "dụng cụ" để tạo bước chân của nhiều nhân vật, chỉ bốn đôi để đi.
+C What is Maya's opinion of computers? | They are useful but cannot do everything | They will soon take her job completely | They make sounds that nobody can use | They are too expensive for small films | They already do some of it, and they're good at it. | Cô công nhận máy làm tốt, rồi kể chuyện "cánh cửa hối lỗi" để cho thấy phần máy chưa làm được.
+L A director once asked me for a door that sounded ___. | sorry | a director once asked me for a door that sounded sorry | Đạo diễn muốn tiếng cửa nghe như hối lỗi. Cô giải bằng cách đóng hai lần, lần đầu chưa đủ lực.
+
+# two-kinds-of-friday | B2 | communication | Two Kinds of Friday | Nghe cuộc nói chuyện gỡ hiểu lầm và nhận ra nguyên nhân.
+R Gỡ hiểu lầm :: Nghe "What I meant was…" và "I took it to mean…" để tách điều người nói định nói với điều người nghe hiểu.
+R Trách nhiệm :: Cả hai người đều nhận một phần lỗi. Ghi mỗi người nhận lỗi gì.
+K draft = bản nháp ; urgent = gấp ; assume = cho là ; silence = sự im lặng ; client = khách hàng ; offend = làm mếch lòng
+Y Kate = Zira ; Minh = David
+P Kate: Minh, have you got a minute? I think we need to talk about Friday.
+P Minh: Of course. I was going to come and see you. You seemed upset in the meeting.
+P Kate: I was a bit, yes. I asked you for the draft by Friday, and I had to tell the client that it wasn't ready.
+P Minh: But I sent it on Friday. At half past eleven at night.
+P Kate: Exactly. The client's meeting was at two.
+P Minh: You never told me there was a meeting at two.
+P Kate: Didn't I? I thought I'd mentioned it. When I say "by Friday", I suppose I mean before Friday starts, or at least before lunch.
+P Minh: And I took it to mean before Friday ends. I even cancelled dinner with my wife's parents to finish it.
+P Kate: Oh no. I'm sorry. I had no idea.
+P Minh: There's something else. On Wednesday I wrote that the figures were "a little difficult". That was my way of saying that I needed help.
+P Kate: Really? I saw that and thought, great, he's nearly there. I even wrote back "good luck".
+P Minh: Yes. I was not very happy about "good luck".
+P Kate: I can imagine. Why didn't you just tell me you were stuck?
+P Minh: In my last company, you didn't say that to a manager in writing. You gave a sign, and the manager came to your desk.
+P Kate: And in mine, if nobody shouted, everything was fine. So you were waiting for me, and I was waiting for you.
+P Minh: Very politely.
+P Kate: All right. How about this? From now on I give you a day and an hour, and I tell you why. And if you're stuck, you write the word "help". One word. In capital letters, if you like.
+P Minh: I can do that. May I practise?
+P Kate: Go ahead.
+P Minh: HELP. The figures are still wrong.
+C Why was Kate upset in the meeting? | The draft arrived too late for the client | The draft contained several wrong figures | Minh did not come to the client's meeting | Minh had sent the draft to the wrong person | I had to tell the client that it wasn't ready | Cuộc họp với khách lúc hai giờ chiều, còn bản nháp mãi 11 giờ rưỡi đêm mới tới.
+C What did Minh think "by Friday" meant? | Any time before the end of Friday | Any time before Friday morning | Before lunch on Friday | After the meeting on Friday | And I took it to mean before Friday ends. | Kate nghĩ là trước trưa thứ Sáu, Minh nghĩ là trước khi hết ngày thứ Sáu. Đó là gốc của hiểu lầm.
+L I even cancelled ___ with my wife's parents to finish it. | dinner | I even cancelled dinner with my wife's parents to finish it. | Anh hủy bữa tối với bố mẹ vợ, tức là đã rất cố gắng chứ không hề lười.
+C What did Minh really mean by "a little difficult"? | He needed help with the figures | He had almost finished the figures | He did not want to do the work | He thought the client was difficult | That was my way of saying that I needed help. | Anh nói giảm để ra hiệu cần giúp. Kate hiểu theo nghĩa đen là sắp xong.
+C How did Kate's reply make Minh feel? | Unhappy, because she had missed his point | Grateful, because she had wished him well | Confused, because she had written too much | Nervous, because she had set a new deadline | I was not very happy about "good luck". | Anh cầu cứu mà nhận được "good luck", nên thấy bị bỏ mặc.
+C What was normal in Minh's last company? | Managers noticed hints and came to help | Employees shouted when they had problems | Managers wrote every request in capital letters | Employees asked for help by email | You gave a sign, and the manager came to your desk. | Ở đó nhân viên chỉ ra hiệu, sếp tự đến hỏi. Chỗ của Kate thì không ai kêu tức là ổn.
+C What does Kate promise to do in future? | Give an exact time and a reason | Sit next to Minh during projects | Check the figures by herself | Speak to the client before lunch | From now on I give you a day and an hour, and I tell you why. | Lời hứa gồm ngày, giờ và lý do. Phần của Minh là viết thẳng chữ "help".
+L If you're ___, you write the word "help". | stuck | if you're stuck, you write the word "help" | "Stuck" là bị bí, không tiến lên được. Cụm "get stuck" rất hay dùng ở nơi làm việc.
+
+# marathon-water | B2 | communication | Holding the Cup | Nghe một người kể trải nghiệm tình nguyện và rút ra điều họ học được.
+R Bài kể :: Chia thành ba phần: chuyện chị mong đợi, chuyện thật xảy ra, điều chị nghĩ sau đó.
+R Trình tự :: Nghe "came first", "by eleven o'clock", "the last ones" để theo dòng thời gian.
+K volunteer = tình nguyện viên ; runner = người chạy ; cup = cốc ; cheer = cổ vũ ; elbow = khuỷu tay ; sweep = quét
+Y Speaker = Zira
+P I'd never understood why anybody would run forty-two kilometres on purpose. But my neighbour was organising the water stations for the city marathon, and I'm bad at saying no. So at six o'clock on a freezing Sunday morning I was standing behind a table at kilometre thirty-five, filling paper cups.
+P They'd given us ten minutes of training. You hold the cup from below, on your flat hand, so that the runner can take it from the top. You don't step forward. And you never, ever say "nearly there", because at kilometre thirty-five they aren't, and they'll hate you for it.
+P The fastest ones came first. They didn't look like people at all. They made almost no noise, they took the cup without seeing us, and they were gone. I remember thinking, is that it? I'd got up at five for this?
+P By eleven o'clock it was completely different. Now it was ordinary people, thousands of them. There was a man dressed as a telephone box. There was a woman with "This is for Dad" written on her back. Some of them were crying, and they still said thank you. My gloves were soaked, my elbow hurt, and I was shouting the names of total strangers, because they have their names on their shirts, and you find out that it helps.
+P But it's the last ones I think about. By three in the afternoon the road was open again and the crowd had gone home. We'd already started sweeping up the cups. And round the corner came an old man, walking, with a policeman on a bicycle going very slowly behind him. He was seventy-nine. He apologised for keeping us. He actually apologised.
+P We had one bottle left. The six of us stood in a line and clapped as if he'd won. He drank his water, he looked at his watch, and he said, "I'm four minutes faster than last year."
+P I still don't understand why people run marathons. But I've put my name down for next year. For the table, I mean. Let's not go mad.
+C Why did the speaker agree to help? | She finds it hard to refuse people | She wanted to become a runner | She was paid by the organisers | She had lost a bet with a neighbour | I'm bad at saying no | "I'm bad at saying no": chị không giỏi từ chối, dù chẳng hiểu vì sao người ta chạy marathon.
+C Why must volunteers never say "nearly there"? | Because there is still a long way to run | Because runners cannot hear them clearly | Because it is considered bad luck | Because it makes the runners go too fast | because at kilometre thirty-five they aren't, and they'll hate you for it | Ở cây số 35 vẫn còn bảy cây số nữa. Nói "sắp tới rồi" chỉ làm người chạy bực.
+C How did she feel when the fastest runners passed? | A little disappointed | Extremely proud | Rather frightened | Very jealous | I remember thinking, is that it? | "Is that it?" là "Chỉ có thế thôi à?". Dậy từ năm giờ mà họ vụt qua, không nhìn ai.
+L My gloves were soaked, my ___ hurt, and I was shouting the names of strangers. | elbow | My gloves were soaked, my elbow hurt | "Elbow" là khuỷu tay, đau vì giơ cốc suốt nhiều giờ. "Soaked" là ướt sũng.
+C How did the volunteers know the runners' names? | They were printed on the runners' shirts | They were announced by the organisers | They were written on the paper cups | They were on a list on the table | because they have their names on their shirts | Tên in trên áo, và gọi đúng tên giúp người chạy có thêm sức.
+C What had happened by the time the old man arrived? | The street had been opened to traffic again | The volunteers had all gone home to eat | The policeman had told him to stop walking | The water had been completely used up | By three in the afternoon the road was open again and the crowd had gone home. | Đường đã mở lại, đám đông đã về, nhưng tình nguyện viên vẫn còn và còn một chai nước.
+C Why does the speaker repeat "He actually apologised"? | She was touched that he felt sorry | She was angry that he was so late | She did not believe what he said | She wanted him to say it again | He apologised for keeping us. He actually apologised. | Ông 79 tuổi đi hết quãng đường mà lại xin lỗi vì làm họ chờ. Chị lặp lại vì xúc động, ngạc nhiên.
+L I'm four ___ faster than last year. | minutes | "I'm four minutes faster than last year." | Với ông, thắng là hơn chính mình năm ngoái, dù chỉ bốn phút.
+
+# coral-gardeners | B2 | nature | The Gardeners Under the Sea | Nghe bản tin khoa học và phân biệt kết quả với hạn chế.
+R Kết quả và hạn chế :: Phần đầu nêu cách làm, phần sau nêu điều chưa làm được. Từ "But" đánh dấu chỗ chuyển.
+R Số liệu :: Nghe "a quarter", "less than one per cent" và ghi nó là phần của cái gì.
+K coral = san hô ; reef = rạn ; algae = tảo ; bleach = tẩy trắng ; nursery = vườn ươm ; fragment = mảnh nhỏ
+Y Presenter = David
+P Coral looks like a plant and feels like a stone, but it is in fact an animal, or rather thousands of tiny animals living side by side. Inside their bodies there are even smaller algae, which make food from sunlight and share it with their hosts. In return they get a safe home. It is one of the oldest business agreements in the sea.
+P When the water becomes too warm for too long, the agreement breaks down. The coral throws the algae out. Since it was the algae that gave the coral its colour, the reef turns white. This is called bleaching. The coral is not dead yet, but it is starving, and if the water does not cool down within a few weeks, it will die.
+P That matters to far more than coral. Reefs cover less than one per cent of the ocean floor, yet around a quarter of all sea fish spend some part of their lives there. They also stand between the waves and the coast, protecting villages from storms.
+P In several countries, divers have become gardeners. They collect small pieces of coral that have been broken off by storms or boats, and hang them on ropes and frames in shallow water, rather like washing on a line. In these underwater nurseries the pieces grow surprisingly fast. After some months they are carried to a damaged reef and fixed to the rock with cement or a special glue. In certain places, fish have returned within a few years.
+P But the scientists who do this work are the first to say what it cannot do. A team of divers can replant an area the size of a football pitch. The Great Barrier Reef alone is about the size of Italy. And if the sea goes on getting warmer, the young coral will bleach like the old.
+P So why do it? One diver gave me two reasons. Some pieces survive the heat better than others, and by growing those, we may help the reef to adapt. The second reason was more personal. "People don't protect a thing they've only seen on television," she said. "Give them a piece of coral to plant, and they'll ask you every year how it's doing."
+C What is coral, according to the presenter? | A large group of very small animals | A plant that is as hard as a stone | A type of rock covered with algae | A single animal with many colours | thousands of tiny animals living side by side | Trông như cây, sờ như đá, nhưng san hô là hàng nghìn con vật nhỏ sống cạnh nhau.
+C What is the "business agreement"? | Algae give food and receive shelter | Fish give food and receive shelter | Divers give coral and receive money | Coral gives colour and receives light | In return they get a safe home. | Tảo làm ra thức ăn từ ánh sáng, san hô cho tảo chỗ ở an toàn. Người dẫn ví đó như hợp đồng làm ăn.
+C Why does coral turn white in warm water? | It loses the algae that give it colour | It is covered by sand from the coast | It grows a new and harder skin | It dies as soon as the water is warm | Since it was the algae that gave the coral its colour, the reef turns white. | Tảo bị đẩy ra nên mất màu. Lúc đó san hô đói chứ chưa chết.
+L Around a ___ of all sea fish spend some part of their lives there. | quarter | around a quarter of all sea fish spend some part of their lives there | Rạn chiếm chưa tới 1% đáy biển mà là nơi khoảng một phần tư số cá biển từng sống, nên rất quan trọng.
+C Where do the divers get the small pieces of coral? | From coral already broken by storms or boats | From healthy reefs that grow in the deepest water | From shops that sell coral to tourists | From laboratories in several countries | small pieces of coral that have been broken off by storms or boats | Họ nhặt mảnh đã gãy sẵn, không bẻ từ rạn khỏe, nên không gây hại thêm.
+C Why does the presenter compare the reef with Italy? | To show how small the divers' work is | To show how beautiful the reef is | To show how warm the water has become | To show how popular the reef is with tourists | A team of divers can replant an area the size of a football pitch. | Một đội trồng được bằng sân bóng, còn rạn Great Barrier rộng cỡ nước Ý: quá chênh lệch.
+C What is the diver's first reason for continuing? | Growing stronger coral may help the reef | Replanted coral brings money to villages | Young coral never suffers from bleaching | Television programmes help to pay for it | Some pieces survive the heat better than others | Có mảnh chịu nóng tốt hơn, nhân giống chúng có thể giúp rạn thích nghi.
+L People don't ___ a thing they've only seen on television. | protect | "People don't protect a thing they've only seen on television," | Lý do thứ hai: tự tay trồng một mảnh san hô khiến người ta quan tâm tới nó lâu dài.

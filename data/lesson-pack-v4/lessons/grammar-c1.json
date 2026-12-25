@@ -1,0 +1,4327 @@
+{
+ "lessons": [
+  {
+   "key": "grammar-v4-be-due-bound-about",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "tenses",
+   "topicTitle": "Thì của động từ",
+   "topicPosition": 1,
+   "lessonPosition": 301,
+   "title": "Be due to, be bound to, be about to, be on the verge of",
+   "objective": "Nói về tương lai kèm mức độ chắc chắn và thời điểm.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Be due to",
+      "body": "Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     {
+      "title": "Be bound to, be likely to, be unlikely to",
+      "body": "Bound = chắc chắn sẽ; likely = có khả năng; unlikely = khó có khả năng."
+     },
+     {
+      "title": "Be about to, on the verge of",
+      "body": "About to + động từ = sắp ngay. On the verge/brink of + V-ing hoặc danh từ = bên bờ vực."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The new line is due to open in March.",
+      "vietnamese": "Tuyến mới dự kiến mở vào tháng Ba."
+     },
+     {
+      "english": "With that attitude, he is bound to fail.",
+      "vietnamese": "Với thái độ đó, chắc chắn anh ta sẽ thất bại."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I am about to going out.",
+      "right": "I am about to go out.",
+      "reason": "\"About to\" đi với động từ nguyên mẫu, không đi với V-ing."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The results are ___ to be announced at noon on Friday; the date was fixed last month.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The results are ___ to be announced at noon on Friday; the date was fixed last month.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "verge"
+        },
+        {
+         "id": "o2",
+         "text": "due"
+        },
+        {
+         "id": "o3",
+         "text": "bound"
+        },
+        {
+         "id": "o4",
+         "text": "about"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Có giờ và ngày định trước nên dùng \"due to\". \"Bound to\" nói về sự chắc chắn theo suy đoán, \"about to\" không đi với thời điểm xa.",
+      "example": "The results are due to be announced at noon on Friday; the date was fixed last month.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "If you drive that fast on ice, you are ___ to have an accident sooner or later.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "If you drive that fast on ice, you are ___ to have an accident sooner or later.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "about"
+        },
+        {
+         "id": "o2",
+         "text": "due"
+        },
+        {
+         "id": "o3",
+         "text": "bound"
+        },
+        {
+         "id": "o4",
+         "text": "unlikely"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đây là dự đoán chắc chắn dựa trên lý lẽ nên dùng \"bound to\". \"Due to\" cần một lịch trình, mà tai nạn thì không có lịch.",
+      "example": "If you drive that fast on ice, you are bound to have an accident sooner or later.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Hold on to your hat! The boat is ___ to leave.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Hold on to your hat! The boat is ___ to leave.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "about"
+        },
+        {
+         "id": "o2",
+         "text": "bound"
+        },
+        {
+         "id": "o3",
+         "text": "verge"
+        },
+        {
+         "id": "o4",
+         "text": "unlikely"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"About to\" chỉ việc xảy ra ngay lập tức, hợp với lời nhắc giữ mũ. \"Verge\" cần cấu trúc \"on the verge of\".",
+      "example": "Hold on to your hat! The boat is about to leave.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "After three years without rain, the farm was on the verge of ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "After three years without rain, the farm was on the verge of ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "close"
+        },
+        {
+         "id": "o2",
+         "text": "to close"
+        },
+        {
+         "id": "o3",
+         "text": "closed"
+        },
+        {
+         "id": "o4",
+         "text": "closing"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Of\" là giới từ nên sau nó là danh từ hoặc V-ing. \"To close\" chỉ dùng sau \"about\".",
+      "example": "After three years without rain, the farm was on the verge of closing.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"The minister is unlikely to resign.\" This means he",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"The minister is unlikely to resign.\" This means he",
+       "options": [
+        {
+         "id": "o1",
+         "text": "wants to leave"
+        },
+        {
+         "id": "o2",
+         "text": "will probably stay"
+        },
+        {
+         "id": "o3",
+         "text": "will certainly leave"
+        },
+        {
+         "id": "o4",
+         "text": "has decided to stay"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Unlikely to\" là khó có khả năng, tức là có lẽ ông sẽ ở lại. Câu không nói ông đã quyết định.",
+      "example": null,
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I was just ___ to call you when you rang. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I was just ___ to call you when you rang. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "about",
+        "going"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Was about to\" nghĩa là vừa định làm thì có việc xen vào. \"Was going to\" cũng chấp nhận được.",
+      "example": "I was just about to call you when you rang.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The library book is ___ back tomorrow. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The library book is ___ back tomorrow. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "due"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Due back\" nghĩa là đến hạn phải trả lại. \"Due\" ở đây là tính từ đi thẳng với thời gian.",
+      "example": "The library book is due back tomorrow.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The two companies are on the verge of signing an agreement.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "signing"
+        },
+        {
+         "id": "t2",
+         "text": "on the verge of"
+        },
+        {
+         "id": "t3",
+         "text": "an agreement"
+        },
+        {
+         "id": "t4",
+         "text": "The two companies"
+        },
+        {
+         "id": "t5",
+         "text": "are"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The two companies are on the verge of signing an agreement."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t5",
+         "t2",
+         "t1",
+         "t3"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"On the verge of\" đi với V-ing. Câu nghĩa là hai công ty sắp ký thỏa thuận.",
+      "example": "The two companies are on the verge of signing an agreement.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "There are bound to be some delays.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "some delays"
+        },
+        {
+         "id": "t2",
+         "text": "There"
+        },
+        {
+         "id": "t3",
+         "text": "bound"
+        },
+        {
+         "id": "t4",
+         "text": "are"
+        },
+        {
+         "id": "t5",
+         "text": "to be"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "There are bound to be some delays."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t4",
+         "t3",
+         "t5",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"There + be + bound to be\": chắc chắn sẽ có vài sự chậm trễ. \"Bound to\" giữ \"be\" ở nguyên mẫu.",
+      "example": "There are bound to be some delays.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The plane is due landing in ten minutes.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The plane is due landing in ten minutes.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The plane"
+        },
+        {
+         "id": "e2",
+         "text": "is due"
+        },
+        {
+         "id": "e3",
+         "text": "landing"
+        },
+        {
+         "id": "e4",
+         "text": "in ten minutes."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "to land"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Be due\" đi với \"to + động từ nguyên mẫu\" khi nói về việc đã có lịch.",
+      "example": "The plane is due to land in ten minutes.",
+      "transcript": null,
+      "hint": "Be due to: Đã có lịch: The train is due to leave at six. Be due + danh từ/thời gian: The rent is due on Friday."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-be-due-bound-about",
+     "knowledgeTitle": "Be due to, be bound to, be about to, be on the verge of"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-perfect-infinitive",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 301,
+   "title": "To have done, having done: dạng hoàn thành của động từ",
+   "objective": "Chỉ ra việc xảy ra trước động từ chính.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "To have + V3",
+      "body": "She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     {
+      "title": "Having + V3 sau giới từ",
+      "body": "He was accused of having lied. Có thể dùng \"of lying\"; dạng having nhấn mạnh việc đã xong."
+     },
+     {
+      "title": "Was to have, would like to have",
+      "body": "The show was to have started at eight = đáng ra đã bắt đầu lúc tám giờ nhưng không."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The Vikings are believed to have reached America.",
+      "vietnamese": "Người ta tin rằng người Viking đã đến châu Mỹ."
+     },
+     {
+      "english": "I regret not having learned the piano.",
+      "vietnamese": "Tôi tiếc là đã không học đàn piano."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "He seems to forgot my name.",
+      "right": "He seems to have forgotten my name.",
+      "reason": "Sau \"seem to\" không chia quá khứ đơn; muốn chỉ việc đã xảy ra thì dùng \"have + V3\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She appears ___ the building before the alarm went off.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She appears ___ the building before the alarm went off.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "leaving"
+        },
+        {
+         "id": "o2",
+         "text": "that she left"
+        },
+        {
+         "id": "o3",
+         "text": "to have left"
+        },
+        {
+         "id": "o4",
+         "text": "to leave"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Việc rời đi xảy ra trước nên dùng nguyên mẫu hoàn thành. \"To leave\" chỉ cùng lúc hoặc sau, không hợp với \"before the alarm went off\".",
+      "example": "She appears to have left the building before the alarm went off.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "He denied ___ the documents to a journalist the previous week.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "He denied ___ the documents to a journalist the previous week.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "to have passed"
+        },
+        {
+         "id": "o2",
+         "text": "to passing"
+        },
+        {
+         "id": "o3",
+         "text": "have passed"
+        },
+        {
+         "id": "o4",
+         "text": "having passed"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Deny\" đi với V-ing, dạng hoàn thành \"having passed\" cho thấy việc xảy ra trước đó. \"Deny\" không đi với \"to\".",
+      "example": "He denied having passed the documents to a journalist the previous week.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The painting is thought ___ during the war.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The painting is thought ___ during the war.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "to have been stolen"
+        },
+        {
+         "id": "o2",
+         "text": "to be stealing"
+        },
+        {
+         "id": "o3",
+         "text": "to have stolen"
+        },
+        {
+         "id": "o4",
+         "text": "having been stolen"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bức tranh là vật bị lấy nên cần bị động, và việc đã xảy ra nên cần dạng hoàn thành: to have been stolen.",
+      "example": "The painting is thought to have been stolen during the war.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"The minister was to have opened the bridge on Monday.\" What happened?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"The minister was to have opened the bridge on Monday.\" What happened?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He did not open it as planned"
+        },
+        {
+         "id": "o2",
+         "text": "He refused to build it"
+        },
+        {
+         "id": "o3",
+         "text": "He opened it on Monday"
+        },
+        {
+         "id": "o4",
+         "text": "He will open it next Monday"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Was to have + V3\" nói về kế hoạch đã không thành hiện thực. Câu không cho biết lý do.",
+      "example": null,
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I would love ___ your grandmother; she sounds like a remarkable woman.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I would love ___ your grandmother; she sounds like a remarkable woman.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "having met"
+        },
+        {
+         "id": "o2",
+         "text": "to had met"
+        },
+        {
+         "id": "o3",
+         "text": "to have met"
+        },
+        {
+         "id": "o4",
+         "text": "meeting to"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Would love to have met\" là tiếc vì đã không có dịp gặp. \"Would love\" đi với \"to\", không đi với V-ing.",
+      "example": "I would love to have met your grandmother; she sounds like a remarkable woman.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "He is said to have ___ three novels before he was twenty. (write)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "He is said to have ___ three novels before he was twenty. (write)"
+      },
+      "rules": {
+       "acceptedText": [
+        "written"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Is said to have + V3\": người ta kể rằng việc viết đã hoàn thành trước đó. V3 của \"write\" là \"written\".",
+      "example": "He is said to have written three novels before he was twenty.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "She was proud of ___ finished the course while working full time. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "She was proud of ___ finished the course while working full time. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "having"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau giới từ \"of\" cần V-ing; \"having finished\" cho biết việc học đã xong.",
+      "example": "She was proud of having finished the course while working full time.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The letter seems to have been opened by mistake.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "to have been"
+        },
+        {
+         "id": "t2",
+         "text": "seems"
+        },
+        {
+         "id": "t3",
+         "text": "The letter"
+        },
+        {
+         "id": "t4",
+         "text": "by mistake"
+        },
+        {
+         "id": "t5",
+         "text": "opened"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The letter seems to have been opened by mistake."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t2",
+         "t1",
+         "t5",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Bị động hoàn thành sau \"seems\": to have been + V3. Lá thư có vẻ đã bị mở nhầm.",
+      "example": "The letter seems to have been opened by mistake.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "I am sorry to have kept you waiting.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "to have"
+        },
+        {
+         "id": "t2",
+         "text": "you waiting"
+        },
+        {
+         "id": "t3",
+         "text": "kept"
+        },
+        {
+         "id": "t4",
+         "text": "I"
+        },
+        {
+         "id": "t5",
+         "text": "am sorry"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "I am sorry to have kept you waiting."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t5",
+         "t1",
+         "t3",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Sorry to have kept\" xin lỗi về việc đã xảy ra trước lúc nói. \"Keep someone waiting\" là bắt ai chờ.",
+      "example": "I am sorry to have kept you waiting.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The climbers are believed to lose their way last night.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The climbers are believed to lose their way last night.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The climbers"
+        },
+        {
+         "id": "e2",
+         "text": "are believed"
+        },
+        {
+         "id": "e3",
+         "text": "to lose"
+        },
+        {
+         "id": "e4",
+         "text": "their way"
+        },
+        {
+         "id": "e5",
+         "text": "last night."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "to have lost"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Last night\" cho biết việc đã xảy ra trước lúc nói nên dùng \"to have lost\", không dùng nguyên mẫu đơn.",
+      "example": "The climbers are believed to have lost their way last night.",
+      "transcript": null,
+      "hint": "To have + V3: She seems to have forgotten = It seems that she forgot. Việc quên xảy ra trước lúc nói."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-perfect-infinitive",
+     "knowledgeTitle": "To have done, having done: dạng hoàn thành của động từ"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-relative-prepositions",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "clauses-linkers",
+   "topicTitle": "Mệnh đề, tường thuật và từ nối",
+   "topicPosition": 5,
+   "lessonPosition": 301,
+   "title": "In which, to whom, most of which: mệnh đề quan hệ trang trọng",
+   "objective": "Dùng giới từ và từ chỉ lượng trước which, whom.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Giới từ + which/whom",
+      "body": "the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     {
+      "title": "Từ chỉ lượng + of which/whom",
+      "body": "She has two sons, both of whom are doctors. Nối hai câu mà không cần \"and\"."
+     },
+     {
+      "title": "The way in which",
+      "body": "Dùng the way in which hoặc the way, không dùng \"the way how\"."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The room in which we met was freezing.",
+      "vietnamese": "Căn phòng nơi chúng tôi gặp nhau lạnh cóng."
+     },
+     {
+      "english": "He owns many books, few of which he has read.",
+      "vietnamese": "Ông có nhiều sách, trong đó rất ít cuốn ông đã đọc."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I have three cousins, all of them live abroad.",
+      "right": "I have three cousins, all of whom live abroad.",
+      "reason": "Hai mệnh đề chỉ nối bằng dấu phẩy thì cần từ nối; \"whom\" vừa thay người vừa nối câu."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The scientist with ___ she shared the prize lives in Osaka.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The scientist with ___ she shared the prize lives in Osaka.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "which"
+        },
+        {
+         "id": "o2",
+         "text": "who"
+        },
+        {
+         "id": "o3",
+         "text": "that"
+        },
+        {
+         "id": "o4",
+         "text": "whom"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngay sau giới từ \"with\", chỉ người thì dùng \"whom\". \"Who\" và \"that\" không đứng sau giới từ.",
+      "example": "The scientist with whom she shared the prize lives in Osaka.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The museum has 4,000 coins, most of ___ have never been displayed.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The museum has 4,000 coins, most of ___ have never been displayed.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "them"
+        },
+        {
+         "id": "o2",
+         "text": "which"
+        },
+        {
+         "id": "o3",
+         "text": "whom"
+        },
+        {
+         "id": "o4",
+         "text": "that"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Coins\" là vật nên dùng \"which\". Dùng \"them\" thì hai câu chỉ nối bằng dấu phẩy, là lỗi phổ biến.",
+      "example": "The museum has 4,000 coins, most of which have never been displayed.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The speed ___ the ice is melting has surprised everyone.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The speed ___ the ice is melting has surprised everyone.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "in which"
+        },
+        {
+         "id": "o2",
+         "text": "with that"
+        },
+        {
+         "id": "o3",
+         "text": "which"
+        },
+        {
+         "id": "o4",
+         "text": "at which"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Danh từ \"speed\" đi với giới từ \"at\" (at a high speed) nên thành \"at which\". Bỏ giới từ là sai nghĩa.",
+      "example": "The speed at which the ice is melting has surprised everyone.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She described the way ___ the bees communicate.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She described the way ___ the bees communicate.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "in which"
+        },
+        {
+         "id": "o2",
+         "text": "how"
+        },
+        {
+         "id": "o3",
+         "text": "by that"
+        },
+        {
+         "id": "o4",
+         "text": "which"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The way in which\" là dạng trang trọng đầy đủ. Tiếng Anh không ghép \"the way\" với \"how\".",
+      "example": "She described the way in which the bees communicate.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "He interviewed twenty nurses, ___ had worked nights for years.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "He interviewed twenty nurses, ___ had worked nights for years.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "several who"
+        },
+        {
+         "id": "o2",
+         "text": "several of whom"
+        },
+        {
+         "id": "o3",
+         "text": "several of them"
+        },
+        {
+         "id": "o4",
+         "text": "whom several"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Cần từ nối hai mệnh đề và chỉ người: \"several of whom\". \"Several of them\" cần thêm \"and\" hoặc dấu chấm phẩy.",
+      "example": "He interviewed twenty nurses, several of whom had worked nights for years.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The people for ___ the houses were built never moved in. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The people for ___ the houses were built never moved in. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "whom"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau giới từ \"for\" và thay cho người nên dùng \"whom\". Không dùng \"who\" hay \"that\" ở vị trí này.",
+      "example": "The people for whom the houses were built never moved in.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "There were two exits, neither of ___ was marked. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "There were two exits, neither of ___ was marked. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "which"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Exits\" là vật nên dùng \"neither of which\". \"Them\" sẽ thiếu từ nối giữa hai mệnh đề.",
+      "example": "There were two exits, neither of which was marked.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "This is the evidence on which the theory is based.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "the evidence"
+        },
+        {
+         "id": "t2",
+         "text": "on which"
+        },
+        {
+         "id": "t3",
+         "text": "This is"
+        },
+        {
+         "id": "t4",
+         "text": "the theory"
+        },
+        {
+         "id": "t5",
+         "text": "is based"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "This is the evidence on which the theory is based."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t1",
+         "t2",
+         "t4",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Be based on\" nên giới từ \"on\" được đưa lên trước \"which\". Sau đó là chủ ngữ và động từ theo trật tự thường.",
+      "example": "This is the evidence on which the theory is based.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "We met six students, none of whom spoke Spanish.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "spoke"
+        },
+        {
+         "id": "t2",
+         "text": "none of whom"
+        },
+        {
+         "id": "t3",
+         "text": "We met"
+        },
+        {
+         "id": "t4",
+         "text": "six students,"
+        },
+        {
+         "id": "t5",
+         "text": "Spanish"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "We met six students, none of whom spoke Spanish."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t4",
+         "t2",
+         "t1",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"None of whom\" nối hai mệnh đề: không ai trong số họ nói tiếng Tây Ban Nha.",
+      "example": "We met six students, none of whom spoke Spanish.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The colleague with who I share an office is retiring.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The colleague with who I share an office is retiring.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The colleague"
+        },
+        {
+         "id": "e2",
+         "text": "with who"
+        },
+        {
+         "id": "e3",
+         "text": "I share an office"
+        },
+        {
+         "id": "e4",
+         "text": "is retiring."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "with whom"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ngay sau giới từ phải là \"whom\". \"Who\" chỉ dùng được khi giới từ nằm ở cuối: the colleague who I share an office with.",
+      "example": "The colleague with whom I share an office is retiring.",
+      "transcript": null,
+      "hint": "Giới từ + which/whom: the house in which he lived; the woman to whom I spoke. Không dùng that hay who ngay sau giới từ."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-relative-prepositions",
+     "knowledgeTitle": "In which, to whom, most of which: mệnh đề quan hệ trang trọng"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-need-not-have",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 302,
+   "title": "Needn't have done, didn't need to do và các dạng quá khứ của modal",
+   "objective": "Phân biệt việc đã làm mà thừa và việc không cần làm.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Needn't have + V3",
+      "body": "You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     {
+      "title": "Didn't need to + động từ",
+      "body": "I didn't need to cook = không cần nấu, và thường là đã không nấu."
+     },
+     {
+      "title": "Should have, might have",
+      "body": "You should have told me = trách vì không nói. You might have told me! = trách, giọng bực hơn."
+     }
+    ],
+    "examples": [
+     {
+      "english": "We needn't have hurried; the bus was late.",
+      "vietnamese": "Chúng tôi đã không cần vội; xe buýt đến muộn."
+     },
+     {
+      "english": "I didn't need to pay, so I kept my wallet closed.",
+      "vietnamese": "Tôi không phải trả tiền nên không mở ví."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "You mustn't have brought food; there was plenty.",
+      "right": "You needn't have brought food; there was plenty.",
+      "reason": "\"Mustn't\" là cấm. Nói việc đã làm mà thừa thì dùng \"needn't have\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "You ___ all those plants this morning. It rained all night, so they had plenty of water.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "You ___ all those plants this morning. It rained all night, so they had plenty of water.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "couldn't have watered"
+        },
+        {
+         "id": "o2",
+         "text": "should have watered"
+        },
+        {
+         "id": "o3",
+         "text": "needn't have watered"
+        },
+        {
+         "id": "o4",
+         "text": "must have watered"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người kia đã tưới cây nhưng việc đó thừa vì trời mưa, nên dùng \"needn't have + V3\". \"Should have watered\" lại nghĩa là đáng ra phải tưới.",
+      "example": "You needn't have watered all those plants this morning. It rained all night, so they had plenty of water.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "It was a public holiday, so I ___ early. I slept until ten.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "It was a public holiday, so I ___ early. I slept until ten.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "mustn't get up"
+        },
+        {
+         "id": "o2",
+         "text": "needn't have got up"
+        },
+        {
+         "id": "o3",
+         "text": "shouldn't have got up"
+        },
+        {
+         "id": "o4",
+         "text": "didn't need to get up"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Người nói ngủ tới mười giờ, tức là không dậy sớm. \"Needn't have got up\" sẽ có nghĩa là đã dậy sớm mà thừa.",
+      "example": "It was a public holiday, so I didn't need to get up early. I slept until ten.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "You ___ me you were vegetarian! I've just cooked a steak for you.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "You ___ me you were vegetarian! I've just cooked a steak for you.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "might have told"
+        },
+        {
+         "id": "o2",
+         "text": "needn't have told"
+        },
+        {
+         "id": "o3",
+         "text": "must have told"
+        },
+        {
+         "id": "o4",
+         "text": "can have told"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Might have told\" ở đây là lời trách: đáng lẽ phải nói chứ. \"Must have told\" là suy đoán, trái với tình huống.",
+      "example": "You might have told me you were vegetarian! I've just cooked a steak for you.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "\"He needn't have worn a suit.\" What do we know?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "\"He needn't have worn a suit.\" What do we know?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "He was told to wear a suit"
+        },
+        {
+         "id": "o2",
+         "text": "He wore a suit"
+        },
+        {
+         "id": "o3",
+         "text": "He did not wear a suit"
+        },
+        {
+         "id": "o4",
+         "text": "He refused to wear a suit"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Needn't have + V3\" luôn cho biết việc đã xảy ra: anh ấy có mặc vét, nhưng không cần.",
+      "example": null,
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Someone ___ part of the report by mistake; two pages are missing.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Someone ___ part of the report by mistake; two pages are missing.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "may delete"
+        },
+        {
+         "id": "o2",
+         "text": "needn't delete"
+        },
+        {
+         "id": "o3",
+         "text": "may have deleted"
+        },
+        {
+         "id": "o4",
+         "text": "should delete"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hai trang đã mất nên đây là suy đoán về việc trong quá khứ: \"may have + V3\". \"Should delete\" sẽ thành lời khuyên nên xóa.",
+      "example": "Someone may have deleted part of the report by mistake; two pages are missing.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "You ___ have bought milk; we already have three bottles. (need: negative)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "You ___ have bought milk; we already have three bottles. (need: negative)"
+      },
+      "rules": {
+       "acceptedText": [
+        "needn't",
+        "need not"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Đã mua sữa rồi nhưng không cần thiết: \"needn't have bought\". Dùng \"didn't need to\" thì sau đó phải là \"buy\".",
+      "example": "You needn't have bought milk; we already have three bottles.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "I should have ___ to your advice; now it's too late. (listen)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "I should have ___ to your advice; now it's too late. (listen)"
+      },
+      "rules": {
+       "acceptedText": [
+        "listened"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Should have + V3\" diễn đạt sự hối tiếc vì đã không làm. V3 của \"listen\" là \"listened\".",
+      "example": "I should have listened to your advice; now it's too late.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "We needn't have booked a table.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "We"
+        },
+        {
+         "id": "t2",
+         "text": "a table"
+        },
+        {
+         "id": "t3",
+         "text": "booked"
+        },
+        {
+         "id": "t4",
+         "text": "have"
+        },
+        {
+         "id": "t5",
+         "text": "needn't"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "We needn't have booked a table."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t5",
+         "t4",
+         "t3",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Needn't have + V3\": đã đặt bàn nhưng hóa ra không cần. Từ phủ định gắn với \"need\", rồi mới đến \"have\".",
+      "example": "We needn't have booked a table.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "She didn't need to show her passport.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "She"
+        },
+        {
+         "id": "t2",
+         "text": "her passport"
+        },
+        {
+         "id": "t3",
+         "text": "didn't"
+        },
+        {
+         "id": "t4",
+         "text": "need"
+        },
+        {
+         "id": "t5",
+         "text": "to show"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "She didn't need to show her passport."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t3",
+         "t4",
+         "t5",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Didn't need to + động từ nguyên mẫu\": không phải trình hộ chiếu. Ở đây \"need\" là động từ thường nên cần \"didn't\".",
+      "example": "She didn't need to show her passport.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The museum was free, so we didn't need bring any cash.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The museum was free, so we didn't need bring any cash.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The museum was free,"
+        },
+        {
+         "id": "e2",
+         "text": "so we"
+        },
+        {
+         "id": "e3",
+         "text": "didn't need bring"
+        },
+        {
+         "id": "e4",
+         "text": "any cash."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "didn't need to bring",
+        "did not need to bring",
+        "needn't have brought"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Khi \"need\" là động từ thường (didn't need), sau nó phải có \"to\". \"Needn't have brought\" cũng đúng nếu đã lỡ mang tiền.",
+      "example": "The museum was free, so we didn't need to bring any cash.",
+      "transcript": null,
+      "hint": "Needn't have + V3: You needn't have cooked = bạn đã nấu nhưng không cần thiết."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-need-not-have",
+     "knowledgeTitle": "Needn't have done, didn't need to do và các dạng quá khứ của modal"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-articles-advanced",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "nouns-comparison",
+   "topicTitle": "Danh từ, mạo từ và so sánh",
+   "topicPosition": 3,
+   "lessonPosition": 301,
+   "title": "Mạo từ nâng cao: the tiger, the poor, an anger that…",
+   "objective": "Dùng mạo từ với nghĩa khái quát, tính từ và danh từ trừu tượng.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Nói chung về cả loài hoặc phát minh",
+      "body": "The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     {
+      "title": "The + tính từ",
+      "body": "the poor, the elderly, the unemployed = cả nhóm người, động từ chia số nhiều."
+     },
+     {
+      "title": "Danh từ trừu tượng",
+      "body": "Life is short (nói chung), the life of a sailor (có giới hạn), a quiet life (một kiểu)."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The rich get richer.",
+      "vietnamese": "Người giàu ngày càng giàu."
+     },
+     {
+      "english": "She has a deep knowledge of law.",
+      "vietnamese": "Cô ấy có kiến thức sâu về luật."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "The happiness is more important than the money.",
+      "right": "Happiness is more important than money.",
+      "reason": "Danh từ trừu tượng và không đếm được nói chung thì không dùng \"the\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ is a skill that can be learned.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ is a skill that can be learned.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Patience"
+        },
+        {
+         "id": "o2",
+         "text": "A patience"
+        },
+        {
+         "id": "o3",
+         "text": "Patiences"
+        },
+        {
+         "id": "o4",
+         "text": "The patience"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nói về sự kiên nhẫn nói chung nên không dùng mạo từ. \"The patience\" cần phần giới hạn, ví dụ \"the patience of a saint\".",
+      "example": "Patience is a skill that can be learned.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ of the early explorers is hard to imagine today.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ of the early explorers is hard to imagine today.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Courages"
+        },
+        {
+         "id": "o2",
+         "text": "A courage"
+        },
+        {
+         "id": "o3",
+         "text": "Courage"
+        },
+        {
+         "id": "o4",
+         "text": "The courage"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Có cụm \"of the early explorers\" giới hạn nghĩa nên cần \"the\": lòng can đảm của chính những người đó.",
+      "example": "The courage of the early explorers is hard to imagine today.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The homeless ___ often invisible to people who hurry past.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The homeless ___ often invisible to people who hurry past.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "was"
+        },
+        {
+         "id": "o2",
+         "text": "are"
+        },
+        {
+         "id": "o3",
+         "text": "has"
+        },
+        {
+         "id": "o4",
+         "text": "is"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The + tính từ\" chỉ cả nhóm người nên động từ chia số nhiều. Muốn nói một người thì dùng \"a homeless person\".",
+      "example": "The homeless are often invisible to people who hurry past.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "___ was invented long before the telephone.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "___ was invented long before the telephone.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Some telescope"
+        },
+        {
+         "id": "o2",
+         "text": "Telescope"
+        },
+        {
+         "id": "o3",
+         "text": "The telescope"
+        },
+        {
+         "id": "o4",
+         "text": "A telescope"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Nói về một phát minh như một loại thì dùng \"the + danh từ số ít\". Danh từ đếm được số ít không đứng một mình.",
+      "example": "The telescope was invented long before the telephone.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "He spoke with ___ that surprised us all.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "He spoke with ___ that surprised us all.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a calmness"
+        },
+        {
+         "id": "o2",
+         "text": "calmness"
+        },
+        {
+         "id": "o3",
+         "text": "calmnesses"
+        },
+        {
+         "id": "o4",
+         "text": "the calmness"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Danh từ trừu tượng có mệnh đề mô tả đi kèm và nghĩa là \"một kiểu bình tĩnh\" thì dùng \"a\". Đây là lần nhắc đầu tiên nên không dùng \"the\".",
+      "example": "He spoke with a calmness that surprised us all.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The government promised more help for ___ unemployed. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The government promised more help for ___ unemployed. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "the"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The unemployed\" chỉ tất cả người thất nghiệp. Thiếu \"the\" thì \"unemployed\" chỉ là tính từ đứng một mình.",
+      "example": "The government promised more help for the unemployed.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "She has ___ good knowledge of Vietnamese history. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "She has ___ good knowledge of Vietnamese history. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "a"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Knowledge\" không đếm được nhưng khi có tính từ và \"of…\" thì đi với \"a\": a good knowledge of.",
+      "example": "She has a good knowledge of Vietnamese history.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The blue whale is the largest animal on Earth.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "the largest animal"
+        },
+        {
+         "id": "t2",
+         "text": "The blue whale"
+        },
+        {
+         "id": "t3",
+         "text": "is"
+        },
+        {
+         "id": "t4",
+         "text": "on"
+        },
+        {
+         "id": "t5",
+         "text": "Earth"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The blue whale is the largest animal on Earth."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t3",
+         "t1",
+         "t4",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The + danh từ số ít\" chỉ cả loài. \"Earth\" viết hoa là tên hành tinh nên ở đây không cần \"the\".",
+      "example": "The blue whale is the largest animal on Earth.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The young often see the world differently.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "see"
+        },
+        {
+         "id": "t2",
+         "text": "differently"
+        },
+        {
+         "id": "t3",
+         "text": "often"
+        },
+        {
+         "id": "t4",
+         "text": "The young"
+        },
+        {
+         "id": "t5",
+         "text": "the world"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The young often see the world differently."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t4",
+         "t3",
+         "t1",
+         "t5",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The young\" nghĩa là người trẻ nói chung, là danh từ số nhiều nên động từ là \"see\" không thêm -s.",
+      "example": "The young often see the world differently.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "In rural areas, the poor has less access to hospitals.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "In rural areas, the poor has less access to hospitals.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "In rural areas,"
+        },
+        {
+         "id": "e2",
+         "text": "the poor has"
+        },
+        {
+         "id": "e3",
+         "text": "less access"
+        },
+        {
+         "id": "e4",
+         "text": "to hospitals."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "the poor have"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"The poor\" là cả nhóm người nghèo nên đi với động từ số nhiều \"have\".",
+      "example": "In rural areas, the poor have less access to hospitals.",
+      "transcript": null,
+      "hint": "Nói chung về cả loài hoặc phát minh: The tiger is in danger = Tigers are in danger. The wheel changed history."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-articles-advanced",
+     "knowledgeTitle": "Mạo từ nâng cao: the tiger, the poor, an anger that…"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-comma-splice",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "academic-writing",
+   "topicTitle": "Văn viết học thuật",
+   "topicPosition": 7,
+   "lessonPosition": 301,
+   "title": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm",
+   "objective": "Sửa lỗi nối hai câu chỉ bằng dấu phẩy.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Lỗi nối bằng dấu phẩy",
+      "body": "Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     {
+      "title": "However, therefore",
+      "body": "Đây là trạng từ, không phải liên từ: The test failed; however, we learned a lot."
+     },
+     {
+      "title": "Dấu hai chấm",
+      "body": "Đứng sau một câu trọn vẹn để giới thiệu danh sách hoặc lời giải thích."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The road was closed; therefore, we took the train.",
+      "vietnamese": "Đường bị đóng, vì vậy chúng tôi đi tàu."
+     },
+     {
+      "english": "She wanted one thing: silence.",
+      "vietnamese": "Cô ấy muốn một điều: sự yên tĩnh."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "I was tired, I went to bed.",
+      "right": "I was tired, so I went to bed.",
+      "reason": "Tiếng Việt cho phép nối bằng dấu phẩy, tiếng Anh cần liên từ hoặc dấu câu mạnh hơn."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The experiment lasted two years___ the results were disappointing. Which punctuation is correct?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The experiment lasted two years___ the results were disappointing. Which punctuation is correct?",
+       "options": [
+        {
+         "id": "o1",
+         "text": ": and"
+        },
+        {
+         "id": "o2",
+         "text": ","
+        },
+        {
+         "id": "o3",
+         "text": ";"
+        },
+        {
+         "id": "o4",
+         "text": "no mark"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hai vế đều là câu trọn vẹn nên dùng dấu chấm phẩy. Chỉ có dấu phẩy thì mắc lỗi nối câu.",
+      "example": "The experiment lasted two years; the results were disappointing. Which punctuation is correct?",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Which sentence uses \"however\" correctly?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Which sentence uses \"however\" correctly?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "The flight was late, however, we caught our train."
+        },
+        {
+         "id": "o2",
+         "text": "The flight was late; however, we caught our train."
+        },
+        {
+         "id": "o3",
+         "text": "The flight was late, however we caught, our train."
+        },
+        {
+         "id": "o4",
+         "text": "The flight was late however we caught our train."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"However\" là trạng từ nên không nối được hai câu. Trước nó cần dấu chấm hoặc chấm phẩy, sau nó là dấu phẩy.",
+      "example": null,
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Which sentence uses the colon or semicolon correctly?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Which sentence uses the colon or semicolon correctly?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "We need: a map, water and a torch."
+        },
+        {
+         "id": "o2",
+         "text": "We need three things; a map, water and a torch."
+        },
+        {
+         "id": "o3",
+         "text": "We need three things, a map; water and a torch."
+        },
+        {
+         "id": "o4",
+         "text": "We need three things: a map, water and a torch."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Dấu hai chấm đứng sau một câu trọn vẹn để mở danh sách. \"We need:\" chưa phải câu trọn vẹn vì thiếu tân ngữ.",
+      "example": null,
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Which sentence has a comma splice?",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Which sentence has a comma splice?",
+       "options": [
+        {
+         "id": "o1",
+         "text": "Because it was dark, we could not see the path."
+        },
+        {
+         "id": "o2",
+         "text": "It was dark, we could not see the path."
+        },
+        {
+         "id": "o3",
+         "text": "It was dark, so we could not see the path."
+        },
+        {
+         "id": "o4",
+         "text": "It was dark; we could not see the path."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Câu này nối hai mệnh đề độc lập chỉ bằng dấu phẩy. Ba câu còn lại có \"so\", \"because\" hoặc dấu chấm phẩy.",
+      "example": null,
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Prices rose sharply, ___ sales did not fall.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Prices rose sharply, ___ sales did not fall.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "therefore"
+        },
+        {
+         "id": "o2",
+         "text": "however"
+        },
+        {
+         "id": "o3",
+         "text": "but"
+        },
+        {
+         "id": "o4",
+         "text": "moreover"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau dấu phẩy cần một liên từ để nối hai câu. \"However\" cùng nghĩa nhưng là trạng từ nên cần dấu chấm phẩy đứng trước.",
+      "example": "Prices rose sharply, but sales did not fall.",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The town has no station; ___, most visitors arrive by bus. (one word, showing result)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The town has no station; ___, most visitors arrive by bus. (one word, showing result)"
+      },
+      "rules": {
+       "acceptedText": [
+        "therefore",
+        "consequently",
+        "accordingly",
+        "hence",
+        "thus"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau dấu chấm phẩy là trạng từ chỉ kết quả, theo sau có dấu phẩy. \"So\" là liên từ và không có dấu phẩy phía sau.",
+      "example": "The town has no station; therefore, most visitors arrive by bus.",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "He apologised, ___ she refused to listen. (one word, showing contrast)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "He apologised, ___ she refused to listen. (one word, showing contrast)"
+      },
+      "rules": {
+       "acceptedText": [
+        "but",
+        "yet",
+        "though",
+        "although"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau dấu phẩy cần liên từ chỉ sự tương phản: \"but\" hoặc \"yet\"; \"though\" và \"although\" cũng đúng. \"However\" không đứng ở vị trí này được.",
+      "example": "He apologised, but she refused to listen.",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The theory is elegant; however, it has never been tested.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "is elegant;"
+        },
+        {
+         "id": "t2",
+         "text": "The theory"
+        },
+        {
+         "id": "t3",
+         "text": "however,"
+        },
+        {
+         "id": "t4",
+         "text": "been tested"
+        },
+        {
+         "id": "t5",
+         "text": "it has never"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The theory is elegant; however, it has never been tested."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t1",
+         "t3",
+         "t5",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Dấu chấm phẩy kết thúc câu thứ nhất, \"however,\" mở câu thứ hai, rồi đến chủ ngữ và động từ.",
+      "example": "The theory is elegant; however, it has never been tested.",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "She had only one fear: losing her memory.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "She had"
+        },
+        {
+         "id": "t2",
+         "text": "her memory"
+        },
+        {
+         "id": "t3",
+         "text": "losing"
+        },
+        {
+         "id": "t4",
+         "text": "fear:"
+        },
+        {
+         "id": "t5",
+         "text": "only one"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "She had only one fear: losing her memory."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t1",
+         "t5",
+         "t4",
+         "t3",
+         "t2"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Dấu hai chấm đứng sau câu trọn vẹn để nói rõ nỗi sợ đó là gì. Phần giải thích là V-ing.",
+      "example": "She had only one fear: losing her memory.",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The bridge is old, therefore it must be inspected every year.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The bridge is old, therefore it must be inspected every year.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The bridge is old,"
+        },
+        {
+         "id": "e2",
+         "text": "therefore"
+        },
+        {
+         "id": "e3",
+         "text": "it must be inspected"
+        },
+        {
+         "id": "e4",
+         "text": "every year."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "so",
+        "and therefore",
+        "and so",
+        "and thus"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e2",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Trước chỗ này chỉ có dấu phẩy nên cần một liên từ: \"so\" hoặc \"and therefore\".",
+      "example": "The bridge is old, so it must be inspected every year.",
+      "transcript": null,
+      "hint": "Lỗi nối bằng dấu phẩy: Hai câu đủ chủ ngữ và động từ không nối chỉ bằng dấu phẩy. Dùng dấu chấm, dấu chấm phẩy, hoặc and/but/so."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-comma-splice",
+     "knowledgeTitle": "Tách và nối câu: dấu phẩy, chấm phẩy, hai chấm"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-parallelism",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "academic-writing",
+   "topicTitle": "Văn viết học thuật",
+   "topicPosition": 7,
+   "lessonPosition": 302,
+   "title": "Cấu trúc song song trong danh sách và cặp từ nối",
+   "objective": "Giữ các vế cùng một dạng ngữ pháp.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Danh sách",
+      "body": "Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     {
+      "title": "Cặp từ nối",
+      "body": "both…and, either…or, not only…but also, rather than: hai phần sau mỗi từ phải cùng dạng."
+     },
+     {
+      "title": "So sánh",
+      "body": "Living in a city is not the same as living in a village: so sánh V-ing với V-ing."
+     }
+    ],
+    "examples": [
+     {
+      "english": "The job requires patience, honesty and energy.",
+      "vietnamese": "Công việc cần sự kiên nhẫn, trung thực và năng lượng."
+     },
+     {
+      "english": "He is respected not for his money but for his kindness.",
+      "vietnamese": "Ông được kính trọng không phải vì tiền mà vì lòng tốt."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "She likes to swim, to run and cycling.",
+      "right": "She likes swimming, running and cycling.",
+      "reason": "Ba hoạt động trong cùng danh sách phải cùng dạng V-ing hoặc cùng dạng \"to + động từ\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The course teaches students to think clearly, write simply and ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The course teaches students to think clearly, write simply and ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "speak confidently"
+        },
+        {
+         "id": "o2",
+         "text": "they speak confidently"
+        },
+        {
+         "id": "o3",
+         "text": "confident speech"
+        },
+        {
+         "id": "o4",
+         "text": "speaking confidently"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hai mục trước là động từ nguyên mẫu \"think\", \"write\" nên mục thứ ba cũng phải là \"speak\".",
+      "example": "The course teaches students to think clearly, write simply and speak confidently.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The film is both beautifully shot and ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The film is both beautifully shot and ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "a clever script"
+        },
+        {
+         "id": "o2",
+         "text": "writes cleverly"
+        },
+        {
+         "id": "o3",
+         "text": "it is clever writing"
+        },
+        {
+         "id": "o4",
+         "text": "cleverly written"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"both\" là trạng từ + V3 (beautifully shot) nên sau \"and\" cũng là trạng từ + V3.",
+      "example": "The film is both beautifully shot and cleverly written.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "I would rather walk to work than ___ in traffic for an hour.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "I would rather walk to work than ___ in traffic for an hour.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "to sitting"
+        },
+        {
+         "id": "o2",
+         "text": "sitting"
+        },
+        {
+         "id": "o3",
+         "text": "sit"
+        },
+        {
+         "id": "o4",
+         "text": "I sit"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Would rather + động từ nguyên mẫu + than + động từ nguyên mẫu\": walk song song với sit.",
+      "example": "I would rather walk to work than sit in traffic for an hour.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Travelling alone is cheaper than ___ in a group.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Travelling alone is cheaper than ___ in a group.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "you travel"
+        },
+        {
+         "id": "o2",
+         "text": "to travel"
+        },
+        {
+         "id": "o3",
+         "text": "travel"
+        },
+        {
+         "id": "o4",
+         "text": "travelling"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Vế đầu là V-ing làm chủ ngữ nên vế sau \"than\" cũng dùng V-ing.",
+      "example": "Travelling alone is cheaper than travelling in a group.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She was praised not only for her voice but also ___.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She was praised not only for her voice but also ___.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "being brave"
+        },
+        {
+         "id": "o2",
+         "text": "for her courage"
+        },
+        {
+         "id": "o3",
+         "text": "her courage"
+        },
+        {
+         "id": "o4",
+         "text": "she was brave"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"not only\" là cụm \"for + danh từ\" nên sau \"but also\" phải lặp lại \"for + danh từ\".",
+      "example": "She was praised not only for her voice but also for her courage.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "He spends his weekends painting, cooking and ___ his bike. (repair)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "He spends his weekends painting, cooking and ___ his bike. (repair)"
+      },
+      "rules": {
+       "acceptedText": [
+        "repairing"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ba hoạt động đi sau \"spends his weekends\" đều ở dạng V-ing để song song.",
+      "example": "He spends his weekends painting, cooking and repairing his bike.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "You can either pay now or ___ until the end of the month. (wait)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "You can either pay now or ___ until the end of the month. (wait)"
+      },
+      "rules": {
+       "acceptedText": [
+        "wait"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Sau \"either\" là động từ nguyên mẫu \"pay\" nên sau \"or\" cũng là nguyên mẫu \"wait\".",
+      "example": "You can either pay now or wait until the end of the month.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The new manager is honest, patient and easy to talk to.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "is"
+        },
+        {
+         "id": "t2",
+         "text": "The new manager"
+        },
+        {
+         "id": "t3",
+         "text": "and"
+        },
+        {
+         "id": "t4",
+         "text": "honest, patient"
+        },
+        {
+         "id": "t5",
+         "text": "easy to talk to"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The new manager is honest, patient and easy to talk to."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t1",
+         "t4",
+         "t3",
+         "t5"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Ba phần mô tả đều là tính từ hoặc cụm tính từ nên song song với nhau sau \"is\".",
+      "example": "The new manager is honest, patient and easy to talk to.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "To forgive is harder than to forget.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "to forget"
+        },
+        {
+         "id": "t2",
+         "text": "To forgive"
+        },
+        {
+         "id": "t3",
+         "text": "is"
+        },
+        {
+         "id": "t4",
+         "text": "than"
+        },
+        {
+         "id": "t5",
+         "text": "harder"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "To forgive is harder than to forget."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t2",
+         "t3",
+         "t5",
+         "t4",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hai vế so sánh cùng ở dạng \"to + động từ\": to forgive và to forget.",
+      "example": "To forgive is harder than to forget.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The doctor told him to eat less salt, to sleep more and that he should walk every day.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The doctor told him to eat less salt, to sleep more and that he should walk every day.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The doctor told him"
+        },
+        {
+         "id": "e2",
+         "text": "to eat less salt,"
+        },
+        {
+         "id": "e3",
+         "text": "to sleep more"
+        },
+        {
+         "id": "e4",
+         "text": "and"
+        },
+        {
+         "id": "e5",
+         "text": "that he should walk"
+        },
+        {
+         "id": "e6",
+         "text": "every day."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "to walk",
+        "walk"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e5",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "Hai lời khuyên trước ở dạng \"to + động từ\" nên lời khuyên thứ ba cũng phải là \"to walk\".",
+      "example": "The doctor told him to eat less salt, to sleep more and to walk every day.",
+      "transcript": null,
+      "hint": "Danh sách: Các mục nối bằng and/or phải cùng dạng: reading, writing and speaking; không viết \"reading, writing and to speak\"."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-parallelism",
+     "knowledgeTitle": "Cấu trúc song song trong danh sách và cặp từ nối"
+    }
+   ]
+  },
+  {
+   "key": "grammar-v4-verb-object-preposition",
+   "area": "GRAMMAR",
+   "level": "C1",
+   "topicKey": "verb-forms",
+   "topicTitle": "Khuyết thiếu, bị động và dạng V-ing",
+   "topicPosition": 2,
+   "lessonPosition": 303,
+   "title": "Accuse of, prevent from, credit with: động từ + người + giới từ",
+   "objective": "Chọn đúng giới từ và dạng V-ing sau tân ngữ.",
+   "estimatedMinutes": 10,
+   "theory": {
+    "points": [
+     {
+      "title": "Of, from, for, with, on, into",
+      "body": "accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     {
+      "title": "Sau giới từ là V-ing",
+      "body": "They accused him of cheating, không viết \"accused him to cheat\"."
+     },
+     {
+      "title": "Bị động giữ giới từ",
+      "body": "He was accused of cheating. She was credited with saving the school."
+     }
+    ],
+    "examples": [
+     {
+      "english": "Nothing will discourage her from trying again.",
+      "vietnamese": "Không gì có thể làm cô nản lòng mà thôi thử lại."
+     },
+     {
+      "english": "They talked me into joining the choir.",
+      "vietnamese": "Họ thuyết phục tôi tham gia dàn hợp xướng."
+     }
+    ],
+    "pitfalls": [
+     {
+      "wrong": "They blamed me about the delay.",
+      "right": "They blamed me for the delay.",
+      "reason": "\"Blame\" đi với \"for\" khi nêu lý do, không dùng \"about\"."
+     }
+    ],
+    "words": []
+   },
+   "sources": [],
+   "questions": [
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "The police suspect him ___ money from the charity.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "The police suspect him ___ money from the charity.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "of stealing"
+        },
+        {
+         "id": "o2",
+         "text": "to steal"
+        },
+        {
+         "id": "o3",
+         "text": "with stealing"
+        },
+        {
+         "id": "o4",
+         "text": "for stealing"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Suspect somebody of + V-ing\" là nghi ai làm gì. \"For\" đi với \"arrest\" hoặc \"blame\", không đi với \"suspect\".",
+      "example": "The police suspect him of stealing money from the charity.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "She is credited ___ the first vaccine against the disease.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "She is credited ___ the first vaccine against the disease.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "for develop"
+        },
+        {
+         "id": "o2",
+         "text": "with developing"
+        },
+        {
+         "id": "o3",
+         "text": "to develop"
+        },
+        {
+         "id": "o4",
+         "text": "of developing"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o2"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Credit somebody with\" nghĩa là ghi nhận công của ai. Bị động vẫn giữ giới từ \"with\".",
+      "example": "She is credited with developing the first vaccine against the disease.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "Heavy snow prevented the team ___ the summit.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "Heavy snow prevented the team ___ the summit.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "to reach"
+        },
+        {
+         "id": "o2",
+         "text": "of reaching"
+        },
+        {
+         "id": "o3",
+         "text": "for reaching"
+        },
+        {
+         "id": "o4",
+         "text": "from reaching"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o4"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Prevent somebody from + V-ing\". Lỗi hay gặp là dùng \"to + động từ\" theo cách nghĩ \"ngăn để không\".",
+      "example": "Heavy snow prevented the team from reaching the summit.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "They congratulated us ___ the final.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "They congratulated us ___ the final.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "for reach"
+        },
+        {
+         "id": "o2",
+         "text": "with reaching"
+        },
+        {
+         "id": "o3",
+         "text": "on reaching"
+        },
+        {
+         "id": "o4",
+         "text": "to reach"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o3"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Congratulate somebody on + V-ing hoặc danh từ\". Giới từ \"on\" khác với tiếng Việt \"chúc mừng vì\".",
+      "example": "They congratulated us on reaching the final.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CHOICE",
+     "title": "My brother talked me ___ the car; I'm so glad I kept it.",
+     "definition": {
+      "type": "SINGLE_CHOICE",
+      "prompt": {
+       "instruction": "Chọn phương án đúng.",
+       "text": "My brother talked me ___ the car; I'm so glad I kept it.",
+       "options": [
+        {
+         "id": "o1",
+         "text": "out of selling"
+        },
+        {
+         "id": "o2",
+         "text": "into selling"
+        },
+        {
+         "id": "o3",
+         "text": "from selling"
+        },
+        {
+         "id": "o4",
+         "text": "to sell"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [],
+       "correctOptionIds": [
+        "o1"
+       ],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Talk somebody out of\" là thuyết phục ai đừng làm. Người nói vẫn giữ xe nên không thể là \"into\".",
+      "example": "My brother talked me out of selling the car; I'm so glad I kept it.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "The report criticises the company ___ ignoring safety rules. (one word)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "The report criticises the company ___ ignoring safety rules. (one word)"
+      },
+      "rules": {
+       "acceptedText": [
+        "for"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Criticise somebody for + V-ing\": chỉ trích ai vì đã làm gì. Cùng nhóm với \"blame… for\".",
+      "example": "The report criticises the company for ignoring safety rules.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CLOZE",
+     "title": "Don't let one bad grade discourage you from ___. (continue)",
+     "definition": {
+      "type": "TEXT_INPUT",
+      "prompt": {
+       "instruction": "Điền vào chỗ trống. Từ trong ngoặc là gợi ý.",
+       "text": "Don't let one bad grade discourage you from ___. (continue)"
+      },
+      "rules": {
+       "acceptedText": [
+        "continuing"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Discourage somebody from\" có giới từ \"from\" nên động từ sau nó ở dạng V-ing.",
+      "example": "Don't let one bad grade discourage you from continuing.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "The neighbours accused the boys of breaking the window.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "breaking the window"
+        },
+        {
+         "id": "t2",
+         "text": "of"
+        },
+        {
+         "id": "t3",
+         "text": "The neighbours"
+        },
+        {
+         "id": "t4",
+         "text": "the boys"
+        },
+        {
+         "id": "t5",
+         "text": "accused"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "The neighbours accused the boys of breaking the window."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t5",
+         "t4",
+         "t2",
+         "t1"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Accuse + người + of + V-ing\". Người bị buộc tội đứng ngay sau động từ.",
+      "example": "The neighbours accused the boys of breaking the window.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_ORDER",
+     "title": "High prices are discouraging young people from buying homes.",
+     "definition": {
+      "type": "SENTENCE_ORDER",
+      "prompt": {
+       "instruction": "Bấm các thẻ theo đúng thứ tự, dùng hết tất cả các thẻ.",
+       "text": "Xếp thành một câu hoàn chỉnh.",
+       "tiles": [
+        {
+         "id": "t1",
+         "text": "young people"
+        },
+        {
+         "id": "t2",
+         "text": "discouraging"
+        },
+        {
+         "id": "t3",
+         "text": "High prices"
+        },
+        {
+         "id": "t4",
+         "text": "from buying homes"
+        },
+        {
+         "id": "t5",
+         "text": "are"
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "High prices are discouraging young people from buying homes."
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [
+        [
+         "t3",
+         "t5",
+         "t2",
+         "t1",
+         "t4"
+        ]
+       ],
+       "correctEvidenceIds": [],
+       "errorSegmentId": null,
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Discourage + người + from + V-ing\". Giới từ \"from\" đi cùng với việc mà họ không làm nữa.",
+      "example": "High prices are discouraging young people from buying homes.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    },
+    {
+     "templateKey": "GRAMMAR_CORRECTION",
+     "title": "The teacher suspected two students for copying their essays.",
+     "definition": {
+      "type": "ERROR_CORRECTION",
+      "prompt": {
+       "instruction": "Chọn phần sai rồi viết lại phần đó cho đúng.",
+       "text": "The teacher suspected two students for copying their essays.",
+       "errorSegments": [
+        {
+         "id": "e1",
+         "text": "The teacher"
+        },
+        {
+         "id": "e2",
+         "text": "suspected two students"
+        },
+        {
+         "id": "e3",
+         "text": "for copying"
+        },
+        {
+         "id": "e4",
+         "text": "their essays."
+        }
+       ]
+      },
+      "rules": {
+       "acceptedText": [
+        "of copying"
+       ],
+       "correctOptionIds": [],
+       "acceptedOrders": [],
+       "correctEvidenceIds": [],
+       "errorSegmentId": "e3",
+       "caseSensitive": false,
+       "ignoreTerminalPunctuation": true
+      },
+      "explanation": "\"Suspect\" luôn đi với \"of\", không đi với \"for\".",
+      "example": "The teacher suspected two students of copying their essays.",
+      "transcript": null,
+      "hint": "Of, from, for, with, on, into: accuse/suspect sb of; prevent/discourage sb from; blame/criticise sb for; credit sb with; congratulate sb on; talk sb into."
+     },
+     "segments": [],
+     "audio": null,
+     "audioCredit": null,
+     "locale": null,
+     "knowledgeKey": "grammar:v4-verb-object-preposition",
+     "knowledgeTitle": "Accuse of, prevent from, credit with: động từ + người + giới từ"
+    }
+   ]
+  }
+ ]
+}

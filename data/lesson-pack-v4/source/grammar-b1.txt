@@ -1,0 +1,107 @@
+# v4-so-do-i | B1 | clauses | So do I, neither do I: đồng tình ngắn gọn | Nói "tôi cũng vậy" và "tôi cũng không".
+R Câu khẳng định :: So + trợ động từ + I: "I like jazz." "So do I." Trợ động từ theo thì của câu trước.
+R Câu phủ định :: Neither + trợ động từ + I: "I can't swim." "Neither can I." Không thêm not.
+R Cách nói đơn giản :: Me too dùng cho câu khẳng định, me neither cho câu phủ định.
+V "I'm tired." "So am I." = "Tôi mệt." "Tôi cũng vậy."
+V "I didn't see him." "Neither did I." = "Tôi không thấy anh ấy." "Tôi cũng không."
+X "I don't smoke." "Me too." > "I don't smoke." "Me neither." :: Câu trước là phủ định nên phải dùng "me neither" hoặc "neither do I".
+C "I love spicy food." "So ___ I." | do | am | love | have | Câu trước dùng động từ thường ở hiện tại đơn "love" nên mượn trợ động từ "do".
+C "I've never been to Japan." "___ have I." | Neither | So | Too | Either | "Never" làm câu trước mang nghĩa phủ định nên dùng "neither". "So have I" chỉ dùng khi câu trước khẳng định.
+C "I was late this morning." "So ___ I. The traffic was terrible." | was | did | am | were | Câu trước dùng "was" nên nhắc lại "was". Với "I" thì không dùng "were".
+C "I can't play the guitar." "___" | Neither can I. | So can I. | Me too. | Neither I can. | Câu trước phủ định nên dùng "neither", và phải đảo "can" lên trước "I".
+C "Lan passed the exam." "So ___ her brother." | did | passed | does | was | "Passed" là quá khứ đơn nên mượn trợ động từ "did". Chủ ngữ mới là "her brother".
+G "I'm not hungry." "Neither ___ I." (one word) | am | Câu trước dùng "I'm" (am) nên câu trả lời là "neither am I". Không thêm "not" vì "neither" đã phủ định.
+G "We went to the beach." "So ___ we! Which one?" (one word) | did | "Went" là quá khứ đơn của động từ thường nên dùng trợ động từ "did".
+O Neither / does / my best friend | "Neither + trợ động từ + chủ ngữ". "Does" đứng trước chủ ngữ "my best friend".
+O My sister / plays tennis, / and / so / do I | "And so do I" nghĩa là tôi cũng thế. Chủ ngữ mới là "I" nên dùng "do", không dùng "does".
+F "I don't like horror films." / *So do I.* / I prefer comedies. | neither do I / me neither / nor do I / I don't either | Người thứ nhất nói câu phủ định nên muốn đồng tình phải dùng "neither do I".
+
+# v4-subject-object-questions | B1 | clauses | Who called you? hay Who did you call? | Đặt câu hỏi khi who, what là chủ ngữ hoặc tân ngữ.
+R Hỏi về chủ ngữ :: Who/What + động từ, không dùng do: Who lives here? What happened?
+R Hỏi về tân ngữ :: Who/What + do/does/did + chủ ngữ + động từ: Who did you see?
+R Giới từ ở cuối :: Who are you waiting for? What are you talking about?
+V Who told you that? = Ai nói với bạn điều đó?
+V What did she say? = Cô ấy đã nói gì?
+X Who did break the window? > Who broke the window? :: "Who" là chủ ngữ (người làm vỡ) nên không cần "did".
+C ___ this beautiful picture? | Who painted | Who did paint | Who does paint | Who was paint | "Who" là người vẽ, tức là chủ ngữ, nên động từ đứng ngay sau và không cần "did".
+C What ___ last night? I heard a loud noise. | happened | did happen | was happen | does happen | "What" là chủ ngữ của "happen" nên dùng thẳng quá khứ đơn "happened".
+C "I met someone famous today!" "Really? Who ___?" | did you meet | met you | you met | did meet you | Người hỏi muốn biết bạn gặp ai, "who" là tân ngữ nên cần "did you meet". "Who met you" hỏi ai đã gặp bạn.
+C How many people ___ to your party? | came | did come | did they come | do came | "How many people" là chủ ngữ của "come" nên không dùng "did".
+C Who ___? You look worried. | are you waiting for | are waiting you | you are waiting for | do you waiting for | "Who" là tân ngữ của "wait for", nên đảo "are you" và giữ giới từ "for" ở cuối.
+G Who ___ next door to you? (live: hiện tại) | lives | "Who" làm chủ ngữ được coi là số ít, nên động từ hiện tại đơn thêm -s.
+G What ___ you buy at the market yesterday? (one word) | did | Hỏi về vật được mua (tân ngữ) trong quá khứ nên cần trợ động từ "did".
+O Who / wants / the last piece / of cake? | "Who" là chủ ngữ nên động từ "wants" đứng ngay sau. Không cần "does".
+O What / are / you / looking / at? | Hỏi về tân ngữ của "look at": "what" đứng đầu, giới từ "at" nằm ở cuối câu.
+F *Who does teach* / your class / on Mondays / this year? | who teaches | "Who" là người dạy, tức là chủ ngữ, nên dùng thẳng "teaches" và bỏ "does".
+
+# v4-for-since-yet-already | B1 | tenses | For, since, just, already, yet | Đặt đúng từ chỉ thời gian với hiện tại hoàn thành.
+R For và since :: for + khoảng thời gian (for two years); since + mốc bắt đầu (since 2020, since Monday).
+R Just, already :: Đứng giữa have và V3: I've just eaten. She's already left.
+R Yet :: Đứng cuối câu hỏi hoặc câu phủ định: Have you finished yet? Not yet.
+V I've known her since primary school. = Tôi quen cô ấy từ hồi tiểu học.
+V We haven't had lunch yet. = Chúng tôi chưa ăn trưa.
+X I live here since 2018. > I have lived here since 2018. :: Việc bắt đầu trong quá khứ và còn tiếp tục thì dùng hiện tại hoàn thành.
+C They have been married ___ twenty years. | for | since | from | during | "Twenty years" là khoảng thời gian nên dùng "for". "Since" cần một mốc như "2004".
+C My father has worked here ___ I was born. | since | for | when | until | "I was born" là mốc bắt đầu nên dùng "since". "For" chỉ đi với độ dài thời gian.
+C "Do you want to see this film?" "No, thanks. I've ___ seen it twice." | already | yet | since | ever | "Already" nghĩa là đã… rồi và đứng giữa "have" và V3. "Yet" thường đứng cuối câu.
+C Is dinner ready ___? I'm starving! | yet | just | already been | since | Trong câu hỏi "đã… chưa", dùng "yet" ở cuối câu.
+C She isn't here. She has ___ gone out, about two minutes ago. | just | yet | since | for | "About two minutes ago" cho biết việc vừa xảy ra nên dùng "just".
+G I haven't seen Minh ___ last weekend. (one word) | since | "Last weekend" là mốc thời gian nên dùng "since": từ cuối tuần trước đến giờ.
+G How long ___ you had this phone? (one word) | have | Hỏi về khoảng thời gian kéo dài đến nay thì dùng hiện tại hoàn thành: how long have you had.
+O The bus / has / already left / the station | "Already" đứng sau trợ động từ "has" và ngay trước V3 "left". Tân ngữ đứng cuối câu.
+O They / haven't / painted / the kitchen / yet | "Yet" thường đứng cuối câu phủ định, nghĩa là chưa: họ chưa sơn bếp.
+F I / *know* him / for ten years / and we still / work together. | have known / 've known | Quen nhau từ mười năm trước và vẫn còn quen nên dùng hiện tại hoàn thành "have known".
+
+# v4-want-make-let-someone | B1 | verb-forms | Want me to go, make me go, let me go | Dùng đúng dạng động từ sau người.
+R Có to :: want, ask, tell, would like, allow + người + to + động từ: She asked me to wait.
+R Không có to :: make, let + người + động từ nguyên mẫu: My parents let me drive.
+R Phủ định :: ask/tell + người + not to + động từ: He told us not to worry.
+V I want you to be happy. = Tôi muốn bạn hạnh phúc.
+V This song makes me smile. = Bài hát này làm tôi mỉm cười.
+X I want that you help me. > I want you to help me. :: Tiếng Anh không dùng "want that". Mẫu đúng là want + người + to + động từ.
+C My mother wants me ___ a doctor. | to become | become | becoming | that I become | "Want + người + to + động từ". Không dùng "that" sau "want".
+C The film was so sad that it made everybody ___. | cry | to cry | crying | cried | "Make + người + động từ nguyên mẫu không to".
+C Her boss doesn't let her ___ early on Fridays. | leave | to leave | leaving | left | "Let + người + động từ nguyên mẫu". Cùng nghĩa là "allow her to leave", khi đó mới có "to".
+C The teacher told us ___ our phones in class. | not to use | to not using | don't use | not use | Phủ định sau "tell + người" là "not to + động từ". "Don't use" chỉ dùng khi trích lời nói trực tiếp.
+C Would you like me ___ the window? | to open | open | opening | that I open | "Would like + người + to + động từ": bạn có muốn tôi mở cửa sổ không?
+G Please let me ___ if you need anything. (know) | know | "Let me know" nghĩa là hãy cho tôi biết. Sau "let me" không có "to".
+G Visitors are not allowed ___ take photos. (one word) | to | "Be allowed to + động từ": được phép làm gì. Dạng này luôn có "to".
+O She / asked / her neighbour / to water / the plants | "Ask + người + to + động từ": nhờ ai làm gì. Người được nhờ đứng ngay sau "asked".
+O His jokes / always / make / me / laugh | "Make + me + laugh" không có "to". Trạng từ "always" đứng trước động từ chính.
+F My parents / made me / *to clean* / my room / every Saturday. | clean | Sau "make + người" là động từ nguyên mẫu không "to".
+
+# v4-possessives | B1 | nouns | My, mine, Lan's, of: nói về sở hữu | Chọn đúng cách nói cái gì của ai.
+R Trước danh từ và đứng một mình :: my book / mine, her bag / hers, their car / theirs. Mine, hers không đi kèm danh từ.
+R 's và s' :: my friend's house (một bạn), my friends' house (nhiều bạn), the children's room.
+R A friend of mine :: Nói "một người bạn của tôi": a friend of mine, không nói "a friend of me".
+V That umbrella isn't yours, it's hers. = Cái ô đó không phải của bạn, của cô ấy.
+V My parents' room is upstairs. = Phòng của bố mẹ tôi ở trên lầu.
+X This is the car of Nam. > This is Nam's car. :: Với người, tiếng Anh thường dùng 's đứng trước danh từ, không dùng "of".
+C Is this your pen or ___? | mine | my | me | my's | Không có danh từ phía sau nên dùng đại từ sở hữu "mine" (= my pen).
+C The dog is wagging ___ tail. | its | it's | his's | it | "Its" là của nó. "It's" là viết tắt của "it is" nên không hợp ở đây.
+C These are the ___ bicycles. They belong to Tim and Joe. | boys' | boy's | boys | boy | Có hai cậu bé nên thêm dấu phẩy trên sau chữ s: boys'. "Boy's" chỉ của một cậu.
+C Yesterday I met an old friend of ___. | hers | her | she | her's | Mẫu "a friend of + đại từ sở hữu": a friend of hers. Đại từ sở hữu không bao giờ có dấu phẩy trên.
+C I can't remember the ___. | name of the street | street of the name | street name's | name's street | Với đồ vật và nơi chốn thường dùng "of": the name of the street.
+G Our flat is small, but ___ is even smaller. (they) | theirs | Không có danh từ "flat" ở vế sau nên dùng "theirs" (= their flat).
+G Where are the ___ toys? (children) | children's | "Children" là số nhiều không có -s nên thêm 's: children's.
+O Tom / is / a cousin / of / mine | "A cousin of mine" nghĩa là một người anh em họ của tôi. Sau "of" dùng "mine", không dùng "me".
+O My / sister's / wedding / is / next month | "'s" gắn vào người sở hữu, rồi đến danh từ: my sister's wedding.
+F Their garden / is bigger / than / *our* / and it gets more sun. | ours / our garden | Không có danh từ theo sau nên phải dùng "ours", hoặc nhắc lại danh từ: our garden.
+
+# v4-adjective-adverb | B1 | nouns | Tính từ hay trạng từ: good, well, hard, hardly | Mô tả vật, hành động và cảm giác.
+R Trạng từ tả hành động :: She drives carefully. Tính từ tả danh từ: She is a careful driver.
+R Sau be, look, feel, taste, smell :: Dùng tính từ: The soup tastes good, không nói "tastes well".
+R Từ đặc biệt :: good → well; fast, hard, late giữ nguyên. Hardly = hầu như không, lately = gần đây.
+V You look tired today. = Hôm nay trông bạn mệt.
+V He runs fast, but he gets tired quickly. = Anh ấy chạy nhanh nhưng chóng mệt.
+X She sings beautiful. > She sings beautifully. :: Từ này tả cách hát (động từ) nên phải là trạng từ đuôi -ly.
+C My grandfather speaks French very ___. | well | good | goodly | nice | Tả cách nói (động từ "speaks") nên cần trạng từ. Trạng từ của "good" là "well".
+C These flowers smell ___. | wonderful | wonderfully | well | nicely | Sau "smell" theo nghĩa có mùi thì dùng tính từ, vì nó tả hoa chứ không tả hành động ngửi.
+C Please close the door ___. The baby is asleep. | quietly | quiet | quietness | more quiet | Tả cách đóng cửa nên dùng trạng từ "quietly".
+C I was so tired that I could ___ keep my eyes open. | hardly | hard | harder | hardest | "Hardly" nghĩa là hầu như không, hợp với việc quá mệt. "Hard" nghĩa là chăm chỉ hoặc mạnh.
+C She worked ___ all year and got the best mark. | hard | hardly | harder than | hardness | Trạng từ của "hard" vẫn là "hard": làm việc chăm. "Hardly" sẽ có nghĩa là hầu như không làm.
+G He's a ___ driver. He has never had an accident. (careful) | careful | Đứng trước danh từ "driver" nên dùng tính từ, không thêm -ly.
+G She answered all the questions ___. (easy) | easily | Tả cách trả lời nên dùng trạng từ. "Easy" đổi y thành i rồi thêm -ly.
+O The new teacher / explains / everything / very / clearly | Trạng từ chỉ cách thức "clearly" đứng sau tân ngữ "everything". "Very" đứng ngay trước trạng từ.
+O This cake / looks / strange / but / tastes delicious | Sau "looks" và "tastes" đều dùng tính từ: strange, delicious.
+F He opened / the letter / *slow* / and began / to read. | slowly | Từ này tả cách mở thư nên cần trạng từ "slowly".
